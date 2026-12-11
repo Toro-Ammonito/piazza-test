@@ -23,7 +23,7 @@
   "immagine_query": "Giorgia Meloni",
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Giorgia_Meloni_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Giorgia_Meloni_Official_2023_%28cropped%29.jpg/960px-Giorgia_Meloni_Official_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credito": "Wikimedia",
    "ritratto": true
   },
@@ -322,13 +322,15 @@
   "immagine_query": "Giorgia Meloni",
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Giorgia_Meloni_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
   },
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-   "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/"
+   "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
+   "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu"
   ]
  },
  "e61703f14de241ba3a3bb9cf43f063103cfdad34": {
@@ -653,7 +655,10 @@
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
    "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/"
+   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-se-non-ce-un-accordo-di-programma-le-primarie-non-si-fanno_34726756-01b7-4fab-b867-799f3598f729.html",
+   "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
+   "https://tg24.sky.it/politica/2026/12/11/ucraina-aiuti-kiev-2027-campo-largo-bonelli"
   ]
  },
  "e59ff780f16f": {
@@ -756,6 +761,43 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
+  }
+ },
+ "1ff6e81d871d": {
+  "titolo": "Scontro verbale al Senato tra la presidente del Consiglio Meloni e il M5S",
+  "riassunto": "Al termine delle comunicazioni al Senato in vista del Consiglio europeo, la presidente del Consiglio Giorgia Meloni e i parlamentari del M5S sono stati protagonisti di una vivace polemica. Il confronto si è acceso sulle questioni istituzionali e politiche emerse durante il dibattito.",
+  "tema": "partiti",
+  "immagine_query": "Giorgia Meloni",
+  "sez": "it",
+  "links": [
+   "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
+   "https://www.tgcom24.mediaset.it/2026/video/meloni-attacca-il-m5s-dopo-scarpinato-non-avete-la-faccia-per-darci-lezioni-_119983478-02k.shtml"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "7449ce9f0958": {
+  "titolo": "Rinviato a gennaio il vertice del Consiglio europeo sul bilancio comunitario",
+  "riassunto": "La discussione del Consiglio europeo dedicata al bilancio comunitario è stata posticipata a un nuovo vertice previsto per metà gennaio. La decisione è giunta in seguito alla richiesta di alcuni leader europei di avere più tempo per definire la posizione dei rispettivi governi.",
+  "tema": "europa",
+  "immagine_query": "European Council",
+  "sez": "es",
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/bilancio-ue-rinviato-a-nuovo-summit-dei-27-a-meta-gennaio_98082c9c-85d7-4467-8e3a-b463156c217a.html",
+   "https://www.ilsole24ore.com/art/ue-bilancio-rinviato-nuovo-summit-27-meta-gennaio-AJTmN2hC",
+   "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
+   "https://www.repubblica.it/politica/2026/12/10/news/bilancio_ue_consiglio_europeo_costa_sanchez_macron_meloni-425785585/",
+   "https://www.tgcom24.mediaset.it/mondo/bilancio-ue-rinviato-meta-gennaio_119977350-202602k.shtml"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/960px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": false
   }
  }
 }
