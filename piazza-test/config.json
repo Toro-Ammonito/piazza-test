@@ -20,6 +20,7 @@
   "timeout_secondi": 90,
   "timeout_smista_secondi": 180,
   "max_gruppi_smista": 40,
+  "max_gruppi_smista_extra": 30,
   "batch_size": 5,
   "pausa_secondi": 13,
   "max_chiamate_per_giro": 12,

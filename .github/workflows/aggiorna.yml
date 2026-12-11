@@ -11,6 +11,7 @@ on:
       - "piazza-test/sito/dati.json"
       - "piazza-test/stato_fonti.txt"
       - "piazza-test/storico_testate.json"
+      - "piazza-test/sito/archivio.json"
 
 permissions:
   contents: write
@@ -53,7 +54,7 @@ jobs:
         run: |
           git config user.name "piazza-bot"
           git config user.email "piazza-bot@users.noreply.github.com"
-          git add piazza-test/cache_ai.json piazza-test/sito/dati.json piazza-test/stato_fonti.txt piazza-test/storico_testate.json
+          git add piazza-test/cache_ai.json piazza-test/sito/dati.json piazza-test/stato_fonti.txt piazza-test/storico_testate.json piazza-test/sito/archivio.json
           git diff --staged --quiet || git commit -m "Aggiorna notizie"
           git push
 
