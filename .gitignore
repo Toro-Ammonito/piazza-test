@@ -1,0 +1,18 @@
+# File generati da Python
+__pycache__/
+*.py[cod]
+
+# Chiavi e impostazioni personali: mai sul repository
+.env
+*.env
+
+# File locali creati da piazza.py
+piazza-test/feedback.jsonl
+*.tmp
+
+# Sistema operativo ed editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
