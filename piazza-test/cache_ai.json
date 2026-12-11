@@ -1186,7 +1186,8 @@
    "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
    "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
    "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE"
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj"
   ],
   "links_scritti": [
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c",
@@ -1261,11 +1262,11 @@
   "v": 3,
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "autore": "Vlad Lesnov",
-   "licenza": "CC BY 3.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
-   "ritratto": false
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Palazzo_Montecitorio_-_esterno.jpg/960px-Palazzo_Montecitorio_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "DellaGherardesca",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+   "ritratto": true
   }
  },
  "842ec40ef46a": {
@@ -1694,6 +1695,33 @@
    "licenza": "Public domain",
    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
    "ritratto": true
+  }
+ },
+ "589fe5e2990b": {
+  "titolo": "Manovra, i relatori propongono il silenzio-assenso per sbloccare i vecchi condoni",
+  "riassunto": "Un emendamento dei relatori alla Manovra punta a smaltire 4,2 milioni di pratiche edilizie pendenti entro il 2027 tramite autocertificazione e silenzio-assenso. La misura esclude i condannati per mafia, mentre i critici ne contestano la legittimità costituzionale sugli immobili vincolati.",
+  "tema": "manovra",
+  "immagine_query": "Palazzo Montecitorio",
+  "copertina": "fisco",
+  "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
+   "https://www.ilfattoquotidiano.it/2026/12/11/condono-edilizio-silenzio-assenso-vincoli-costituzione-commento/8599416/",
+   "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/"
+  ],
+  "links_scritti": [
+   "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
+   "https://www.ilfattoquotidiano.it/2026/12/11/condono-edilizio-silenzio-assenso-vincoli-costituzione-commento/8599416/",
+   "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Vlad Lesnov",
+   "licenza": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
+   "ritratto": false
   }
  }
 }

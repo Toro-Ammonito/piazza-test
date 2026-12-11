@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797028079.2374685,
+ "aggiornato": 1797028608.6970472,
  "fonti_attive": 22,
  "fonti_totali": 24,
  "copertura": {
@@ -187,7 +187,7 @@
    "sez": "it",
    "n": 7,
    "prima": 1796907614.0,
-   "ultima": 1797028079.2374685,
+   "ultima": 1797028608.6970472,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -250,7 +250,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797028079.2374685
+     "quando": 1797028608.6970472
     }
    ],
    "blocco": "giorno",
@@ -391,11 +391,61 @@
    }
   },
   {
+   "id": "589fe5e2990b",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796928278.0,
+   "ultima": 1797028608.6970472,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
+     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
+     "quando": 1796928278.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
+     "titolo": "Condono, il silenzio-assenso anche su immobili sottoposti a vincoli è fuori dai perimetri costituzionali",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/condono-edilizio-silenzio-assenso-vincoli-costituzione-commento/8599416/",
+     "quando": 1797009517.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
+     "quando": 1797028608.6970472
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Manovra, i relatori propongono il silenzio-assenso per sbloccare i vecchi condoni",
+   "riassunto": "Un emendamento dei relatori alla Manovra punta a smaltire 4,2 milioni di pratiche edilizie pendenti entro il 2027 tramite autocertificazione e silenzio-assenso. La misura esclude i condannati per mafia, mentre i critici ne contestano la legittimità costituzionale sugli immobili vincolati.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Vlad Lesnov",
+    "licenza": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
+    "ritratto": false
+   }
+  },
+  {
    "id": "f0ceb1d3d930",
    "sez": "it",
    "n": 3,
    "prima": 1797001487.0,
-   "ultima": 1797028079.2374685,
+   "ultima": 1797028608.6970472,
    "fonti": [
     {
      "nome": "Il Tempo",
@@ -422,7 +472,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797028079.2374685
+     "quando": 1797028608.6970472
     }
    ],
    "blocco": "ultimora",
@@ -534,11 +584,11 @@
    "art": "parlamento",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Vlad Lesnov",
-    "licenza": "CC BY 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
-    "ritratto": false
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Palazzo_Montecitorio_-_esterno.jpg/960px-Palazzo_Montecitorio_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "DellaGherardesca",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "ritratto": true
    }
   },
   {
@@ -728,7 +778,7 @@
    "sez": "es",
    "n": 9,
    "prima": 1796934045.0,
-   "ultima": 1797023246.0,
+   "ultima": 1797014848.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -807,9 +857,9 @@
      "orientamento": "dx",
      "base": "Ente esterno",
      "proprieta": "Antonio Angelucci",
-     "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
-     "quando": 1797023246.0
+     "titolo": "Scetticismo e speranze dei palestinesi con il governo Eisenkot",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj?oc=5",
+     "quando": 1797014848.0
     }
    ],
    "blocco": "giorno",
@@ -960,13 +1010,13 @@
     "selezione": {
      "voto": null,
      "coperte": 4,
-     "totali": 14,
-     "sim_sx": 23,
+     "totali": 15,
+     "sim_sx": 22,
      "sim_dx": 19,
      "vicine": [
       "La Stampa",
-      "Il Fatto Quotidiano",
-      "Il Tempo"
+      "Il Tempo",
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
       {
@@ -1013,13 +1063,13 @@
     "selezione": {
      "voto": null,
      "coperte": 4,
-     "totali": 14,
-     "sim_sx": 33,
+     "totali": 15,
+     "sim_sx": 32,
      "sim_dx": 24,
      "vicine": [
       "Fanpage",
       "HuffPost Italia",
-      "Il Fatto Quotidiano"
+      "Il Tempo"
      ],
      "ignorate": [
       {
@@ -1073,7 +1123,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1114,13 +1164,13 @@
     "selezione": {
      "voto": null,
      "coperte": 1,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 6,
-     "sim_dx": 5,
+     "sim_dx": 4,
      "vicine": [
       "Fanpage",
       "il Giornale",
-      "Secolo d'Italia"
+      "la Repubblica"
      ],
      "ignorate": [
       {
@@ -1166,14 +1216,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 14,
-     "sim_sx": 4,
-     "sim_dx": 6,
+     "coperte": 4,
+     "totali": 15,
+     "sim_sx": 6,
+     "sim_dx": 7,
      "vicine": [
+      "Secolo d'Italia",
       "Il Tempo",
-      "Fanpage",
-      "il Giornale"
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
       {
@@ -1220,7 +1270,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1261,13 +1311,13 @@
     "selezione": {
      "voto": null,
      "coperte": 7,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 12,
      "sim_dx": 24,
      "vicine": [
       "Tgcom24",
       "il Giornale",
-      "Secolo d'Italia"
+      "Il Sole 24 Ore"
      ],
      "ignorate": [
       {
@@ -1321,9 +1371,9 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 14,
-     "sim_sx": 29,
-     "sim_dx": 23,
+     "totali": 15,
+     "sim_sx": 26,
+     "sim_dx": 22,
      "vicine": [
       "Il Fatto Quotidiano",
       "Fanpage",
@@ -1380,10 +1430,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 14,
-     "sim_sx": 25,
-     "sim_dx": 19,
+     "coperte": 4,
+     "totali": 15,
+     "sim_sx": 20,
+     "sim_dx": 18,
      "vicine": [
       "La Stampa",
       "Fanpage",
@@ -1441,7 +1491,7 @@
     "selezione": {
      "voto": null,
      "coperte": 1,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 20,
      "sim_dx": 11,
      "vicine": [
@@ -1494,8 +1544,8 @@
     "selezione": {
      "voto": null,
      "coperte": 4,
-     "totali": 14,
-     "sim_sx": 38,
+     "totali": 15,
+     "sim_sx": 37,
      "sim_dx": 29,
      "vicine": [
       "La Stampa",
@@ -1547,8 +1597,8 @@
     "selezione": {
      "voto": null,
      "coperte": 3,
-     "totali": 14,
-     "sim_sx": 28,
+     "totali": 15,
+     "sim_sx": 27,
      "sim_dx": 18,
      "vicine": [
       "Fanpage",
@@ -1600,7 +1650,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1641,7 +1691,7 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 8,
      "sim_dx": 6,
      "vicine": [
@@ -1701,9 +1751,9 @@
     "selezione": {
      "voto": null,
      "coperte": 6,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 23,
-     "sim_dx": 25,
+     "sim_dx": 24,
      "vicine": [
       "Libero",
       "Secolo d'Italia",
@@ -1754,7 +1804,7 @@
     "selezione": {
      "voto": null,
      "coperte": 4,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 28,
      "sim_dx": 22,
      "vicine": [
@@ -1807,7 +1857,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1848,8 +1898,8 @@
     "selezione": {
      "voto": null,
      "coperte": 3,
-     "totali": 14,
-     "sim_sx": 31,
+     "totali": 15,
+     "sim_sx": 30,
      "sim_dx": 20,
      "vicine": [
       "HuffPost Italia",
@@ -1901,9 +1951,9 @@
     "selezione": {
      "voto": null,
      "coperte": 6,
-     "totali": 14,
-     "sim_sx": 29,
-     "sim_dx": 28,
+     "totali": 15,
+     "sim_sx": 28,
+     "sim_dx": 27,
      "vicine": [
       "il Giornale",
       "Secolo d'Italia",
@@ -1961,7 +2011,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1994,10 +2044,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 14,
+     "coperte": 7,
+     "totali": 15,
      "sim_sx": 14,
-     "sim_dx": 25,
+     "sim_dx": 22,
      "vicine": [
       "il Giornale",
       "Libero",
@@ -2048,7 +2098,7 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 21,
      "sim_dx": 20,
      "vicine": [
@@ -2101,8 +2151,8 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 14,
-     "sim_sx": 33,
+     "totali": 15,
+     "sim_sx": 32,
      "sim_dx": 30,
      "vicine": [
       "Il Tempo",
@@ -2154,7 +2204,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 14,
+     "totali": 15,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
