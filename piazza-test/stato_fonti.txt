@@ -1,13 +1,13 @@
-Controllo del 11/12/2026 22:40
+Controllo del 11/12/2026 23:08
 
 OK   ANSA                     it   21 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   52 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   ANSA                     es   54 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
 OK   Corriere della Sera      es    4 articoli  https://xml2.corriereobjects.it/rss/esteri.xml
 OK   Open                     it   12 articoli  https://www.open.online/c/politica/feed/
-NO   Open                     es  https://www.open.online/c/esteri/feed/: HTTPError HTTP Error 404: Not Found; https://www.open.online/c/esteri/: HTTPError HTTP Error 404: Not Found
+OK   Open                     es   12 articoli  https://www.open.online/c/mondo/feed/
 OK   Sky TG24                 it  100 articoli  https://tg24.sky.it/rss/tg24_politica.xml
 OK   Sky TG24                 es  100 articoli  https://tg24.sky.it/rss/tg24_mondo.xml
 NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/attualita: nessun feed trovato nella pagina
@@ -29,7 +29,7 @@ OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
 NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
 NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen  94 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Il Tempo                 gen  95 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
 OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss
@@ -37,3 +37,9 @@ OK   Secolo d'Italia          gen 100 articoli  https://www.secoloditalia.it/fee
 OK   L'Identità               gen  10 articoli  https://www.lidentita.it/feed/
 OK   HuffPost Italia          gen  59 articoli  https://www.huffingtonpost.it/rss
 OK   l'Unità                  gen  10 articoli  https://www.unita.it/feed/
+OK   Rai News                 it   41 articoli  https://www.rainews.it/rss/politica
+OK   Rai News                 es   41 articoli  https://www.rainews.it/rss/esteri
+OK   Adnkronos                gen 100 articoli  https://news.google.com/rss/search?q=site:adnkronos.com+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Euronews                 es   50 articoli  https://it.euronews.com/rss?level=theme&name=news
+OK   Internazionale           es   96 articoli  https://www.internazionale.it/sitemaps/rss.xml
+OK   Formiche                 gen  10 articoli  https://formiche.net/feed/

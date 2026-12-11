@@ -1,12 +1,12 @@
 {
- "aggiornato": 1797028608.6970472,
- "fonti_attive": 22,
- "fonti_totali": 24,
+ "aggiornato": 1797030229.4493103,
+ "fonti_attive": 27,
+ "fonti_totali": 29,
  "copertura": {
   "sx": 2,
-  "csx": 7,
-  "c": 5,
-  "cdx": 4,
+  "csx": 8,
+  "c": 8,
+  "cdx": 5,
   "dx": 4
  },
  "link_feedback": "",
@@ -178,16 +178,51 @@
    "base": "Stima interna",
    "proprieta": "Romeo Editore (Alfredo Romeo)",
    "attiva": true
+  },
+  {
+   "nome": "Rai News",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+   "attiva": true
+  },
+  {
+   "nome": "Adnkronos",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+   "attiva": true
+  },
+  {
+   "nome": "Euronews",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Euronews SA (Alpac Capital)",
+   "attiva": true
+  },
+  {
+   "nome": "Internazionale",
+   "orientamento": "csx",
+   "base": "Stima interna",
+   "proprieta": "",
+   "attiva": true
+  },
+  {
+   "nome": "Formiche",
+   "orientamento": "cdx",
+   "base": "Stima interna",
+   "proprieta": "",
+   "attiva": true
   }
  ],
- "ai": "gemini-4-hydrogen (Gemini API)",
+ "ai": "gemini-3.8-flash (Gemini API)",
  "notizie": [
   {
-   "id": "443f0d7c5488",
+   "id": "4795ef99248d",
    "sez": "it",
    "n": 7,
    "prima": 1796907614.0,
-   "ultima": 1797028608.6970472,
+   "ultima": 1797030229.4493103,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -239,8 +274,8 @@
      "orientamento": "cdx",
      "base": "Ente esterno",
      "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-     "titolo": "Giorgia incassa il sì dell’Aula. “Il bilancio Ue è irricevibile, Kiev non incide sulla sanità”",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ?oc=5",
+     "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
      "quando": 1796986800.0
     },
     {
@@ -248,9 +283,9 @@
      "orientamento": "c",
      "base": "Stima interna",
      "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797028608.6970472
+     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+     "quando": 1797030229.4493103
     }
    ],
    "blocco": "giorno",
@@ -272,9 +307,9 @@
   {
    "id": "560f720bdce9",
    "sez": "it",
-   "n": 5,
+   "n": 6,
    "prima": 1796930735.0,
-   "ultima": 1797009118.0,
+   "ultima": 1797025440.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -320,6 +355,15 @@
      "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
      "quando": 1797009118.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "Depositati i 34 emendamenti dei relatori. C'è lo sconto sul superbollo",
+     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+     "quando": 1797025440.0
     }
    ],
    "blocco": "giorno",
@@ -331,12 +375,21 @@
    "art": "fisco"
   },
   {
-   "id": "81384b2c90ac",
+   "id": "4ed1fc8dbea7",
    "sez": "it",
-   "n": 4,
-   "prima": 1796994662.0,
+   "n": 5,
+   "prima": 1796990607.0,
    "ultima": 1797019031.0,
    "fonti": [
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTRRa0J3MWltMXBtTmowZmtSNkxVRldvUU1BUWhPcWRtc1R4TENYZkMxV0ZXV0J4NXRZS3hlOVd6dGY4OE9TOVZYVzhmUEpndTYzNzVjeW9yS05BdWp2NTlXU1FwM05kREZlMlZ0T28wRGU1ZDg3OTVmc3hjcE04VlRzeDhEaVFuOExuT3M0dWJqZw?oc=5",
+     "quando": 1796990607.0
+    },
     {
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
@@ -395,7 +448,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796928278.0,
-   "ultima": 1797028608.6970472,
+   "ultima": 1797030229.4493103,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -422,7 +475,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
-     "quando": 1797028608.6970472
+     "quando": 1797030229.4493103
     }
    ],
    "blocco": "ultimora",
@@ -441,21 +494,54 @@
    }
   },
   {
-   "id": "f0ceb1d3d930",
+   "id": "0837fd6df584",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796919529.0,
+   "ultima": 1797030229.4493103,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Il laburista Byrne e il modello Italia: “Meloni è la leader di destra di maggior successo. Distinta da Trump e Orban”",
+     "link": "https://www.secoloditalia.it/2026/12/il-laburista-byrne-e-il-modello-italia-meloni-e-la-leader-di-destra-di-maggior-successo-distinta-da-trump-e-orban/",
+     "quando": 1796919529.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Ad Atreju 2026 il confronto su nodi e rischi dell'Ai. Arianna Meloni: \"Vulnerabili come individui e Stati\"",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeENpTGJCWTB1Um9MdFM1cklWNlVjMEVYZ0JOMWtlWVFYSWFDR01hdExfV2RiaDRuZlJoTG1zbENpeVg4d08xVWQ1aVFqelNKa2x1RFNmX0x6Y01HazZjVzZzMG9ENTZwd1lZNlVyNnJCUWczUFVKWUJuT2tUTmtqa29kZnY2RVlTYWs4Y1oxb1RSS0d4WjZNeWFFNHZwdU1LWV9SdS1SV3pZY3NqWm40VjNoMjRKQlFGYzVDYXU4UkdPbWVD?oc=5",
+     "quando": 1796994402.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Governo Meloni, Nodi di maggioranza e opposizione",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/governo-meloni-nodi-di-maggioranza-e-opposizione-1146789",
+     "quando": 1797030229.4493103
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Il governo conferma gli aiuti a Kiev fino al 2027 nonostante le tensioni interne",
+   "riassunto": "L'esecutivo guidato da Giorgia Meloni ribadisce il supporto all'Ucraina prolungando i programmi di assistenza. Nella maggioranza la Lega esprime perplessità sui rifornimenti militari, mentre all'estero arrivano elogi anche dall'opposizione laburista britannica.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
+   "id": "25d914de9417",
    "sez": "it",
    "n": 3,
    "prima": 1797001487.0,
-   "ultima": 1797028608.6970472,
+   "ultima": 1797030229.4493103,
    "fonti": [
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-     "quando": 1797001487.0
-    },
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -466,13 +552,22 @@
      "quando": 1797013680.0
     },
     {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+     "quando": 1797022531.0
+    },
+    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797028608.6970472
+     "quando": 1797030229.4493103
     }
    ],
    "blocco": "ultimora",
@@ -529,6 +624,115 @@
     "autore": "Chiara Colosimo",
     "licenza": "CC BY 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "8fcd99149feb",
+   "sez": "it",
+   "n": 2,
+   "prima": 1797015377.0,
+   "ultima": 1797017569.0,
+   "fonti": [
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
+     "quando": 1797015377.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Incontro tra Marina Berlusconi e Tajani, 'ribadita l'importanza dell'unità di FI'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_995f33c7-4561-44fe-98ea-327ed3ea6a3e.html",
+     "quando": 1797017569.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Marina Berlusconi incontra Antonio Tajani a Roma per blindare l'unità di FI",
+   "riassunto": "La presidente di Fininvest e il segretario di Forza Italia hanno avuto un colloquio a Roma sul futuro del movimento. Entrambi hanno concordato sulla centralità della compattezza interna del partito e sul sostegno all'azione di governo.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "More pictures and videos: connect@epp.eu",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "b157e477e4c9",
+   "sez": "it",
+   "n": 5,
+   "prima": 1796947200.0,
+   "ultima": 1797015822.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
+     "quando": 1796991722.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Centrosinistra, Magi: \"Senza accordo su Kiev non c'è programma e non si possono fare le primarie\" - Video",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGlyUnNOODZMRlpGbTM2TmFLMk9zdS1ZczdSZzJBRzgwb2NhT1pOd0NrTTgyUW5VZE5ILXU2SFJ1SGtXZUhWN1RjMnVGbUpZako0VUd1N3QtWktMc1RMVm03VFJ1VklJaUlHNG5vSzhWd0VZTmxTMVA4aTR3M01vMXlaWl8ta0U1QnBuNFprVGstU2FHRU1qS2xldkczeHNYaThKdUNTN1U?oc=5",
+     "quando": 1796996729.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Bindi: “Basta balle al nostro popolo. Primarie con programma chiuso su Ucraina e tasse ai ricchi”",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/rosy_bindi_primarie_programma_chiuso_ucraina_tasse_ricchi_intervista-425788907/?rss",
+     "quando": 1797009187.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Ucraina, tutti contro tutti nel Campo largo. Bonelli-Conte contro Schlein: “Niente Primarie senza il no alle armi”",
+     "link": "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
+     "quando": 1797011972.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Rosy Bindi sbrocca, “basta balle al nostro popolo”: Elly Schlein travolta",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXJHQVhSOWpGY0dEelF3c2RBZGZmSUxDZElzQjhaaUN1aTVSek9KMEw0TTlFTzFmN0V1bVltX18yV044SEhsdExoc1Q3em90MW12NVpCR1B3d1B4VnlvT2pEdTVPVGQ0aFJmMnBIak1lMDlSSE1IaVI3S0dBRDFtblV5ZWhxRG02TFRqQkVSWnRFS2FvUjk0SHh1X3NqZk5BZWIzd3ZnczQ5b0JSMEcyaEUtVFlQck0?oc=5",
+     "quando": 1797015822.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Bonelli, Magi e Bindi frenano sulle primarie senza una linea chiara su Kiev",
+   "riassunto": "I leader delle forze alleate del centrosinistra chiedono di definire prima l'intesa su politica estera e aiuti militari. Per gli esponenti dell'opposizione è impossibile consultare gli elettori senza una posizione condivisa sulla guerra in Ucraina e sul fisco.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Canale ufficiale",
+    "licenza": "CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
     "ritratto": true
    }
   },
@@ -592,59 +796,159 @@
    }
   },
   {
-   "id": "e65271d5f5ef",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796947200.0,
-   "ultima": 1797011972.0,
+   "id": "cc161d475b2a",
+   "sez": "es",
+   "n": 14,
+   "prima": 1796923098.0,
+   "ultima": 1797023246.0,
    "fonti": [
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "La priorità di Eisenkot? Salvare la faccia al paese dopo i disastri di Netanyahu",
+     "link": "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
+     "quando": 1796934045.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "Israele: il giorno di Eisenkot, Netanyahu all'opposizione, decisivo accordo con ultraortodossi",
+     "link": "https://www.rainews.it/articoli/2026/12/israele-il-giorno-di-eisenkot-netanyahu-allopposizione-decisivo-accordo-con-ultraortodossi-governo-knesset-d8bcc9b2-2568-41c7-b379-42168f1164e8.html",
+     "quando": 1796934780.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
+     "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+     "quando": 1796938856.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+     "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+     "quando": 1796940539.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
      "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
-     "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
-     "quando": 1796991722.0
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Israele, il nuovo governo di Eisenkot e il saluto dell’Iran a Netanyahu: «Ciao, macellaio di Gaza»",
+     "link": "https://www.open.online/2026/12/11/israele-nuovo-governo-eisenkot-iran-netanyahu/",
+     "quando": 1796968992.0
+    },
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Israele, Gadi Eisenkot giura alla Knesset: champagne e festa dopo anni di proteste",
+     "link": "https://it.euronews.com/video/2026/12/11/israele-gadi-eisenkot-giura-alla-knesset-champagne-e-festa-dopo-anni-di-proteste",
+     "quando": 1796972810.0
     },
     {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
      "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/?rss",
-     "quando": 1796992959.0
+     "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+     "quando": 1796973630.0
     },
     {
-     "nome": "Secolo d'Italia",
+     "nome": "Il Post",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Il Post srl, società indipendente",
+     "titolo": "Cambierà qualcosa con il governo Eisenkot?",
+     "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
+     "quando": 1796982012.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Israele, Eisenkot è il nuovo premier: finita l’era Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c?oc=5",
+     "quando": 1796987184.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Eisenkot nuovo primo ministro israeliano, le reazioni internazionali",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/eisenkot-nuovo-primo-ministro-israeliano-le-reazioni-internazionali_120009839-02k.shtml",
+     "quando": 1796992500.0
+    },
+    {
+     "nome": "Internazionale",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
+     "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
+     "quando": 1796992638.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Il re è caduto, il regno resta. Israele archivia Netanyahu, l'America la sua guerra",
+     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/il_re_e_caduto_il_regno_resta_israele_archivia_netanyahu_lamerica_la_sua_guerra-23669926/",
+     "quando": 1796993220.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html",
+     "quando": 1797011207.0
+    },
+    {
+     "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Ucraina, tutti contro tutti nel Campo largo. Bonelli-Conte contro Schlein: “Niente Primarie senza il no alle armi”",
-     "link": "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
-     "quando": 1797011972.0
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
+     "quando": 1797023246.0
     }
    ],
-   "blocco": "ultimora",
-   "titolo": "Bonelli e Magi frenano sulle primarie: senza intesa su Kiev non si fanno",
-   "riassunto": "Bonelli e Magi frenano sulle primarie del centrosinistra chiedendo prima un accordo sul programma e sulla politica estera. Renzi critica Conte sulle bandierine, mentre i giornali danno letture diverse sulle posizioni dei partiti riguardo alle armi a Kiev.",
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
+   "riassunto": "Gadi Eisenkot ha giurato come quindicesimo primo ministro di Israele, ponendo fine al mandato di Benjamin Netanyahu che passa all'opposizione. La nuova maggioranza punta a una svolta politica e militare, mentre la comunità internazionale esprime cauto ottimismo.",
    "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
+   "tema": "israele",
+   "art": "medio_oriente",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Canale ufficiale",
-    "licenza": "CC BY-SA 2.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
     "ritratto": true
    }
   },
   {
-   "id": "d023bf56ad8b",
+   "id": "a43a511e5462",
    "sez": "es",
-   "n": 12,
+   "n": 13,
    "prima": 1796940180.0,
    "ultima": 1797025918.0,
    "fonti": [
@@ -694,6 +998,15 @@
      "quando": 1797012297.0
     },
     {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+     "quando": 1797012747.0
+    },
+    {
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -730,13 +1043,13 @@
      "quando": 1797017896.0
     },
     {
-     "nome": "ANSA",
+     "nome": "Open",
      "orientamento": "c",
      "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Zelensky, 'sosteniamo il cessate il fuoco. È buona occasione per fermare la guerra'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html",
-     "quando": 1797021968.0
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Trump chiama Putin: tregua per Natale e Capodanno. Zelensky accetta: «È l’occasione per fermare la guerra» – La diretta",
+     "link": "https://www.open.online/2026/12/11/guerra-russia-ucraina-trump-putin-11-dic-diretta/",
+     "quando": 1797019684.0
     },
     {
      "nome": "Fanpage",
@@ -758,7 +1071,7 @@
     }
    ],
    "blocco": "giorno",
-   "pos": 1,
+   "pos": 2,
    "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
    "riassunto": "Dopo aver sentito Putin e Zelensky, Trump annuncia una tregua per Capodanno e Natale ortodosso e uno scambio di oltre 3mila prigionieri. Intanto in Ucraina un'autobomba uccide il generale Sirchenko a Kiev e i raid russi provocano almeno 25 morti.",
    "titolo_di": null,
@@ -774,116 +1087,11 @@
    }
   },
   {
-   "id": "cc161d475b2a",
-   "sez": "es",
-   "n": 9,
-   "prima": 1796934045.0,
-   "ultima": 1797014848.0,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "La priorità di Eisenkot? Salvare la faccia al paese dopo i disastri di Netanyahu",
-     "link": "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
-     "quando": 1796934045.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
-     "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
-     "quando": 1796938856.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-     "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-     "quando": 1796940539.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-     "quando": 1796973630.0
-    },
-    {
-     "nome": "Il Post",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Il Post srl, società indipendente",
-     "titolo": "Cambierà qualcosa con il governo Eisenkot?",
-     "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
-     "quando": 1796982012.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Israele, Eisenkot è il nuovo premier: finita l’era Netanyahu",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c?oc=5",
-     "quando": 1796987184.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Israele volta pagina, il nuovo governo ha ottenuto la fiducia della Knesset",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml",
-     "quando": 1796992889.0
-    },
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
-     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
-     "quando": 1797008580.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Scetticismo e speranze dei palestinesi con il governo Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj?oc=5",
-     "quando": 1797014848.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Israele, la Knesset vota la fiducia al governo Eisenkot con 58 voti",
-   "riassunto": "Con 58 sì e 50 no, la Knesset ha approvato la fiducia al governo di Gadi Eisenkot, nuovo premier israeliano al posto di Netanyahu. Secondo le cronache, l'esecutivo di minoranza nato col sostegno delle liste arabe punta a cambiare linea su Gaza e Cisgiordania.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "medio_oriente",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
    "id": "d1cab53f4e13",
    "sez": "es",
-   "n": 3,
+   "n": 4,
    "prima": 1796965200.0,
-   "ultima": 1797000073.0,
+   "ultima": 1797006692.0,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -911,6 +1119,15 @@
      "titolo": "Francia, addio al sesso come dovere coniugale: passa la proposta di legge",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtfU1pINEZXN2YxXzBPbjcyZUZUYzNWMGlHUlo3Qm9LYndDdGFRTUlhTkd5RjdMMFZOZTRqdUFKLThlcm5hNnJ2NG9xUGFJcjg5LXBjeDVCNkEwMjBrd1RTakVoSTg2VkVRVU1rYjU3c19INkltQ3hGNExfMHVRaGVBX2tlcjFlc0VxYlQtU0N4UWpESkFOY01vYzBWVnRhbVJRTDRpMFhPWkhVTDhaNF9ZSnZ1NWtZT1FvZWd2RmF1TWpE?oc=5",
      "quando": 1797000073.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Perché il sesso non sarà più un dovere coniugale in Francia",
+     "link": "https://www.open.online/2026/12/11/francia-abolisce-sesso-dovere-coniugale/",
+     "quando": 1797006692.0
     }
    ],
    "blocco": "giorno",
@@ -920,6 +1137,48 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "diritti"
+  },
+  {
+   "id": "24e67dcd7dd3",
+   "sez": "es",
+   "n": 3,
+   "prima": 1797007005.0,
+   "ultima": 1797030061.0,
+   "fonti": [
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "\"Esilio in Turchia per Raúl Castro e Miguel Díaz-Canel”, l’offerta di Trump ai leader di Cuba",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/?rss",
+     "quando": 1797007005.0
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Confindustria",
+     "titolo": "Cuba sotto pressione, Trump: «Leader in esilio in Turchia o rischio di invasione»",
+     "link": "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
+     "quando": 1797010231.0
+    },
+    {
+     "nome": "il manifesto",
+     "orientamento": "sx",
+     "base": "Stima interna",
+     "proprieta": "Cooperativa dei giornalisti",
+     "titolo": "Rubio, il fine partita per Cuba: «Esilio in Turchia» o invasione",
+     "link": "https://ilmanifesto.it/rubio-il-fine-partita-per-cuba-esilio-in-turchia-o-invasione",
+     "quando": 1797030061.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Trump offre l'esilio in Turchia ai leader di Cuba Castro e Díaz-Canel",
+   "riassunto": "L'amministrazione Trump starebbe spingendo Raúl Castro e Miguel Díaz-Canel verso un esilio in Turchia per ottenere un cambio di governo a Cuba. Secondo il New York Times, Washington punta così a evitare un'azione militare diretta delle forze speciali americane sull'isola.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "usa"
   },
   {
    "id": "31dc863e1adc",
@@ -955,37 +1214,170 @@
    "art": "europa"
   },
   {
-   "id": "24e67dcd7dd3",
+   "id": "15c8fac824d2",
    "sez": "es",
    "n": 2,
-   "prima": 1797007005.0,
-   "ultima": 1797010231.0,
+   "prima": 1796912181.0,
+   "ultima": 1797006148.0,
    "fonti": [
     {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "\"Esilio in Turchia per Raúl Castro e Miguel Díaz-Canel”, l’offerta di Trump ai leader di Cuba",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/?rss",
-     "quando": 1797007005.0
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Le Pen smette di studiare inglese: \"Il presidente francese deve parlare francese\"",
+     "link": "https://www.agi.it/estero/news/2026-12-10/le-pen-inglese-40373048/",
+     "quando": 1796912181.0
     },
     {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Confindustria",
-     "titolo": "Cuba sotto pressione, Trump: «Leader in esilio in Turchia o rischio di invasione»",
-     "link": "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
-     "quando": 1797010231.0
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Le Pen non vuole parlare inglese. Da De Gaulle a Macron: se la lingua è politica",
+     "link": "https://www.editorialedomani.it/politica/mondo/marine-le-pen-inglese-francese-storia-presidenti-aneddoti-de-gaulle-macron-lingua-politica-nv54e64z",
+     "quando": 1797006148.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Trump offre l'esilio in Turchia ai leader di Cuba Castro e Díaz-Canel",
-   "riassunto": "L'amministrazione Trump starebbe spingendo Raúl Castro e Miguel Díaz-Canel verso un esilio in Turchia per ottenere un cambio di governo a Cuba. Secondo il New York Times, Washington punta così a evitare un'azione militare diretta delle forze speciali americane sull'isola.",
+   "titolo": "Marine Le Pen annuncia lo stop allo studio dell'inglese: userà solo il francese",
+   "riassunto": "La leader del Rassemblement National ha dichiarato di voler rinunciare all'apprendimento dell'inglese per difendere l'uso della lingua nazionale. Secondo Le Pen, chi punta alla presidenza della Repubblica francese deve esprimersi esclusivamente nella lingua del proprio Paese.",
    "titolo_di": null,
    "tema": "esteri",
-   "art": "usa"
+   "art": "europa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/960px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Vox España",
+    "licenza": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(3x4_cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "4e4c9238c60b",
+   "sez": "es",
+   "n": 4,
+   "prima": 1796995482.0,
+   "ultima": 1797005640.0,
+   "fonti": [
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
+     "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
+     "quando": 1796995482.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20 morti in un raid su Zaporizhzhia",
+     "link": "https://www.open.online/2026/12/11/ucraina-autobomba-kiev-ucciso-generale-serhiy-sirchenko-morti-ufficiali/",
+     "quando": 1796999262.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
+     "quando": 1797000480.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Ucraina, minibus distrutto da un attacco russo a Zaporizhzhia: 5 vittime - Video",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW5tSml1RkRZTGoxMWRpWWs4MVYzbnlWcEIxX3lPeUNOYlhsck1fbFFGNmlPYWRmb1NRMUpVczROX3hKVzRHVFNoV3JaelFaYnJZZ0FTVUVCV0JjdmpIenFQSy1qZU83TEZ2MFhkNkdra2F0T0FQTEN6ZERhMFQxRVNib19mWmtRVzN4Ump0Q1V3Rzhoek9ESkQyR3V5Y0NoeF9Ib0VvV1FoTzkzM2Jhc3hEQzRSd2g1QTBKTA?oc=5",
+     "quando": 1797005640.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Raid russi su Zaporizhzhia e Dnipro, autobomba a Kiev uccide generale ucraino",
+   "riassunto": "Una serie di attacchi russi ha colpito varie città ucraine, inclusi un raid su un minibus a Zaporizhzhia con decine di vittime e un'autobomba a Kiev che ha ucciso il generale Sirchenko. Le fonti locali segnalano bilanci contrastanti sul numero dei morti a Zaporizhzhia.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
+   "id": "2622699b5c48",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796924224.0,
+   "ultima": 1797004977.0,
+   "fonti": [
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
+     "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
+     "quando": 1796976066.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "La Nobel Pillay - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
+     "quando": 1797004977.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
+   "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "diritti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "US Mission Geneva",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "42a09c67e278",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796985996.0,
+   "ultima": 1796989560.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Germania, la Cdu avvia la procedura di espulsione per Mike Mohring: era stato nominato sottosegretario in un governo regionale AfD",
+     "link": "https://www.tgcom24.mediaset.it/mondo/germania-cdu-espulsione-mike-mohring_120007076-202602k.shtml",
+     "quando": 1796985996.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "In Germania la Cdu verso l'espulsione di Mike Mohring, entrato nel governo di AfD",
+     "link": "https://www.rainews.it/articoli/2026/12/germania-mohring-cdu-afd-sassonia-anhalt-siegmund-merz-ucraina-87f546bf-598c-4f63-9a66-49c52d5cefa9.html",
+     "quando": 1796989560.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Germania, la Cdu avvia l'espulsione di Mike Mohring dopo l'intesa con AfD",
+   "riassunto": "La Cdu ha avviato la procedura formale di espulsione contro Mike Mohring, nominato sottosegretario in un governo regionale sostenuto dall'estrema destra di AfD. L'esponente conservatore ha respinto l'invito a lasciare spontaneamente il partito.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "partiti"
   }
  ],
  "schede": {
@@ -1009,22 +1401,22 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 22,
-     "sim_dx": 19,
+     "coperte": 7,
+     "totali": 26,
+     "sim_sx": 24,
+     "sim_dx": 26,
      "vicine": [
-      "La Stampa",
       "Il Tempo",
-      "Il Fatto Quotidiano"
+      "La Stampa",
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
-       "R": 3
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
       },
       {
        "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
@@ -1043,9 +1435,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
+     "magg": 2,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1062,28 +1454,28 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 32,
-     "sim_dx": 24,
+     "coperte": 7,
+     "totali": 26,
+     "sim_sx": 25,
+     "sim_dx": 23,
      "vicine": [
       "Fanpage",
       "HuffPost Italia",
-      "Il Tempo"
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
       {
        "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
+       "n": 8,
        "L": 4,
-       "C": 1,
+       "C": 2,
        "R": 2
       },
       {
-       "t": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con…",
-       "n": 4,
+       "t": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
+       "n": 5,
        "L": 1,
-       "C": 0,
+       "C": 1,
        "R": 3
       }
      ]
@@ -1096,9 +1488,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 2,
+     "magg": 3,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1123,7 +1515,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 15,
+     "totali": 26,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1139,7 +1531,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1163,14 +1555,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 1,
-     "totali": 15,
-     "sim_sx": 6,
-     "sim_dx": 4,
+     "coperte": 6,
+     "totali": 26,
+     "sim_sx": 19,
+     "sim_dx": 20,
      "vicine": [
       "Fanpage",
-      "il Giornale",
-      "la Repubblica"
+      "Tgcom24",
+      "il Giornale"
      ],
      "ignorate": [
       {
@@ -1181,11 +1573,11 @@
        "R": 6
       },
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
-       "R": 3
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 8,
+       "L": 4,
+       "C": 2,
+       "R": 2
       }
      ]
     },
@@ -1197,9 +1589,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
-     "opp": 1,
-     "media_magg": 51
+     "magg": 2,
+     "opp": 2,
+     "media_magg": 53
     }
    }
   },
@@ -1216,29 +1608,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 6,
-     "sim_dx": 7,
+     "coperte": 6,
+     "totali": 26,
+     "sim_sx": 5,
+     "sim_dx": 9,
      "vicine": [
       "Secolo d'Italia",
       "Il Tempo",
-      "Il Fatto Quotidiano"
+      "Fanpage"
      ],
      "ignorate": [
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 14,
+       "L": 6,
+       "C": 5,
+       "R": 3
       },
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
-       "R": 3
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
       }
      ]
     },
@@ -1250,9 +1642,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
-     "opp": 1,
-     "media_magg": 51
+     "magg": 3,
+     "opp": 2,
+     "media_magg": 53
     }
    }
   },
@@ -1270,7 +1662,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 15,
+     "totali": 26,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1286,7 +1678,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1310,29 +1702,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 15,
-     "sim_sx": 12,
-     "sim_dx": 24,
+     "coperte": 10,
+     "totali": 26,
+     "sim_sx": 9,
+     "sim_dx": 23,
      "vicine": [
-      "Tgcom24",
       "il Giornale",
-      "Il Sole 24 Ore"
+      "Secolo d'Italia",
+      "Tgcom24"
      ],
      "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
       {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 12,
        "L": 4,
        "C": 2,
        "R": 6
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
-       "L": 4,
-       "C": 1,
-       "R": 2
       }
      ]
     },
@@ -1344,9 +1736,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 3,
-     "opp": 4,
-     "media_magg": 51
+     "magg": 5,
+     "opp": 5,
+     "media_magg": 53
     }
    }
   },
@@ -1370,21 +1762,21 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 2,
-     "totali": 15,
-     "sim_sx": 26,
-     "sim_dx": 22,
+     "coperte": 3,
+     "totali": 26,
+     "sim_sx": 21,
+     "sim_dx": 26,
      "vicine": [
       "Il Fatto Quotidiano",
-      "Fanpage",
-      "il Giornale"
+      "L'Identità",
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
+       "n": 14,
+       "L": 6,
+       "C": 5,
        "R": 3
       },
       {
@@ -1406,7 +1798,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1430,21 +1822,21 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 20,
-     "sim_dx": 18,
+     "coperte": 5,
+     "totali": 26,
+     "sim_sx": 17,
+     "sim_dx": 21,
      "vicine": [
       "La Stampa",
       "Fanpage",
-      "il Giornale"
+      "L'Identità"
      ],
      "ignorate": [
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
+       "n": 14,
+       "L": 6,
+       "C": 5,
        "R": 3
       },
       {
@@ -1466,7 +1858,7 @@
      "voto": null,
      "magg": 1,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1491,28 +1883,28 @@
     "selezione": {
      "voto": null,
      "coperte": 1,
-     "totali": 15,
-     "sim_sx": 20,
-     "sim_dx": 11,
+     "totali": 26,
+     "sim_sx": 22,
+     "sim_dx": 6,
      "vicine": [
+      "Internazionale",
       "HuffPost Italia",
-      "Domani",
-      "Il Tempo"
+      "Domani"
      ],
      "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
       {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 12,
        "L": 4,
        "C": 2,
        "R": 6
-      },
-      {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 7,
-       "L": 2,
-       "C": 3,
-       "R": 2
       }
      ]
     },
@@ -1526,7 +1918,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1543,29 +1935,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 37,
-     "sim_dx": 29,
+     "coperte": 7,
+     "totali": 26,
+     "sim_sx": 25,
+     "sim_dx": 27,
      "vicine": [
+      "il Giornale",
       "La Stampa",
-      "HuffPost Italia",
-      "il Giornale"
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
-       "t": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con…",
-       "n": 4,
+       "t": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
+       "n": 5,
        "L": 1,
-       "C": 0,
+       "C": 1,
        "R": 3
       },
       {
-       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
-       "n": 4,
-       "L": 2,
-       "C": 0,
-       "R": 2
+       "t": "Centrosinistra, Magi: \"Senza accordo su Kiev non c'è programma e non si possono fare le primarie\" - Video",
+       "n": 5,
+       "L": 1,
+       "C": 1,
+       "R": 3
       }
      ]
     },
@@ -1577,9 +1969,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
-     "opp": 1,
-     "media_magg": 51
+     "magg": 2,
+     "opp": 2,
+     "media_magg": 53
     }
    }
   },
@@ -1596,29 +1988,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 15,
-     "sim_sx": 27,
-     "sim_dx": 18,
+     "coperte": 5,
+     "totali": 26,
+     "sim_sx": 16,
+     "sim_dx": 11,
      "vicine": [
       "Fanpage",
       "Il Post",
-      "Libero"
+      "Internazionale"
      ],
      "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
       {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 12,
        "L": 4,
        "C": 2,
        "R": 6
-      },
-      {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 7,
-       "L": 2,
-       "C": 3,
-       "R": 2
       }
      ]
     },
@@ -1632,7 +2024,7 @@
      "voto": null,
      "magg": 1,
      "opp": 1,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1649,12 +2041,30 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 0,
-     "totali": 15,
-     "sim_sx": 0,
-     "sim_dx": 0,
-     "vicine": [],
-     "ignorate": []
+     "coperte": 1,
+     "totali": 26,
+     "sim_sx": 1,
+     "sim_dx": 7,
+     "vicine": [
+      "Il Sole 24 Ore",
+      "la Repubblica"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 14,
+       "L": 6,
+       "C": 5,
+       "R": 3
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      }
+     ]
     },
     "linguaggio": {
      "voto": null
@@ -1666,7 +2076,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1691,28 +2101,28 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 15,
-     "sim_sx": 8,
-     "sim_dx": 6,
+     "totali": 26,
+     "sim_sx": 10,
+     "sim_dx": 4,
      "vicine": [
+      "il manifesto",
       "L'Identità",
-      "la Repubblica",
-      "Domani"
+      "la Repubblica"
      ],
      "ignorate": [
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 14,
+       "L": 6,
+       "C": 5,
+       "R": 3
       },
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
-       "R": 3
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
       }
      ]
     },
@@ -1726,7 +2136,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1750,10 +2160,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 15,
-     "sim_sx": 23,
-     "sim_dx": 24,
+     "coperte": 9,
+     "totali": 26,
+     "sim_sx": 19,
+     "sim_dx": 26,
      "vicine": [
       "Libero",
       "Secolo d'Italia",
@@ -1762,17 +2172,17 @@
      "ignorate": [
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
+       "n": 14,
+       "L": 6,
+       "C": 5,
        "R": 3
       },
       {
-       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
-       "n": 4,
-       "L": 2,
-       "C": 0,
-       "R": 2
+       "t": "Centrosinistra, Magi: \"Senza accordo su Kiev non c'è programma e non si possono fare le primarie\" - Video",
+       "n": 5,
+       "L": 1,
+       "C": 1,
+       "R": 3
       }
      ]
     },
@@ -1784,9 +2194,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 2,
-     "opp": 1,
-     "media_magg": 51
+     "magg": 4,
+     "opp": 3,
+     "media_magg": 53
     }
    }
   },
@@ -1803,28 +2213,28 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 15,
-     "sim_sx": 28,
-     "sim_dx": 22,
+     "coperte": 8,
+     "totali": 26,
+     "sim_sx": 18,
+     "sim_dx": 21,
      "vicine": [
       "HuffPost Italia",
-      "Il Tempo",
+      "Libero",
       "la Repubblica"
      ],
      "ignorate": [
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 8,
+       "L": 4,
+       "C": 2,
+       "R": 2
+      },
       {
        "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
        "n": 7,
        "L": 2,
        "C": 3,
-       "R": 2
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
-       "L": 4,
-       "C": 1,
        "R": 2
       }
      ]
@@ -1838,8 +2248,8 @@
     "trattamento": {
      "voto": null,
      "magg": 0,
-     "opp": 1,
-     "media_magg": 51
+     "opp": 2,
+     "media_magg": 53
     }
    }
   },
@@ -1857,7 +2267,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 15,
+     "totali": 26,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1873,7 +2283,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1897,28 +2307,28 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 15,
-     "sim_sx": 30,
-     "sim_dx": 20,
+     "coperte": 6,
+     "totali": 26,
+     "sim_sx": 20,
+     "sim_dx": 18,
      "vicine": [
       "HuffPost Italia",
       "Fanpage",
-      "Tgcom24"
+      "La Stampa"
      ],
      "ignorate": [
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 8,
+       "L": 4,
+       "C": 2,
+       "R": 2
+      },
       {
        "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
        "n": 7,
        "L": 2,
        "C": 3,
-       "R": 2
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
-       "L": 4,
-       "C": 1,
        "R": 2
       }
      ]
@@ -1933,7 +2343,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -1950,14 +2360,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 15,
-     "sim_sx": 28,
-     "sim_dx": 27,
+     "coperte": 9,
+     "totali": 26,
+     "sim_sx": 21,
+     "sim_dx": 29,
      "vicine": [
       "il Giornale",
       "Secolo d'Italia",
-      "Fanpage"
+      "La Stampa"
      ],
      "ignorate": [
       {
@@ -1968,10 +2378,10 @@
        "R": 2
       },
       {
-       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
-       "n": 4,
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
        "L": 2,
-       "C": 0,
+       "C": 3,
        "R": 2
       }
      ]
@@ -1984,9 +2394,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 3,
-     "opp": 3,
-     "media_magg": 51
+     "magg": 4,
+     "opp": 5,
+     "media_magg": 53
     }
    }
   },
@@ -2011,7 +2421,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 15,
+     "totali": 26,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2027,7 +2437,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -2044,10 +2454,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 15,
+     "coperte": 13,
+     "totali": 26,
      "sim_sx": 14,
-     "sim_dx": 22,
+     "sim_dx": 24,
      "vicine": [
       "il Giornale",
       "Libero",
@@ -2056,16 +2466,16 @@
      "ignorate": [
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
+       "n": 14,
+       "L": 6,
+       "C": 5,
        "R": 3
       },
       {
        "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
+       "n": 8,
        "L": 4,
-       "C": 1,
+       "C": 2,
        "R": 2
       }
      ]
@@ -2078,9 +2488,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 4,
-     "opp": 5,
-     "media_magg": 51
+     "magg": 7,
+     "opp": 8,
+     "media_magg": 53
     }
    }
   },
@@ -2097,28 +2507,28 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 2,
-     "totali": 15,
-     "sim_sx": 21,
-     "sim_dx": 20,
+     "coperte": 3,
+     "totali": 26,
+     "sim_sx": 20,
+     "sim_dx": 22,
      "vicine": [
       "La Stampa",
-      "Il Sole 24 Ore",
-      "HuffPost Italia"
+      "HuffPost Italia",
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 9,
-       "L": 5,
-       "C": 1,
+       "n": 14,
+       "L": 6,
+       "C": 5,
        "R": 3
       },
       {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 7,
-       "L": 2,
-       "C": 3,
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 8,
+       "L": 4,
+       "C": 2,
        "R": 2
       }
      ]
@@ -2133,7 +2543,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -2150,28 +2560,28 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 2,
-     "totali": 15,
-     "sim_sx": 32,
-     "sim_dx": 30,
+     "coperte": 3,
+     "totali": 26,
+     "sim_sx": 27,
+     "sim_dx": 29,
      "vicine": [
+      "La Stampa",
       "Il Tempo",
-      "Il Post",
-      "Fanpage"
+      "L'Identità"
      ],
      "ignorate": [
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 8,
+       "L": 4,
+       "C": 2,
+       "R": 2
+      },
       {
        "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
        "n": 7,
        "L": 2,
        "C": 3,
-       "R": 2
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 7,
-       "L": 4,
-       "C": 1,
        "R": 2
       }
      ]
@@ -2186,7 +2596,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
     }
    }
   },
@@ -2204,7 +2614,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 15,
+     "totali": 26,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2220,7 +2630,253 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 51
+     "media_magg": 53
+    }
+   }
+  },
+  "Rai News": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 4,
+     "totali": 26,
+     "sim_sx": 21,
+     "sim_dx": 9,
+     "vicine": [
+      "Domani",
+      "Fanpage",
+      "Il Post"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 1,
+     "media_magg": 53
+    }
+   }
+  },
+  "Adnkronos": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 5,
+     "totali": 26,
+     "sim_sx": 2,
+     "sim_dx": 9,
+     "vicine": [
+      "Secolo d'Italia",
+      "Tgcom24",
+      "Libero"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 14,
+       "L": 6,
+       "C": 5,
+       "R": 3
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 3,
+     "opp": 1,
+     "media_magg": 53
+    }
+   }
+  },
+  "Euronews": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 3,
+     "totali": 26,
+     "sim_sx": 13,
+     "sim_dx": 9,
+     "vicine": [
+      "Il Post",
+      "Internazionale",
+      "Il Tempo"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 53
+    }
+   }
+  },
+  "Internazionale": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 1,
+     "totali": 26,
+     "sim_sx": 22,
+     "sim_dx": 6,
+     "vicine": [
+      "Il Post",
+      "HuffPost Italia",
+      "Domani"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 13,
+       "L": 4,
+       "C": 3,
+       "R": 6
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 53
+    }
+   }
+  },
+  "Formiche": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 26,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 53
     }
    }
   }

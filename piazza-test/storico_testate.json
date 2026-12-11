@@ -24,7 +24,8 @@
      "Fanpage": "",
      "Libero": "",
      "Il Fatto Quotidiano": "m",
-     "ANSA": "m"
+     "ANSA": "m",
+     "Rai News": ""
     }
    },
    "81384b2c90ac": {
@@ -42,7 +43,8 @@
     "sez": "it",
     "f": {
      "ANSA": "",
-     "Sky TG24": ""
+     "Sky TG24": "",
+     "Il Tempo": ""
     }
    },
    "d2930b1b592b": {
@@ -111,7 +113,12 @@
      "Libero": "",
      "Tgcom24": "",
      "HuffPost Italia": "",
-     "Il Tempo": ""
+     "Il Tempo": "",
+     "Rai News": "o",
+     "Open": "",
+     "Euronews": "",
+     "Internazionale": "",
+     "ANSA": ""
     }
    },
    "d1cab53f4e13": {
@@ -120,7 +127,8 @@
     "f": {
      "Tgcom24": "",
      "la Repubblica": "",
-     "il Giornale": ""
+     "il Giornale": "",
+     "Open": ""
     }
    },
    "31dc863e1adc": {
@@ -136,7 +144,8 @@
     "sez": "es",
     "f": {
      "la Repubblica": "",
-     "Il Sole 24 Ore": ""
+     "Il Sole 24 Ore": "",
+     "il manifesto": ""
     }
    },
    "f0ceb1d3d930": {
@@ -155,6 +164,121 @@
      "Secolo d'Italia": "",
      "Il Fatto Quotidiano": "",
      "Sky TG24": ""
+    }
+   },
+   "a43a511e5462": {
+    "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+    "sez": "es",
+    "f": {
+     "La Stampa": "",
+     "il Giornale": "",
+     "Libero": "",
+     "HuffPost Italia": "",
+     "L'Identità": "",
+     "ANSA": "",
+     "Il Fatto Quotidiano": "",
+     "Il Tempo": "",
+     "AGI": "",
+     "Secolo d'Italia": "",
+     "Open": "",
+     "Fanpage": "",
+     "Tgcom24": ""
+    }
+   },
+   "4795ef99248d": {
+    "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+    "sez": "it",
+    "f": {
+     "Secolo d'Italia": "mo",
+     "Open": "mo",
+     "AGI": "m",
+     "Fanpage": "mo",
+     "la Repubblica": "m",
+     "il Giornale": "mo",
+     "Sky TG24": "m"
+    }
+   },
+   "4ed1fc8dbea7": {
+    "t": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
+    "sez": "it",
+    "f": {
+     "Adnkronos": "mo",
+     "Secolo d'Italia": "mo",
+     "Libero": "mo",
+     "il Giornale": "mo",
+     "la Repubblica": "mo"
+    }
+   },
+   "b157e477e4c9": {
+    "t": "Centrosinistra, Magi: \"Senza accordo su Kiev non c'è programma e non si possono fare le primarie\" - Video",
+    "sez": "it",
+    "f": {
+     "Tgcom24": "o",
+     "Adnkronos": "",
+     "la Repubblica": "",
+     "Secolo d'Italia": "o",
+     "Libero": "o"
+    }
+   },
+   "4e4c9238c60b": {
+    "t": "Ucraina, minibus distrutto da un attacco russo a Zaporizhzhia: 5 vittime - Video",
+    "sez": "es",
+    "f": {
+     "Euronews": "",
+     "Open": "",
+     "Tgcom24": "",
+     "Adnkronos": ""
+    }
+   },
+   "0837fd6df584": {
+    "t": "Ad Atreju 2026 il confronto su nodi e rischi dell'Ai. Arianna Meloni: \"Vulnerabili come individui e Stati\"",
+    "sez": "it",
+    "f": {
+     "Secolo d'Italia": "m",
+     "Adnkronos": "m",
+     "Sky TG24": "mo"
+    }
+   },
+   "8fcd99149feb": {
+    "t": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
+    "sez": "it",
+    "f": {
+     "Adnkronos": "m",
+     "ANSA": "m"
+    }
+   },
+   "15c8fac824d2": {
+    "t": "Le Pen smette di studiare inglese: \"Il presidente francese deve parlare francese\"",
+    "sez": "es",
+    "f": {
+     "AGI": "",
+     "Domani": ""
+    }
+   },
+   "2622699b5c48": {
+    "t": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
+    "sez": "es",
+    "f": {
+     "Euronews": "",
+     "Il Tempo": ""
+    }
+   },
+   "42a09c67e278": {
+    "t": "Germania, la Cdu avvia la procedura di espulsione per Mike Mohring: era stato nominato sottosegretario in un…",
+    "sez": "es",
+    "f": {
+     "Tgcom24": "",
+     "Rai News": ""
+    }
+   },
+   "fec1669fd6ab": {
+    "t": "Putin minaccia la Nato e scomoda pure Hiroshima: “Le nostre armi nucleari sono anche 40 volte più potenti”",
+    "sez": "es",
+    "f": {
+     "Secolo d'Italia": "",
+     "Domani": "",
+     "Rai News": "",
+     "Fanpage": ""
     }
    }
   }
