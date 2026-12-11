@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797000578.261059,
+ "aggiornato": 1797002965.3463504,
  "fonti_attive": 21,
  "fonti_totali": 24,
  "copertura": {
@@ -10,14 +10,14 @@
   "dx": 4
  },
  "link_feedback": "",
- "ai": "gemini-3.8-flash (Gemini API)",
+ "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "a7d6d8761da6",
+   "id": "11afc92b0d25",
    "sez": "it",
-   "n": 14,
+   "n": 13,
    "prima": 1796890800.0,
-   "ultima": 1797000578.261059,
+   "ultima": 1797002965.3463504,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -39,9 +39,9 @@
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
-     "titolo": "Bilancio europeo e aiuti all’Ucraina, clamoroso rinvio al 2027. La sconfitta di Sanchez ha bloccato tutto",
-     "link": "https://www.secoloditalia.it/2026/12/bilancio-europeo-e-aiuti-allucraina-clamoroso-rinvio-al-2027-la-sconfitta-di-sanchez-ha-bloccato-tutto/",
-     "quando": 1796913717.0
+     "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
+     "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
+     "quando": 1796910699.0
     },
     {
      "nome": "HuffPost Italia",
@@ -66,14 +66,6 @@
      "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
      "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
      "quando": 1796929481.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "titolo": "Meloni boccia il bilancio europeo e gli aiuti a Kiev",
-     "link": "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
-     "quando": 1796943849.0
     },
     {
      "nome": "La Stampa",
@@ -119,17 +111,17 @@
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Giorgia incassa il sì dell’Aula. “Il bilancio Ue è irricevibile, Kiev non incide sulla sanità”",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ?oc=5",
+     "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
      "quando": 1796986800.0
     },
     {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797000578.261059
+     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+     "quando": 1797002965.3463504
     }
    ],
    "blocco": "giorno",
@@ -149,11 +141,11 @@
    }
   },
   {
-   "id": "85649dc255db",
+   "id": "e65271d5f5ef",
    "sez": "it",
-   "n": 8,
+   "n": 7,
    "prima": 1796947200.0,
-   "ultima": 1797000578.261059,
+   "ultima": 1797002965.3463504,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -172,14 +164,6 @@
      "quando": 1796983532.0
     },
     {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Angelo Bonelli: \"Se non c'è un accordo sul programma niente primarie\"",
-     "link": "https://www.huffingtonpost.it/politica/2026/12/11/news/angelo_bonelli_se_non_ce_un_accordo_sul_programma_niente_primarie-23668540/",
-     "quando": 1796988120.0
-    },
-    {
      "nome": "L'Identità",
      "orientamento": "cdx",
      "base": "Da verificare",
@@ -196,14 +180,6 @@
      "quando": 1796991722.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-     "quando": 1796991812.0
-    },
-    {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -212,12 +188,20 @@
      "quando": 1796992959.0
     },
     {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+     "quando": 1797000817.0
+    },
+    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni: Kiev non può estendere guerra a Mediterraneo",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-kiev-non-puo-estendere-guerra-a-mediterraneo-1146497",
-     "quando": 1797000578.261059
+     "titolo": "Bonelli a Sky TG24: \"Riarmo non sostenibile, senza accordo no primarie\"",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
+     "quando": 1797002965.3463504
     }
    ],
    "blocco": "giorno",
@@ -237,51 +221,11 @@
    }
   },
   {
-   "id": "560f720bdce9",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796930735.0,
-   "ultima": 1797000578.261059,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-     "quando": 1796930735.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "titolo": "Manovra, dietrofront sui crediti del Superbonus",
-     "link": "https://ilmanifesto.it/manovra-dietrofront-sui-crediti-del-superbonus",
-     "quando": 1796943723.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Manovra, Musumeci sul condono: “Tecnici al lavoro sull’emendamento, sono fiducioso”",
-     "link": "https://tg24.sky.it/politica/2026/12/11/manovra-musumeci-condono-dichiarazione",
-     "quando": 1797000578.261059
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Governo diviso sugli emendamenti alla manovra tra condono e crediti Superbonus",
-   "riassunto": "L'esecutivo affronta tensioni nella maggioranza sui nuovi emendamenti alla legge di Bilancio, che includono la soppressione dello spalma-crediti e il dibattito sul condono. Secondo le opposizioni e alcune forze di governo, le misure rischiano di subire ulteriori modifiche o rinvii.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "fisco"
-  },
-  {
    "id": "97559a58deff",
    "sez": "it",
-   "n": 3,
+   "n": 2,
    "prima": 1796997610.0,
-   "ultima": 1797000170.0,
+   "ultima": 1797001570.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -297,15 +241,7 @@
      "base": "Ente esterno",
      "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
-     "quando": 1796997940.0
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Stallo Vigilanza Rai, La Russa e Fontana nominano d’ufficio i membri mancanti: l’opposizione si era dimessa per protesta",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/vigilanza-rai-nomine-ufficio-opposizione-notizie/8599822/",
-     "quando": 1797000170.0
+     "quando": 1797001570.0
     }
    ],
    "blocco": "ultimora",
@@ -324,41 +260,41 @@
    }
   },
   {
-   "id": "0db9eb633d1b",
+   "id": "787377d3effe",
    "sez": "it",
    "n": 2,
-   "prima": 1796977100.0,
-   "ultima": 1796982735.0,
+   "prima": 1796989445.0,
+   "ultima": 1796997635.0,
    "fonti": [
     {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
+     "nome": "ANSA",
+     "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Lotta al narcotraffico, Colosimo lancia la sfida: “L’Italia fa scuola al mondo, esportiamo il nostro modello antimafia”",
-     "link": "https://www.secoloditalia.it/2026/12/lotta-al-narcotraffico-colosimo-lancia-la-sfida-litalia-fa-scuola-al-mondo-esportiamo-il-nostro-modello-antimafia/",
-     "quando": 1796977100.0
+     "titolo": "Botta e risposta Renzi-Bignami ad Atreju sulle tasse, 'con Meloni sono aumentate'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/botta-e-risposta-renzi-bignami-ad-atreju-sulle-tasse-con-meloni-sono_6496abee-5466-4c79-aded-3fa000d30614.html",
+     "quando": 1796989445.0
     },
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Chiara Colosimo: “L’Italia fa scuola in Sudamerica nella lotta al narcotraffico”",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3lCYlB0RVpWbXdtYVlYZ1dkMjd2WFNrWVE4OU11RUhaUFRMSzVhOEFNczhFdVNxUERlZWVaNldqa3czSC1xOXFSNVhOUG1DckJha1EwaWtSRF9uejIwQ2xIUk9jNUdyNzJXakZqWlZFYTVmRF9SNFpmd0dDdkNNUDBEWF9RLXg2MkE5bUVoeGIwYkVFcGw4czZLU0FSQ21nOEFjbTNIT1RCbHc4TmZDbW9Vd3JFVTF0SFk0Z0w4bmZWS3lILUttX3kxeGw?oc=5",
-     "quando": 1796982735.0
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Bignami-Renzi, botta e risposta ad Atreju: “Un sovranista che se ne andava in Arabia”, “Portate sfiga”",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDlrUFdUYlRBS3Fsa2R4WmRDVGc2Yi1JYzYyYlVlUm9VTGFkUXh2X2doZDVkdVlBbG44NTNDeElnU0hPSHpFVUpFMUp0Q3JHNlRJWWpXdmhWQ0ROUUk2OFhHN0R3WmgtT183alFuQ2dqYW5XMG1lcnh6enFNUjlzbDc1MjBnR0VudmtOSDcwS19LS2Nra1pzM21HM2FrbWFjdkEyVUNuTmdEcm9lVEFRWUVzVmpaTXJ3WVFlYzRTaFIxd0lMZzZNRWY5OFdZQWIwYWs4c0xVVVlGQQ?oc=5",
+     "quando": 1796997635.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Colosimo rivendica il modello antimafia italiano nella lotta al narcotraffico",
-   "riassunto": "La presidente della Commissione Antimafia Chiara Colosimo ha sottolineato come l'esperienza investigativa italiana rappresenti un punto di riferimento internazionale nel contrasto al narcotraffico. Le dichiarazioni arrivano a margine delle recenti missioni istituzionali all'estero.",
+   "titolo": "Renzi e Bignami si scontrano ad Atreju sulle tasse e sul governo Meloni",
+   "riassunto": "Matteo Renzi e Galeazzo Bignami si sono scontrati sul palco di Atreju riguardo all'aumento delle tasse e alle scelte politiche dell'esecutivo. I presenti in sala hanno rumoreggiato durante il confronto tra il leader di Italia Viva e il capogruppo di Fratelli d'Italia.",
    "titolo_di": null,
-   "tema": "giustizia",
-   "art": "giustizia",
+   "tema": "partiti",
+   "art": "partiti",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Chiara Colosimo",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Matteo_Renzi_2.jpg/960px-Matteo_Renzi_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "PSD Romania",
+    "licenza": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
     "ritratto": true
    }
   },
@@ -402,20 +338,20 @@
      "quando": 1796973630.0
     },
     {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Israele, Netanyahu - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0VFck5mODBNa3hlXzJpc05lalhZdlM4bXgxS1JnRmdGRmdSQ1pyRFBKbWRIN0FZeGpNX0xHS245TWJ5UDBsQV9GRkZxd2dBUnQ2TlBBZnR6VE1EMHcwQXRKOE5HOExfeUEzd1c5QjQ4WGU4YTBuNGNYckc3UUl3S3hNWWJ2SUdsYWE1NHlPcjZPT3BoT0xudTQ4TXRGYmtoZEdn?oc=5",
+     "quando": 1796974330.0
+    },
+    {
      "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
      "titolo": "Israele, da Trump alla leva: i primi passi del governo Eisenkot. E il tycoon scarica Bibi: “Era ora”",
      "link": "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
      "quando": 1796974980.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
-     "quando": 1796981149.0
     },
     {
      "nome": "ANSA",
@@ -475,11 +411,11 @@
    }
   },
   {
-   "id": "3fc8f6db4727",
+   "id": "a43a511e5462",
    "sez": "es",
-   "n": 5,
+   "n": 6,
    "prima": 1796940180.0,
-   "ultima": 1797000166.0,
+   "ultima": 1797001135.0,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -506,20 +442,28 @@
      "quando": 1796998513.0
     },
     {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Zaporizhzhia, due raid su un taxi collettivo e un bus di linea : “Almeno 25 morti”. Zelensky: “Attacco folle e bestiale, chi non ci aiuta è complice dei russi”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/raid-zaporizhzhia-minibus-vittime-notizie/8599880/",
+     "quando": 1796999825.0
+    },
+    {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti | A Kiev esplode un'auto in centro: morto un generale ucraino e altre tre persone",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1796998857.0
+     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
+     "quando": 1797000480.0
     },
     {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1797000166.0
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Autobomba nel cuore di Kiev: ucciso il generale ucraino Sirchenko",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn?oc=5",
+     "quando": 1797001135.0
     }
    ],
    "blocco": "giorno",
@@ -573,18 +517,10 @@
   {
    "id": "842ec40ef46a",
    "sez": "es",
-   "n": 3,
-   "prima": 1796885389.0,
+   "n": 2,
+   "prima": 1796980712.0,
    "ultima": 1796995395.0,
    "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Euro digitale, raggiunto l’accordo tra Parlamento e Consiglio dell’Ue",
-     "link": "https://www.editorialedomani.it/politica/europa/accordo-parlamento-consiglio-unione-europea-bce-euro-digitale-pagamenti-d0vm5gqo",
-     "quando": 1796885389.0
-    },
     {
      "nome": "Libero",
      "orientamento": "dx",
@@ -654,45 +590,6 @@
     "licenza": "CC0",
     "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg",
     "ritratto": false
-   }
-  },
-  {
-   "id": "1e48c209a124",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796884367.0,
-   "ultima": 1796967730.0,
-   "fonti": [
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
-     "link": "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/",
-     "quando": 1796884367.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Iran, Trump torna all'attacco: \"I dem vogliono ritirarsi proprio quando stiamo per vincere\" | Israele, oggi la fiducia al governo Eisenkot",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-10-dicembre_119961250-202602k.shtml",
-     "quando": 1796967730.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Trump difende la strategia militare in Iran e respinge le richieste dem",
-   "riassunto": "Il presidente degli Stati Uniti Donald Trump ha escluso il ritiro delle truppe americane e ha annunciato possibili nuovi sviluppi nel confronto con l'Iran. Secondo i democratici, la linea dura rischia di aggravare ulteriormente la situazione nell'area.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "medio_oriente",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Daniel Torok",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-    "ritratto": true
    }
   }
  ]
