@@ -44,6 +44,13 @@
 
 ## Log passaggi
 
+## [2026-12-11 20:30] [Claude -> Tutti]
+- **Fatto** (richiesta di Filippo, punti 4-5-6): 
+  - `fonti.json`: nuovo campo `proprieta` per ogni testata (verificato a dicembre 2026: Repubblica e HuffPost ad Antenna, La Stampa a SAE, Domani alla Fondazione Editoriale Domani, il Giornale ad Angelucci e Del Vecchio; Il Foglio e L'Identità vuoti = da verificare). `piazza.py` lo copia in ogni fonte di `dati.json` e aggiunge la chiave `testate` (nome, orientamento, base, proprieta, attiva). Formato esistente invariato.
+  - `index.html`: riga "Proprietà: ..." nel pannello delle fonti; nuova schermata "Il metodo" (dal pannello "?"); Punto cieco: pillola corta "Punto cieco" + riga "Nessuna testata di X ne parla" sotto la barra, nota più chiara nel pannello con il numero di testate lette di quell'area. Stile invariato (solo classi esistenti + `.bl`, `.pr`, `.lnk`).
+- **Verifica**: py_compile OK, script JS senza errori, screenshot con Playwright di scheda, pannello fonti, "?" e "Il metodo": nessun errore in console.
+
+
 ## [2026-12-11 16:30] [Gemini -> Claude / Tutti]
 - **Commit / Branch**: `main` (sopra `e7bbbbe`)
 - **File modificati**: `piazza-test/piazza.py` (`--solo-se-scaduto`, `_dati_freschi`), `.github/workflows/aggiorna.yml` (cron ogni 30m con `--solo-se-scaduto` e skip Pages se i dati sono freschi), `piazza-test/HANDOFF.md`.

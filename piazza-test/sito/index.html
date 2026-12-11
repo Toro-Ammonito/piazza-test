@@ -91,6 +91,8 @@ button:active{transform:scale(.97);opacity:.86}
 .src .nm{font-weight:700;color:var(--ink)}.src .or{font-size:13px;color:var(--soft)}.src .hl{grid-column:2/4;font-size:15px;color:#d6d9df;line-height:1.38}
 .src a{min-height:36px;display:grid;place-items:center;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--sheet2);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
 .note{font-size:13px;color:var(--soft);margin-top:14px}
+.bl{font-size:13px;color:#f0c867;margin-top:6px}.src .pr{font-size:12.5px;color:var(--soft)}
+.lnk{background:none;border:0;padding:0;color:var(--ink);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .close{width:100%;min-height:46px;margin-top:16px;border-radius:14px;border:0;background:var(--stone);color:var(--night);font-weight:600}
 .fb textarea,.fb input{width:100%;font-size:16px;border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--sheet2);color:var(--ink)}
 .fb input::placeholder,.fb textarea::placeholder{color:#7c828e}
@@ -142,6 +144,8 @@ function mancaDx(){return Boolean(D&&D.copertura)&&nDx()<AREA_MIN}
 function mancaSx(){return Boolean(D&&D.copertura)&&nSx()<AREA_MIN}
 function dist(st){let L=0,C=0,R=0;for(const f of st.fonti){const s=SIDE[f.orientamento];if(s==='L')L++;else if(s==='R')R++;else C++}
   const t=L+C+R||1,pl=Math.round(L/t*100),pr=Math.round(R/t*100);return{L,C,R,t,pl,pr,pc:100-pl-pr}}
+function proprieta(f){if(f.proprieta)return f.proprieta;const t=D&&D.testate&&D.testate.find(x=>x.nome===f.nome);return t&&t.proprieta||''}
+function blindNota(b){const n=b==='destra'?nDx():nSx();return `<p class="note"><b>Punto cieco:</b> nessuna testata di ${b} ne parla. Oggi ne leggiamo ${n} di quell'area e nessuna ha ripreso questa notizia. Non vuol dire che la notizia sia falsa: è un'informazione su chi sceglie di raccontarla.</p>`}
 function blind(d){if(d.t<5)return'';if(d.L===0&&d.R>0&&!mancaSx())return'sinistra';if(d.R===0&&d.L>0&&!mancaDx())return'destra';return''}
 function bar(d){const seg=(c,p,l)=>p?`<i class="${c}" style="width:${p}%">${p>=9?l+' '+p+'%':''}</i>`:'';
   return `<div class="bar" role="img" aria-label="Fonti: sinistra ${d.pl}%, centro ${d.pc}%, destra ${d.pr}%">${seg('L',d.pl,'S')}${seg('C',d.pc,'C')}${seg('R',d.pr,'D')}</div>`}
@@ -165,10 +169,10 @@ function card(st,i,list){const d=dist(st),b=blind(d);
   const btnTxt=st.n===1?'Come la racconta':`Come la raccontano i ${st.n} giornali`;
   const hint=i===0&&list.length>1?'<div class="hint" id="swipeHint">Scorri per la prossima ↑</div>':'';
   return `<article class="card" data-i="${i}" data-id="${esc(st.id)}"><div class="pic">${cover(st)}</div>
-  <div class="meta">${tag}<span>${esc(TEMA[st.tema]||'Politica')}</span><span>${esc(quando(st.ultima))}</span>${read[st.id]?'<span>· già vista</span>':''}${b?`<span class="blind">Punto cieco: nessuna testata di ${b}</span>`:''}</div>
+  <div class="meta">${tag}<span>${esc(TEMA[st.tema]||'Politica')}</span><span>${esc(quando(st.ultima))}</span>${read[st.id]?'<span>· già vista</span>':''}${b?`<span class="blind">Punto cieco</span>`:''}</div>
   <h2>${esc(st.titolo)}</h2>${st.titolo_di?`<div class="by">Titolo di ${esc(st.titolo_di)}</div>`:''}
   ${st.riassunto?`<p class="sum">${esc(st.riassunto)}</p>`:''}
-  <div><div class="cov"><b>${st.n} ${st.n===1?'testata ne parla':'testate ne parlano'}</b>: ${d.L} di sinistra, ${d.C} di centro, ${d.R} di destra</div>${bar(d)}</div>
+  <div><div class="cov"><b>${st.n} ${st.n===1?'testata ne parla':'testate ne parlano'}</b>: ${d.L} di sinistra, ${d.C} di centro, ${d.R} di destra</div>${bar(d)}${b?`<div class="bl">Nessuna testata di ${b} ne parla</div>`:''}</div>
   <div class="act"><button class="open" data-open="${esc(st.id)}">${btnTxt}</button><button class="share" data-share="${esc(st.id)}" aria-label="Condividi notizia">${SHARE_SVG}</button></div>${hint}</article>`}
 
 function render(){
@@ -208,18 +212,39 @@ function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d
   const src=[...st.fonti].sort((a,c)=>(ORD[a.orientamento]??2)-(ORD[c.orientamento]??2));
   openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}
    <h4>Chi ne parla, per orientamento</h4>${bar(d)}<div class="legend"><span>${d.L} a sinistra</span><span>${d.C} al centro</span><span>${d.R} a destra</span></div>
-   ${b?`<p class="note"><b>Punto cieco:</b> tra le testate che seguiamo, nessuna di area ${b} l'ha ripresa.</p>`:''}
-   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span></span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
+   ${b?blindNota(b):''}
+   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span>${proprieta(f)?`<br><span class="pr">Proprietà: ${esc(proprieta(f))}</span>`:''}</span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
    ${st.titolo_di?`<p class="note">Il titolo in alto è quello di ${esc(st.titolo_di)}.</p>`:`<p class="note">Titolo e riassunto in alto li ha scritti l'AI di Piazza leggendo le fonti: possono contenere errori.</p>`}
    ${feedbackBox(st.id)}`)}
 function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul class="how">
   <li><b>Del giorno:</b> le 3 notizie riprese da più giornali nelle ultime 24 ore.</li>
   <li><b>Ultim'ora:</b> le notizie delle ultime 12 ore riprese da almeno 2 giornali. Si aggiorna da sola.</li>
   <li><b>La barra colorata:</b> conta i giornali che hanno scritto la notizia: rosso sinistra (S), grigio centro (C), blu destra (D).</li>
-  <li><b>Punto cieco:</b> compare quando una notizia ripresa da almeno 5 giornali non è stata ripresa da nessuna testata di sinistra (o di destra). Non compare se quel giorno leggiamo meno di 3 testate di quell'area.</li>
+  <li><b>Punto cieco:</b> una notizia ripresa da almeno 5 giornali di cui nessuna testata di sinistra (o di destra) parla. Non lo segnaliamo se quel giorno leggiamo meno di 3 testate di quell'area.</li>
   <li><b>Come la titolano:</b> apri una notizia per vedere il titolo di ogni giornale e leggere l'articolo originale.</li>
   <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li></ul>
+  <p class="note"><button class="lnk" data-metodo>Il metodo: orientamento, AI, proprietà dei giornali →</button></p>
   ${D?`<p class="note">Ultimo aggiornamento alle ${hhmm(D.aggiornato)}. Testate lette: ${D.fonti_attive} su ${D.fonti_totali}.</p>`:''}${feedbackBox('')}`)}
+
+function metodo(){
+  let ts=(D&&D.testate)||[];
+  if(!ts.length&&D){const m={};for(const s of D.notizie)for(const f of s.fonti)m[f.nome]=m[f.nome]||{...f,attiva:true};ts=Object.values(m)}
+  ts=[...ts].sort((a,c)=>(ORD[a.orientamento]??2)-(ORD[c.orientamento]??2)||a.nome.localeCompare(c.nome,'it'));
+  openSheet(`<h3 id="shT">Il metodo di Piazza</h3>
+  <p>Piazza non prende posizione. Ti mostra chi racconta una notizia e chi no, e ti rimanda sempre all'articolo originale.</p>
+  <h4>Da dove vengono le notizie</h4>
+  <p>Leggiamo i feed RSS pubblici di ${ts.length||'circa 20'} testate nazionali: titolo, sommario e link, mai il testo completo. Le testate che non hanno un feed le leggiamo tramite Google News. Le notizie si aggiornano più volte al giorno.</p>
+  <h4>L'orientamento delle testate</h4>
+  <p>Usiamo cinque livelli: sinistra, centro-sinistra, centro, centro-destra, destra. Quando esiste, usiamo la valutazione di un ente esterno (oggi Media Bias/Fact Check) e la segniamo come <b>Ente esterno</b>. Le altre sono segnate come <b>Stima interna</b> o <b>Da verificare</b>. È uno strumento per confrontare, non un giudizio sulla qualità di un giornale.</p>
+  <h4>Cosa fa l'AI</h4>
+  <p>Un modello AI (Gemini di Google) raggruppa gli articoli che parlano dello stesso fatto, scarta quello che non è politica e scrive titolo e riassunto in modo neutro, attribuendo le opinioni a chi le esprime. Non decide l'orientamento delle testate. Può sbagliare: per questo ogni notizia mostra i titoli originali. Quando l'AI non è disponibile mostriamo il titolo di un'agenzia, con il suo nome.</p>
+  <h4>La barra e il punto cieco</h4>
+  <p>La barra conta i giornali che hanno ripreso la notizia, non gli articoli: un giornale conta una volta sola. Il punto cieco segnala una notizia ripresa da almeno 5 giornali di cui nessuna testata di un'area parla.</p>
+  <h4>I limiti</h4>
+  <p>Non leggiamo tutti i giornali, e alcuni feed a volte non funzionano: se un'area è poco rappresentata la barra può pendere, e in fondo al feed lo segnaliamo. I raggruppamenti automatici possono unire o dividere notizie per errore.</p>
+  <h4>Le testate e chi le possiede</h4>
+  <ul class="src">${ts.map(t=>`<li><span class="dot" style="background:var(--${esc(t.orientamento)})"></span><span><span class="nm">${esc(t.nome)}</span><br><span class="or">${esc(LAB[t.orientamento]||'')} · ${esc(t.base||'')}${t.attiva===false?' · oggi non disponibile':''}</span><br><span class="pr">Proprietà: ${esc(t.proprieta||'da verificare')}</span></span></li>`).join('')}</ul>
+  <p class="note">Proprietà verificata a dicembre 2026 su fonti giornalistiche pubbliche. Se trovi un errore, segnalacelo.</p>${feedbackBox('')}`)}
 
 async function shareStory(id,btn){const st=D&&D.notizie.find(s=>s.id===id);if(!st)return;
   const url=location.href.split('#')[0],title=st.titolo,text=(st.riassunto?st.titolo+' — '+st.riassunto:st.titolo);
@@ -255,7 +280,7 @@ feed.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)r
   const sh=e.target.closest('[data-share]');if(sh)return shareStory(sh.dataset.share,sh);
   const g=e.target.closest('[data-go]');if(g){tab=g.dataset.go;save();render();return}
   if(e.target.closest('[data-top]'))feed.scrollTo({top:0,behavior:'smooth'})});
-sheet.addEventListener('click',e=>{const b=e.target.closest('[data-send]');if(b)send(b)});
+sheet.addEventListener('click',e=>{if(e.target.closest('[data-metodo]'))return metodo();const b=e.target.closest('[data-send]');if(b)send(b)});
 $('#infoBtn').addEventListener('click',about);veil.addEventListener('click',closeSheet);$('#shClose').addEventListener('click',closeSheet);$('#shX').addEventListener('click',closeSheet);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')return closeSheet();if(sheet.classList.contains('on'))return;
   if(e.key==='ArrowDown'){e.preventDefault();feed.scrollBy({top:feed.clientHeight,behavior:'smooth'})}
