@@ -480,5 +480,84 @@
    "credito": "Wikimedia",
    "ritratto": true
   }
+ },
+ "5b1b4d6271058bb0fc03e121929c03dddf3a33ab": {
+  "titolo": "Mattarella incontra al Quirinale i superstiti e i familiari di Crans-Montana",
+  "riassunto": "Il Presidente della Repubblica Sergio Mattarella ha ricevuto al Quirinale i giovani sopravvissuti al rogo di Crans-Montana e i familiari delle vittime. Nel corso dell'incontro ha espresso la vicinanza delle istituzioni a quasi un anno dalla tragedia.",
+  "tema": "altro",
+  "immagine_query": "Sergio Mattarella",
+  "sez": "it",
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Sergio_Mattarella_Presidente_della_Repubblica_Italiana.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "8db245a56e9eec507b507e982d37d4381a050672": {
+  "titolo": "Le dichiarazioni di Marine Le Pen su Europa e lingua francese",
+  "riassunto": "Marine Le Pen ha espresso la volontà che un presidente francese parli la propria lingua, rifiutando di imparare l'inglese. Le sue proposte per un cambiamento politico a Bruxelles hanno inoltre suscitato reazioni e dibattiti nel centrodestra italiano.",
+  "tema": "europa",
+  "immagine_query": "Marine Le Pen",
+  "sez": "es",
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/960px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "017059ae06027ff760c52da4c2f898a471caa760": {
+  "titolo": "Omicidio di un sedicenne, un ventunenne confessa l'aggressione",
+  "riassunto": "Un ragazzo di 21 anni ha confessato di aver ucciso un sedicenne di nome Riccardo al termine di una lite legata alla droga. Le indagini hanno portato all'iscrizione di un altro coetaneo nel registro degli indagati con l'accusa di omicidio aggravato.",
+  "tema": "giustizia",
+  "immagine_query": "",
+  "sez": "it"
+ },
+ "d6e46fadee035370cddfa913610292f03863a505": {
+  "titolo": "Nuova bozza sul condono, previste sanzioni per i ritardi sui pareri",
+  "riassunto": "La nuova bozza sul condono introduce sanzioni disciplinari e valutazioni negative per i dirigenti che non rispettano i tempi sui pareri. Il testo mantiene il silenzio assenso sui vincoli paesaggistici e include un emendamento sullo spalmabonus.",
+  "tema": "manovra",
+  "immagine_query": "",
+  "sez": "it"
+ },
+ "f4633674869c9e9df3460c1160b8b6dc526b0af6": {
+  "titolo": "Putin rivendica la superiorità nucleare russa rispetto alla Nato",
+  "riassunto": "Il presidente russo Vladimir Putin ha dichiarato che l'arsenale nucleare della Russia, considerando le armi tattiche, è superiore a quello della Nato. Il presidente ucraino Volodymyr Zelensky ha invece segnalato possibili movimenti di truppe russe verso Kaliningrad.",
+  "tema": "russia",
+  "immagine_query": "Vladimir Putin",
+  "sez": "es",
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vladimir_Putin_2_September_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "d39b634123bae6243098a6ca0f8e195e11d0952d": {
+  "titolo": "Rinviata a metà gennaio la discussione sul bilancio dell'Unione europea",
+  "riassunto": "Il Consiglio europeo ha deciso di rinviare a metà gennaio il vertice sul bilancio comunitario 2028-2034. La decisione è stata presa dal presidente Costa in seguito alla richiesta del premier spagnolo Sanchez.",
+  "tema": "europa",
+  "immagine_query": "European Council",
+  "sez": "es",
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/960px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": false
+  }
+ },
+ "e7b6e955be52fc30152feff5ce592c41a0b0e315": {
+  "titolo": "Conferenza di fine anno di Putin: l'obiettivo resta la conquista del Donetsk",
+  "riassunto": "Durante la sua tradizionale conferenza stampa di fine anno a Mosca, il presidente Vladimir Putin ha ribadito che la conquista della regione di Donetsk è l'obiettivo principale in Ucraina. L'incontro si è concentrato in larga parte sull'andamento del conflitto.",
+  "tema": "ucraina",
+  "immagine_query": "Vladimir Putin",
+  "sez": "es",
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
  }
 }
