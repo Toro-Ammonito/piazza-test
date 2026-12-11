@@ -95,7 +95,8 @@
      "AGI": "",
      "Secolo d'Italia": "",
      "Fanpage": "",
-     "Tgcom24": ""
+     "Tgcom24": "",
+     "Il Tempo": ""
     }
    },
    "cc161d475b2a": {
@@ -109,7 +110,8 @@
      "Il Post": "",
      "Libero": "",
      "Tgcom24": "",
-     "HuffPost Italia": ""
+     "HuffPost Italia": "",
+     "Il Tempo": ""
     }
    },
    "d1cab53f4e13": {
@@ -135,6 +137,15 @@
     "f": {
      "la Repubblica": "",
      "Il Sole 24 Ore": ""
+    }
+   },
+   "f0ceb1d3d930": {
+    "t": "Mattarella: 'Ostinati nel difendere il diritto contro l'uso della forza'",
+    "sez": "it",
+    "f": {
+     "Il Tempo": "",
+     "ANSA": "",
+     "Sky TG24": ""
     }
    }
   }

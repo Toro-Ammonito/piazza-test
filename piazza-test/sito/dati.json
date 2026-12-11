@@ -1,13 +1,13 @@
 {
- "aggiornato": 1797026488.425737,
- "fonti_attive": 21,
+ "aggiornato": 1797028079.2374685,
+ "fonti_attive": 22,
  "fonti_totali": 24,
  "copertura": {
   "sx": 2,
   "csx": 7,
   "c": 5,
   "cdx": 4,
-  "dx": 3
+  "dx": 4
  },
  "link_feedback": "",
  "testate": [
@@ -135,7 +135,7 @@
    "orientamento": "dx",
    "base": "Ente esterno",
    "proprieta": "Antonio Angelucci",
-   "attiva": false
+   "attiva": true
   },
   {
    "nome": "Libero",
@@ -187,7 +187,7 @@
    "sez": "it",
    "n": 7,
    "prima": 1796907614.0,
-   "ultima": 1797026488.425737,
+   "ultima": 1797028079.2374685,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -250,7 +250,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797026488.425737
+     "quando": 1797028079.2374685
     }
    ],
    "blocco": "giorno",
@@ -272,9 +272,9 @@
   {
    "id": "560f720bdce9",
    "sez": "it",
-   "n": 7,
+   "n": 5,
    "prima": 1796930735.0,
-   "ultima": 1797020085.0,
+   "ultima": 1797009118.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -313,15 +313,6 @@
      "quando": 1797006245.0
     },
     {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Superbollo, arriva l’esenzione per i Suv: ecco i modelli che otterranno lo sconto, l’elenco completo",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ?oc=5",
-     "quando": 1797006643.0
-    },
-    {
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -329,15 +320,6 @@
      "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
      "quando": 1797009118.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
-     "quando": 1797020085.0
     }
    ],
    "blocco": "giorno",
@@ -409,12 +391,21 @@
    }
   },
   {
-   "id": "25d914de9417",
+   "id": "f0ceb1d3d930",
    "sez": "it",
-   "n": 2,
-   "prima": 1797013680.0,
-   "ultima": 1797026488.425737,
+   "n": 3,
+   "prima": 1797001487.0,
+   "ultima": 1797028079.2374685,
    "fonti": [
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+     "quando": 1797001487.0
+    },
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -431,7 +422,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797026488.425737
+     "quando": 1797028079.2374685
     }
    ],
    "blocco": "ultimora",
@@ -601,50 +592,9 @@
    }
   },
   {
-   "id": "205b15a570c9",
-   "sez": "it",
-   "n": 2,
-   "prima": 1797000429.0,
-   "ultima": 1797004869.0,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Atreju, Schlein diserta il Circo Massimo? Lollobrigida non si straccia le vesti: un atteggiamento di superiorità antropologica, ma sopravviveremo",
-     "link": "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/",
-     "quando": 1797000429.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Atreju, Schlein rifiuta e Lollobrigida la spiana: “Sopravviveremo, ecco perché ha detto no”",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw?oc=5",
-     "quando": 1797004869.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Schlein rifiuta l'invito ad Atreju, Lollobrigida replica dal Circo Massimo",
-   "riassunto": "La segretaria del Pd Elly Schlein ha deciso di non partecipare ad Atreju, la manifestazione di Fratelli d'Italia al Circo Massimo. Secondo il ministro Francesco Lollobrigida, l'assenza dimostra un atteggiamento di superiorità da parte della sinistra.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elly_Schlein_in_2023_%28cropped%29.jpg/960px-Elly_Schlein_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "European Commission (Jennifer Jacquemart)",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Elly_Schlein_in_2023_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
    "id": "d023bf56ad8b",
    "sez": "es",
-   "n": 11,
+   "n": 12,
    "prima": 1796940180.0,
    "ultima": 1797025918.0,
    "fonti": [
@@ -694,15 +644,6 @@
      "quando": 1797012297.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
-     "quando": 1797012747.0
-    },
-    {
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -710,6 +651,15 @@
      "titolo": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
      "quando": 1797013423.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Ucraina, Trump chiama Putin: tregua per le feste e prigionieri liberati. Il punto",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1FDTm1tZVJzaWZ4ODlMZWRqdk9TVGhkaE9GdU9GUmRPWnViZlNwTkVpal9nQXBvYVgyektqQUROcnhTR0RuMy1PLTFlbUVya1BtMFo4bzVqQjlfSFQ4Z05OeW95bmM5dTRYc1V6TnVVRE44V0dlTjNZRHpPdHo1aW9RWU1lRm0zS2ZlRGhsUW9KRGVIMnlMUHJnNHJnb3M2UUIzcmhkQlJoNHZfTTJQeEQtWVU?oc=5",
+     "quando": 1797014079.0
     },
     {
      "nome": "AGI",
@@ -728,6 +678,15 @@
      "titolo": "Ucraina-Russia, tregua per il Natale ortodosso? Trump: “Ho parlato con Putin”. Poi chiama Zelensky",
      "link": "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
      "quando": 1797017896.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Zelensky, 'sosteniamo il cessate il fuoco. È buona occasione per fermare la guerra'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html",
+     "quando": 1797021968.0
     },
     {
      "nome": "Fanpage",
@@ -767,9 +726,9 @@
   {
    "id": "cc161d475b2a",
    "sez": "es",
-   "n": 8,
+   "n": 9,
    "prima": 1796934045.0,
-   "ultima": 1797008580.0,
+   "ultima": 1797023246.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -842,6 +801,15 @@
      "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
      "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
      "quando": 1797008580.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
+     "quando": 1797023246.0
     }
    ],
    "blocco": "giorno",
@@ -969,5 +937,1242 @@
    "tema": "esteri",
    "art": "usa"
   }
- ]
+ ],
+ "schede": {
+  "ANSA": {
+   "stima": 0.0,
+   "etichetta": "c",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 0.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Least Biased",
+       "aggiornata": "2025-08-02",
+       "link": "https://mediabiasfactcheck.com/agenzia-nazionale-stampa-associata-ansa/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 4,
+     "totali": 14,
+     "sim_sx": 23,
+     "sim_dx": 19,
+     "vicine": [
+      "La Stampa",
+      "Il Fatto Quotidiano",
+      "Il Tempo"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "AGI": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 4,
+     "totali": 14,
+     "sim_sx": 33,
+     "sim_dx": 24,
+     "vicine": [
+      "Fanpage",
+      "HuffPost Italia",
+      "Il Fatto Quotidiano"
+     ],
+     "ignorate": [
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      },
+      {
+       "t": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con…",
+       "n": 4,
+       "L": 1,
+       "C": 0,
+       "R": 3
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 2,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Corriere della Sera": {
+   "stima": 0.0,
+   "etichetta": "c",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 0.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Least Biased",
+       "aggiornata": "2026-11-09",
+       "link": "https://mediabiasfactcheck.com/corriere-della-sera/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Open": {
+   "stima": 0.0,
+   "etichetta": "c",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 0.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Least Biased",
+       "aggiornata": "2026-02-05",
+       "link": "https://mediabiasfactcheck.com/open-bias-and-credibility/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 1,
+     "totali": 14,
+     "sim_sx": 6,
+     "sim_dx": 5,
+     "vicine": [
+      "Fanpage",
+      "il Giornale",
+      "Secolo d'Italia"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "Sky TG24": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 3,
+     "totali": 14,
+     "sim_sx": 4,
+     "sim_dx": 6,
+     "vicine": [
+      "Il Tempo",
+      "Fanpage",
+      "il Giornale"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "Avvenire": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "la Repubblica": {
+   "stima": -1.0,
+   "etichetta": "csx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": -1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Left-Center",
+       "aggiornata": "2024-02-13",
+       "link": "https://mediabiasfactcheck.com/la-repubblica/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 7,
+     "totali": 14,
+     "sim_sx": 12,
+     "sim_dx": 24,
+     "vicine": [
+      "Tgcom24",
+      "il Giornale",
+      "Secolo d'Italia"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 3,
+     "opp": 4,
+     "media_magg": 51
+    }
+   }
+  },
+  "La Stampa": {
+   "stima": -1.0,
+   "etichetta": "csx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": -1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Left-Center",
+       "aggiornata": "2024-02-13",
+       "link": "https://mediabiasfactcheck.com/la-stampa/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 2,
+     "totali": 14,
+     "sim_sx": 29,
+     "sim_dx": 23,
+     "vicine": [
+      "Il Fatto Quotidiano",
+      "Fanpage",
+      "il Giornale"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Il Fatto Quotidiano": {
+   "stima": -1.0,
+   "etichetta": "csx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": -1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Left-Center",
+       "aggiornata": "2024-04-26",
+       "link": "https://mediabiasfactcheck.com/il-fatto-quotidiano-bias/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 3,
+     "totali": 14,
+     "sim_sx": 25,
+     "sim_dx": 19,
+     "vicine": [
+      "La Stampa",
+      "Fanpage",
+      "il Giornale"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Il Post": {
+   "stima": -1.0,
+   "etichetta": "csx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": -1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Left-Center",
+       "aggiornata": "2025-01-27",
+       "link": "https://mediabiasfactcheck.com/il-post-bias-and-credibility/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 1,
+     "totali": 14,
+     "sim_sx": 20,
+     "sim_dx": 11,
+     "vicine": [
+      "HuffPost Italia",
+      "Domani",
+      "Il Tempo"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Fanpage": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 4,
+     "totali": 14,
+     "sim_sx": 38,
+     "sim_dx": 29,
+     "vicine": [
+      "La Stampa",
+      "HuffPost Italia",
+      "il Giornale"
+     ],
+     "ignorate": [
+      {
+       "t": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con…",
+       "n": 4,
+       "L": 1,
+       "C": 0,
+       "R": 3
+      },
+      {
+       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
+       "n": 4,
+       "L": 2,
+       "C": 0,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "Domani": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 3,
+     "totali": 14,
+     "sim_sx": 28,
+     "sim_dx": 18,
+     "vicine": [
+      "Fanpage",
+      "Il Post",
+      "Libero"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 1,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "il manifesto": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Il Sole 24 Ore": {
+   "stima": 1.0,
+   "etichetta": "cdx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Right-Center",
+       "aggiornata": "2024-12-24",
+       "link": "https://mediabiasfactcheck.com/il-sole-24-ore-bias-and-credibility/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 2,
+     "totali": 14,
+     "sim_sx": 8,
+     "sim_dx": 6,
+     "vicine": [
+      "L'Identità",
+      "la Repubblica",
+      "Domani"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 12,
+       "L": 4,
+       "C": 2,
+       "R": 6
+      },
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "il Giornale": {
+   "stima": 1.0,
+   "etichetta": "cdx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 1.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Right-Center",
+       "aggiornata": "2024-12-24",
+       "link": "https://mediabiasfactcheck.com/il-giornale/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 6,
+     "totali": 14,
+     "sim_sx": 23,
+     "sim_dx": 25,
+     "vicine": [
+      "Libero",
+      "Secolo d'Italia",
+      "Fanpage"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
+       "n": 4,
+       "L": 2,
+       "C": 0,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 2,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "Tgcom24": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 4,
+     "totali": 14,
+     "sim_sx": 28,
+     "sim_dx": 22,
+     "vicine": [
+      "HuffPost Italia",
+      "Il Tempo",
+      "la Repubblica"
+     ],
+     "ignorate": [
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      },
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 1,
+     "media_magg": 51
+    }
+   }
+  },
+  "Il Foglio": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Il Tempo": {
+   "stima": 2.0,
+   "etichetta": "dx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 2.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Right",
+       "aggiornata": "2026-09-20",
+       "link": "https://mediabiasfactcheck.com/il-tempo-bias-and-credibility/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 3,
+     "totali": 14,
+     "sim_sx": 31,
+     "sim_dx": 20,
+     "vicine": [
+      "HuffPost Italia",
+      "Fanpage",
+      "Tgcom24"
+     ],
+     "ignorate": [
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      },
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Libero": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 6,
+     "totali": 14,
+     "sim_sx": 29,
+     "sim_dx": 28,
+     "vicine": [
+      "il Giornale",
+      "Secolo d'Italia",
+      "Fanpage"
+     ],
+     "ignorate": [
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      },
+      {
+       "t": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non…",
+       "n": 4,
+       "L": 2,
+       "C": 0,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 3,
+     "opp": 3,
+     "media_magg": 51
+    }
+   }
+  },
+  "La Verità": {
+   "stima": 2.0,
+   "etichetta": "dx",
+   "peso_usato": 35,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": 2.0,
+     "fonti": [
+      {
+       "fonte": "Media Bias Fact Check",
+       "giudizio": "Right",
+       "aggiornata": "2024-02-24",
+       "link": "https://mediabiasfactcheck.com/la-verita-bias/"
+      }
+     ]
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "Secolo d'Italia": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 6,
+     "totali": 14,
+     "sim_sx": 14,
+     "sim_dx": 25,
+     "vicine": [
+      "il Giornale",
+      "Libero",
+      "la Repubblica"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 4,
+     "opp": 5,
+     "media_magg": 51
+    }
+   }
+  },
+  "L'Identità": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 2,
+     "totali": 14,
+     "sim_sx": 21,
+     "sim_dx": 20,
+     "vicine": [
+      "La Stampa",
+      "Il Sole 24 Ore",
+      "HuffPost Italia"
+     ],
+     "ignorate": [
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 9,
+       "L": 5,
+       "C": 1,
+       "R": 3
+      },
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "HuffPost Italia": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 2,
+     "totali": 14,
+     "sim_sx": 33,
+     "sim_dx": 30,
+     "vicine": [
+      "Il Tempo",
+      "Il Post",
+      "Fanpage"
+     ],
+     "ignorate": [
+      {
+       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "n": 7,
+       "L": 2,
+       "C": 3,
+       "R": 2
+      },
+      {
+       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
+       "n": 7,
+       "L": 4,
+       "C": 1,
+       "R": 2
+      }
+     ]
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  },
+  "l'Unità": {
+   "stima": null,
+   "etichetta": null,
+   "peso_usato": 0,
+   "solidita": "poco",
+   "giorni": 1,
+   "criteri": {
+    "esterne": {
+     "voto": null,
+     "fonti": []
+    },
+    "selezione": {
+     "voto": null,
+     "coperte": 0,
+     "totali": 14,
+     "sim_sx": 0,
+     "sim_dx": 0,
+     "vicine": [],
+     "ignorate": []
+    },
+    "linguaggio": {
+     "voto": null
+    },
+    "editoriali": {
+     "voto": null
+    },
+    "trattamento": {
+     "voto": null,
+     "magg": 0,
+     "opp": 0,
+     "media_magg": 51
+    }
+   }
+  }
+ }
 }
