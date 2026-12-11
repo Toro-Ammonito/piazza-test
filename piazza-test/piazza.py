@@ -51,7 +51,8 @@ CONFIG_PREDEFINITA = {
     "porta": 8000,
     "minuti_tra_aggiornamenti": 15,
     "ore_finestra": 36,
-    "max_articoli_per_fonte": 30,
+    "max_articoli_sezione": 30,
+    "max_articoli_generale": 60,
     "min_fonti_ultimora": 3,
     "max_ultimora": 12,
     "link_feedback": "",
@@ -1817,12 +1818,15 @@ def aggiorna(cfg, scrivi_stato=True):
         if k not in visti:
             visti.add(k)
             unici.append(a)
-    max_per_fonte = int(cfg.get("max_articoli_per_fonte", 30) or 0)
-    if max_per_fonte > 0:
+    tipo_per_fonte = {f["id"]: f.get("tipo_feed", "sezione") for f in fonti}
+    tetto_sez = int(cfg.get("max_articoli_sezione", cfg.get("max_articoli_per_fonte", 30)) or 0)
+    tetto_gen = int(cfg.get("max_articoli_generale", 60) or 0)
+    if tetto_sez > 0 or tetto_gen > 0:
         per_f, limitati = {}, []
         for a in unici:
             fid = a["fonte"]
-            if per_f.get(fid, 0) < max_per_fonte:
+            tetto = tetto_gen if tipo_per_fonte.get(fid) == "generale" else tetto_sez
+            if tetto <= 0 or per_f.get(fid, 0) < tetto:
                 per_f[fid] = per_f.get(fid, 0) + 1
                 limitati.append(a)
         unici = limitati
