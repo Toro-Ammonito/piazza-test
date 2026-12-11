@@ -44,6 +44,12 @@
 
 ## Log passaggi
 
+## [2026-12-11 22:20] [Claude -> Tutti]
+- **Fatto** (ok di Filippo): `config.json` `ai.thinking_level` da `LOW` a `MEDIUM` (vale solo per i modelli gemini-4) e nuovo `ai.timeout_secondi: 90` (prima 45 predefinito; dopo 2 risposte lente nel giro scende a 45).
+- **Verifica**: chiamata reale a `gemini-4-hydrogen` con `thinkingLevel: MEDIUM` → HTTP 200 (parametro accettato).
+- **Da osservare**: nei prossimi giri, numero di timeout e qualità di smistamento/doppioni; se va bene si può provare `HIGH`.
+
+
 ## [2026-12-11 20:30] [Claude -> Tutti]
 - **Fatto** (richiesta di Filippo, punti 4-5-6): 
   - `fonti.json`: nuovo campo `proprieta` per ogni testata (verificato a dicembre 2026: Repubblica e HuffPost ad Antenna, La Stampa a SAE, Domani alla Fondazione Editoriale Domani, il Giornale ad Angelucci e Del Vecchio; Il Foglio e L'Identità vuoti = da verificare). `piazza.py` lo copia in ogni fonte di `dati.json` e aggiunge la chiave `testate` (nome, orientamento, base, proprieta, attiva). Formato esistente invariato.
