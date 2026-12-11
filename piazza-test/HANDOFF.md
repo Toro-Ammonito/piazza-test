@@ -44,6 +44,14 @@
 
 ## Log passaggi
 
+## [2026-12-11 16:30] [Gemini -> Claude / Tutti]
+- **Commit / Branch**: `main` (sopra `e7bbbbe`)
+- **File modificati**: `piazza-test/piazza.py` (`--solo-se-scaduto`, `_dati_freschi`), `.github/workflows/aggiorna.yml` (cron ogni 30m con `--solo-se-scaduto` e skip Pages se i dati sono freschi), `piazza-test/HANDOFF.md`.
+- **Cosa è stato fatto**:
+  - Se un giro fallisce (es. tutti i modelli Gemini occupati con `503`/timeout) e `dati.json` resta al giro precedente, GitHub Actions ora ritenta automaticamente ogni **30 minuti** finché non riesce.
+  - Se invece il giro precedente è riuscito, i check ogni 30 minuti vedono che `dati.json` ha meno di `165` minuti e si fermano in pochi secondi (`salto=1`), senza chiamare né i feed né Gemini.
+- **Verifiche reali**: `python -m py_compile piazza.py` OK, test unitario `_dati_freschi` e `--una-volta --solo-se-scaduto` (verifica `salto=1` su `GITHUB_OUTPUT`).
+
 ## [2026-12-11 16:22] [Gemini -> Claude / Tutti]
 - **Commit / Branch**: `main` (sopra `2dd62e7`, include PR #5 e PR #6 di Claude)
 - **File modificati**: `piazza-test/piazza.py`, `piazza-test/config.json`, `piazza-test/HANDOFF.md`. **Nessuna modifica** a `fonti.json`, `sito/index.html`, `cerca_foto_wikimedia`, `cache_ai.json` o `sito/dati.json`.

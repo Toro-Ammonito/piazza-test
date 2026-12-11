@@ -2,7 +2,7 @@ name: Aggiorna e pubblica Piazza
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   push:
     branches: ["main"]
@@ -36,12 +36,19 @@ jobs:
           python-version: "3.12"
 
       - name: Aggiorna notizie e riassunti Gemini
+        id: piazza
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python piazza-test/piazza.py --una-volta
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python piazza-test/piazza.py --una-volta --solo-se-scaduto
+          else
+            python piazza-test/piazza.py --una-volta
+          fi
 
       - name: Salva cache e dati aggiornati
+        if: steps.piazza.outputs.salto != '1'
         run: |
           git config user.name "piazza-bot"
           git config user.email "piazza-bot@users.noreply.github.com"
@@ -50,13 +57,16 @@ jobs:
           git push
 
       - name: Prepara GitHub Pages
+        if: steps.piazza.outputs.salto != '1'
         uses: actions/configure-pages@v5
 
       - name: Carica cartella sito
+        if: steps.piazza.outputs.salto != '1'
         uses: actions/upload-pages-artifact@v3
         with:
           path: "piazza-test/sito"
 
       - name: Pubblica su GitHub Pages
+        if: steps.piazza.outputs.salto != '1'
         id: deployment
         uses: actions/deploy-pages@v4

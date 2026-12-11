@@ -2164,10 +2164,21 @@ class Gestore(SimpleHTTPRequestHandler):
         self.end_headers()
 
 
+def _dati_freschi(cfg, margine_min=15):
+    dati = carica_json(DATI, {})
+    agg = dati.get("aggiornato") if isinstance(dati, dict) else None
+    if not agg:
+        return False, 0
+    soglia = max(10, int(cfg.get("minuti_tra_aggiornamenti", 180) or 180) - margine_min) * 60
+    eta = ora() - float(agg)
+    return 0 <= eta < soglia, int(max(0, eta) // 60)
+
+
 def main():
     p = argparse.ArgumentParser(description="Piazza - versione di prova")
     p.add_argument("--test-fonti", action="store_true", help="controlla i feed e esce")
     p.add_argument("--una-volta", action="store_true", help="aggiorna una volta e esce")
+    p.add_argument("--solo-se-scaduto", action="store_true", help="salta --una-volta se dati.json è ancora fresco")
     p.add_argument("--rete", action="store_true", help="visibile anche agli altri dispositivi di casa")
     arg = p.parse_args()
     cfg = carica_config()
@@ -2187,6 +2198,15 @@ def main():
         print("\nAI:", ai.nome() or "nessuna trovata (Piazza funziona lo stesso, con i titoli delle agenzie)")
         return
     if arg.una_volta:
+        if arg.solo_se_scaduto:
+            fresco, minuti = _dati_freschi(cfg)
+            if fresco:
+                log(f"Dati ancora freschi (aggiornati {minuti}m fa): salto questo giro")
+                gh_out = os.environ.get("GITHUB_OUTPUT")
+                if gh_out:
+                    with open(gh_out, "a", encoding="utf-8") as f:
+                        f.write("salto=1\n")
+                return
         aggiorna(cfg)
         return
 
