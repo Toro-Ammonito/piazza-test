@@ -66,6 +66,7 @@ CONFIG_PREDEFINITA = {
         "modello_svg": "gemini-3.5-flash-lite",
         "api_key": "",
         "thinking_level": "LOW",
+        "max_gruppi_smista": 40,
         "batch_size": 5,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 12,
@@ -512,10 +513,31 @@ def _leggi_chiave_env(nome_env, cfg=None, chiave_cfg="api_key"):
     return ""
 
 
-def _leggi_chiave_gemini(cfg):
-    chiave = _leggi_chiave_env("GEMINI_API_KEY", cfg)
-    if chiave:
-        return chiave
+def _dividi_chiavi(raw):
+    viste, out = set(), []
+    for parte in re.split(r"[,;\r\n]+", str(raw or "")):
+        val = parte.strip()
+        if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
+            val = val[1:-1].strip()
+        if val and val not in viste:
+            viste.add(val)
+            out.append(val)
+    return out
+
+
+def _leggi_chiavi_gemini(cfg):
+    chiavi, viste = [], set()
+
+    def aggiungi(raw):
+        for c in _dividi_chiavi(raw):
+            if c not in viste:
+                viste.add(c)
+                chiavi.append(c)
+
+    for nome_env in ("GEMINI_API_KEYS", "GEMINI_API_KEY"):
+        aggiungi(_leggi_chiave_env(nome_env, cfg))
+    if not chiavi and isinstance(cfg, dict):
+        aggiungi(cfg.get("api_key", ""))
     txt_path = os.path.join(BASE, "chiave_gemini.txt")
     if os.path.isfile(txt_path):
         try:
@@ -523,10 +545,15 @@ def _leggi_chiave_gemini(cfg):
                 for riga in f:
                     s = riga.strip()
                     if s and not s.startswith("#"):
-                        return s
+                        aggiungi(s)
         except OSError:
             pass
-    return ""
+    return chiavi
+
+
+def _leggi_chiave_gemini(cfg):
+    chiavi = _leggi_chiavi_gemini(cfg)
+    return chiavi[0] if chiavi else ""
 
 
 WIKIMEDIA_UA = "PiazzaNewsApp/0.2 (https://github.com/Toro-Ammonito/piazza-test)"
@@ -797,6 +824,8 @@ class AI:
         self.url = None
         self.modello = None
         self.api_key = None
+        self.api_keys = []
+        self.idx_chiave = 0
         self.ultima_chiamata = 0.0
         self.ultima_svg = 0.0
         self.bloccata_quota = False
@@ -837,16 +866,22 @@ class AI:
         modello = self.cfg.get("modello", "")
         self.tipo = None
         self.api_key = None
+        self.api_keys = []
+        self.idx_chiave = 0
         self.bloccata_quota = False
         if tipo == "nessuna":
             return
         if tipo in ("auto", "gemini"):
-            chiave = _leggi_chiave_gemini(self.cfg)
-            if chiave:
+            chiavi = _leggi_chiavi_gemini(self.cfg)
+            if chiavi:
                 self.tipo = "gemini"
-                self.api_key = chiave
+                self.api_keys = chiavi
+                self.idx_chiave = 0
+                self.api_key = chiavi[0]
                 self.url = (self.cfg.get("url") or "https://generativelanguage.googleapis.com/v1beta").rstrip("/")
                 self.modello = modello or "gemini-4-hydrogen"
+                if len(chiavi) > 1:
+                    log(f"AI: caricate {len(chiavi)} chiavi Gemini")
                 return
             if tipo == "gemini":
                 log("AI: chiave Gemini mancante (imposta GEMINI_API_KEY o crea .env)")
@@ -999,6 +1034,7 @@ class AI:
         idx = 0
         ritentato_429 = False
         ritentato_err = False
+        chiavi_provate = 0
         while idx < len(catena):
             modello_corrente = catena[idx]
             if not self._ha_budget():
@@ -1025,6 +1061,14 @@ class AI:
                 self.ultima_chiamata = ora()
                 dettaglio = e.read().decode("utf-8", "replace")
                 if e.code == 429:
+                    if len(self.api_keys) > 1 and chiavi_provate < len(self.api_keys) - 1:
+                        prev = self.idx_chiave
+                        self.idx_chiave = (self.idx_chiave + 1) % len(self.api_keys)
+                        self.api_key = self.api_keys[self.idx_chiave]
+                        chiavi_provate += 1
+                        log(f"AI: quota 429 su {modello_corrente} (chiave {prev + 1}/{len(self.api_keys)}), "
+                            f"passo alla chiave {self.idx_chiave + 1}/{len(self.api_keys)}")
+                        continue
                     quota_zero = "limit: 0" in dettaglio
                     quota_giorno = "per day" in dettaglio.lower()
                     if not quota_zero and not quota_giorno and not ritentato_429:
@@ -1041,6 +1085,7 @@ class AI:
                         self.modello = prossimo
                         ritentato_429 = False
                         ritentato_err = False
+                        chiavi_provate = 0
                         continue
                     if self.riserva_key and self.riserva_url:
                         log("AI: quota 429 su tutta la catena Gemini, attivo ai_riserva per il resto del giro")
@@ -1051,6 +1096,14 @@ class AI:
                     self.bloccata_quota = True
                     return None
                 if e.code in (401, 403):
+                    if len(self.api_keys) > 1 and chiavi_provate < len(self.api_keys) - 1:
+                        prev = self.idx_chiave
+                        self.idx_chiave = (self.idx_chiave + 1) % len(self.api_keys)
+                        self.api_key = self.api_keys[self.idx_chiave]
+                        chiavi_provate += 1
+                        log(f"AI: chiave {prev + 1}/{len(self.api_keys)} rifiutata (HTTP {e.code}), "
+                            f"provo chiave {self.idx_chiave + 1}/{len(self.api_keys)}")
+                        continue
                     log("AI: errore HTTP", e.code, dettaglio[:240])
                     self.bloccata_quota = True
                     return None
@@ -1064,6 +1117,7 @@ class AI:
                     if idx < len(catena):
                         log(f"AI: errore HTTP {e.code} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
                         ritentato_err = False
+                        chiavi_provate = 0
                         continue
                     return self._passa_a_riserva(prompt, f"errore HTTP {e.code}")
                 self.chiamate_effettuate += 1
@@ -1083,6 +1137,7 @@ class AI:
                 if idx < len(catena):
                     log(f"AI: {e.__class__.__name__} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
                     ritentato_err = False
+                    chiavi_provate = 0
                     continue
                 return self._passa_a_riserva(prompt, e.__class__.__name__)
         return None
@@ -1326,7 +1381,8 @@ class AI:
         if not self._pronta():
             log("Smistamento AI saltato: AI non disponibile o quota esaurita")
             return None
-        candidati = gruppi[:60]
+        max_g = max(10, int(self.cfg.get("max_gruppi_smista", 40) or 40))
+        candidati = gruppi[:max_g]
         brevi = {f"n{i + 1}": g["id"] for i, g in enumerate(candidati)}
         righe = []
         for breve, g in zip(brevi, candidati):
@@ -1862,7 +1918,8 @@ def aggiorna(cfg, scrivi_stato=True):
     smista_eseguito = False
     if ai.tipo in ("gemini", "riserva") and notizie:
         notizie.sort(key=lambda x: (x["ultima"] < adesso - 24 * 3600, -x["n"], -x["ultima"]))
-        candidati_smista = notizie[:60]
+        max_g = max(10, int(cfg["ai"].get("max_gruppi_smista", 40) or 40))
+        candidati_smista = notizie[:max_g]
         esito = ai.smista(candidati_smista)
         if esito is None and cfg["ai"].get("tieni_pagina_se_ai_ko", True) and os.path.exists(DATI):
             # Gemini non risponde: meglio la pagina del giro prima che una con notizie non politiche

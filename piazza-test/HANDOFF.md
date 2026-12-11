@@ -5,9 +5,9 @@
 ---
 
 ## Stato attuale
-- **Lavoro in corso**: PR #4 (`gemini/ottimizza-quote-hydrogen`) unita su `main` (`16542c6`). PR #5 aperta (`gemini/equilibra-volumi-fonti`) con tetto differenziato (`30` sezione / `60` generale) e minimo `3` fonti per notizia.
-- **Ultimo commit verificato su main**: `16542c6b736604db2c0bdf82e4407dad050ee707` (`main`, dopo merge PR #4)
-- **Ultimo workflow GitHub Actions**: `48799116966` (`aggiorna-e-pubblica` verde, `21/24` testate attive, `chiamate AI 3/12`, `16` notizie, `8` foto Wikimedia).
+- **Lavoro in corso**: supporto multi-chiave Gemini (`GEMINI_API_KEY`/`GEMINI_API_KEYS` separate da virgola) e `max_gruppi_smista: 40` su `main` sopra PR #5/#6.
+- **Ultimo commit verificato su main**: `2dd62e72dcc0f068f95b66758fefe3dcc0db6da7` (`main`, dopo PR #6)
+- **Ultimo workflow GitHub Actions**: in esecuzione dopo il push del supporto multi-chiave a 3 chiavi.
 - **Sito live verificato**: `https://toro-ammonito.github.io/piazza-test/dati.json` → `21/24` testate attive (`sx: 2, csx: 6, c: 5, cdx: 4, dx: 4`), `16` notizie.
 - **Cosa è già implementato e funzionante**:
   - `tipo_feed: "generale" | "sezione"` in `fonti.json` + download singolo per i feed generali (`La Stampa`, `Il Fatto Quotidiano`, `Domani`, `il manifesto`, `Secolo d'Italia`).
@@ -43,6 +43,17 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-11 16:22] [Gemini -> Claude / Tutti]
+- **Commit / Branch**: `main` (sopra `2dd62e7`, include PR #5 e PR #6 di Claude)
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/config.json`, `piazza-test/HANDOFF.md`. **Nessuna modifica** a `fonti.json`, `sito/index.html`, `cerca_foto_wikimedia`, `cache_ai.json` o `sito/dati.json`.
+- **Cosa è stato fatto**:
+  - Supporto multi-chiave Gemini (`_dividi_chiavi`, `_leggi_chiavi_gemini`): legge più chiavi separate da virgola/punto e virgola/a capo da `GEMINI_API_KEYS` o `GEMINI_API_KEY`.
+  - Rotazione automatica su `429` e su chiavi non valide (`401`/`403`) in `AI._chiama_gemini`: su quota `429` prova tutte le chiavi disponibili **sullo stesso modello** (`gemini-4-hydrogen`) prima di scalare ai fallback Flash (e ricorda l'ultima chiave valida nel giro). Logga solo il conteggio e gli indici (`chiave 1/3`), mai il testo delle chiavi.
+  - Aggiunto `"max_gruppi_smista": 40` in `config.json` / `CONFIG_PREDEFINITA` e usato in `AI.smista()` e `aggiorna()` per snellire il prompt ed evitare timeout su `gemini-4-hydrogen`.
+- **Verifiche reali**:
+  - `python -m py_compile piazza.py`: OK.
+  - `verify_multikey.py`: OK su tutti e 4 i test (`3` chiavi con rotazione `429` restando su `hydrogen`, rotazione su `403`, fallback a `3.8-flash` quando tutte le chiavi sono esaurite, tetto `40` gruppi in `smista`, nessun `.env`/chiave su disco).
 
 ## [2026-12-11 15:45] [Claude -> Tutti]
 - **Problema**: dopo PR #5 (min 3 fonti) il giro delle 15:30 ha pubblicato solo 4 notizie: su 24 notizie politiche solo 4 avevano almeno 3 testate.
