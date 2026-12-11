@@ -1,0 +1,61 @@
+name: Aggiorna e pubblica Piazza
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths-ignore:
+      - "piazza-test/cache_ai.json"
+      - "piazza-test/sito/dati.json"
+      - "piazza-test/stato_fonti.txt"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  aggiorna-e-pubblica:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Aggiorna notizie e riassunti Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python piazza-test/piazza.py --una-volta
+
+      - name: Salva cache e dati aggiornati
+        run: |
+          git config user.name "piazza-bot"
+          git config user.email "piazza-bot@users.noreply.github.com"
+          git add piazza-test/cache_ai.json piazza-test/sito/dati.json piazza-test/stato_fonti.txt
+          git diff --staged --quiet || git commit -m "Aggiorna notizie"
+          git push
+
+      - name: Prepara GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Carica cartella sito
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "piazza-test/sito"
+
+      - name: Pubblica su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
