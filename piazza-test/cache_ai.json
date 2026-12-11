@@ -171,7 +171,9 @@
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
+   "autore": "TechCrunch",
+   "licenza": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
    "ritratto": true
   },
   "links": [
@@ -199,7 +201,15 @@
   "links": [
    "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
    "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/"
-  ]
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Daniel Torok",
+   "licenza": "Public domain",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "ritratto": true
+  }
  },
  "b0804d2f40e1fcbeca44e34642782b641f8e5827": {
   "titolo": "Il ciclone Kaani colpisce lo Sri Lanka",
@@ -927,9 +937,21 @@
    "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
    "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
    "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
-   "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml"
+   "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnlXTHVGbGN4eC1USnd6VGktLUhUeEo5eWhrUUd4TUF2bkVJOV9lUjNPRnpDZlhYc0kwSmhxckhmcm1fMGhzQWdKeGMzaEhjaWV5dFk5b0luS21aSXFCSG14TlhsVjVUOFNWRzVCMnNMUDJsckdCcFRha0kwOXdnNUVjam9wZHR4aUlIVU9MRndnd1ROS2JGX0ZGam53dTItRXdDajRYcUdFOXhSaXFZUF9VYjFWdm1tZE5RZTN5TFM2RFZ3NWZaQ3ZfMEdVQlJCRUdDV285OXdKWnVi",
+   "https://www.huffingtonpost.it/video/2026/12/10/video/al_senato_accuse_incrociate_tra_meloni_e_m5s_e_scoppia_il_caos-23654047/",
+   "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
+   "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/"
   ],
-  "v": 2
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "autore": "Governo Italiano",
+   "licenza": "CC BY 3.0 it",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+   "ritratto": true
+  }
  },
  "6e2d23b60978": {
   "titolo": "Conte frena sull'invio di armi a Kiev e agita il campo largo in vista del programma comune",
@@ -947,9 +969,19 @@
    "https://www.lidentita.it/ucraina-bonaccini-troveremo-accordo-irresponsabile-dividerci/",
    "https://www.nicolaporro.it/non-daremo-piu-armi-allucraina/",
    "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
-   "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml"
+   "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmZRTkdpWGZyeVBKMUJZWnBuYWwxUExtc2J6cDRtOUJ2ejU0Q1RCdTVRS2NPZ1pydnpSNE1laHNQN0htdDdHbWFTMEdZaVkxZmFERWFLUGZUeHpjM2c1bXB5SmxFQm1jdzA2RHpMVHZmYldHZVB3NFAtT0Z2NFZVWDVlRURCb1VaeXFyaVpfTlBOMkh1SEktM3ZNY1RJbVFKcEt4Y05wMmc2dw",
+   "https://www.huffingtonpost.it/politica/2026/12/11/news/angelo_bonelli_se_non_ce_un_accordo_sul_programma_niente_primarie-23668540/"
   ],
-  "v": 2
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Giuseppe_Conte_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "autore": "Governo",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Conte_2020_(cropped).jpg",
+   "ritratto": true
+  }
  },
  "19be08165fbc": {
   "titolo": "Salvini attacca Vannacci ad Atreju: vota in Parlamento come Schlein e Conte",
@@ -963,7 +995,15 @@
    "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
    "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/"
   ],
-  "v": 2
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matteo_Salvini_in_2026_%28cropped%29.jpg/960px-Matteo_Salvini_in_2026_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Elekes Andor",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Salvini_in_2026_(cropped).jpg",
+   "ritratto": true
+  }
  },
  "dfbe6f43234a": {
   "titolo": "Giuli apre a Roma la decima edizione del Forum delle Antiche Civiltà",
@@ -989,7 +1029,15 @@
    "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3lCYlB0RVpWbXdtYVlYZ1dkMjd2WFNrWVE4OU11RUhaUFRMSzVhOEFNczhFdVNxUERlZWVaNldqa3czSC1xOXFSNVhOUG1DckJha1EwaWtSRF9uejIwQ2xIUk9jNUdyNzJXakZqWlZFYTVmRF9SNFpmd0dDdkNNUDBEWF9RLXg2MkE5bUVoeGIwYkVFcGw4czZLU0FSQ21nOEFjbTNIT1RCbHc4TmZDbW9Vd3JFVTF0SFk0Z0w4bmZWS3lILUttX3kxeGw",
    "https://www.secoloditalia.it/2026/12/lotta-al-narcotraffico-colosimo-lancia-la-sfida-litalia-fa-scuola-al-mondo-esportiamo-il-nostro-modello-antimafia/"
   ],
-  "v": 2
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Chiara Colosimo",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+   "ritratto": true
+  }
  },
  "070223c7e7a0": {
   "titolo": "Bologna, l'assunzione di Mattia Santori nello staff del sindaco Lepore scatena polemiche",

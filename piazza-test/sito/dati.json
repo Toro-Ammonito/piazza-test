@@ -1,13 +1,13 @@
 {
- "aggiornato": 1796995329.3838046,
- "fonti_attive": 20,
- "fonti_totali": 23,
+ "aggiornato": 1796996294.2766876,
+ "fonti_attive": 21,
+ "fonti_totali": 24,
  "copertura": {
-  "sx": 1,
-  "csx": 5,
+  "sx": 2,
+  "csx": 6,
   "c": 5,
   "cdx": 4,
-  "dx": 5
+  "dx": 4
  },
  "link_feedback": "",
  "ai": "gemini-4-hydrogen (Gemini API)",
@@ -15,9 +15,9 @@
   {
    "id": "9ff1d62f3f25",
    "sez": "it",
-   "n": 14,
+   "n": 12,
    "prima": 1796890800.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -44,20 +44,20 @@
      "quando": 1796910699.0
     },
     {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "bagarre senato",
-     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
-     "quando": 1796924692.0
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Al Senato accuse incrociate tra Meloni e M5s. Poi scoppia il caos",
+     "link": "https://www.huffingtonpost.it/video/2026/12/10/video/al_senato_accuse_incrociate_tra_meloni_e_m5s_e_scoppia_il_caos-23654047/",
+     "quando": 1796920740.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-     "quando": 1796926378.0
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "\"Vi dovete vergognare\": Meloni azzera i 5s, interrompe la replica e lascia l'aula. Scoppia il caos",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnlXTHVGbGN4eC1USnd6VGktLUhUeEo5eWhrUUd4TUF2bkVJOV9lUjNPRnpDZlhYc0kwSmhxckhmcm1fMGhzQWdKeGMzaEhjaWV5dFk5b0luS21aSXFCSG14TlhsVjVUOFNWRzVCMnNMUDJsckdCcFRha0kwOXdnNUVjam9wZHR4aUlIVU9MRndnd1ROS2JGX0ZGam53dTItRXdDajRYcUdFOXhSaXFZUF9VYjFWdm1tZE5RZTN5TFM2RFZ3NWZaQ3ZfMEdVQlJCRUdDV285OXdKWnVi?oc=5",
+     "quando": 1796929169.0
     },
     {
      "nome": "Tgcom24",
@@ -68,20 +68,28 @@
      "quando": 1796929481.0
     },
     {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s",
+     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/?rss",
+     "quando": 1796937336.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
+     "quando": 1796958000.0
+    },
+    {
      "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
      "titolo": "Senato, Meloni nella replica attacca il M5s: scoppia il caos in aula",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGJNZnY5cXVYY2tiWktsa3ctUDhQdHhBdVN5NGJmaW1vRmRmcXpXbjkzemk0SEJxNlJvSk5rMzJSN0lLZnpwaFp4SzJDOVZoVzk2M3NPVW9DXy00Q001WGxvQjhrZ09WMDhVSXMzMFdGdXYxVC1GcTJFWmo3blVMcUNEYTFhSFNsS05kLXNsY2x0LXkwOEphNThlYXowX3dQcmtLQVBrbmg?oc=5",
      "quando": 1796970031.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
-     "quando": 1796975404.0
     },
     {
      "nome": "AGI",
@@ -92,22 +100,6 @@
      "quando": 1796981922.0
     },
     {
-     "nome": "Nicola Porro",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Meloni “fuori di testa”? Conte controlli prima i suoi senatori",
-     "link": "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-11-dicembre-2026/",
-     "quando": 1796983331.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni al M5S: \"Dopo aver difeso Scarpinato, non avete autorevolezza morale\"",
-     "link": "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
-     "quando": 1796985900.0
-    },
-    {
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
@@ -116,20 +108,12 @@
      "quando": 1796986800.0
     },
     {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "FdI sbertuccia Conte: “Meloni fuori di testa? Ci rendiamo conto della sua disperazione”",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmVhQWd5N0xXRFBMci1qMDBSTnNTY1BraFBPbElJdFRJbThWMTJDZVN0SjdIZ3p5WVNmZjZ4YnVpb2ctTTFKSHpfTFNESE5SLTdLVVNYcm85RUtmTGd5RmJjckdXb0o4WHFXMmlBSWpKd0JfblRQREZBSDV0amIyaW5MQ2ZPSEx4TGEyQ0RjU3VhWlBDbTZCQTZQVVJScW1jZldkWk5QQXlwVHN6cVJDMmctRjRkcEc2Qld5Yi1KMlpsNkhyUnNqbThR?oc=5",
-     "quando": 1796989654.0
-    },
-    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "giorno",
@@ -138,14 +122,22 @@
    "riassunto": "La premier Meloni ha ribadito in Senato il rifiuto della proposta di bilancio europeo e il sostegno limitato agli aiuti per l'Ucraina. Durante le comunicazioni si è accesa una dura bagarre con i parlamentari del M5S sullo scontro giudiziario.",
    "titolo_di": null,
    "tema": "europa",
-   "art": "europa"
+   "art": "europa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "Governo Italiano",
+    "licenza": "CC BY 3.0 it",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+    "ritratto": true
+   }
   },
   {
-   "id": "6e2d23b60978",
+   "id": "95395bfde037",
    "sez": "it",
-   "n": 9,
+   "n": 8,
    "prima": 1796947200.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -156,20 +148,20 @@
      "quando": 1796958000.0
     },
     {
-     "nome": "Nicola Porro",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Non daremo più armi all’Ucraina?",
-     "link": "https://www.nicolaporro.it/non-daremo-piu-armi-allucraina/",
-     "quando": 1796973525.0
-    },
-    {
      "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
-     "titolo": "Ucraina, Bonaccini: troveremo accordo, irresponsabile dividerci - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjlkQTc1a2l6UkZnaHBlZVo3RHdnWDMzeTctWHFvY0VabEtTeVp3QnIxY3NKS2pOWEVSaGtjX2JtM0JRMkhjaVVwVE5DU0VrTW1iY3BzazBRcW14UGJoWE1MbW1hRkxGYzh4cElNdUxiOHlWOXExczhWTktBM1o1Ym5OZVpCaWhScDMzWTQ2T3ZGR2pTd1k2aF9mTU56V242?oc=5",
-     "quando": 1796983532.0
+     "titolo": "Conte a Meloni: Zelensky porta la guerra nel Mediterraneo, basta armi",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmZRTkdpWGZyeVBKMUJZWnBuYWwxUExtc2J6cDRtOUJ2ejU0Q1RCdTVRS2NPZ1pydnpSNE1laHNQN0htdDdHbWFTMEdZaVkxZmFERWFLUGZUeHpjM2c1bXB5SmxFQm1jdzA2RHpMVHZmYldHZVB3NFAtT0Z2NFZVWDVlRURCb1VaeXFyaVpfTlBOMkh1SEktM3ZNY1RJbVFKcEt4Y05wMmc2dw?oc=5",
+     "quando": 1796960763.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Angelo Bonelli: \"Se non c'è un accordo sul programma niente primarie\"",
+     "link": "https://www.huffingtonpost.it/politica/2026/12/11/news/angelo_bonelli_se_non_ce_un_accordo_sul_programma_niente_primarie-23668540/",
+     "quando": 1796988120.0
     },
     {
      "nome": "Il Fatto Quotidiano",
@@ -178,14 +170,6 @@
      "titolo": "Armi a Kiev, lo strappo di Conte agita il campo largo. Bonelli: “No alle primarie senza accordo”. Renzi: “Stop bandierine”",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
      "quando": 1796989629.0
-    },
-    {
-     "nome": "L'Identità",
-     "orientamento": "cdx",
-     "base": "Da verificare",
-     "titolo": "Ucraina, Bonaccini: troveremo accordo, irresponsabile dividerci",
-     "link": "https://www.lidentita.it/ucraina-bonaccini-troveremo-accordo-irresponsabile-dividerci/",
-     "quando": 1796990504.0
     },
     {
      "nome": "Tgcom24",
@@ -217,7 +201,7 @@
      "base": "Stima interna",
      "titolo": "Meloni: Kiev non può estendere guerra a Mediterraneo",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-kiev-non-puo-estendere-guerra-a-mediterraneo-1146497",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "giorno",
@@ -226,14 +210,86 @@
    "riassunto": "Il leader del M5S Giuseppe Conte ha espresso forti perplessità sul sostegno militare all'Ucraina, bloccando l'intesa con il Partito Democratico. Alleati come Bonelli e Renzi avvertono che senza un accordo programmatico condiviso le primarie non si faranno.",
    "titolo_di": null,
    "tema": "ucraina",
-   "art": "ucraina"
+   "art": "ucraina",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Giuseppe_Conte_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "Governo",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Conte_2020_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "ba9501b48c5e",
+   "sez": "it",
+   "n": 6,
+   "prima": 1796912686.0,
+   "ultima": 1796992323.0,
+   "fonti": [
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Omicidio di Riccardo Argint a Milano, confessa un 21enne: “L’ho ucciso io”",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXNIZ01fWVlLcDE2VGsyNzBfXzJ1UGlkZEJWZHIyRUxScTdqRU9wbFJHU2NQc0ZwaUZMNDlVdE9zbUJZSFNiYV9QZDhXNktMX0pqZDFEbWkwT1ZwbmFrcHdRUVZtbjVhdm9fbHJGaDFyd1pfUHh2MjBCTlEtb19fdU1IdzF4TEg3S2Rial9nLUQ0X0NXZmNpY2tPUnpSU1FYcjJHZFhmbEt6bGpoZzExLWN3?oc=5",
+     "quando": 1796916066.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "La droga e il manganello, un 21enne confessa: «Ho ucciso io Riccardo»",
+     "link": "https://www.editorialedomani.it/fatti/allappuntamento-col-manganello-cosi-e-morto-il-16enne-riccardo-argint-m8hedfsy",
+     "quando": 1796928680.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
+     "link": "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/",
+     "quando": 1796967360.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "La chat con gli amici per chiedere rinforzi e le minacce dei giorni precedenti: le ultime ore di Riccardo Argint",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNanZpTHAyVmFNRDhtZFRkTUswR1hFZTBycXk2V1d3UC1OTnZSaDF2ODMtV1hFYjdBTmxNYS1KM0w1U1lOVDhVanRzZ25USjhHcy1hZzA0SElNTGc5dTV6Rld0TElVeGxGLUtkbElOLThJa3JFR0pVWnp6SXVFU0dadV9NVkRRQ0lqVzBCLTJsQ3liU0V0bDZXaTRNTFE1OG1VTGY4UmYxcXNDY0JiRXBlZG9XQ2tnT2pJSHNvOEJDcE1Dd0tZUF8wWWdHaU9nZnY4bE5JSElacW85bndmVGZQaFU5YXVJUzQ?oc=5",
+     "quando": 1796982727.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Omicidio Riccardo Argint, la procura chiederà il carcere per David Gatti",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/omicidio-riccardo-argint-la-procura-chiedera-il-carcere-per-david-gatti/8599570/",
+     "quando": 1796987699.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Riccardo Argint, il debito di 500 euro e la chat con gli amici: “Dovete aiutarmi”, cosa trapela",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2s3ZUpOU09sRHdrRmRTaEVsckZvSU0wNWhGVmhVd0xSZ0wxX3BzTExiYVBkNWg1Z3VlUXNjd0RmSUdKSVNIclF3TzVxalVzNGNRUTJER3NmUXEtSDJ1ZlQzQkIxbzk5WkVqM3dPTVlZdUVNRm8wVmQ4WVhvYTlPNXY1X1VQdEFwOTJBOU1ibFBiZGNob2ptVlFxdHh1Z19sSnRVMDIxUUNwaHZwNUptellVdlRFaDNLQ2tSVFpUY1RDeG1QZllpUTBweFJxSHdy?oc=5",
+     "quando": 1796992323.0
+    }
+   ],
+   "blocco": "giorno",
+   "titolo": "Confessione per l'omicidio di Riccardo Argint in seguito a un incontro sfociato in lite",
+   "riassunto": "Un ventunenne ha confessato la responsabilità nella morte del sedicenne. Gli inquirenti procedono con le richieste di custodia cautelare.",
+   "titolo_di": null,
+   "tema": "altro",
+   "art": "governo",
+   "pos": 3
   },
   {
    "id": "560f720bdce9",
    "sez": "it",
    "n": 4,
    "prima": 1796928235.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -265,11 +321,10 @@
      "base": "Stima interna",
      "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
      "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
-   "blocco": "giorno",
-   "pos": 3,
+   "blocco": "ultimora",
    "titolo": "Manovra, alta tensione nella maggioranza sul condono edilizio e sulla proroga al 2027",
    "riassunto": "La legge di Bilancio registra nuovi rallentamenti a causa delle divisioni nella maggioranza sulla sanatoria edilizia e sulle norme connesse. Secondo le opposizioni e alcune forze di governo, permangono nodi irrisolti legati ai vincoli e alle coperture.",
    "titolo_di": null,
@@ -281,7 +336,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796929779.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "il Giornale",
@@ -305,7 +360,7 @@
      "base": "Stima interna",
      "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
      "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -313,14 +368,22 @@
    "riassunto": "Il leader della Lega Matteo Salvini ha criticato duramente il generale Roberto Vannacci durante la manifestazione Atreju, paragonando le sue posizioni in Parlamento a quelle delle opposizioni. Dal canto suo, Vannacci ha replicato parlando di esclusione per timore.",
    "titolo_di": null,
    "tema": "partiti",
-   "art": "partiti"
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matteo_Salvini_in_2026_%28cropped%29.jpg/960px-Matteo_Salvini_in_2026_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Elekes Andor",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Salvini_in_2026_(cropped).jpg",
+    "ritratto": true
+   }
   },
   {
    "id": "dfbe6f43234a",
    "sez": "it",
    "n": 2,
    "prima": 1796931187.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "Libero",
@@ -336,7 +399,7 @@
      "base": "Stima interna",
      "titolo": "Forum Antiche Civiltà, a Roma la decima edizione: la prima sotto la presidenza italiana",
      "link": "https://tg24.sky.it/politica/2026/12/10/forum-antiche-civilta-roma",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -345,6 +408,239 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "diplomazia"
+  },
+  {
+   "id": "842ec40ef46a",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796980712.0,
+   "ultima": 1796995395.0,
+   "fonti": [
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Arriva l’euro digitale: ecco come funziona",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmNQaVNhSXZQdmNtYXFNSFZhNFZXY3FYSzRDTGsyNl9OWnp1cWdyeUktSDRZNzZIRWhJVXBGc2JDVFptRjAyangwV08wdzd5UlFYRGFXeUVjWjIxY1pxbXFZR3hqdHpNOWJlaWpYa1J1Rjd2OUh3Q2QtU1NNLTlLd2Q1WWsySEVudXBDRjlicjM?oc=5",
+     "quando": 1796980712.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Arriva Sirio, l’assistente digitale di FdI per rispondere alle fake news. Filini scherza: “Sarà un alleato a Natale a cena con i parenti comunisti”",
+     "link": "https://www.secoloditalia.it/2026/12/arriva-sirio-lassistente-digitale-di-fdi-per-rispondere-alle-fake-news-filini-scherza-sara-un-alleato-a-natale-a-cena-con-i-parenti-comunisti/",
+     "quando": 1796995395.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Arriva l’euro digitale: ecco come funziona",
+   "riassunto": "Si chiama Sirio ed è pronto a diventare l’agente smaschera propaganda al fianco del governo. Da oggi è online il primo assistente digitale preparato a rispondere a domande di attualità su quanto fatto dal governo Meloni in questi anni, citando tutte le…",
+   "titolo_di": "Libero",
+   "tema": "partiti",
+   "art": "digitale"
+  },
+  {
+   "id": "d0abe7b9951c",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796987400.0,
+   "ultima": 1796992871.0,
+   "fonti": [
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "L’Ue finanzia pure studi sull’“eco-islam”",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1dMelpxMDJlNjNuRE5PUDNGVFJGUE9aMHgyRzVkN0ZuM3ZZZG5ITjNNU2RRX01xbVltNHAyX0FXcHF6VEJuVFdIajZwaTlXd25TMS16SVJYMEFuWEp4eW40ejdhbGVoMWJFemtTVm5sRjZHbUg4Tkx5cE1KR3dIVHd3?oc=5",
+     "quando": 1796987400.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Eurofollie, la Ue dichiara guerra ai Fratelli musulmani, ma finanzia con 13 milioni l’eco-islam e progetti contro l’islamofobia",
+     "link": "https://www.secoloditalia.it/2026/12/eurofollie-la-ue-dichiara-guerra-ai-fratelli-musulmani-ma-finanzia-con-13-milioni-leco-islam-e-progetti-contro-lislamofobia/",
+     "quando": 1796992871.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "L’Ue finanzia pure studi sull’“eco-islam”",
+   "riassunto": "Una mano combatte l’islamizzazione delle società, l’altra finanzia progetti legati al mondo islamico. È la contraddizione che emerge dalla ricognizione sui finanziamenti europei condotta da Silvia Sardone, europarlamentare e vicesegretaria della Lega. Ha…",
+   "titolo_di": "il Giornale",
+   "tema": "europa",
+   "art": "europa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/European_Union_Population_Projections_by_Fertility_Scenario.jpg/960px-European_Union_Population_Projections_by_Fertility_Scenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autore": "Philip Cafaro, Patrícia Dérer",
+    "licenza": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:European_Union_Population_Projections_by_Fertility_Scenario.jpg",
+    "ritratto": false
+   }
+  },
+  {
+   "id": "4084546eb617",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796958000.0,
+   "ultima": 1796991638.0,
+   "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Garlasco, dai sei ai dieci milioni: ecco il risarcimento che può ottenere Stasi",
+     "link": "https://www.lastampa.it/cronaca/2026/12/11/news/garlasco_dai_sei_ai_dieci_milioni_ecco_il_risarcimento_che_puo_ottenere_stasi-15824400/",
+     "quando": 1796958000.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Garlasco, perché il risarcimento per Stasi può arrivare a 10 milioni di euro",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0JzbVZLZGxXMldhdE9DZUstVW9TeTdtSzdLdlhJSkRDVVJESWRTVWozeDlMX292NXlweVpHMXlWWGx5WGh4Q2NYUmtDWDVvS3cwUFZZeDkybzYwU2JzVmI3MTVKR3B4N2NsZ29pS0lqRzMtbml4azhLbVpwaUR2YVFyS3RXLVVEUF80SWRkSFhJWk44SEQzcE9JeDZMemlpZDhZbmxLcUo4Xy1UWHVYYmZENlhEQ2xGdTkwanJYQThieXdaZGc?oc=5",
+     "quando": 1796978286.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Garlasco, per Alberto Stasi possibile maxi-risarcimento. Gli scenari e a quanto ammonterebbe",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUoxWmFzNUNxZlR0MmJ4WE90dXdrNG5LbFBac05LT3FoWUZwbkRwcHJTMDQ5NDkxLXhfc0ZDWGxqWjg0dy1JVENDVzJpN3k0X2xoN0N1U0VZcjZ6Zy1NeHMwdHFyMGhhcm5MWkI2OWlsenYwelU5YkdnNFU4MXdNeHh2d3BSMHVFTHZLRkpSUUxTUmNsYml5a1pLVzc3VUl1WTBFbmxfUzcyTTR6LTZqMmhjdk9CODB6dG5NM1dycWV1Z214Ql9jclFPdWhvalJF?oc=5",
+     "quando": 1796991638.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Garlasco, dai sei ai dieci milioni: ecco il risarcimento che può ottenere Stasi",
+   "riassunto": "Le stime degli avvocati in vista della revisione. Oltre al danno esistenziale ci sono i mancati guadagni",
+   "titolo_di": "La Stampa",
+   "tema": "digitale",
+   "art": "digitale"
+  },
+  {
+   "id": "1d0b85b911ac",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796989747.0,
+   "ultima": 1796991198.0,
+   "fonti": [
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "“A 22 anni ero titolare in Serie C. Sentivo che qualcosa non andava e ho prenotato una visita. In pochi minuti è arrivata la diagnosi: tumore al testicolo”:…",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/a-22-anni-ero-titolare-in-serie-c-sentivo-che-qualcosa-non-andava-e-ho-prenotato-una-visita-in-pochi-minuti-e-arrivata-la-diagnosi-tumore-al-testicolo-il-racconto-di-samuele-regazzetti/8599603/",
+     "quando": 1796989747.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "alessandro di battista racconto tumore",
+     "link": "https://www.open.online/2026/12/11/alessandro-di-battista-racconto-operazione-tumore-cuba-video/",
+     "quando": 1796991198.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "“A 22 anni ero titolare in Serie C. Sentivo che qualcosa non andava e ho prenotato una visita. In pochi minuti è arrivata la diagnosi: tumore al testicolo”:…",
+   "riassunto": "Samuele Regazzetti stava vivendo il suo sogno: a 22 anni già titolare in Serie C. Ma la stagione del terzino del Livorno è cambiata improvvisamente durante un allenamento a inizio ottobre: “Sentivo che qualcosa non andava, ho subito prenotato una visita…",
+   "titolo_di": "Il Fatto Quotidiano",
+   "tema": "partiti",
+   "art": "partiti"
+  },
+  {
+   "id": "8a4b350c6d4c",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796984142.0,
+   "ultima": 1796990520.0,
+   "fonti": [
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Denutriti e stressati, un centro per oranghi salvati dagli incendi",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdW5FWU14Uzk0aFJSWnB2dDk3bXppamlFNldpZEtzOFk4STBoZ1pIcHpXTDZTTFFpWVhBaExfQ0ppbFhmUjVjakpoM04wVDc0d3RXSEtVTjIxZ1U0VXl5b1lFZ0NobldIWFh0cHJMQlpGVXVVUlVTSFBCQlo0Mm5MLUZBUzhlNE5HMzNZbldNT01MaGlsMU9tNERJQzBlbVduRnBXZ2loWQ?oc=5",
+     "quando": 1796984142.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "titolo": "Denutriti e stressati, un centro per oranghi salvati dagli incendi",
+     "link": "https://www.lidentita.it/denutriti-e-stressati-un-centro-per-oranghi-salvati-dagli-incendi/",
+     "quando": 1796990520.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Denutriti e stressati, un centro per oranghi salvati dagli incendi",
+   "riassunto": "In Indonesia, salvati 80 animali, alcuni con ferite a mani e piedi The post Denutriti e stressati, un centro per oranghi salvati dagli incendi appeared first on L'Identità .",
+   "titolo_di": "Il Tempo",
+   "tema": "altro",
+   "art": "governo"
+  },
+  {
+   "id": "81a9ed94ff58",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796988533.0,
+   "ultima": 1796989638.0,
+   "fonti": [
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "“Quello che finisce, non finisce”, Paolo Sorrentino torna alla serie tv con Hanno tutti ragione: Tony Pagoda dal libro a Netflix",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/hanno-tutti-ragione-sorrentino-netflix-notizie/8599607/",
+     "quando": 1796988533.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "titolo": "Netflix annuncia la nuova serie di Paolo Sorrentino",
+     "link": "https://www.lidentita.it/sorrentino-netflix-nuova-serie-annuncio/",
+     "quando": 1796989638.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "“Quello che finisce, non finisce”, Paolo Sorrentino torna alla serie tv con Hanno tutti ragione: Tony Pagoda dal libro a Netflix",
+   "riassunto": "Dopo The Young Pope e The New Pope, Paolo Sorrentino torna alla serialità con un personaggio che conosce bene e che ora è pronto a riportare sotto i riflettori: Tony Pagoda. Il regista premio Oscar firma per Netflix Hanno tutti ragione, adattamento in…",
+   "titolo_di": "Il Fatto Quotidiano",
+   "tema": "altro",
+   "art": "parlamento"
+  },
+  {
+   "id": "a41c4ce12cf7",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796977020.0,
+   "ultima": 1796984132.0,
+   "fonti": [
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Tredicesima 2026, quando arriva e quanto spetta: il calendario dei pagamenti e come calcolare l'importo",
+     "link": "https://www.huffingtonpost.it/economia/2026/12/11/news/tredicesima_2026_quando_arriva_e_quanto_spetta_il_calendario_dei_pagamenti_e_come_calcolare_limporto-23665634/",
+     "quando": 1796977020.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Tredicesima 2026: quando arriva e quali sono le cifre",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZndaMUFqVGpYM0xuM1dlUFFINUFva0RYZVpWSHZPOVlsVTRndUZRdEhoenlrcmV6VDJkY2Q4bjM2MTdzRDlvQWV0bkRaOElLaVk3a2lCLVBPTF9Vc1JKdng0OTRaUGhpaEZONXAxcDlWVTY1WFdRc09qZ3U1ZkVfLXgwQmg4QTM4ZUhESDdGcEZja05yZ29ITGR3?oc=5",
+     "quando": 1796984132.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Tredicesima 2026, quando arriva e quanto spetta: il calendario dei pagamenti e come calcolare l'importo",
+   "riassunto": "Oltre 36 milioni di italiani riceveranno la mensilità aggiuntiva. Il calendario degli accrediti per le diverse categorie di lavoratori, i bonus per i pensionati e le regole per calcolare l'importo in busta paga",
+   "titolo_di": "HuffPost Italia",
+   "tema": "manovra",
+   "art": "partiti"
   },
   {
    "id": "0db9eb633d1b",
@@ -375,54 +671,54 @@
    "riassunto": "La presidente della Commissione Antimafia Chiara Colosimo ha sottolineato come l'esperienza investigativa italiana rappresenti un punto di riferimento internazionale nel contrasto al narcotraffico. Le dichiarazioni arrivano a margine delle recenti missioni istituzionali all'estero.",
    "titolo_di": null,
    "tema": "giustizia",
-   "art": "giustizia"
+   "art": "giustizia",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Chiara Colosimo",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+    "ritratto": true
+   }
   },
   {
-   "id": "070223c7e7a0",
+   "id": "f45f6277589e",
    "sez": "it",
    "n": 2,
-   "prima": 1796916646.0,
-   "ultima": 1796981725.0,
+   "prima": 1796973360.0,
+   "ultima": 1796979794.0,
    "fonti": [
     {
-     "nome": "Libero",
-     "orientamento": "dx",
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "La sardina Santori trova lavoro grazie a Lepore: Bologna, l’assunzione è un caso",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3ZKZVZJTnBpcEVoVWtKX2hEWVJFUTRwamh3ajFDeXphemZhQmNsTnZNQW9CU3ZmcmpsYjE0NUFzanBtQzVqcE1Ra0F1eHcweXZRRWwzQ3AzemZmbTdEMmdqWWZnZHhxcWQtOTZYUFRBbm5mSDYxSFF5QmhVSGFTMFhtLXZXQXdKczVVMmtqYnFFOWxOSG1uMzNobTlreEJmb2ctUEpyTGtoZVpOZDlBdzdEUllIbjRBT1NiN2dsTQ?oc=5",
-     "quando": 1796916646.0
+     "titolo": "\"The day the music died\". È morto Don McLean, autore e interprete di \"American Pie\" e \"Vincent\"",
+     "link": "https://www.huffingtonpost.it/cultura/2026/12/11/news/the_day_the_music_died_e_morto_don_mclean_celebre_cantautore_di_american_pie_e_vincent-23664368/",
+     "quando": 1796973360.0
     },
     {
-     "nome": "Nicola Porro",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Anche la Sardina Santori tiene famiglia",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/anche-la-sardina-santori-tiene-famiglia/",
-     "quando": 1796981725.0
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "A 81 anni muore Don McLean: è stato l’autore di “American Pie” e “Vincent”",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFJmOXUtLWJDd1hFYjhRcjgtTWc3aDg5WmdaOEptanA4RkNfbFdCWGtpdTVMU1Z2OG4yUmVqQkZQSk9HRk85aXNCWS1tYVc0eTlqbjc2bGx4QlFPWGkwOV9MTU12S09HUzNiOERnNWxaNC14VHAzT0Q0NU9rVVZZOHA2V29JYWhfWTh3UnJid2c3aVB2N3F0ajdOTmJUMGx3bDk1TVR5SjB5Vm5zVC1ZTA?oc=5",
+     "quando": 1796979794.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Bologna, l'assunzione di Mattia Santori nello staff del sindaco Lepore scatena polemiche",
-   "riassunto": "L'ex leader delle Sardine Mattia Santori è stato assunto nello staff del sindaco di Bologna Matteo Lepore, sollevando critiche e dibattiti politici locali. La nomina rilancia le discussioni sulla gestione delle carriere politiche all'interno delle amministrazioni dem.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti"
+   "titolo": "\"The day the music died\". È morto Don McLean, autore e interprete di \"American Pie\" e \"Vincent\"",
+   "riassunto": "Il suo brano più celebre, ispirato all'incidente aereo in cui persero la vita Buddy Holly e altri, è diventata un inno generazionale carico di nostalgia, nelle classifiche sulle canzoni più belle della storia",
+   "titolo_di": "HuffPost Italia",
+   "tema": "altro",
+   "art": "parlamento"
   },
   {
    "id": "dd6a66917088",
    "sez": "es",
-   "n": 13,
+   "n": 11,
    "prima": 1796918240.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
-    {
-     "nome": "Nicola Porro",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Eisenkot ce l’ha fatta: è primo ministro di Israele, finisce l’era Netanyahu",
-     "link": "https://www.nicolaporro.it/eisenkot-ce-lha-fatta-e-primo-ministro-di-israele-estromesso-netanyahu/",
-     "quando": 1796934324.0
-    },
     {
      "nome": "Domani",
      "orientamento": "csx",
@@ -430,14 +726,6 @@
      "titolo": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario",
      "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
      "quando": 1796934930.0
-    },
-    {
-     "nome": "Il Post",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Il partito ultraortodosso che ha portato Eisenkot al governo di Israele",
-     "link": "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
-     "quando": 1796936352.0
     },
     {
      "nome": "AGI",
@@ -517,7 +805,7 @@
      "base": "Stima interna",
      "titolo": "Israele, Eisenkot al Muro del Pianto: \"Un dovere portare l'unità tra il popolo\". LIVE",
      "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "giorno",
@@ -537,108 +825,28 @@
    }
   },
   {
-   "id": "7449ce9f0958",
+   "id": "131d810c487d",
    "sez": "es",
-   "n": 9,
-   "prima": 1796909176.0,
-   "ultima": 1796958000.0,
+   "n": 8,
+   "prima": 1796926967.0,
+   "ultima": 1796996294.2766876,
    "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bilancio Ue rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/bilancio-ue-rinviato-a-nuovo-summit-dei-27-a-meta-gennaio_98082c9c-85d7-4467-8e3a-b463156c217a.html",
-     "quando": 1796909176.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Ue, slitta la discussione sul bilancio. Riunione dei leader rinviata a metà gennaio",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX25aYnZpN054M1pMN25RVXF2dzJqSGh1bTFlS2UxNHpsSzZ2ZWlyczdRNmNmRnI4bnQ4ZEx4d2lwTlM1TGtDYS1xa3BfLUY5RXFKUVdrYlVJdTJrMG0weV8xVUdDV2RWLTI4RDVmUGJpVnRvTkFxekV2cHEtMmFPUHJ6NnVmYzhIS29CZE0ycGxLVFd0M3RKc2JiaXhDWDMzV19NbUtlVHJkRmtodWtseXZJRDR0a3FvVDZTUw?oc=5",
-     "quando": 1796909403.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Bilancio Ue rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.tgcom24.mediaset.it/mondo/bilancio-ue-rinviato-meta-gennaio_119977350-202602k.shtml",
-     "quando": 1796909580.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Bilancio europeo e aiuti all’Ucraina, clamoroso rinvio al 2027. La sconfitta di Sanchez ha bloccato tutto",
-     "link": "https://www.secoloditalia.it/2026/12/bilancio-europeo-e-aiuti-allucraina-clamoroso-rinvio-al-2027-la-sconfitta-di-sanchez-ha-bloccato-tutto/",
-     "quando": 1796913717.0
-    },
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Ue, bilancio rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.ilsole24ore.com/art/ue-bilancio-rinviato-nuovo-summit-27-meta-gennaio-AJTmN2hC",
-     "quando": 1796917620.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Sì agli aiuti, ma condizionati, Meloni si allontana da Kiev",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
-     "quando": 1796932009.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "titolo": "Meloni boccia il bilancio europeo e gli aiuti a Kiev",
-     "link": "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
-     "quando": 1796943849.0
-    },
     {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "L’ultimatum di Meloni ai vice per frenare le liti a destra: “Dl aiuti a Kiev entro l’anno o urne”",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/ultimatum_vicepremier_aiuti_kiev_urne-425786871/?rss",
-     "quando": 1796947200.0
+     "titolo": "Il generale ucraino che spinge per la linea dura",
+     "link": "https://www.repubblica.it/esteri/rubriche/la-sottile-linea-rossa/2026/12/10/news/il_generale_ucraino_che_spinge_per_la_linea_dura-425786298/?rss",
+     "quando": 1796926967.0
     },
     {
      "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Bilancio Ue, salta il summit: “Siamo nel caos totale”. Rinviati i fondi all’Ucraina",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
-     "quando": 1796958000.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Bilancio Ue rinviato a nuovo summit dei 27 a metà gennaio",
-   "riassunto": "Costa lo ha deciso dopo lettera di Sanchez e avendo consultato gli altri leader",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/European_Union_Population_Projections_by_Fertility_Scenario.jpg/960px-European_Union_Population_Projections_by_Fertility_Scenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autore": "Philip Cafaro, Patrícia Dérer",
-    "licenza": "CC BY-SA 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Union_Population_Projections_by_Fertility_Scenario.jpg",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "131d810c487d",
-   "sez": "es",
-   "n": 6,
-   "prima": 1796982274.0,
-   "ultima": 1796995329.3838046,
-   "fonti": [
+     "titolo": "Autobomba a Kiev, ucciso un generale ucraino",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+     "quando": 1796940180.0
+    },
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -683,13 +891,13 @@
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Guerra Ucraina, auto esplode nel centro di Kiev: almeno quattro vittime. LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796995329.3838046
+     "titolo": "Ucraina, auto esplode nel centro di Kiev: almeno 4 morti",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/11/guerra-ucraina-esplosione-auto-kiev-1146783",
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "giorno",
-   "pos": 3,
+   "pos": 2,
    "titolo": "Esplosione di un'automobile nel centro di Kiev",
    "riassunto": "Un'auto è esplosa nel centro della capitale ucraina causando diverse vittime. Le autorità locali indagano sull'accaduto mentre proseguono gli attacchi nel Paese.",
    "titolo_di": null,
@@ -697,11 +905,146 @@
    "art": "ucraina"
   },
   {
+   "id": "86c987afbff8",
+   "sez": "es",
+   "n": 6,
+   "prima": 1796981864.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "E' morto Punch, il macaco che commosse il mondo con la mamma-peluche",
+     "link": "https://www.agi.it/estero/news/2026-12-11/giappone-morto-macaco-peluche-40382203/",
+     "quando": 1796981864.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Morto Punch, addio al piccolo macaco che aveva scelto come mamma il peluche Ikea",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2tNNERsQkZTNXlhenJiNFV5Znk2T0VQbnEtWTE1WGNmRkVGNEZzajBKcW9xU2l1enJXSU9NdnpDSzVkRDk1TTRETGJjeFZRUXFqLXpHZ0hNY1RkS0lJbVJRTU82Z3VZVWJCVXczUWJRQk5MVlc1WGdQRHpXRDE3eWFXNW1fTk5ENWUzb1J0dDFRQzBxZTQ4ZmFjTTVFVzZ6RzZkWlNRRWliZ0hjbHc5ZXZPbExad1FPZGdOeWdYYlRCTXp5OFUxVnhPVmFZS2c?oc=5",
+     "quando": 1796982876.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Giappone, il cucciolo di macaco Punch è morto: abbandonato dalla madre, aveva commosso il mondo con il suo peluche",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/giappone_cucciolo_macaco_punch_e_morto_abbandonato_dalla_madre_aveva_commosso_mondo_con_peluche-425787733/?rss",
+     "quando": 1796984645.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "titolo": "Addio a Punch, il macaco con il peluche VIDEO",
+     "link": "https://www.lidentita.it/morto-punch-piccolo-macaco-con-il-peluche-abbandonato-dalla-madre/",
+     "quando": 1796989991.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Addio a Punch, il cucciolo di macaco che aveva commosso il mondo con il suo peluche",
+     "link": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/11/addio-a-punch-il-cucciolo-di-macaco-che-aveva-commosso-il-mondo-con-il-suo_cbf51ea6-a162-4f1b-aaf2-b5665d3e27b1.html",
+     "quando": 1796991404.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Addio al macaco Punch, commosse il mondo con un peluche",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/11/punch-morto-macaco-zoo-tokyo-1146786",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "E' morto Punch, il macaco che commosse il mondo con la mamma-peluche",
+   "riassunto": "AGI - Aveva resistito al dolore dell'abbandono della madre grazie al suo peluche, ma non ce l'ha fatta di fronte alla malattia la scimmietta Punch . Il giovane macaco è morto nell'ambulatorio dello zoo di Ichikawa , nella prefettura di Chiba vicino a Tokyo ,…",
+   "titolo_di": "AGI",
+   "tema": "digitale",
+   "art": "esteri"
+  },
+  {
+   "id": "de3742f1eb5c",
+   "sez": "es",
+   "n": 6,
+   "prima": 1796907164.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_af64a776-dc8e-4df2-a9ec-9bc8468d1f09.html",
+     "quando": 1796907164.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Dario Amodei è la 'persona dell'anno' di Time",
+     "link": "https://www.agi.it/estero/news/2026-12-10/time-dario-amodei-persona-anno-40372557/",
+     "quando": 1796910033.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Dario Amodei di Anthropic è la Persona dell'Anno di “Time”",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/?rss",
+     "quando": 1796914171.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Dario Amodei ceo di Anthropic persona dell'anno per Time - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGpuLUlQYWtuQzJaQzROQkZJRE42XzhVamJzZmhvOEFzLVRnR3BuSDJsYXE1QnA2QmVxc0NvWlJzanNUSllOcDR5NTdwNmZ4RTJZOHlOTThyZXJiQlMwNy1iYkFvcGF0RkdCdWJUUzJ2NHdJQkhwNWRfM0J2cTNHVFhMdkFqVm1TcW10bWhZNS1yVGxCZkZ5Rzd3?oc=5",
+     "quando": 1796970029.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Time incorona Dario Amodei, specchio delle contraddizioni dell'AI",
+     "link": "https://www.huffingtonpost.it/video/2026/12/11/video/time_incorona_dario_amodeispecchio_delle_contraddizioni_dellai-23667609/",
+     "quando": 1796984880.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Dario Amodei è l'uomo dell'anno 2026 per Time",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "La rivista Time sceglie Dario Amodei come Persona dell'Anno 2026",
+   "riassunto": "L'amministratore delegato di Anthropic è stato scelto per il suo ruolo nello sviluppo dell'intelligenza artificiale e nell'analisi dei suoi rischi. Il riconoscimento arriva un anno dopo la copertina dedicata dalla rivista agli architetti dell'intelligenza artificiale.",
+   "titolo_di": null,
+   "tema": "digitale",
+   "art": "digitale",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "TechCrunch",
+    "licenza": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
    "id": "345f6b77e2b1",
    "sez": "es",
-   "n": 5,
+   "n": 4,
    "prima": 1796887245.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "ANSA",
@@ -728,20 +1071,12 @@
      "quando": 1796933129.0
     },
     {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Putin non parla di pace e sfida la Nato: “Il nostro arsenale atomico è superiore”",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
-     "quando": 1796958000.0
-    },
-    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: nostro obiettivo è controllo del Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/11/guerra-ucraina-putin-nostro-obiettivo-e-controllo-del-donetsk-1146791",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -752,11 +1087,58 @@
    "art": "difesa"
   },
   {
+   "id": "d0d7835b0a9b",
+   "sez": "es",
+   "n": 4,
+   "prima": 1796907663.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Ciclone sulle Maldive, non accadeva da 150 anni. Oltre 5.000 evacuati",
+     "link": "https://www.ilsole24ore.com/art/ciclone-maldive-non-accadeva-150-anni-oltre-5000-evacuati-AJNQLpiC",
+     "quando": 1796977320.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Maldive, il ciclone Kaani e un’altra tempesta gemella si abbattono sugli atolli: perché è un evento rarissimo",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/maldive_ciclone_kaani_e_tempesta_gemella_si_abbattono_su_atolli_perche_e_evento_rarissimo-425787469/?rss",
+     "quando": 1796979621.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Il ciclone Kaani si abbatte sulle Maldive: un fenomeno simile non accadeva dal 1878",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/il-ciclone-kaani-si-abbatte-sulle-maldive-un-fenomeno-simile-non-accadeva-dal-1878_120009659-02k.shtml",
+     "quando": 1796989980.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Ciclone Kaani colpisce le Maldive: evacuate oltre 5mila persone, danni e mareggiate",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/ciclone-kaani-maldive",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Un ciclone tropicale colpisce l'arcipelago delle Maldive",
+   "riassunto": "Il ciclone Kaani ha investito le Maldive provocando danni materiali e l'evacuazione di migliaia di persone. Si tratta di un evento meteorologico estremamente raro per la regione.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "clima"
+  },
+  {
    "id": "bb2474fa61d2",
    "sez": "es",
    "n": 3,
    "prima": 1796966316.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "Il Tempo",
@@ -780,7 +1162,7 @@
      "base": "Stima interna",
      "titolo": "Zaporizhzhia, palazzo in fiamme dopo raid russo: due feriti",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/guerra-ucraina-raid-russo-zaporizhzhia-feriti-1146625",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -795,7 +1177,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "AGI",
@@ -811,7 +1193,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -819,14 +1201,84 @@
    "riassunto": "Secondo quanto riportato da AGI e Sky TG24, il presidente statunitense Donald Trump ha affermato che gli Stati Uniti sono sulla buona strada per vincere il conflitto con l'Iran. Mentre Trump non esclude nuovi attacchi e chiede un accordo efficace, Sky TG24 riferisce che Teheran mantiene le forze armate in stato di massima allerta.",
    "titolo_di": null,
    "tema": "esteri",
-   "art": "usa"
+   "art": "usa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Daniel Torok",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "3102827d3904",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796940949.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "In Venezuela terremoto di magnitudo 4,3 al largo di Naiguatá",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/in-venezuela-terremoto-di-magnitudo-43-al-largo-di-naiguata_d1bd301f-9d96-4bfe-847a-3e8eb122b318.html",
+     "quando": 1796940949.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Terremoto in Venezuela di magnitudo 4,3 al largo di Naiguatá",
+     "link": "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Scossa di terremoto di magnitudo 4,3 in Venezuela, nessun danno segnalato",
+   "riassunto": "Un sisma di magnitudo 4,3 ha colpito la costa venezuelana al largo di Naiguatá, venendo avvertito anche nella capitale Caracas. Le autorità locali hanno attivato i protocolli di sicurezza e al momento non si registrano danni significativi.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "clima"
+  },
+  {
+   "id": "f392f03f3993",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796934600.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Crans-Montana, nuovo mandato d’arresto per Jacques Moretti",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEJoTU0wUTdmZjlFZ19BSDA1bGhpNjlJRDdTRUYzTHNBWjRXckN5WEI5cFdOZXdKREp0bWUxOGtIWG8wMHBzZEZDVW5hYmdqVHFBTEVYbERSRjZUeTF5ODdSNVlHd0tteFRIN05zVTIxRjdjSHVwekpwVWs4ZExiV0dHQzhFcmtIcFo5SkQzSjBZSzJPRDlBUlNzU0dyay1OaG9XcUppdURGWDZ5?oc=5",
+     "quando": 1796934600.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
+     "link": "https://tg24.sky.it/mondo/2026/12/10/crans-montana-jacques-moretti-mandato-arresto",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Crans-Montana, nuovo mandato d’arresto per Jacques Moretti",
+   "riassunto": "Per un diverso procedimento, l'uomo si trova già in carcere da agosto, con l'accusa di aver picchiato la moglie. Il mandato sarebbe eseguito se fosse scarcerato nell'ambito del procedimento penale per violenza domestica",
+   "titolo_di": "il Giornale",
+   "tema": "esteri",
+   "art": "giustizia"
   },
   {
    "id": "27e0e333cec5",
    "sez": "es",
    "n": 2,
    "prima": 1796931818.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "ANSA",
@@ -842,7 +1294,7 @@
      "base": "Stima interna",
      "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -853,11 +1305,42 @@
    "art": "medio_oriente"
   },
   {
+   "id": "e856f9887500",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796866740.0,
+   "ultima": 1796996294.2766876,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Lady D, il celebre 'revenge dress' acquistato dal Museo della Moda di Santiago del Cile",
+     "link": "https://www.agi.it/estero/news/2026-12-11/gb-abito-revenge-dress-lady-d-40383573/",
+     "quando": 1796990443.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Lady D, il Revenge Dress diventato leggenda venduto a prezzo record",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/09/lady-d-il-revenge-dress-diventato-leggenda-venduto-a-prezzo-record-1146435",
+     "quando": 1796996294.2766876
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Lady D, il celebre 'revenge dress' acquistato dal Museo della Moda di Santiago del Cile",
+   "riassunto": "AGI - Il 'revenge dress' di Lady D è andato al museo della Moda di Santiago del Cile . Il museo è stato identificato infatti come l'acquirente del \"vestito della vendetta\" indossato da Diana, principessa del Galles, tre decenni fa. L'ente privato si è…",
+   "titolo_di": "AGI",
+   "tema": "parlamento",
+   "art": "parlamento"
+  },
+  {
    "id": "471e03949f59",
    "sez": "es",
    "n": 2,
    "prima": 1796897165.0,
-   "ultima": 1796995329.3838046,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -873,7 +1356,7 @@
      "base": "Stima interna",
      "titolo": "Parlamento Ue: intesa tra Popolari, Socialisti e Liberali",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/parlamento-ue-intesa-popolari-socialisti-liberali-1146326",
-     "quando": 1796995329.3838046
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
@@ -892,105 +1375,35 @@
    }
   },
   {
-   "id": "d1cab53f4e13",
+   "id": "54296d249384",
    "sez": "es",
    "n": 2,
-   "prima": 1796965200.0,
-   "ultima": 1796986119.0,
+   "prima": 1796995852.0,
+   "ultima": 1796996294.2766876,
    "fonti": [
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "La Francia dice basta al sesso come \"dovere coniugale\"",
-     "link": "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml",
-     "quando": 1796965200.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "La Francia dice basta al sesso come dovere coniugale: approvata all’unanimità la proposta di legge",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/?rss",
-     "quando": 1796986119.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Francia, l'Assemblea nazionale abolisce il dovere coniugale",
-   "riassunto": "L'Assemblea nazionale francese ha approvato all'unanimità, con 420 voti favorevoli, la proposta di legge che elimina il sesso come dovere coniugale dal Codice civile. Il testo, che sancisce la libertà di ciascun coniuge, passa ora all'esame del Senato.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diritti"
-  },
-  {
-   "id": "d01f8a41e1e9",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796964285.0,
-   "ultima": 1796981149.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bombardato campo ribelli in Colombia, almeno 20 morti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html",
-     "quando": 1796964285.0
-    },
-    {
-     "nome": "Il Tempo",
+     "nome": "Libero",
      "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Colombia, operazione contro i ribelli delle Farc: almeno 20 morti - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkZONkFqaU03czBaa3Y1X00weWctWm5ibk1aV1F5OGlxb0ZpRGJ6bEctS056SHBKUWFyYW9nTjdkdHBzN1oySFFDRkNQN3ZZWVNrRXFJX3FGeWtMejl3c0U0ZXBGVnRjb3JZRm1IUndpbUlOeGVUSXFwVk5Gc1JMaWdnb05sZDRDV3RwdllSUXZIWFpoRnNRMDR4NklneWEwMk9rYg?oc=5",
-     "quando": 1796981149.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Bombardato campo ribelli in Colombia, almeno 20 morti",
-   "riassunto": "Presidente de la Espriella: \"E' stato un attacco devastante\"",
-   "titolo_di": "ANSA",
-   "tema": "esteri",
-   "art": "esteri"
-  },
-  {
-   "id": "967ed88002a3",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796885389.0,
-   "ultima": 1796973244.0,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "Euro digitale, raggiunto l’accordo tra Parlamento e Consiglio dell’Ue",
-     "link": "https://www.editorialedomani.it/politica/europa/accordo-parlamento-consiglio-unione-europea-bce-euro-digitale-pagamenti-d0vm5gqo",
-     "quando": 1796885389.0
+     "titolo": "India, continuano ricerche tigre fuggita da zoo di Chennai: in centinaia impegnati",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1FTazFUMDB5Wm1RbHd5dWtJT0FKYkdOaFpiU2RuT0RsakJadTlEZW5QRkZXdThxdDZKYm9zTmI2N2RqRFg4d0IzdkY2a1FqVlBPb3p0WFBoMDBVQktyNHgtX3Q2QXJyOVFVWWowYmJ0S0d4MTZOa2xmOEVZdjZDc2M0c1MtRXoyYzhxd09TUFdvVDgxUldXcTdLRXUyTXNQRE9UdjFkd09TYTN4VHVTRFU2aDdtcVpsc0MzMkUxSmFON01TUnNtZmJLSVY?oc=5",
+     "quando": 1796995852.0
     },
     {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Portafoglio digitale per le imprese, accordo nella notte tra Parlamento Ue e Consiglio: cosa cambia per le aziende",
-     "link": "https://www.secoloditalia.it/2026/12/portafoglio-digitale-per-le-imprese-accordo-nella-notte-tra-parlamento-ue-e-consiglio-cosa-cambia-per-le-aziende/",
-     "quando": 1796973244.0
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "India, tigre fuggita dallo zoo: quinto giorno di ricerche",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/09/india-tigre-fuggita-zoo-ricerche-1146315",
+     "quando": 1796996294.2766876
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Accordo tra Parlamento e Consiglio Ue su euro e portafoglio digitale",
-   "riassunto": "Parlamento europeo e Consiglio dell'Ue hanno raggiunto un'intesa sul fronte digitale comunitario. Secondo Domani l'accordo riguarda l'euro digitale della Bce previsto per il 2029, mentre il Secolo d'Italia riferisce dell'intesa sul portafoglio digitale per le imprese.",
-   "titolo_di": null,
-   "tema": "digitale",
-   "art": "digitale",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/European_Parliament_-_Hemicycle.jpg/960px-European_Parliament_-_Hemicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autore": "Ash Crow",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_-_Hemicycle.jpg",
-    "ritratto": false
-   }
+   "titolo": "India, continuano ricerche tigre fuggita da zoo di Chennai: in centinaia impegnati",
+   "riassunto": "In India, nel Tamil Nadu, è entrata nel quinto giorno la ricerca di una tigre maschio di 12 anni fuggita sabato 5 dicembre dallo zoo Arignar Anna, nel distretto di Chengalpattu. Le autorità hanno intensificato le operazioni, schierando commando della Guardia…",
+   "titolo_di": "Libero",
+   "tema": "parlamento",
+   "art": "esteri"
   }
  ]
 }
