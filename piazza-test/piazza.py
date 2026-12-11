@@ -42,7 +42,10 @@ DATI = os.path.join(SITO, "dati.json")
 CACHE_AI = os.path.join(BASE, "cache_ai.json")
 # Aumentare questo numero quando cambia il prompt di titoli e riassunti: le voci della cache
 # scritte con un prompt vecchio vengono ignorate e le notizie vengono riscritte.
-VERSIONE_PROMPT = 2
+VERSIONE_PROMPT = 3
+# Lo smistamento vede fino a tante testate per gruppo, ognuna con una lettera (a, b, c...)
+MAX_VOCI_SMISTA = 15
+LETTERE = "abcdefghijklmnopqrstuvwxyz"
 FEEDBACK = os.path.join(BASE, "feedback.jsonl")
 STATO = os.path.join(BASE, "stato_fonti.txt")
 UA = "Mozilla/5.0 (compatible; PiazzaTest/0.1; lettore RSS per uso privato)"
@@ -193,6 +196,13 @@ def _data(s):
         return None
 
 
+def _titolo_principale(tag):
+    """True per <title> senza namespace (RSS) o nel namespace Atom; False per media:title, itunes:title..."""
+    if not isinstance(tag, str) or not tag.startswith("{"):
+        return True
+    return tag[1:].split("}", 1)[0].rstrip("/") == "http://www.w3.org/2005/Atom"
+
+
 def leggi_feed(byte):
     try:
         radice = ET.fromstring(byte)
@@ -218,7 +228,10 @@ def leggi_feed(byte):
         for f in el:
             n = _nome(f.tag)
             if n == "title":
-                titolo = pulisci("".join(f.itertext()))
+                # solo il titolo vero dell'articolo: <media:title> e simili (didascalie delle foto,
+                # es. "Giorgia Meloni e Francesco Lollobrigida" nel feed di Open) non devono sostituirlo
+                if not titolo and _titolo_principale(f.tag):
+                    titolo = pulisci("".join(f.itertext()))
             elif n == "link":
                 href = f.get("href")
                 rel = f.get("rel", "alternate")
@@ -959,8 +972,13 @@ class AI:
         if migliore is None:
             return None, None
         if stretto:
-            aggiornata, comuni = punteggio_max
-            if not aggiornata or (links_set and comuni * 2 < len(links_set)):
+            aggiornata, _ = punteggio_max
+            # "links" cresce a ogni giro con i nuovi articoli, "links_scritti" sono quelli che l'AI
+            # aveva davvero letto: se ora meno di metà degli articoli era tra quelli letti, la notizia
+            # è cambiata (es. si è aggiunta la tregua Trump-Putin a un gruppo sull'autobomba a Kiev)
+            # e il titolo va riscritto.
+            letti = len(links_set.intersection(migliore.get("links_scritti") or migliore.get("links") or ()))
+            if not aggiornata or (links_set and letti * 2 < len(links_set)):
                 return None, None
         return k_migliore, migliore
 
@@ -1390,8 +1408,13 @@ class AI:
         brevi = {f"n{i + 1}": g["id"] for i, g in enumerate(candidati)}
         righe = []
         for breve, g in zip(brevi, candidati):
-            titoli = " ; ".join(f"[{v['nome']}] {taglia(v['titolo'], 110)}" for v in g["fonti"][:6])
-            righe.append(f"{breve} | {titoli}")
+            # tutte le testate del gruppo (non solo le prime 6), ognuna con una lettera per poterla
+            # togliere se non c'entra; il sommario breve aiuta a capire di cosa parla davvero
+            voci = []
+            for j, v in enumerate(g["fonti"][:MAX_VOCI_SMISTA]):
+                d = taglia(v.get("descr", ""), 90)
+                voci.append(f"  {LETTERE[j]}) [{v['nome']}] {taglia(v['titolo'], 110)}" + (f" — {d}" if d else ""))
+            righe.append(f"{breve}\n" + "\n".join(voci))
         prompt = (
             "Sei il caporedattore di Piazza, un'app che confronta come le testate italiane coprono "
             "le notizie POLITICHE. Ti do un elenco di gruppi di articoli; ogni gruppo ha un id breve (n1, n2, ...) "
@@ -1400,9 +1423,14 @@ class AI:
             "1) Per ogni gruppo indica in \"gruppi\":\n"
             "- politica: true se riguarda politica, istituzioni, governo, partiti, elezioni, leggi, "
             "economia pubblica, relazioni internazionali, guerre e diplomazia; false per cronaca nera, "
-            "meteo, disastri naturali senza risvolto politico, sport, spettacolo, costume.\n"
+            "meteo, disastri naturali senza risvolto politico, sport, spettacolo, costume, e per le notizie "
+            "LOCALI di un singolo comune senza rilievo nazionale (tributi comunali, lavori, avvisi ai cittadini).\n"
             '- sezione: "it" se riguarda soprattutto la politica italiana, "es" se riguarda soprattutto '
-            "altri Paesi (anche se ne parla un politico italiano, scegli in base al fatto principale).\n\n"
+            "altri Paesi (anche se ne parla un politico italiano, scegli in base al fatto principale).\n"
+            "- fuori: le lettere degli articoli che NON parlano del fatto principale del gruppo e sono "
+            "finiti lì solo perché il titolo ha parole simili (es. in un gruppo sull'accoltellamento in una "
+            "scuola, l'intervento di un ministro a una festa di partito su altri temi). Lista vuota se tutti "
+            "gli articoli parlano dello stesso fatto. Non togliere mai tutti gli articoli.\n\n"
             "2) In \"storie\" elenca i gruppi che vanno UNITI perché raccontano la stessa notizia: "
             "lo stesso evento o la stessa vicenda dello stesso giorno, comprese le reazioni e i diversi momenti. "
             "Esempi da unire: le comunicazioni della premier alla Camera e al Senato prima del Consiglio europeo, "
@@ -1411,7 +1439,7 @@ class AI:
             "congratulazioni dei leader stranieri; due bozze o due articoli sulla stessa misura della manovra. "
             "NON unire fatti diversi che hanno solo il tema in comune (ad esempio due attacchi in città diverse "
             "in giorni diversi). Ogni id compare in al massimo una storia; i gruppi da soli non vanno elencati.\n\n"
-            'Rispondi solo con JSON nel formato {"gruppi": [{"id": "n1", "politica": true, "sezione": "it"}], '
+            'Rispondi solo con JSON nel formato {"gruppi": [{"id": "n1", "politica": true, "sezione": "it", "fuori": ["c"]}], '
             '"storie": [{"ids": ["n1", "n4", "n9"]}]}.\n\n'
             "Gruppi:\n" + "\n".join(righe)
         )
@@ -1426,8 +1454,9 @@ class AI:
                             "id": {"type": "STRING"},
                             "politica": {"type": "BOOLEAN"},
                             "sezione": {"type": "STRING", "enum": ["it", "es"]},
+                            "fuori": {"type": "ARRAY", "items": {"type": "STRING"}},
                         },
-                        "required": ["id", "politica", "sezione"],
+                        "required": ["id", "politica", "sezione", "fuori"],
                     },
                 },
                 "storie": self._schema_storie(),
@@ -1445,10 +1474,12 @@ class AI:
             breve = str(d.get("id", "")).strip().lower()
             if breve in brevi:
                 decisioni[brevi[breve]] = d
+        tolti = sum(len(_lettere_fuori(d)) for d in decisioni.values())
         storie = [[brevi[i] for i in st] for st in self._leggi_storie(dati, brevi)]
         log(f"Smistamento AI: {len(decisioni)}/{len(candidati)} gruppi valutati, "
             f"{sum(1 for d in decisioni.values() if d.get('politica') is False)} non politici, "
-            f"{len(storie)} storie da unire ({sum(len(st) for st in storie)} gruppi coinvolti)")
+            f"{len(storie)} storie da unire ({sum(len(st) for st in storie)} gruppi coinvolti), "
+            f"{tolti} articoli tolti da gruppi a cui non appartenevano")
         return decisioni, storie
 
     def controlla_doppioni(self, schede):
@@ -1488,11 +1519,11 @@ class AI:
             return {}
         blocchi = []
         for idx, (_, voci) in enumerate(elementi):
-            voci_sel = _seleziona_voci_prompt(voci, 4)
-            righe = "\n".join(f"  - [{v['nome']}] {v['titolo']} — {taglia(v.get('descr', ''), 160)}" for v in voci_sel)
-            blocchi.append(f"[{idx}]\n{righe}")
+            blocchi.append(f"[{idx}]\n" + _righe_voci_prompt(voci))
         prompt = (
-            "Sei la redazione di Piazza. Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con titoli e sommari di testate diverse sulla stessa notizia.\n"
+            "Sei la redazione di Piazza. Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con i titoli di TUTTE le testate "
+            "che hanno parlato della stessa notizia (per alcune c'è anche il sommario). Leggili tutti: il titolo deve raccontare "
+            "il fatto di cui parla la maggior parte delle testate, non quello di una sola.\n"
             "Per OGNI blocco scrivi in italiano:\n"
             "- indice: il numero intero del blocco\n"
             "- titolo: massimo 85 caratteri. Deve dire CHI ha fatto COSA, con almeno un dettaglio concreto "
@@ -1559,6 +1590,7 @@ class AI:
                 continue
             gid, voci = elementi[idx]
             uscita["links"] = self._links_voci(voci)
+            uscita["links_scritti"] = list(uscita["links"])
             uscita["v"] = VERSIONE_PROMPT
             self.cache[gid] = uscita
             salvati[gid] = uscita
@@ -1577,7 +1609,7 @@ class AI:
             return cached
         if self.bloccata_quota:
             return None
-        righe = "\n".join(f"- [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 280)}" for v in voci[:8])
+        righe = _righe_voci_prompt(voci)
         prompt = (
             "Sei la redazione di Piazza. Qui sotto ci sono titoli e sommari di articoli di testate diverse sulla stessa notizia.\n"
             "Scrivi in italiano:\n"
@@ -1620,6 +1652,7 @@ class AI:
             if not uscita:
                 return None
             uscita["links"] = self._links_voci(voci)
+            uscita["links_scritti"] = list(uscita["links"])
             uscita["v"] = VERSIONE_PROMPT
             self.cache[gruppo_id] = uscita
             return uscita
@@ -1638,6 +1671,7 @@ class AI:
             if not uscita:
                 return None
             uscita["links"] = self._links_voci(voci)
+            uscita["links_scritti"] = list(uscita["links"])
             uscita["v"] = VERSIONE_PROMPT
             self.cache[gruppo_id] = uscita
             return uscita
@@ -1720,11 +1754,39 @@ def unisci_storie(notizie, storie, dec=None):
 def applica_smistamento(notizie, decisioni, storie=()):
     """Filtra i gruppi non politici, unisce quelli sulla stessa notizia e assegna la sezione."""
     dec = dict(decisioni or {})
-    tenuti = [g for g in notizie if dec.get(g["id"], {}).get("politica", True) is not False]
+    tenuti = [togli_fuori(g, dec.get(g["id"])) for g in notizie if dec.get(g["id"], {}).get("politica", True) is not False]
     risultato, unioni = unisci_storie(tenuti, storie, dec)
     log(f"Smistamento applicato: {len(notizie)} gruppi -> {len(notizie) - len(tenuti)} scartati come "
         f"non politici, {unioni} unioni, {len(risultato)} notizie")
     return risultato
+
+
+def _lettere_fuori(d):
+    """Indici (0, 1, ...) degli articoli che l'AI ha indicato come estranei al gruppo."""
+    if not isinstance(d, dict) or not isinstance(d.get("fuori"), list):
+        return set()
+    out = set()
+    for x in d["fuori"]:
+        x = str(x).strip().strip(")").lower()
+        if len(x) == 1 and x in LETTERE:
+            out.add(LETTERE.index(x))
+    return out
+
+
+def togli_fuori(g, d):
+    """Toglie da un gruppo gli articoli estranei (mai tutti, e mai sotto un articolo)."""
+    fuori = {i for i in _lettere_fuori(d) if i < min(len(g["fonti"]), MAX_VOCI_SMISTA)}
+    if not fuori or len(fuori) >= len(g["fonti"]):
+        return g
+    restano = [v for i, v in enumerate(g["fonti"]) if i not in fuori]
+    for i in sorted(fuori):
+        log(f"  tolto dal gruppo: [{g['fonti'][i]['nome']}] {taglia(g['fonti'][i]['titolo'], 70)}")
+    nuovo = dict(g)
+    nuovo["fonti"] = restano
+    nuovo["n"] = len(restano)
+    nuovo["prima"] = min(v["quando"] for v in restano)
+    nuovo["ultima"] = max(v["quando"] for v in restano)
+    return nuovo
 
 
 def doppioni_evidenti(schede, ai):
@@ -1779,6 +1841,25 @@ _COMUNI_MAIUSCOLE = {
     "Europa", "Unione", "Consiglio", "Parlamento", "Partito", "Partiti",
     "Legge", "Decreto", "Manovra", "Esteri", "Mondo",
 }
+
+
+def _righe_voci_prompt(voci, max_titoli=15, con_sommario=6):
+    """Righe per il prompt dei titoli: il titolo di ogni testata (fino a 15) e il sommario di 6 di loro.
+
+    Prima Gemini leggeva solo 4 testate: su una notizia con 13 testate poteva scrivere il titolo
+    su un fatto secondario (es. l'autobomba a Kiev invece della tregua Trump-Putin).
+    """
+    voci = sorted(voci, key=lambda x: x.get("quando", 0))
+    scelte = {id(v) for v in _seleziona_voci_prompt(voci, con_sommario)}
+    if len(voci) > max_titoli:
+        tenute = [v for v in voci if id(v) in scelte]
+        tenute += [v for v in reversed(voci) if id(v) not in scelte][: max_titoli - len(tenute)]
+        voci = sorted(tenute, key=lambda x: x.get("quando", 0))
+    righe = []
+    for v in voci:
+        d = taglia(v.get("descr", ""), 200) if id(v) in scelte else ""
+        righe.append(f"  - [{v['nome']}] {v['titolo']}" + (f" — {d}" if d else ""))
+    return "\n".join(righe)
 
 
 def _seleziona_voci_prompt(voci, max_n=4):
