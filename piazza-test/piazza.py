@@ -640,7 +640,8 @@ def _persona_coincide(page_title, query, titolo_notizia):
         return False
     if any(k in pt or k in qn for k in _LUOGHI_ISTITUZIONI):
         return pt == qn or _titolo_combacia(page_title, [w for w in re.findall(r"[a-z0-9]+", qn) if len(w) >= 3])
-    if pt != qn:
+    if pt != qn or "(" in (page_title or ""):
+        # "Giuseppe Conte (1945)" è un omonimo: per le persone serve la pagina con il nome esatto
         return False
     if titolo_notizia:
         # i titoli citano quasi sempre solo il cognome ("Meloni al Senato"): basta quello
