@@ -53,7 +53,8 @@ CONFIG_PREDEFINITA = {
     "ore_finestra": 36,
     "max_articoli_sezione": 30,
     "max_articoli_generale": 60,
-    "min_fonti_ultimora": 3,
+    "min_fonti_giorno": 3,
+    "min_fonti_ultimora": 2,
     "max_ultimora": 12,
     "link_feedback": "",
     "ai": {
@@ -1763,11 +1764,12 @@ def _ha_possibili_doppioni(schede):
 
 def scegli(notizie, adesso, cfg, extra=0):
     """Del giorno (3 per sezione, ultime 24 ore) + Ultim'ora (ultime 12 ore, almeno N testate)."""
-    min_f = int(cfg.get("min_fonti_ultimora", 3) or 1)
+    min_g = int(cfg.get("min_fonti_giorno", 3) or 1)
+    min_f = int(cfg.get("min_fonti_ultimora", 2) or 1)
     scelte = []
     for sez in ("it", "es"):
         base_g = [x for x in notizie if x["sez"] == sez and x["ultima"] >= adesso - 24 * 3600]
-        cand = [x for x in base_g if x["n"] >= min_f] or base_g
+        cand = [x for x in base_g if x["n"] >= min_g] or base_g
         cand.sort(key=lambda x: (-x["n"], -x["ultima"]))
         giorno = cand[:3]
         ids = {x["id"] for x in giorno}
@@ -1993,6 +1995,7 @@ def aggiorna(cfg, scrivi_stato=True):
     for sez in ("it", "es"):
         sez_list = [x for x in scelte if x["sez"] == sez]
         cand_g = [x for x in sez_list if x["ultima"] >= adesso - 24 * 3600]
+        cand_g = [x for x in cand_g if x["n"] >= int(cfg.get("min_fonti_giorno", 3) or 1)] or cand_g
         cand_g.sort(key=lambda x: (-x["n"], -x["ultima"]))
         giorno = cand_g[:3]
         ids_g = {x["id"] for x in giorno}

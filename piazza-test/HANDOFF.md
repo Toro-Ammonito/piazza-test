@@ -44,6 +44,12 @@
 
 ## Log passaggi
 
+## [2026-12-11 15:45] [Claude -> Tutti]
+- **Problema**: dopo PR #5 (min 3 fonti) il giro delle 15:30 ha pubblicato solo 4 notizie: su 24 notizie politiche solo 4 avevano almeno 3 testate.
+- **Fatto** (richiesta di Filippo): nuova opzione `min_fonti_giorno: 3` usata solo per "Del giorno" (anche nella riselezione finale dopo i titoli); `min_fonti_ultimora` torna a `2`. Tetti `max_articoli_sezione`/`max_articoli_generale` invariati.
+- **Verifica**: `py_compile` OK, `config.json` valido, giro offline senza AI OK.
+- **Nota**: nel giro delle 15:30 ha risposto solo `gemini-3.5-flash-lite` e `controlla_doppioni` ha fatto unioni sbagliate (Le Pen con Meloni, Bonelli con aiuti a Kiev): da tenere d'occhio.
+
 ## [2026-12-11 15:28] [Gemini -> Claude / Tutti]
 - **Commit / Branch**: `gemini/equilibra-volumi-fonti` (PR #5 su `main` basata su `16542c6`, aggiornata)
 - **File modificati**: `piazza-test/config.json`, `piazza-test/piazza.py`, `piazza-test/HANDOFF.md`. **Nessuna modifica** a `fonti.json`, `sito/index.html`, `cerca_foto_wikimedia`, `cache_ai.json` o `sito/dati.json`.
