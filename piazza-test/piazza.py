@@ -957,6 +957,9 @@ class AI:
 
     def _passa_a_riserva(self, prompt, motivo):
         """Tutta la catena Gemini ha fallito per sovraccarico: passa a Groq per il resto del giro."""
+        if not self.cfg.get("riserva_se_gemini_lento", False):
+            log(f"AI: tutta la catena Gemini non risponde ({motivo})")
+            return None
         if self.riserva_key and self.riserva_url:
             log(f"AI: tutta la catena Gemini non risponde ({motivo}), attivo ai_riserva per il resto del giro")
             self.usando_riserva = True
@@ -1360,7 +1363,7 @@ class AI:
         }
         dati = self._chiama_json(prompt, schema)
         if not isinstance(dati, dict) or not isinstance(dati.get("gruppi"), list):
-            log("Smistamento AI NON riuscito: risposta mancante o illeggibile, tengo i gruppi come sono")
+            log("Smistamento AI NON riuscito: risposta mancante o illeggibile")
             return None
         decisioni = {}
         for d in dati["gruppi"]:
@@ -1783,6 +1786,14 @@ def aggiorna(cfg, scrivi_stato=True):
         notizie.sort(key=lambda x: (x["ultima"] < adesso - 24 * 3600, -x["n"], -x["ultima"]))
         candidati_smista = notizie[:60]
         esito = ai.smista(candidati_smista)
+        if esito is None and cfg["ai"].get("tieni_pagina_se_ai_ko", True) and os.path.exists(DATI):
+            # Gemini non risponde: meglio la pagina del giro prima che una con notizie non politiche
+            # e titoli d'agenzia. Si riprova al prossimo giro.
+            log("Smistamento non riuscito: NON aggiorno la pagina, restano online le notizie del giro precedente")
+            if scrivi_stato:
+                with open(STATO, "w", encoding="utf-8") as f:
+                    f.write(f"Controllo del {time.strftime('%d/%m/%Y %H:%M')}\n\n" + "\n".join(righe_stato) + "\n")
+            return
         if esito is not None:
             decisioni, storie = esito
             notizie = applica_smistamento(candidati_smista, decisioni, storie)
