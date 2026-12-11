@@ -1,0 +1,6 @@
+{
+ "_nota": "Nomi cercati nei titoli per il criterio 'Trattamento dei soggetti politici': conta quanto spazio ogni testata dà a maggioranza e opposizione. Cognomi con la maiuscola, confronto a parola intera. Evitare cognomi ambigui (es. 'Magi', che a Natale sono i Re Magi): in quel caso scrivere nome e cognome. Aggiornare quando cambiano i ruoli.",
+ "aggiornato": "2026-12-11",
+ "maggioranza": ["Meloni", "Salvini", "Tajani", "La Russa", "Lorenzo Fontana", "Attilio Fontana", "Bignami", "Donzelli", "Lollobrigida", "Crosetto", "Piantedosi", "Nordio", "Giorgetti", "Calderoli", "Fazzolari", "Urso", "Valditara", "Schillaci", "Santanchè", "Musumeci", "Gasparri", "Ronzulli", "Molinari", "Zaia", "Mantovano", "Colosimo", "Fratelli d'Italia", "FdI", "Lega", "Forza Italia", "Noi Moderati", "centrodestra", "maggioranza"],
+ "opposizione": ["Schlein", "Conte", "Bonelli", "Fratoianni", "Renzi", "Calenda", "Riccardo Magi", "Boccia", "Chiara Braga", "Bonaccini", "Provenzano", "Franceschini", "Scarpinato", "Patuanelli", "Licheri", "Ilaria Salis", "Boldrini", "Pd", "PD", "M5s", "M5S", "5 Stelle", "5Stelle", "Avs", "AVS", "Italia Viva", "+Europa", "centrosinistra", "campo largo", "opposizione", "opposizioni"]
+}

@@ -116,6 +116,24 @@ button:active{transform:scale(.97);opacity:.86}
 .cz-act button{min-height:42px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--sheet2);color:var(--ink);font-weight:600}
 .cz-act button.warn{border-color:#7a3a35;color:#f0a39b}
 .cz-on{width:100%;min-height:48px;border-radius:14px;border:0;background:var(--it-g);color:#fff;font-weight:700;margin-top:6px}
+.sc-i{width:24px;height:24px;margin-left:6px;padding:0;border-radius:50%;border:1px solid #555c68;background:transparent;color:var(--ink);font:600 13px/1 Newsreader,serif;display:inline-grid;place-items:center;vertical-align:1px}
+.sc-box{background:var(--sheet2);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:6px}
+.sc-box .lab{font-size:13px;color:var(--soft)}
+.sc-big{display:flex;align-items:center;gap:10px;font:600 24px/1.15 Newsreader,serif;color:var(--ink);margin:2px 0 10px}
+.sc-big .dot{width:16px;height:16px;margin:0}
+.sc-cur{font-size:13.5px;color:var(--soft);margin:0 0 12px}.sc-cur b{color:var(--ink)}
+.sc-sc{position:relative;display:flex;gap:2px;height:10px}.sc-sc i{flex:1}.sc-sc i:first-child{border-radius:5px 0 0 5px}.sc-sc i:last-child{border-radius:0 5px 5px 0}
+.sc-mk{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--stone);border:3px solid var(--sheet);box-shadow:0 0 0 1px var(--stone)}
+.sc-ends{display:flex;justify-content:space-between;font-size:11.5px;color:var(--soft);margin-top:5px}
+.sc-sol{display:inline-flex;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid #6a5a2a;color:#f0c867;margin-top:12px}
+.sc-sol.molto{border-color:#2f6a45;color:#62d18a}
+.sc-c{padding:14px 0;border-top:1px solid var(--line)}
+.sc-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:8px}.sc-h b{font-size:14.5px;color:var(--ink)}.sc-h span{font-size:13px;color:var(--soft);white-space:nowrap}
+.sc-r{font-size:13.5px;font-weight:700;color:var(--ink);margin:8px 0 4px;display:flex;align-items:center;gap:6px}.sc-r .dot{width:10px;height:10px;margin:0}
+.sc-wait{font-size:12.5px;font-weight:600;color:#f0c867}
+.sc-c p{margin:0;font-size:13.5px;color:#cdd1d8;line-height:1.45}
+.sc-c a{color:var(--soft);font-size:12.5px;text-underline-offset:3px}
+.sc-rep{width:100%;min-height:46px;margin-top:16px;border-radius:14px;border:1px solid #7a3a35;background:transparent;color:#f0a39b;font-weight:600;display:grid;place-items:center;text-decoration:none}
 @media (max-height:680px){.card{padding-top:calc(68px + env(safe-area-inset-top));padding-bottom:calc(74px + env(safe-area-inset-bottom));gap:8px}.sum{font-size:14.5px}.pic{flex-basis:19dvh;min-height:80px;max-height:21dvh}}
 </style>
 </head>
@@ -229,7 +247,7 @@ function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d
   openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}
    <h4>Chi ne parla, per orientamento</h4>${bar(d)}<div class="legend"><span>${d.L} a sinistra</span><span>${d.C} al centro</span><span>${d.R} a destra</span></div>
    ${b?blindNota(b):''}
-   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span>${proprieta(f)?`<br><span class="pr">Proprietà: ${esc(proprieta(f))}</span>`:''}</span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer" data-czo="${esc(f.orientamento)}" data-czn="${esc(f.nome)}" data-czs="${esc(st.id)}">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
+   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span>${iBtn(f.nome,st.id)}<br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span>${proprieta(f)?`<br><span class="pr">Proprietà: ${esc(proprieta(f))}</span>`:''}</span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer" data-czo="${esc(f.orientamento)}" data-czn="${esc(f.nome)}" data-czs="${esc(st.id)}">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
    ${st.titolo_di?`<p class="note">Il titolo in alto è quello di ${esc(st.titolo_di)}.</p>`:`<p class="note">Titolo e riassunto in alto li ha scritti l'AI di Piazza leggendo le fonti: possono contenere errori.</p>`}
    ${feedbackBox(st.id)}`)}
 function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul class="how">
@@ -253,6 +271,8 @@ function metodo(){
   <p>Leggiamo i feed RSS pubblici di ${ts.length||'circa 20'} testate nazionali: titolo, sommario e link, mai il testo completo. Le testate che non hanno un feed le leggiamo tramite Google News. Le notizie si aggiornano più volte al giorno.</p>
   <h4>L'orientamento delle testate</h4>
   <p>Usiamo cinque livelli: sinistra, centro-sinistra, centro, centro-destra, destra. Quando esiste, usiamo la valutazione di un ente esterno (oggi Media Bias/Fact Check) e la segniamo come <b>Ente esterno</b>. Le altre sono segnate come <b>Stima interna</b> o <b>Da verificare</b>. È uno strumento per confrontare, non un giudizio sulla qualità di un giornale.</p>
+  <h4>La scheda di ogni testata (in prova)</h4>
+  <p>Tocca la «i» accanto a una testata per vedere la sua scheda. Stiamo provando una griglia a cinque criteri, ognuno con un peso: valutazioni esterne indipendenti 35%, linguaggio degli articoli 20%, selezione e rilievo delle notizie 20%, posizioni negli editoriali 15%, trattamento dei soggetti politici 10%. Ogni criterio dà un voto da sinistra a destra e la stima è la media pesata dei soli criteri che hanno già dati. Accanto c'è quanto è solida la nostra stima: è un giudizio sul nostro calcolo, non sull'affidabilità del giornale. Finché la prova non è conclusa, le barre delle notizie usano l'orientamento indicato sopra.</p>
   <h4>Cosa fa l'AI</h4>
   <p>Un modello AI (Gemini di Google) raggruppa gli articoli che parlano dello stesso fatto, scarta quello che non è politica e scrive titolo e riassunto in modo neutro, attribuendo le opinioni a chi le esprime. Non decide l'orientamento delle testate. Può sbagliare: per questo ogni notizia mostra i titoli originali. Quando l'AI non è disponibile mostriamo il titolo di un'agenzia, con il suo nome.</p>
   <h4>La barra e il punto cieco</h4>
@@ -262,9 +282,47 @@ function metodo(){
   <h4>I limiti</h4>
   <p>Non leggiamo tutti i giornali, e alcuni feed a volte non funzionano: se un'area è poco rappresentata la barra può pendere, e in fondo al feed lo segnaliamo. I raggruppamenti automatici possono unire o dividere notizie per errore.</p>
   <h4>Le testate e chi le possiede</h4>
-  <ul class="src">${ts.map(t=>`<li><span class="dot" style="background:var(--${esc(t.orientamento)})"></span><span><span class="nm">${esc(t.nome)}</span><br><span class="or">${esc(LAB[t.orientamento]||'')} · ${esc(t.base||'')}${t.attiva===false?' · oggi non disponibile':''}</span><br><span class="pr">Proprietà: ${esc(t.proprieta||'da verificare')}</span></span></li>`).join('')}</ul>
+  <ul class="src">${ts.map(t=>`<li><span class="dot" style="background:var(--${esc(t.orientamento)})"></span><span><span class="nm">${esc(t.nome)}</span>${iBtn(t.nome,'')}<br><span class="or">${esc(LAB[t.orientamento]||'')} · ${esc(t.base||'')}${t.attiva===false?' · oggi non disponibile':''}</span><br><span class="pr">Proprietà: ${esc(t.proprieta||'da verificare')}</span></span></li>`).join('')}</ul>
   <p class="note">Proprietà verificata a dicembre 2026 su fonti giornalistiche pubbliche. Se trovi un errore, segnalacelo.</p>${feedbackBox('')}`)}
 
+
+// Scheda testata: griglia a 5 criteri (pesi 35/20/20/15/10), calcolata da piazza.py in dati.json "schede".
+const CRIT=[['esterne','Valutazioni esterne indipendenti',35],['linguaggio','Linguaggio degli articoli',20],['selezione','Selezione e rilievo delle notizie',20],['editoriali','Posizioni negli editoriali',15],['trattamento','Trattamento dei soggetti politici',10]];
+const MBFC={'Left':'a sinistra','Left-Center':'moderatamente a sinistra','Least Biased':'poco schierata','Right-Center':'moderatamente a destra','Right':'a destra'};
+const SOL={molto:'molto',abbastanza:'abbastanza',poco:'poco'};
+const labVoto=v=>v==null?'':v<-1.5?'sx':v<-0.5?'csx':v<=0.5?'c':v<=1.5?'cdx':'dx';
+const dataIt=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'}):''};
+function iBtn(nome,da){return D&&D.schede&&D.schede[nome]?`<button class="sc-i" data-scheda="${esc(nome)}" data-da="${esc(da||'')}" aria-label="Scheda di ${esc(nome)}" title="Scheda della testata">i</button>`:''}
+function scala(v){const c=Math.max(-2,Math.min(2,+v||0));return `<div class="sc-sc" role="img" aria-label="${esc(LAB[labVoto(c)]||'')}">${['sx','csx','c','cdx','dx'].map(k=>`<i style="background:var(--${k})"></i>`).join('')}<span class="sc-mk" style="left:${(c+2)/4*100}%"></span></div><div class="sc-ends"><span>Sinistra</span><span>Centro</span><span>Destra</span></div>`}
+function critTesto(k,c,sc){
+  if(k==='esterne'){if(!c.fonti||!c.fonti.length)return '<p>Nessun ente esterno indipendente l\'ha ancora valutata. Per questo non conta nel calcolo.</p>';
+    return `<p>${c.fonti.map(f=>`${esc(f.fonte)} la classifica «${esc(f.giudizio)}», cioè ${esc(MBFC[f.giudizio]||f.giudizio)}${f.aggiornata?` (scheda aggiornata il ${esc(dataIt(f.aggiornata))})`:''}.`).join(' ')}</p><p>${c.fonti.map(f=>`<a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer">${esc(f.fonte)} ↗</a>`).join(' ')}</p>`}
+  if(k==='selezione'){const g=sc.giorni||0;
+    if(!c.coperte)return `<p>Negli ultimi ${g} giorni non risulta tra le testate delle notizie raccolte da Piazza.</p>`;
+    let t=`Negli ultimi ${g===1?'giorno':g+' giorni'} ha raccontato ${c.coperte} delle ${c.totali} notizie riprese da almeno due testate. Le sue scelte coincidono per il ${c.sim_sx}% con quelle delle testate di sinistra e per il ${c.sim_dx}% con quelle di destra.`;
+    if(c.vicine&&c.vicine.length)t+=` Le più simili: ${c.vicine.map(esc).join(', ')}.`;
+    let h=`<p>${t}</p>`;
+    if(c.ignorate&&c.ignorate.length)h+=`<p style="margin-top:6px">Non ha raccontato: ${c.ignorate.map(x=>`«${esc(x.t)}» (${x.n} testate: ${x.L} di sinistra, ${x.R} di destra)`).join('; ')}.</p>`;
+    if(c.voto==null)h+=`<p style="margin-top:6px">Il voto arriva dopo almeno 7 giorni di dati: per ora non conta nel calcolo.</p>`;
+    return h}
+  if(k==='trattamento'){const n=(c.magg||0)+(c.opp||0);
+    let t=n?`Nei suoi titoli la maggioranza compare in ${c.magg} notizie e l'opposizione in ${c.opp}.${c.media_magg!=null?` Sul totale delle testate la maggioranza ha il ${c.media_magg}% delle citazioni.`:''}`:'Nei suoi titoli non abbiamo ancora trovato esponenti politici riconoscibili.';
+    return `<p>${t} Il tono e lo spazio di replica non sono ancora misurati, quindi per ora non conta nel calcolo.</p>`}
+  return '<p>In arrivo: l\'AI di Piazza leggerà i testi una volta a settimana e darà un voto con la motivazione. Per ora non conta nel calcolo.</p>'}
+function scheda(nome,da){const sc=D&&D.schede&&D.schede[nome];if(!sc)return;
+  const t=(D.testate||[]).find(x=>x.nome===nome)||{};const et=sc.etichetta;
+  const link=safeUrl(D.link_feedback);
+  const rep=link!=='#'?`<a class="sc-rep" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Segnala un errore ↗</a>`:isLocalHost?`<div class="fb"><h4>Segnala un errore</h4><input id="fbNome" placeholder="Chi sei (facoltativo, es. redazione)" maxlength="60"><textarea id="fbTesto" maxlength="2000" placeholder="Cosa non torna? Indica il criterio e, se puoi, una fonte."></textarea><button data-send="${esc('scheda:'+nome)}">Invia</button> <span id="fbEsito"></span></div>`:'';
+  openSheet(`${da?`<button class="lnk" data-open="${esc(da)}">← Torna alla notizia</button>`:''}<h3 id="shT">${esc(nome)}</h3>${t.proprieta?`<p class="note" style="margin-top:0">Proprietà: ${esc(t.proprieta)}</p>`:''}
+   <div class="sc-box"><p class="sc-cur">Nelle barre di Piazza: <b>${esc(LAB[t.orientamento]||'')}</b> · ${esc(t.base||'')}</p>
+   <div class="lab">Stima della griglia a cinque criteri (in prova)</div>
+   ${et?`<div class="sc-big"><span class="dot" style="background:var(--${esc(et)})"></span>${esc(LAB[et])}</div>${scala(sc.stima)}`:`<div class="sc-big">Dati ancora insufficienti</div>`}
+   <span class="sc-sol ${sc.solidita==='molto'?'molto':''}">Quanto è solida la nostra stima: ${esc(SOL[sc.solidita]||'poco')}</span>
+   <p class="note" style="margin-top:8px">Riguarda il calcolo di Piazza, non l'affidabilità del giornale.${et?` La stima usa il ${sc.peso_usato}% della griglia: i criteri senza dati non contano.`:''}</p></div>
+   <h4>I cinque criteri</h4>
+   ${CRIT.map(([k,n,p])=>{const c=(sc.criteri||{})[k]||{};const l=labVoto(c.voto);
+     return `<div class="sc-c"><div class="sc-h"><b>${n}</b><span>peso ${p}%</span></div>${c.voto!=null?`${scala(c.voto)}<div class="sc-r"><span class="dot" style="background:var(--${l})"></span>${esc(LAB[l])}</div>`:`<div class="sc-wait">Non ancora nel calcolo</div>`}${critTesto(k,c,sc)}</div>`}).join('')}
+   ${rep}<p class="note"><button class="lnk" data-metodo>Il metodo, per tutte le testate →</button></p>`)}
 
 // La tua comfort zone: profilo di lettura calcolato SOLO su questo dispositivo (localStorage).
 // Si attiva con un pulsante; registra l'orientamento della testata quando si tocca "Leggi". Nessun invio, nessun account.
@@ -368,6 +426,7 @@ feed.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)r
   const g=e.target.closest('[data-go]');if(g){tab=g.dataset.go;save();render();return}
   if(e.target.closest('[data-top]'))feed.scrollTo({top:0,behavior:'smooth'})});
 sheet.addEventListener('click',e=>{if(e.target.closest('[data-metodo]'))return metodo();
+  const sk=e.target.closest('[data-scheda]');if(sk)return scheda(sk.dataset.scheda,sk.dataset.da);
   const l=e.target.closest('a[data-czo]');if(l){czNota(l.dataset.czo,l.dataset.czn,l.dataset.czs);return}
   const z=e.target.closest('[data-cz]');if(z)return czAzione(z.dataset.cz,z);
   const zp=e.target.closest('[data-czp]');if(zp){czPer=+zp.dataset.czp;return comfort()}
