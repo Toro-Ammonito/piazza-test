@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796993623.3512874,
+ "aggiornato": 1796994724.329931,
  "fonti_attive": 15,
  "fonti_totali": 21,
  "copertura": {
@@ -17,7 +17,7 @@
    "sez": "it",
    "n": 6,
    "prima": 1796924692.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "Open",
@@ -65,7 +65,7 @@
      "base": "Stima interna",
      "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "giorno",
@@ -89,7 +89,7 @@
    "sez": "it",
    "n": 6,
    "prima": 1796891119.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "Domani",
@@ -137,7 +137,7 @@
      "base": "Stima interna",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "giorno",
@@ -155,6 +155,241 @@
     "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
     "ritratto": true
    }
+  },
+  {
+   "id": "6e2d23b60978",
+   "sez": "it",
+   "n": 5,
+   "prima": 1796987697.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Armi a Kiev, lo strappo di Conte agita il campo largo. Bonelli: “No alle primarie senza accordo”. Renzi: “Stop bandierine”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
+     "quando": 1796989629.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
+     "quando": 1796991722.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+     "quando": 1796991812.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/?rss",
+     "quando": 1796992959.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Ucraina, Campo largo diviso e intesa a rischio. Bonelli (Avs): \"Riarmo non sostenibile\"",
+     "link": "https://tg24.sky.it/politica/2026/12/11/ucraina-aiuti-kiev-2027-campo-largo-bonelli",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Confronto nel centrosinistra su alleanze e programma",
+   "riassunto": "I rappresentanti delle forze di opposizione discutono sulle condizioni necessarie per lo svolgimento delle primarie. Si lavora alla ricerca di posizioni condivise sui temi principali.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "lavoro"
+  },
+  {
+   "id": "589fe5e2990b",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796928235.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_c7868f21-69af-4130-8d10-6d98977bc0a0.html",
+     "quando": 1796928259.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
+     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
+     "quando": 1796928278.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Condono, più tempo per le pratiche: sanzioni ai dirigenti in ritardo sui pareri",
+     "link": "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
+     "quando": 1796958000.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "In manovra spunta l'autocertificazione sul condono edilizio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/09/manovra-condono-edilizio-autocertificazione-1146268",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
+   "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco"
+  },
+  {
+   "id": "560f720bdce9",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796930735.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
+     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+     "quando": 1796930735.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
+     "quando": 1796937624.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
+     "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
+   "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco"
+  },
+  {
+   "id": "0777b8bb1c12",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796958000.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
+     "quando": 1796958000.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
+   "riassunto": "Le opposizioni hanno criticato la linea del governo in Europa e le alleanze internazionali. Secondo le forze di minoranza, le posizioni della maggioranza penalizzano il Paese.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "europa"
+  },
+  {
+   "id": "437fd571d1f9",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796910699.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
+     "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
+     "quando": 1796910699.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni: Campo largo dia risposte, altrimenti è campo vuoto",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-campo-largo-dia-risposte-altrimenti-e-campo-vuoto-1146542",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Giorgia Meloni attacca il campo largo: dia risposte o resta vuoto",
+   "riassunto": "La presidente del Consiglio Giorgia Meloni ha criticato le opposizioni chiedendo risposte concrete sul campo largo. Secondo la premier, senza proposte chiare la coalizione resta un contenitore vuoto, ribadendo inoltre il no al bilancio europeo e la conferma degli aiuti a Kiev.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
+  },
+  {
+   "id": "068666f550b1",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796929947.0,
+   "ultima": 1796994724.329931,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Salvini a tutto campo ad Atreju, dal Ponte all’affondo su Vannacci: “Vota come Schlein e Conte”",
+     "link": "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/",
+     "quando": 1796929947.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
+     "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
+     "quando": 1796994724.329931
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Salvini attacca Vannacci da Atreju: vota come Schlein e Conte",
+   "riassunto": "Dal palco di Atreju, Matteo Salvini ha criticato Roberto Vannacci accusandolo di votare come Elly Schlein e Giuseppe Conte. Vannacci ha replicato sostenendo di non essere stato invitato alla manifestazione per paura.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
   },
   {
    "id": "7449ce9f0958",
@@ -204,8 +439,7 @@
      "quando": 1796958000.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 3,
+   "blocco": "ultimora",
    "titolo": "Dibattito politico sugli aiuti internazionali e posizioni dei partiti",
    "riassunto": "La maggioranza discute sulle tempistiche e sulle condizioni relative agli aiuti internazionali. Si registrano posizioni differenti tra le forze politiche in merito alla stabilità dei conti.",
    "titolo_di": null,
@@ -213,237 +447,11 @@
    "art": "partiti"
   },
   {
-   "id": "589fe5e2990b",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796928235.0,
-   "ultima": 1796993623.3512874,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Nuova bozza condono, sanzioni per i dirigenti che non rispettano tempi su pareri",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_c7868f21-69af-4130-8d10-6d98977bc0a0.html",
-     "quando": 1796928259.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
-     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
-     "quando": 1796928278.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Condono, più tempo per le pratiche: sanzioni ai dirigenti in ritardo sui pareri",
-     "link": "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "In manovra spunta l'autocertificazione sul condono edilizio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/09/manovra-condono-edilizio-autocertificazione-1146268",
-     "quando": 1796993623.3512874
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
-   "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "fisco"
-  },
-  {
-   "id": "560f720bdce9",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796930735.0,
-   "ultima": 1796993623.3512874,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-     "quando": 1796930735.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
-     "quando": 1796937624.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
-     "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796993623.3512874
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
-   "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "fisco"
-  },
-  {
-   "id": "0777b8bb1c12",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796958000.0,
-   "ultima": 1796993623.3512874,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
-     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
-     "quando": 1796993623.3512874
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
-   "riassunto": "Le opposizioni hanno criticato la linea del governo in Europa e le alleanze internazionali. Secondo le forze di minoranza, le posizioni della maggioranza penalizzano il Paese.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "europa"
-  },
-  {
-   "id": "437fd571d1f9",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796910699.0,
-   "ultima": 1796993623.3512874,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
-     "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
-     "quando": 1796910699.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni: Campo largo dia risposte, altrimenti è campo vuoto",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-campo-largo-dia-risposte-altrimenti-e-campo-vuoto-1146542",
-     "quando": 1796993623.3512874
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Giorgia Meloni attacca il campo largo: dia risposte o resta vuoto",
-   "riassunto": "La presidente del Consiglio Giorgia Meloni ha criticato le opposizioni chiedendo risposte concrete sul campo largo. Secondo la premier, senza proposte chiare la coalizione resta un contenitore vuoto, ribadendo inoltre il no al bilancio europeo e la conferma degli aiuti a Kiev.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti"
-  },
-  {
-   "id": "068666f550b1",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796929947.0,
-   "ultima": 1796993623.3512874,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Salvini a tutto campo ad Atreju, dal Ponte all’affondo su Vannacci: “Vota come Schlein e Conte”",
-     "link": "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/",
-     "quando": 1796929947.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
-     "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
-     "quando": 1796993623.3512874
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Salvini attacca Vannacci da Atreju: vota come Schlein e Conte",
-   "riassunto": "Dal palco di Atreju, Matteo Salvini ha criticato Roberto Vannacci accusandolo di votare come Elly Schlein e Giuseppe Conte. Vannacci ha replicato sostenendo di non essere stato invitato alla manifestazione per paura.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti"
-  },
-  {
-   "id": "6e2d23b60978",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796987697.0,
-   "ultima": 1796992959.0,
-   "fonti": [
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Armi a Kiev, lo strappo di Conte agita il campo largo. Bonelli: “No alle primarie senza accordo”. Renzi: “Stop bandierine”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
-     "quando": 1796989629.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
-     "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
-     "quando": 1796991722.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-     "quando": 1796991812.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/?rss",
-     "quando": 1796992959.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Confronto nel centrosinistra su alleanze e programma",
-   "riassunto": "I rappresentanti delle forze di opposizione discutono sulle condizioni necessarie per lo svolgimento delle primarie. Si lavora alla ricerca di posizioni condivise sui temi principali.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "lavoro"
-  },
-  {
    "id": "272d42526f9a",
    "sez": "es",
    "n": 7,
    "prima": 1796934443.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "Il Post",
@@ -499,7 +507,7 @@
      "base": "Stima interna",
      "titolo": "Israele, il governo Eisenkot ottiene la fiducia alla Knesset",
      "link": "https://tg24.sky.it/mondo/video/2026/12/11/israele-governo-eisenkot-fiducia-1146755",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "giorno",
@@ -523,7 +531,7 @@
    "sez": "es",
    "n": 6,
    "prima": 1796940180.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -571,7 +579,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, auto esplode nel centro di Kiev: almeno quattro vittime. LIVE",
      "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "giorno",
@@ -587,7 +595,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796887245.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "Domani",
@@ -611,7 +619,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: nostro obiettivo è controllo del Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/11/guerra-ucraina-putin-nostro-obiettivo-e-controllo-del-donetsk-1146791",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "giorno",
@@ -635,7 +643,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796972146.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "ANSA",
@@ -659,7 +667,7 @@
      "base": "Stima interna",
      "titolo": "Israele, Eisenkot al Muro del Pianto: \"Un dovere portare l'unità tra il popolo\". LIVE",
      "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -674,7 +682,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796927603.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "ANSA",
@@ -698,7 +706,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -721,7 +729,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796937621.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "ANSA",
@@ -737,7 +745,7 @@
      "base": "Stima interna",
      "titolo": "Meloni incalza Von der Leyen.\"Bilancio Ue sia equilibrato\".",
      "link": "https://tg24.sky.it/politica/video/2026/12/04/meloni-incalza-von-der-leyenbilancio-ue-sia-equilibrato-1145134",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -752,7 +760,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "AGI",
@@ -768,7 +776,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -783,7 +791,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796966316.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "ANSA",
@@ -799,7 +807,7 @@
      "base": "Stima interna",
      "titolo": "Zaporizhzhia, palazzo in fiamme dopo raid russo: due feriti",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/guerra-ucraina-raid-russo-zaporizhzhia-feriti-1146625",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -814,7 +822,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796931818.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "ANSA",
@@ -830,7 +838,7 @@
      "base": "Stima interna",
      "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
@@ -845,7 +853,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796897165.0,
-   "ultima": 1796993623.3512874,
+   "ultima": 1796994724.329931,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -861,7 +869,7 @@
      "base": "Stima interna",
      "titolo": "Parlamento Ue: intesa tra Popolari, Socialisti e Liberali",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/parlamento-ue-intesa-popolari-socialisti-liberali-1146326",
-     "quando": 1796993623.3512874
+     "quando": 1796994724.329931
     }
    ],
    "blocco": "ultimora",
