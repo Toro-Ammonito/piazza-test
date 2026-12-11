@@ -10,9 +10,9 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Piazza">
 <title>Piazza</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="icon" href="icon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -157,7 +157,8 @@ const ART={
   return sky('#e7a95e','#f6d9a6','i'+i)+`<path d="M0 196 Q90 150 180 186 T400 170 V240 H0Z" fill="#c99b62"/><rect x="100" y="112" width="200" height="16" fill="#efe6d3"/>${c}<rect x="100" y="192" width="200" height="10" fill="#d8ccb3"/><rect x="0" y="202" width="400" height="38" fill="#a87f4e"/>`},
  globo:i=>{let m='';for(let k=1;k<5;k++)m+=`<ellipse cx="200" cy="120" rx="${k*20}" ry="84" fill="none" stroke="#ffffff30"/>`;for(let k=-2;k<=2;k++)m+=`<line x1="${200-Math.sqrt(84*84-(k*28)**2)}" y1="${120+k*28}" x2="${200+Math.sqrt(84*84-(k*28)**2)}" y2="${120+k*28}" stroke="#ffffff30"/>`;
   return sky('#203a5a','#132539','g'+i)+`<circle cx="206" cy="128" r="84" fill="#00000040"/><circle cx="200" cy="120" r="84" fill="#2f6aa8"/><path d="M160 70 Q190 60 214 80 Q232 100 212 120 Q196 140 176 128 Q156 110 160 70Z" fill="#5fa86e"/><path d="M226 140 Q250 136 258 156 Q246 178 228 170Z" fill="#5fa86e"/>${m}<path d="M218 62 a14 14 0 1 1 28 0 c0 12 -14 26 -14 26 s-14 -14 -14 -26z" fill="#c8362e"/><circle cx="232" cy="62" r="5" fill="#fff"/>`},
- digitale:i=>sky('#2a1f4a','#151030','d'+i)+`<rect x="150" y="34" width="100" height="186" rx="16" fill="#00000050" transform="translate(6 6)"/><rect x="150" y="34" width="100" height="186" rx="16" fill="#0d0b1c"/><rect x="158" y="50" width="84" height="150" rx="8" fill="#1b3d8f"/><text x="200" y="138" text-anchor="middle" font-family="Newsreader,serif" font-weight="600" font-size="56" fill="#ffd54a">€</text>${[0,1,2,3,4,5,6,7,8,9,10,11].map(k=>star(200+30*Math.cos(k/6*Math.PI),118+30*Math.sin(k/6*Math.PI),3.4)).join('')}<circle cx="96" cy="180" r="26" fill="#e2b54a"/><circle cx="96" cy="180" r="18" fill="#f3cf6c"/><circle cx="310" cy="96" r="20" fill="#e2b54a"/><circle cx="310" cy="96" r="13" fill="#f3cf6c"/>`
+ digitale:i=>sky('#2a1f4a','#151030','d'+i)+`<rect x="150" y="34" width="100" height="186" rx="16" fill="#00000050" transform="translate(6 6)"/><rect x="150" y="34" width="100" height="186" rx="16" fill="#0d0b1c"/><rect x="158" y="50" width="84" height="150" rx="8" fill="#1b3d8f"/><text x="200" y="138" text-anchor="middle" font-family="Newsreader,serif" font-weight="600" font-size="56" fill="#ffd54a">€</text>${[0,1,2,3,4,5,6,7,8,9,10,11].map(k=>star(200+30*Math.cos(k/6*Math.PI),118+30*Math.sin(k/6*Math.PI),3.4)).join('')}<circle cx="96" cy="180" r="26" fill="#e2b54a"/><circle cx="96" cy="180" r="18" fill="#f3cf6c"/><circle cx="310" cy="96" r="20" fill="#e2b54a"/><circle cx="310" cy="96" r="13" fill="#f3cf6c"/>`,
+ giustizia:i=>sky('#1e2436','#10141f','j'+i)+`<rect x="76" y="48" width="22" height="148" rx="4" fill="#2a3247"/><rect x="302" y="48" width="22" height="148" rx="4" fill="#2a3247"/><rect x="64" y="194" width="272" height="16" rx="4" fill="#3a445d"/><rect x="0" y="210" width="400" height="30" fill="#0b0e16"/><rect x="195" y="54" width="10" height="140" rx="4" fill="#e2b54a"/><rect x="128" y="70" width="144" height="8" rx="4" fill="#f1ece3"/><circle cx="200" cy="54" r="9" fill="#f8e7b0"/><line x1="138" y1="78" x2="122" y2="128" stroke="#cfc8bb" stroke-width="2"/><line x1="138" y1="78" x2="154" y2="128" stroke="#cfc8bb" stroke-width="2"/><path d="M114 128 Q138 148 162 128Z" fill="#e2b54a"/><line x1="262" y1="78" x2="246" y2="128" stroke="#cfc8bb" stroke-width="2"/><line x1="262" y1="78" x2="278" y2="128" stroke="#cfc8bb" stroke-width="2"/><path d="M238 128 Q262 148 286 128Z" fill="#e2b54a"/>`
 };
 
 function dist(st){let L=0,C=0,R=0;for(const f of st.fonti){const s=SIDE[f.orientamento];if(s==='L')L++;else if(s==='R')R++;else C++}
@@ -264,6 +265,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')return closeSheet();
   if(e.key==='ArrowDown'){e.preventDefault();feed.scrollBy({top:feed.clientHeight,behavior:'smooth'})}
   if(e.key==='ArrowUp'){e.preventDefault();feed.scrollBy({top:-feed.clientHeight,behavior:'smooth'})}});
 carica(true);setInterval(()=>carica(false),5*60*1000);
+if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(()=>{})}
 }
 </script>
 </body>

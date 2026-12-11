@@ -32,13 +32,7 @@
   "titolo": "Scontro in Parlamento tra Meloni e M5s su via d'Amelio",
   "riassunto": "Secondo La Stampa e Sky TG24, si è verificato uno scontro in Parlamento tra la premier Giorgia Meloni e il Movimento 5 Stelle sul tema di via d'Amelio. La maggioranza ha approvato la propria risoluzione sulle comunicazioni in vista del vertice Ue, respingendo i testi delle opposizioni.",
   "tema": "parlamento",
-  "immagine_query": "Movimento 5 Stelle",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Movimento_5_Stelle_Consiglio_regionale_dell%27Umbria.jpg/960px-Movimento_5_Stelle_Consiglio_regionale_dell%27Umbria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": false
-  }
+  "immagine_query": ""
  },
  "43a99f6b8456ab70406415ac44034236bb601aa8": {
   "titolo": "Riunione sul condono edilizio: escluse le aree a rischio idrogeologico",
@@ -80,11 +74,7 @@
   "titolo": "Manovra, confronto nella maggioranza su condono e Superbonus",
   "riassunto": "Secondo ANSA e Sky TG24, nella maggioranza manca ancora un'intesa sul condono edilizio previsto nella legge di Bilancio. La Stampa e Sky TG24 riferiscono inoltre che il governo ha presentato un emendamento per fermare la stretta sul Superbonus.",
   "tema": "manovra",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"sc89acd8073dc_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\" gradientTransform=\"rotate(45)\"><stop offset=\"0%\" stop-color=\"#0d1117\"/><stop offset=\"50%\" stop-color=\"#161b22\"/><stop offset=\"100%\" stop-color=\"#21262d\"/></linearGradient><linearGradient id=\"sc89acd8073dc_redGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#e05242\"/><stop offset=\"100%\" stop-color=\"#a82218\"/></linearGradient><linearGradient id=\"sc89acd8073dc_goldGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#f0c867\"/><stop offset=\"100%\" stop-color=\"#d49b2c\"/></linearGradient><linearGradient id=\"sc89acd8073dc_blueGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#4f8fe0\"/><stop offset=\"100%\" stop-color=\"#24538f\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#sc89acd8073dc_bg)\"/><line x1=\"50\" y1=\"0\" x2=\"50\" y2=\"240\" stroke=\"#ffffff\" stroke-opacity=\"0.03\" stroke-width=\"1\"/><line x1=\"150\" y1=\"0\" x2=\"150\" y2=\"240\" stroke=\"#ffffff\" stroke-opacity=\"0.03\" stroke-width=\"1\"/><line x1=\"250\" y1=\"0\" x2=\"250\" y2=\"240\" stroke=\"#ffffff\" stroke-opacity=\"0.03\" stroke-width=\"1\"/><line x1=\"350\" y1=\"0\" x2=\"350\" y2=\"240\" stroke=\"#ffffff\" stroke-opacity=\"0.03\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"120\" r=\"90\" fill=\"none\" stroke=\"#30363d\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><circle cx=\"200\" cy=\"120\" r=\"65\" fill=\"none\" stroke=\"#30363d\" stroke-width=\"1\"/><rect x=\"110\" y=\"100\" width=\"40\" height=\"80\" fill=\"url(#sc89acd8073dc_blueGrad)\"/><polygon points=\"110,100 130,70 150,100\" fill=\"#38bdf8\"/><rect x=\"250\" y=\"80\" width=\"40\" height=\"100\" fill=\"url(#sc89acd8073dc_redGrad)\"/><polygon points=\"250,80 270,50 290,80\" fill=\"#f0c867\"/><path d=\"M165 140 L235 90\" stroke=\"url(#sc89acd8073dc_goldGrad)\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"165\" cy=\"140\" r=\"7\" fill=\"#f1ece3\"/><circle cx=\"235\" cy=\"90\" r=\"7\" fill=\"#f1ece3\"/><circle cx=\"200\" cy=\"115\" r=\"12\" fill=\"#f0c867\"/><path d=\"M80 180 L320 180\" stroke=\"#f1ece3\" stroke-opacity=\"0.2\" stroke-width=\"2\"/><path d=\"M180 60 L220 60 L200 40 Z\" fill=\"#f1ece3\" fill-opacity=\"0.8\"/><rect x=\"180\" y=\"195\" width=\"40\" height=\"4\" fill=\"#f1ece3\" fill-opacity=\"0.5\"/><circle cx=\"200\" cy=\"210\" r=\"2\" fill=\"#f1ece3\" fill-opacity=\"0.5\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "340f931727cdd3c0cd980a116924b5fa6aee97a2": {
   "titolo": "Atreju a Roma, gli interventi di Giorgia Meloni e Carlo Calenda",
@@ -102,53 +92,31 @@
   "titolo": "Intesa nella maggioranza sul condono, resta il silenzio-assenso sul paesaggio",
   "riassunto": "Secondo le fonti, la maggioranza ha raggiunto un'intesa sulla bozza del condono edilizio legato alla manovra, mantenendo il silenzio-assenso sui vincoli paesaggistici. Il testo prevede tutele per i rischi idrogeologici e antisismici, mentre sindaci e opposizioni esprimono proteste contro la misura.",
   "tema": "manovra",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"s34e7a4eff237_bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#111827\"/><stop offset=\"100%\" stop-color=\"#1f2937\"/></linearGradient><linearGradient id=\"s34e7a4eff237_redGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#ef4444\"/><stop offset=\"100%\" stop-color=\"#991b1b\"/></linearGradient><linearGradient id=\"s34e7a4eff237_skyGrad\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#38bdf8\"/><stop offset=\"100%\" stop-color=\"#1e3a8a\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#s34e7a4eff237_bg)\"/><rect x=\"40\" y=\"40\" width=\"320\" height=\"160\" fill=\"#1e293b\" opacity=\"0.5\" rx=\"4\"/><path d=\"M0 180 Q100 170 200 180 T400 180 L400 240 L0 240 Z\" fill=\"url(#s34e7a4eff237_redGrad)\"/><path d=\"M0 200 Q100 195 200 205 T400 200 L400 240 L0 240 Z\" fill=\"#7f1d1d\" opacity=\"0.7\"/><rect x=\"80\" y=\"110\" width=\"40\" height=\"90\" fill=\"#f1ece3\"/><polygon points=\"75,110 100,80 125,110\" fill=\"#c8362e\"/><rect x=\"140\" y=\"90\" width=\"50\" height=\"110\" fill=\"#f1ece3\"/><polygon points=\"135,90 165,60 195,90\" fill=\"#4f8fe0\"/><rect x=\"210\" y=\"130\" width=\"45\" height=\"70\" fill=\"#f1ece3\"/><polygon points=\"205,130 232,105 260,130\" fill=\"#f0c867\"/><rect x=\"280\" y=\"70\" width=\"40\" height=\"130\" fill=\"#f1ece3\"/><polygon points=\"275,70 300,45 325,70\" fill=\"#c8362e\"/><path d=\"M 145 105 L 155 115 L 185 85\" stroke=\"#38bdf8\" stroke-width=\"4\" fill=\"none\" opacity=\"0.8\"/><path d=\"M 285 85 L 295 95 L 315 65\" stroke=\"#38bdf8\" stroke-width=\"4\" fill=\"none\" opacity=\"0.8\"/><circle cx=\"330\" cy=\"60\" r=\"20\" fill=\"url(#s34e7a4eff237_skyGrad)\" opacity=\"0.9\"/><line x1=\"40\" y1=\"200\" x2=\"360\" y2=\"200\" stroke=\"#f0c867\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"150\" r=\"6\" fill=\"#f0c867\"/><circle cx=\"165\" cy=\"140\" r=\"6\" fill=\"#f0c867\"/><circle cx=\"232\" cy=\"165\" r=\"6\" fill=\"#c8362e\"/><circle cx=\"300\" cy=\"130\" r=\"6\" fill=\"#f0c867\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "29f408097d4d8912e00acb09b73d7db4104b484e": {
   "titolo": "Canton Vallese, nuovo mandato di arresto per Jacques Moretti",
   "riassunto": "La procura del Cantone del Vallese ha emesso un nuovo mandato di arresto nei confronti di Jacques Moretti per il timore che possa fuggire. Il provvedimento verrebbe eseguito nel caso in cui l'uomo, attualmente detenuto da agosto per un altro procedimento, venisse scarcerato.",
   "tema": "giustizia",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"s92e97ccca7ad_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#0a0e17\"/><stop offset=\"50%\" stop-color=\"#111827\"/><stop offset=\"100%\" stop-color=\"#1f2937\"/></linearGradient><linearGradient id=\"s92e97ccca7ad_redGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#c8362e\"/><stop offset=\"100%\" stop-color=\"#7f1d1d\"/></linearGradient><linearGradient id=\"s92e97ccca7ad_iceGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#38bdf8\"/><stop offset=\"100%\" stop-color=\"#1e3a8a\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#s92e97ccca7ad_bg)\"/><polygon points=\"200,35 325,80 325,160 200,205 75,160 75,80\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><polygon points=\"200,55 295,90 295,150 200,185 105,150 105,90\" fill=\"none\" stroke=\"#4f8fe0\" stroke-width=\"1\" opacity=\"0.4\"/><path d=\"M 70 180 L 160 210 L 240 190 L 330 220\" fill=\"none\" stroke=\"#f1ece3\" stroke-width=\"1\" opacity=\"0.2\"/><path d=\"M 70 60 L 140 40 L 220 50 L 330 30\" fill=\"none\" stroke=\"#f1ece3\" stroke-width=\"1\" opacity=\"0.2\"/><path d=\"M 140 30 L 140 210\" stroke=\"#334155\" stroke-width=\"0.5\"/><path d=\"M 260 30 L 260 210\" stroke=\"#334155\" stroke-width=\"0.5\"/><polygon points=\"200,65 145,95 145,145 200,175 255,145 255,95\" fill=\"#111827\" stroke=\"#f0c867\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"120\" r=\"45\" fill=\"none\" stroke=\"url(#s92e97ccca7ad_redGrad)\" stroke-width=\"12\" stroke-dasharray=\"283\" stroke-dashoffset=\"70\"/><circle cx=\"200\" cy=\"120\" r=\"25\" fill=\"url(#s92e97ccca7ad_iceGrad)\" opacity=\"0.8\"/><line x1=\"200\" y1=\"95\" x2=\"200\" y2=\"145\" stroke=\"#f1ece3\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"155\" r=\"3\" fill=\"#f1ece3\"/><path d=\"M 175 90 C 185 80, 215 80, 225 90\" fill=\"none\" stroke=\"#f0c867\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M 160 110 C 140 100, 130 120, 145 135\" fill=\"none\" stroke=\"url(#s92e97ccca7ad_iceGrad)\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M 240 110 C 260 100, 270 120, 255 135\" fill=\"none\" stroke=\"url(#s92e97ccca7ad_iceGrad)\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"120,70 150,55 135,90\" fill=\"#c8362e\"/><polygon points=\"280,170 250,185 265,150\" fill=\"#4f8fe0\"/><circle cx=\"85\" cy=\"120\" r=\"4\" fill=\"#f0c867\"/><circle cx=\"315\" cy=\"120\" r=\"4\" fill=\"#f0c867\"/><line x1=\"85\" y1=\"120\" x2=\"155\" y2=\"120\" stroke=\"#f0c867\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\"/><line x1=\"245\" y1=\"120\" x2=\"315\" y2=\"120\" stroke=\"#f0c867\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "9eaafd59e5dad8ad382261702cd0f346e8520c4d": {
   "titolo": "Maldive, allerta per l'arrivo del ciclone Kaani",
   "riassunto": "Il ciclone Kaani si sta spostando verso le Maldive dopo aver colpito lo Sri Lanka. Le autorità hanno adottato misure di sicurezza e invitato la popolazione e i turisti a seguire le raccomandazioni.",
   "tema": "esteri",
-  "immagine_query": "Maldives",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Floatplane_at_Bathala_%28Maldives%29.jpg/960px-Floatplane_at_Bathala_%28Maldives%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": false
-  }
+  "immagine_query": ""
  },
  "2ad5404de421ec4fc558c66633c4dec607c02ddc": {
   "titolo": "Stretta sui social per i minori tra rinvii in Italia e nuove norme nel Regno Unito",
   "riassunto": "In Italia il divieto di accesso ai social per gli under 13 slitta di alcuni mesi per consentire la notifica preventiva all'Unione Europea. Nel Regno Unito è invece previsto dal maggio 2027 il blocco per i minori di 16 anni, salvo la rimozione di funzioni come lo scorrimento infinito.",
   "tema": "digitale",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"s18d9896eeac1_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#0c1017\"/><stop offset=\"100%\" stop-color=\"#182232\"/></linearGradient><linearGradient id=\"s18d9896eeac1_redGrad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#e63946\"/><stop offset=\"100%\" stop-color=\"#9d0208\"/></linearGradient><linearGradient id=\"s18d9896eeac1_blueGrad\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#38bdf8\"/><stop offset=\"100%\" stop-color=\"#1d4ed8\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#s18d9896eeac1_bg)\"/><circle cx=\"200\" cy=\"120\" r=\"90\" fill=\"none\" stroke=\"#233044\" stroke-width=\"2\" stroke-dasharray=\"4 8\"/><circle cx=\"200\" cy=\"120\" r=\"65\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M 140 120 L 260 120\" stroke=\"#4f8fe0\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M 230 90 L 260 120 L 230 150\" fill=\"none\" stroke=\"#4f8fe0\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M 170 90 L 140 120 L 170 150\" fill=\"none\" stroke=\"#f0c867\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"110\" y=\"100\" width=\"12\" height=\"40\" rx=\"6\" fill=\"url(#s18d9896eeac1_redGrad)\"/><rect x=\"278\" y=\"100\" width=\"12\" height=\"40\" rx=\"6\" fill=\"url(#s18d9896eeac1_blueGrad)\"/><circle cx=\"200\" cy=\"120\" r=\"28\" fill=\"#0c1017\" stroke=\"#f1ece3\" stroke-width=\"3\"/><polygon points=\"194,106 214,120 194,134\" fill=\"#f1ece3\"/><path d=\"M 50 180 C 120 200, 280 200, 350 180\" fill=\"none\" stroke=\"#c8362e\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><path d=\"M 80 60 L 320 60\" stroke=\"#334155\" stroke-width=\"1\"/><circle cx=\"80\" cy=\"60\" r=\"3\" fill=\"#f0c867\"/><circle cx=\"320\" cy=\"60\" r=\"3\" fill=\"#38bdf8\"/><circle cx=\"200\" cy=\"45\" r=\"4\" fill=\"#f1ece3\"/><path d=\"M 195 40 L 205 40 L 200 32 Z\" fill=\"#f1ece3\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "caa2efd3ac0620463d852f28678ee6d4a4a4fcf1": {
   "titolo": "Opposizione divisa in aula sull'Ucraina: nessuna risoluzione comune",
   "riassunto": "Secondo quanto riportato da la Repubblica e ANSA, i partiti di opposizione non hanno raggiunto una posizione unitaria in Parlamento sulla questione ucraina, portando ad astensioni incrociate. Mentre Giuseppe Conte ribadisce la contrarietà all'invio di armi a Kiev, Elly Schlein sollecita uno sforzo unitario in vista di un nuovo incontro tra i capigruppo.",
   "tema": "partiti",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"secd39b751e7b_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\" gradientTransform=\"rotate(45)\"><stop offset=\"0%\" stop-color=\"#0a0f1d\" /><stop offset=\"50%\" stop-color=\"#111b2e\" /><stop offset=\"100%\" stop-color=\"#1a0c10\" /></linearGradient><linearGradient id=\"secd39b751e7b_beam1\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#4f8fe0\" stop-opacity=\"0.8\" /><stop offset=\"100%\" stop-color=\"#4f8fe0\" stop-opacity=\"0\" /></linearGradient><linearGradient id=\"secd39b751e7b_beam2\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#c8362e\" stop-opacity=\"0.8\" /><stop offset=\"100%\" stop-color=\"#c8362e\" stop-opacity=\"0\" /></linearGradient><linearGradient id=\"secd39b751e7b_accent-grad\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"#f0c867\" /><stop offset=\"100%\" stop-color=\"#c8362e\" /></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#secd39b751e7b_bg)\" /><circle cx=\"200\" cy=\"120\" r=\"90\" fill=\"none\" stroke=\"#1f293d\" stroke-width=\"1\" /><circle cx=\"200\" cy=\"120\" r=\"60\" fill=\"none\" stroke=\"#1f293d\" stroke-width=\"1\" /><line x1=\"200\" y1=\"10\" x2=\"200\" y2=\"230\" stroke=\"#ffffff\" stroke-opacity=\"0.05\" stroke-dasharray=\"4,4\" /><line x1=\"20\" y1=\"120\" x2=\"380\" y2=\"120\" stroke=\"#ffffff\" stroke-opacity=\"0.05\" stroke-dasharray=\"4,4\" /><polygon points=\"200,40 180,90 220,90\" fill=\"url(#secd39b751e7b_beam1)\" /><polygon points=\"200,40 160,110 190,110\" fill=\"url(#secd39b751e7b_beam1)\" /><polygon points=\"200,40 210,110 240,110\" fill=\"url(#secd39b751e7b_beam2)\" /><path d=\"M 100,180 L 150,130 L 200,150 L 250,110 L 300,180 Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-opacity=\"0.4\" /><path d=\"M 100,190 L 140,150 L 180,170 L 230,130 L 300,190 Z\" fill=\"none\" stroke=\"#c8362e\" stroke-width=\"2\" stroke-opacity=\"0.4\" /><path d=\"M 140,150 L 140,200\" stroke=\"#4f8fe0\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M 230,130 L 230,200\" stroke=\"#c8362e\" stroke-width=\"4\" stroke-linecap=\"round\" /><path d=\"M 180,170 L 180,200\" stroke=\"#f1ece3\" stroke-width=\"4\" stroke-linecap=\"round\" /><circle cx=\"140\" cy=\"150\" r=\"8\" fill=\"#4f8fe0\" /><circle cx=\"230\" cy=\"130\" r=\"8\" fill=\"#c8362e\" /><circle cx=\"180\" cy=\"170\" r=\"8\" fill=\"#f0c867\" /><path d=\"M 120,70 Q 200,30 280,70\" fill=\"none\" stroke=\"url(#secd39b751e7b_accent-grad)\" stroke-width=\"3\" stroke-linecap=\"round\" /><circle cx=\"200\" cy=\"50\" r=\"5\" fill=\"#f1ece3\" /><rect x=\"60\" y=\"200\" width=\"280\" height=\"4\" fill=\"#f1ece3\" fill-opacity=\"0.2\" rx=\"2\" /></svg>"
-  }
+  "immagine_query": ""
  },
  "bd8fb125cad6749deb8744ece3a6361379004645": {
   "titolo": "Tensione al Senato tra Meloni e M5S sul caso Scarpinato",
@@ -202,13 +170,7 @@
   "titolo": "Scossa di terremoto di magnitudo 4,3 in Venezuela, nessun danno segnalato",
   "riassunto": "Un sisma di magnitudo 4,3 ha colpito la costa venezuelana al largo di Naiguatá, venendo avvertito anche nella capitale Caracas. Le autorità locali hanno attivato i protocolli di sicurezza e al momento non si registrano danni significativi.",
   "tema": "esteri",
-  "immagine_query": "Caracas",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/it/thumb/0/00/Caracas2024.png/960px-Caracas2024.png?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": false
-  }
+  "immagine_query": ""
  },
  "60ac5b074e4d1039d39541db3b339f464d167180": {
   "titolo": "Iran, Trump dichiara che gli Stati Uniti sono vicini alla vittoria nel conflitto",
@@ -226,13 +188,7 @@
   "titolo": "Il ciclone Kaani colpisce lo Sri Lanka",
   "riassunto": "Il ciclone Kaani ha investito lo Sri Lanka provocando decine di migliaia di persone coinvolte. La perturbazione si sta ora muovendo verso le Maldive.",
   "tema": "esteri",
-  "immagine_query": "Sri Lanka",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg/960px-Night_Skyline_Reflection_in_Colombo%2C_Sri_Lanka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": false
-  }
+  "immagine_query": ""
  },
  "ba6a5c61267e8529a2c74105fdc36446b1df9a38": {
   "titolo": "Conferenza stampa di fine anno del presidente russo Putin",
@@ -262,11 +218,7 @@
   "titolo": "Dichiarazioni internazionali sul Medioevo e Medio Oriente",
   "riassunto": "Leader politici internazionali hanno espresso posizioni sul conflitto in Medio Oriente durante eventi ufficiali. Sono stati ribaditi rispettivi sostegni diplomatici e auspici di pace.",
   "tema": "israele",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"s27e0e333cec5_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#0a0e17\"/><stop offset=\"50%\" stop-color=\"#131b2e\"/><stop offset=\"100%\" stop-color=\"#1e141a\"/></linearGradient><linearGradient id=\"s27e0e333cec5_glow\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#f0c867\" stop-opacity=\"0.4\"/><stop offset=\"100%\" stop-color=\"#c8362e\" stop-opacity=\"0.0\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#s27e0e333cec5_bg)\"/><circle cx=\"200\" cy=\"120\" r=\"90\" fill=\"none\" stroke=\"#26354a\" stroke-width=\"1\"/><circle cx=\"200\" cy=\"120\" r=\"65\" fill=\"none\" stroke=\"#26354a\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><ellipse cx=\"200\" cy=\"120\" rx=\"110\" ry=\"35\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"0.8\" opacity=\"0.4\" transform=\"rotate(-15 200 120)\"/><ellipse cx=\"200\" cy=\"120\" rx=\"110\" ry=\"35\" fill=\"none\" stroke=\"#c8362e\" stroke-width=\"0.8\" opacity=\"0.5\" transform=\"rotate(35 200 120)\"/><path d=\"M 140 180 Q 200 70 260 180 Z\" fill=\"url(#s27e0e333cec5_glow)\"/><polygon points=\"190,105 210,105 220,135 200,150 180,135\" fill=\"#131b2e\" stroke=\"#f1ece3\" stroke-width=\"1.5\"/><polygon points=\"200,80 207,105 193,105\" fill=\"#f0c867\"/><circle cx=\"200\" cy=\"75\" r=\"4\" fill=\"#f0c867\"/><path d=\"M 90 120 L 120 120 L 125 150 L 85 150 Z\" fill=\"#1a2336\" stroke=\"#4f8fe0\" stroke-width=\"1\"/><path d=\"M 275 110 L 310 110 L 315 150 L 270 150 Z\" fill=\"#1a2336\" stroke=\"#c8362e\" stroke-width=\"1\"/><circle cx=\"140\" cy=\"80\" r=\"12\" fill=\"none\" stroke=\"#f1ece3\" stroke-width=\"1.5\" stroke-dasharray=\"6 3\"/><circle cx=\"260\" cy=\"160\" r=\"8\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"1.5\"/><line x1=\"200\" y1=\"150\" x2=\"200\" y2=\"210\" stroke=\"#f0c867\" stroke-width=\"2\"/><polygon points=\"195,210 205,210 200,220\" fill=\"#f0c867\"/><circle cx=\"200\" cy=\"120\" r=\"2\" fill=\"#f1ece3\"/><line x1=\"40\" y1=\"190\" x2=\"360\" y2=\"190\" stroke=\"#26354a\" stroke-width=\"1\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "59e2a77880dd788f8f50368ad78efc23ffdc5a81": {
   "titolo": "Riduzione dello stipendio per il Ceo di Nvidia Huang",
@@ -284,11 +236,7 @@
   "titolo": "Decisioni monetarie delle banche centrali",
   "riassunto": "Le autorità monetarie internazionali hanno adottato nuove misure sui tassi di interesse provocando reazioni politiche. Gli analisti valutano ora i prossimi interventi degli istituti finanziari.",
   "tema": "altro",
-  "immagine_query": "",
-  "media": {
-   "tipo": "svg",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" preserveAspectRatio=\"xMidYMid slice\"><defs><linearGradient id=\"s6d1e5ada5952_bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#0a0f1d\"/><stop offset=\"100%\" stop-color=\"#17223b\"/></linearGradient><linearGradient id=\"s6d1e5ada5952_beam\" x1=\"0%\" y1=\"0%\" x2=\"0%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#c8362e\" stop-opacity=\"0.8\"/><stop offset=\"100%\" stop-color=\"#c8362e\" stop-opacity=\"0\"/></linearGradient><linearGradient id=\"s6d1e5ada5952_gold\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#f0c867\"/><stop offset=\"100%\" stop-color=\"#b8860b\"/></linearGradient></defs><rect width=\"400\" height=\"240\" fill=\"url(#s6d1e5ada5952_bg)\"/><path d=\"M0 240 L400 240 L400 220 L0 220 Z\" fill=\"#1e293b\"/><path d=\"M50 220 L50 140 L70 140 L70 220 Z\" fill=\"#334155\"/><path d=\"M90 220 L90 100 L110 100 L110 220 Z\" fill=\"#334155\"/><path d=\"M130 220 L130 70 L150 70 L150 220 Z\" fill=\"#334155\"/><path d=\"M170 220 L170 120 L190 120 L190 220 Z\" fill=\"#334155\"/><path d=\"M210 220 L210 80 L230 80 L230 220 Z\" fill=\"#334155\"/><polygon points=\"40,140 80,140 60,110\" fill=\"#4f8fe0\"/><polygon points=\"80,100 120,100 100,60\" fill=\"#c8362e\"/><polygon points=\"120,70 160,70 140,30\" fill=\"#38bdf8\"/><polygon points=\"160,120 200,120 180,90\" fill=\"#f0c867\"/><polygon points=\"200,80 240,80 220,40\" fill=\"#c8362e\"/><path d=\"M20 190 Q 140 100 380 40\" fill=\"none\" stroke=\"url(#s6d1e5ada5952_beam)\" stroke-width=\"180\" style=\"mix-blend-mode: overlay;\"/><path d=\"M10 200 Q 150 120 390 60\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path d=\"M10 150 Q 200 40 390 120\" fill=\"none\" stroke=\"#f1ece3\" stroke-width=\"1\" opacity=\"0.4\"/><circle cx=\"280\" cy=\"110\" r=\"45\" fill=\"url(#s6d1e5ada5952_gold)\"/><circle cx=\"280\" cy=\"110\" r=\"35\" fill=\"#0a0f1d\"/><path d=\"M280 80 L280 140 M260 100 L300 100 M265 120 L295 120\" stroke=\"#f0c867\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"60\" r=\"6\" fill=\"#f1ece3\"/><circle cx=\"140\" cy=\"30\" r=\"8\" fill=\"#f0c867\"/><circle cx=\"220\" cy=\"40\" r=\"5\" fill=\"#38bdf8\"/><polygon points=\"0,220 400,220 400,240 0,240\" fill=\"#0f172a\"/></svg>"
-  }
+  "immagine_query": ""
  },
  "defe80834fb505279c9d975c3b2ca02687a227b3": {
   "titolo": "Nuovo governo in Israele guidato da Eisenkot",
@@ -345,7 +293,7 @@
   "immagine_query": "Giorgia Meloni",
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
   }

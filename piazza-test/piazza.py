@@ -61,7 +61,7 @@ CONFIG_PREDEFINITA = {
         "batch_size": 15,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 30,
-        "max_svg_per_giro": 20,
+        "max_svg_per_giro": 0,
         "media_attivi": True,
     },
 }
@@ -341,7 +341,7 @@ def tema_da_parole(testo, sez):
 
 ART = {"europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina", "manovra": "manovra",
        "partiti": "partiti", "sondaggi": "sondaggi", "russia": "russia", "israele": "israele",
-       "digitale": "digitale", "giustizia": "parlamento", "esteri": "globo"}
+       "digitale": "digitale", "giustizia": "giustizia", "esteri": "globo"}
 
 
 # ------------------------------------------------------------------ AI (Gemini API o locale)
@@ -388,7 +388,8 @@ MEDIA_SCARTA = (
     "logo", "flag_of", "flag ", "bandiera", "coat_of_arms", "stemma",
     "emblem", "seal", "icon", "map", "mappa", "locator", "diagram",
     "chart", "graph", "blank", "screenshot", "signature", "firma",
-    "autograph", "wikinews", "commons-logo",
+    "autograph", "wikinews", "commons-logo", "consiglio_regionale",
+    "floatplane", "skyline",
 )
 _NO_QUERY = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "da", "in",
@@ -403,8 +404,12 @@ _NO_QUERY = {
 _ALIAS_QUERY = {"ue": "European Union", "fbi": "FBI", "nato": "NATO", "ceo": ""}
 
 
+def _chiave_foto(url):
+    return (url or "").split("?", 1)[0].rsplit("/", 1)[-1].lower()
+
+
 def _media_valida(url, etichetta, w, h, usate):
-    if not url or not url.startswith("https://") or url in usate:
+    if not url or not url.startswith("https://") or url in usate or _chiave_foto(url) in usate:
         return False
     if w < 420 or h < 240:
         return False
@@ -746,12 +751,11 @@ class AI:
         righe = "\n".join(f"[{i}] {tit} — {taglia(rias, 140)}" for i, (_, tit, rias) in enumerate(elementi))
         prompt = (
             "Per ciascuna notizia [0], [1], ... indica `immagine_query`: 2-3 parole chiave esatte per cercare una FOTO "
-            "reale su Wikipedia/Wikimedia del protagonista principale, luogo concreto o istituzione della notizia "
-            "(usa sempre nome completo per persone, es. 'Giorgia Meloni', 'Sergio Mattarella', 'Palazzo Montecitorio', "
-            "'European Parliament hemicycle', 'Jensen Huang', 'Vladimir Putin', 'Gadi Eisenkot', 'Alice Weidel', "
-            "'Donald Trump'; varia soggetto se più notizie parlano della stessa persona, es. luogo o altro leader). "
-            "Se la notizia è astratta (manovra, condono, social, tassi) o non ha un soggetto fotografabile univoco, "
-            'lascia "".\n'
+            "reale su Wikipedia/Wikimedia SOLO se la notizia ha un protagonista specifico con nome completo "
+            "(es. 'Giorgia Meloni', 'Sergio Mattarella', 'Matteo Salvini', 'Donald Trump', 'Vladimir Putin', "
+            "'Jensen Huang', 'Carlo Calenda', 'Gadi Eisenkot', 'Alice Weidel') oppure un palazzo/istituzione iconica "
+            "(es. 'Palazzo Montecitorio', 'Palazzo Madama', 'Palazzo del Quirinale', 'European Parliament hemicycle', "
+            "'Knesset'). Se parla di meteo, disastri, leggi astratte, partiti generici o soggetti incerti, lascia \"\".\n"
             'Rispondi solo con JSON: {"risultati": [{"indice": 0, "immagine_query": "..."}]}\n\nNotizie:\n' + righe
         )
         corpo = {
@@ -812,7 +816,7 @@ class AI:
             "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di giudizio, non copiare il titolo di nessuna testata\n"
             "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia del protagonista, luogo o oggetto concreto della notizia (es. 'Giorgia Meloni', 'European Parliament Brussels', 'Jensen Huang', 'Quirinale Roma'); lascia stringa vuota \"\" se la notizia è astratta e rende meglio un'illustrazione editoriale\n"
+            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo (es. 'Giorgia Meloni', 'Donald Trump', 'Jensen Huang') o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle', 'Knesset'); altrimenti lascia stringa vuota \"\"\n"
             'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}]}\n\n'
             "Notizie:\n" + "\n\n".join(blocchi)
         )
@@ -875,7 +879,7 @@ class AI:
             "giudizio, non copiare il titolo di nessuna testata\n"
             "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia del protagonista, luogo o oggetto concreto della notizia; lascia stringa vuota \"\" se astratta\n"
+            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle'); altrimenti lascia stringa vuota \"\"\n"
             'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}\n\nArticoli:\n' + righe
         )
         if self.tipo == "gemini":
@@ -1029,7 +1033,7 @@ def aggiorna(cfg, scrivi_stato=True):
     chiamate = 0
     foto_usate = set()
     svg_fatti = 0
-    max_svg = int(cfg["ai"].get("max_svg_per_giro", 20))
+    max_svg = int(cfg["ai"].get("max_svg_per_giro", 0))
     for x in scelte:
         testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
         scritto = None
@@ -1052,14 +1056,16 @@ def aggiorna(cfg, scrivi_stato=True):
 
         entry = ai.cache.get(chiave) if (ai.tipo and chiave) else None
         media = entry.get("media") if entry else None
-        if media and (media.get("tipo") != "foto" or media.get("url") not in foto_usate):
+        if media and media.get("tipo") == "svg":
+            media = None
+        if media and (media.get("tipo") != "foto" or _chiave_foto(media.get("url")) not in foto_usate):
             if media.get("tipo") == "foto":
-                foto_usate.add(media["url"])
+                foto_usate.add(_chiave_foto(media["url"]))
         elif media_attivi:
             q = entry.get("immagine_query") if (entry and "immagine_query" in entry) else _query_da_titolo(x["titolo"])
             media = cerca_foto_wikimedia(q, foto_usate) if q else None
             if media:
-                foto_usate.add(media["url"])
+                foto_usate.add(_chiave_foto(media["url"]))
             elif ai.tipo == "gemini" and svg_fatti < max_svg:
                 media = ai.genera_svg(x["id"], x["titolo"], x["riassunto"], x["tema"])
                 svg_fatti += 1

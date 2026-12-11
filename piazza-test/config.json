@@ -15,7 +15,7 @@
   "batch_size": 15,
   "pausa_secondi": 13,
   "max_chiamate_per_giro": 30,
-  "max_svg_per_giro": 20,
+  "max_svg_per_giro": 0,
   "media_attivi": true
  }
 }
