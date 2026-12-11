@@ -1,0 +1,18 @@
+{
+ "_nota": "Valutazioni pubbliche di enti esterni sull'orientamento delle testate, usate dal criterio 'Valutazioni esterne' (peso 35%) della scheda testata. Chiave = id di fonti.json. voto: da -2 (sinistra) a +2 (destra). Aggiungere solo giudizi verificati, con link e data. Ricontrollare ogni 6 mesi.",
+ "scala_mbfc": {"Left": -2, "Left-Center": -1, "Least Biased": 0, "Right-Center": 1, "Right": 2},
+ "verificato_il": "2026-12-11",
+ "testate": {
+  "ansa": [{"fonte": "Media Bias Fact Check", "giudizio": "Least Biased", "voto": 0, "aggiornata": "2025-08-02", "link": "https://mediabiasfactcheck.com/agenzia-nazionale-stampa-associata-ansa/"}],
+  "corriere": [{"fonte": "Media Bias Fact Check", "giudizio": "Least Biased", "voto": 0, "aggiornata": "2026-11-09", "link": "https://mediabiasfactcheck.com/corriere-della-sera/"}],
+  "open": [{"fonte": "Media Bias Fact Check", "giudizio": "Least Biased", "voto": 0, "aggiornata": "2026-02-05", "link": "https://mediabiasfactcheck.com/open-bias-and-credibility/"}],
+  "repubblica": [{"fonte": "Media Bias Fact Check", "giudizio": "Left-Center", "voto": -1, "aggiornata": "2024-02-13", "link": "https://mediabiasfactcheck.com/la-repubblica/"}],
+  "stampa": [{"fonte": "Media Bias Fact Check", "giudizio": "Left-Center", "voto": -1, "aggiornata": "2024-02-13", "link": "https://mediabiasfactcheck.com/la-stampa/"}],
+  "fatto": [{"fonte": "Media Bias Fact Check", "giudizio": "Left-Center", "voto": -1, "aggiornata": "2024-04-26", "link": "https://mediabiasfactcheck.com/il-fatto-quotidiano-bias/"}],
+  "post": [{"fonte": "Media Bias Fact Check", "giudizio": "Left-Center", "voto": -1, "aggiornata": "2025-01-27", "link": "https://mediabiasfactcheck.com/il-post-bias-and-credibility/"}],
+  "sole24": [{"fonte": "Media Bias Fact Check", "giudizio": "Right-Center", "voto": 1, "aggiornata": "2024-12-24", "link": "https://mediabiasfactcheck.com/il-sole-24-ore-bias-and-credibility/"}],
+  "giornale": [{"fonte": "Media Bias Fact Check", "giudizio": "Right-Center", "voto": 1, "aggiornata": "2024-12-24", "link": "https://mediabiasfactcheck.com/il-giornale/"}],
+  "tempo": [{"fonte": "Media Bias Fact Check", "giudizio": "Right", "voto": 2, "aggiornata": "2026-09-20", "link": "https://mediabiasfactcheck.com/il-tempo-bias-and-credibility/"}],
+  "verita": [{"fonte": "Media Bias Fact Check", "giudizio": "Right", "voto": 2, "aggiornata": "2024-02-24", "link": "https://mediabiasfactcheck.com/la-verita-bias/"}]
+ }
+}

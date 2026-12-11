@@ -2041,6 +2041,12 @@ def aggiorna(cfg, scrivi_stato=True):
     else:
         log(f"Controllo doppioni: {len(pool)} schede candidate, nessun doppione trovato")
 
+    if smista_eseguito:
+        try:
+            registra_storico(notizie, adesso)
+        except Exception as e:  # noqa: BLE001 - lo storico non deve mai fermare il giro
+            log("storico testate non aggiornato:", e.__class__.__name__, e)
+
     scelte = scegli(notizie, adesso, cfg)
 
     if ai.tipo in ("gemini", "riserva"):
@@ -2175,6 +2181,10 @@ def aggiorna(cfg, scrivi_stato=True):
         "ai": ai.nome(),
         "notizie": scelte,
     }
+    try:
+        dati["schede"] = calcola_schede(fonti, carica_json(STORICO, {}), carica_json(ESTERNE, {}), adesso)
+    except Exception as e:  # noqa: BLE001 - senza schede la pagina funziona lo stesso
+        log("schede testate non calcolate:", e.__class__.__name__, e)
     salva_json(DATI, dati)
     if scrivi_stato:
         with open(STATO, "w", encoding="utf-8") as f:
@@ -2186,6 +2196,149 @@ def aggiorna(cfg, scrivi_stato=True):
     log(f"aggiornato: {len(unici)} articoli, {len(scelte)} notizie in pagina, "
         f"{len(attive)}/{len(fonti)} testate attive, modelli: {mod_usati}, "
         f"chiamate AI {ai.chiamate_effettuate}/{ai.max_chiamate} (tentativi {ai.tentativi_totali}) ({ora() - t0:.0f}s)")
+
+
+# ------------------------------------------------------------------ scheda testata (griglia di Astra)
+# Cinque criteri con pesi fissi. Ogni criterio dà un voto da -2 (sinistra) a +2 (destra); la stima è la media
+# pesata dei soli criteri che hanno già dati. Linguaggio ed editoriali li valuterà l'AI (non ancora attivi).
+STORICO = os.path.join(BASE, "storico_testate.json")
+ESTERNE = os.path.join(BASE, "valutazioni_esterne.json")
+POLITICI = os.path.join(BASE, "politici.json")
+GIORNI_STORICO = 30
+MIN_GIORNI_SELEZIONE = 7
+MIN_NOTIZIE_SELEZIONE = 10
+PESI_GRIGLIA = {"esterne": 35, "linguaggio": 20, "selezione": 20, "editoriali": 15, "trattamento": 10}
+POS_ORIENTAMENTO = {"sx": -2, "csx": -1, "c": 0, "cdx": 1, "dx": 2}
+
+
+def etichetta_voto(v):
+    if v is None:
+        return None
+    return "sx" if v < -1.5 else "csx" if v < -0.5 else "c" if v <= 0.5 else "cdx" if v <= 1.5 else "dx"
+
+
+def _regex_nomi(nomi):
+    alt = "|".join(re.escape(n) for n in sorted(set(nomi), key=len, reverse=True) if n)
+    return re.compile(r"(?<!\w)(?:%s)(?!\w)" % alt) if alt else None
+
+
+def _bandiera_politici(titolo, re_m, re_o):
+    b = ""
+    if re_m and re_m.search(titolo or ""):
+        b += "m"
+    if re_o and re_o.search(titolo or ""):
+        b += "o"
+    return b
+
+
+def registra_storico(notizie, adesso, politici=None, percorso=None):
+    """Annota per oggi quali testate hanno raccontato ogni notizia politica (almeno 2 testate)
+    e se il loro titolo nomina maggioranza (m) o opposizione (o). Tiene gli ultimi GIORNI_STORICO+5 giorni."""
+    percorso = percorso or STORICO
+    politici = politici if politici is not None else carica_json(POLITICI, {})
+    re_m, re_o = _regex_nomi(politici.get("maggioranza", [])), _regex_nomi(politici.get("opposizione", []))
+    storico = carica_json(percorso, {})
+    giorni = storico.setdefault("giorni", {})
+    oggi = datetime.fromtimestamp(adesso, timezone.utc).strftime("%Y-%m-%d")
+    g = giorni.setdefault(oggi, {})
+    for x in notizie:
+        nomi = {}
+        for v in x.get("fonti", []):
+            nomi[v["nome"]] = _bandiera_politici(v.get("titolo", ""), re_m, re_o)
+        if len(nomi) < 2:
+            continue
+        agenzia = next((v for v in x["fonti"] if v["nome"] in ("ANSA", "AGI", "Adnkronos", "LaPresse")), x["fonti"][0])
+        voce = g.setdefault(x["id"], {"t": taglia(agenzia.get("titolo", ""), 110), "sez": x.get("sez", "it"), "f": {}})
+        voce["f"].update(nomi)
+    for k in sorted(giorni)[:-(GIORNI_STORICO + 5)]:
+        giorni.pop(k, None)
+    salva_json(percorso, storico)
+    return storico
+
+
+def calcola_schede(fonti, storico, esterne, adesso):
+    """Una scheda per testata con i cinque criteri. Restituisce {nome: scheda}."""
+    giorni_tutti = sorted((storico or {}).get("giorni", {}))[-GIORNI_STORICO:]
+    storie = {}  # stessa notizia su più giorni = una sola notizia (testate unite)
+    for d in giorni_tutti:
+        for gid, v in storico["giorni"][d].items():
+            s = storie.setdefault(gid, {"t": v.get("t", ""), "f": {}, "d": d})
+            for nome, flag in v.get("f", {}).items():
+                s["f"][nome] = "".join(sorted(set(s["f"].get(nome, "") + flag)))
+            s["d"] = d
+    n_giorni = len(giorni_tutti)
+    recenti = set(giorni_tutti[-7:])
+    orient = {f["nome"]: f.get("orientamento", "c") for f in fonti}
+    coperte = {nome: {k for k, v in storie.items() if nome in v["f"]} for nome in orient}
+
+    def lato(o):
+        return "L" if o in ("sx", "csx") else "R" if o in ("cdx", "dx") else "C"
+
+    tot_m = sum(1 for v in storie.values() for b in v["f"].values() if "m" in b)
+    tot_o = sum(1 for v in storie.values() for b in v["f"].values() if "o" in b)
+    media_magg = round(100 * tot_m / (tot_m + tot_o)) if (tot_m + tot_o) else None
+
+    schede = {}
+    for f in fonti:
+        nome = f["nome"]
+        mie = coperte[nome]
+        crit = {}
+
+        # 1. valutazioni esterne
+        val = [e for e in (esterne or {}).get("testate", {}).get(f["id"], []) if isinstance(e.get("voto"), (int, float))]
+        crit["esterne"] = {"voto": round(sum(e["voto"] for e in val) / len(val), 2) if val else None,
+                           "fonti": [{k: e.get(k, "") for k in ("fonte", "giudizio", "aggiornata", "link")} for e in val]}
+
+        # 2. selezione delle notizie: somiglianza delle scelte con le testate di sinistra e di destra
+        sim = {}
+        for altro, c in coperte.items():
+            if altro == nome or not c or lato(orient[altro]) == "C":
+                continue
+            u = mie | c
+            sim[altro] = len(mie & c) / len(u) if u else 0.0
+        sL = [j for a, j in sim.items() if lato(orient[a]) == "L"]
+        sR = [j for a, j in sim.items() if lato(orient[a]) == "R"]
+        mL = sum(sL) / len(sL) if sL else 0.0
+        mR = sum(sR) / len(sR) if sR else 0.0
+        voto_sel = None
+        if n_giorni >= MIN_GIORNI_SELEZIONE and len(mie) >= MIN_NOTIZIE_SELEZIONE and (mL + mR) > 0:
+            voto_sel = round(max(-2.0, min(2.0, 2 * (mR - mL) / (mR + mL))), 2)
+        ignorate = []
+        for k, v in storie.items():
+            if v["d"] not in recenti or nome in v["f"] or len(v["f"]) < 4:
+                continue
+            lati = [lato(orient.get(a, "c")) for a in v["f"]]
+            ignorate.append({"t": v["t"], "n": len(v["f"]), "L": lati.count("L"), "C": lati.count("C"), "R": lati.count("R")})
+        ignorate.sort(key=lambda x: -x["n"])
+        crit["selezione"] = {"voto": voto_sel, "coperte": len(mie), "totali": len(storie),
+                             "sim_sx": round(100 * mL), "sim_dx": round(100 * mR),
+                             "vicine": [a for a, _ in sorted(sim.items(), key=lambda x: -x[1])[:3] if sim[a] > 0],
+                             "ignorate": ignorate[:2] if mie else []}
+
+        # 3-4. linguaggio ed editoriali: li valuterà l'AI una volta a settimana (non ancora attivi)
+        crit["linguaggio"] = {"voto": None}
+        crit["editoriali"] = {"voto": None}
+
+        # 5. trattamento: per ora solo lo spazio nei titoli, il tono non è misurato -> nessun voto
+        m = sum(1 for k in mie if "m" in storie[k]["f"][nome])
+        o = sum(1 for k in mie if "o" in storie[k]["f"][nome])
+        crit["trattamento"] = {"voto": None, "magg": m, "opp": o, "media_magg": media_magg}
+
+        con_voto = {c: crit[c]["voto"] for c in PESI_GRIGLIA if crit[c]["voto"] is not None}
+        peso = sum(PESI_GRIGLIA[c] for c in con_voto)
+        stima = round(sum(v * PESI_GRIGLIA[c] for c, v in con_voto.items()) / peso, 2) if peso else None
+        if not val and len(con_voto) < 2:
+            stima, peso = None, 0  # un solo criterio misurato da noi è troppo poco per pubblicare una stima
+        if (len(con_voto) >= 4 and n_giorni >= GIORNI_STORICO and len(val) >= 2
+                and all(abs(v - stima) <= 1 for v in con_voto.values())):
+            solidita = "molto"
+        elif len(con_voto) >= 2 and n_giorni >= 14:
+            solidita = "abbastanza"
+        else:
+            solidita = "poco"
+        schede[nome] = {"stima": stima, "etichetta": etichetta_voto(stima), "peso_usato": peso,
+                        "solidita": solidita, "giorni": n_giorni, "criteri": crit}
+    return schede
 
 
 def ciclo(cfg):

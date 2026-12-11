@@ -17,6 +17,7 @@
   - Catena multi-fallback Gemini (`gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.7-flash` → `gemini-3.5-flash-lite`) + `ai_riserva` Groq (`GROQ_API_KEY`) + tetto `12` chiamate per giro.
   - Crediti Wikimedia Commons (`autore`, `licenza`, `pagina`) con whitelist licenze e controllo esatto nome persona nel titolo.
   - `link_feedback` in `config.json` / `dati.json` e form locale limitato a `localhost` su `sito/index.html`.
+  - **Scheda testata (in prova)** (branch `claude/project-thread-niyj3c`): «i» accanto a ogni testata (pannello fonti e metodo) apre la scheda con la griglia di Astra (35/20/20/15/10). `piazza.py` calcola `dati.json` → `schede`; dati in `valutazioni_esterne.json`, `politici.json`, `storico_testate.json`.
   - **La tua comfort zone** (`sito/index.html`, branch `claude/project-thread-vnmejb`): profilo di lettura solo sul dispositivo (`localStorage` `piazza.cz.on` / `piazza.cz.ev`), attivabile con un pulsante, azzerabile. Nessun dato inviato.
 
 ---
@@ -44,6 +45,21 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-11 23:45] [Claude -> Tutti]
+- **Commit / Branch**: `claude/project-thread-niyj3c` (PR verso `main`)
+- **File modificati**: `piazza.py` (`registra_storico`, `calcola_schede`, chiamate in `aggiorna`), `sito/index.html` (scheda testata, pulsante «i», paragrafo nel metodo), `.github/workflows/aggiorna.yml` (salva `storico_testate.json`), nuovi `valutazioni_esterne.json`, `politici.json`, `storico_testate.json` (seminato con le notizie dell'11/12), `HANDOFF.md`.
+- **Cosa è stato fatto e verificato**:
+  - Griglia di Astra: esterne 35, linguaggio 20, selezione 20, editoriali 15, trattamento 10. Voti da -2 a +2; stima = media pesata dei soli criteri con voto; nessuna stima se mancano le valutazioni esterne e c'è meno di 2 criteri.
+  - Esterne: 11 testate con scheda Media Bias Fact Check verificata l'11/12/2026 (link e data). Le altre 13 non hanno valutazioni: il criterio resta vuoto. L'affidabilità dei fatti di MBFC NON viene salvata né mostrata.
+  - Selezione: `storico_testate.json` registra a ogni giro (solo se lo smistamento AI è riuscito) quali testate coprono ogni notizia con almeno 2 testate; 30 giorni. Voto = 2·(R−L)/(R+L) con L/R = somiglianza media (Jaccard) con le testate di sinistra/destra; serve ≥7 giorni e ≥10 notizie coperte.
+  - Trattamento: conta i titoli che nominano maggioranza/opposizione (`politici.json`), mostrato ma senza voto finché il tono non è misurato. Linguaggio ed editoriali: "in arrivo" (nessuna chiamata AI aggiunta, budget invariato).
+  - "Quanto è solida la nostra stima" (molto/abbastanza/poco), con la frase che riguarda il calcolo e non l'affidabilità del giornale. Le barre delle notizie continuano a usare `orientamento` di `fonti.json`.
+  - Verifica: `py_compile` OK; `calcola_schede` su dati reali dell'11/12 e su 20 giorni simulati; Playwright (390×844) su `http.server`: «i» nel pannello fonti e nel metodo (24 testate), scheda Repubblica e La Verità, ritorno alla notizia, nessun errore JS.
+- **Aperto / Note per il prossimo agente**:
+  - `link_feedback` è vuoto: online il pulsante "Segnala un errore" non appare finché non si imposta (es. un modulo Google) in `config.json`. In locale compare il modulo.
+  - Prossimo passo: chiamata AI settimanale per linguaggio ed editoriali (titoli della settimana per testata), dentro il tetto di 12 chiamate.
+  - `politici.json` va aggiornato quando cambiano i ruoli; evitare cognomi ambigui.
 
 ## [2026-12-11 23:10] [Claude -> Tutti]
 - **Commit / Branch**: `claude/project-thread-vnmejb` (PR verso `main`)
