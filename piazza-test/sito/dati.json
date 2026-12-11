@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797023854.6764665,
+ "aggiornato": 1797024343.178216,
  "fonti_attive": 22,
  "fonti_totali": 24,
  "copertura": {
@@ -187,7 +187,7 @@
    "sez": "it",
    "n": 7,
    "prima": 1796907614.0,
-   "ultima": 1797023854.6764665,
+   "ultima": 1797024343.178216,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -250,7 +250,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797023854.6764665
+     "quando": 1797024343.178216
     }
    ],
    "blocco": "giorno",
@@ -405,7 +405,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1797001487.0,
-   "ultima": 1797023854.6764665,
+   "ultima": 1797024343.178216,
    "fonti": [
     {
      "nome": "Il Tempo",
@@ -432,7 +432,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797023854.6764665
+     "quando": 1797024343.178216
     }
    ],
    "blocco": "ultimora",
@@ -474,56 +474,6 @@
    "titolo_di": null,
    "tema": "altro",
    "art": "fisco"
-  },
-  {
-   "id": "af4cdcf09dbe",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796996940.0,
-   "ultima": 1797022059.0,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo SAE (Alberto Leonardis)",
-     "titolo": "Quindicenne accoltella il compagno e una prof, poi fugge nelle campagne",
-     "link": "https://www.lastampa.it/cronaca/2026/12/11/news/urbania_studente_accoltella_compagno_ferisce_insegnante-15825206/",
-     "quando": 1796996940.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Atreju, lezione di Valditara alla sinistra: blinda Natale, identità e integrazione. La scuola educhi al merito, non all’indottrinamento",
-     "link": "https://www.secoloditalia.it/2026/12/atreju-lezione-di-valditara-alla-sinistra-blinda-natale-identita-e-integrazione-la-scuola-educhi-al-merito-non-allindottrinamento/",
-     "quando": 1797007219.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Altra lezione choc a scuola: “Governo di ignoranti”",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjhZb2w4eE1tVVhTdUVmamNVd3dETEt4ZDR6alVzUVFaWmdfUVVidFdyc09PVEZxS01Zc2MyWDcxcWZMZ1JLUm9VZExQTjRJeFBzeXJfS3UwRmZFNmlXWlpaVmpjUEhpQmdxWVhHN1k4VmpyRmdXYlMycVQ3cUtyTW81bGowYU10MGcxMG42bmZKaGx5SUNDcg?oc=5",
-     "quando": 1797022059.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Urbino, studente accoltella compagno e docente; Valditara interviene sul caso",
-   "riassunto": "A Urbino uno studente quindicenne ha ferito un compagno e una professoressa a scuola prima di fuggire, ma i feriti sono fuori pericolo. Il ministro Valditara riferisce che il ragazzo frequentava siti violenti, mentre altre testate riportano il suo intervento ad Atreju sulla scuola.",
-   "titolo_di": null,
-   "tema": "altro",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Giuseppe_Valditara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "Ministero dell’Istruzione",
-    "licenza": "CC BY 3.0 it",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Valditara.jpg",
-    "ritratto": false
-   }
   },
   {
    "id": "d2930b1b592b",
