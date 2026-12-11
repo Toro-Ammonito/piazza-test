@@ -1,78 +1,16 @@
 {
- "aggiornato": 1796974084.9239147,
+ "aggiornato": 1796985140.373633,
  "fonti_attive": 13,
  "fonti_totali": 20,
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "eea0f842f56d",
+   "id": "9326ec775df6",
    "sez": "it",
    "n": 4,
-   "prima": 1796890546.0,
-   "ultima": 1796974084.9239147,
+   "prima": 1796924692.0,
+   "ultima": 1796975404.0,
    "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Meloni, la proposta di bilancio Ue non è ricevibile, accordo lontano",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/meloni-la-proposta-di-bilancio-ue-non-e-ricevibile-accordo-lontano_d0c529b6-90c9-43b1-b4a0-3c7fb3f4d094.html",
-     "quando": 1796890546.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
-     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
-     "quando": 1796928457.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-     "quando": 1796930505.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "Bilancio Ue, Meloni alla Camera: la proposta attuale non è ricevibile",
-   "riassunto": "Secondo quanto riportato dalle testate, la presidente del Consiglio Giorgia Meloni ha dichiarato alla Camera che l'attuale proposta sul bilancio dell'Unione europea non è ricevibile per l'Italia.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "9ff1d62f3f25",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796890800.0,
-   "ultima": 1796928060.0,
-   "fonti": [
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Meloni: ok al prestito a Kiev ma limitato al 2027. La premier attacca il M5s, bagarre al Senato",
-     "link": "https://www.ilsole24ore.com/art/meloni-proposta-bilancio-ue-non-e-ricevibile-accordo-lontano-AJA7pWhC",
-     "quando": 1796890800.0
-    },
     {
      "nome": "Open",
      "orientamento": "c",
@@ -96,28 +34,76 @@
      "titolo": "Bagarre al Senato, scontro con i 5 stelle e Meloni chiude anzitempo la replica",
      "link": "https://www.tgcom24.mediaset.it/2026/video/bagarre-al-senato-scontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_119988064-02k.shtml",
      "quando": 1796928060.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
+     "quando": 1796975404.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "europa",
+   "art": "sicurezza"
+  },
+  {
+   "id": "a7d6d8761da6",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796927880.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
+     "quando": 1796928457.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+     "quando": 1796930505.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "Scontro tra Meloni e M5S al Senato durante le comunicazioni sul Consiglio europeo",
-   "riassunto": "In Senato si è acceso uno scontro tra Giorgia Meloni e il Movimento 5 Stelle durante le comunicazioni sul Consiglio europeo. Dopo l'intervento di Dolores Bevilacqua, la premier ha replicato citando Roberto Scarpinato e ha chiuso in anticipo la seduta.",
-   "titolo_di": null,
-   "tema": "parlamento",
-   "art": "sicurezza",
+   "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+   "riassunto": "",
+   "titolo_di": "AGI",
+   "tema": "manovra",
+   "art": "europa",
    "media": {
     "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Giorgia_Meloni_at_the_Special_European_Council_-_2024_%2805%29.jpg/960px-Giorgia_Meloni_at_the_Special_European_Council_-_2024_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "credito": "Wikimedia",
-    "ritratto": true
+    "ritratto": false
    }
   },
   {
    "id": "560f720bdce9",
    "sez": "it",
    "n": 3,
-   "prima": 1796856131.0,
-   "ultima": 1796974084.9239147,
+   "prima": 1796930735.0,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "Domani",
@@ -141,7 +127,7 @@
      "base": "Stima interna",
      "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
      "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "giorno",
@@ -157,7 +143,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796883600.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -173,7 +159,7 @@
      "base": "Stima interna",
      "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -188,7 +174,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796958000.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -204,7 +190,7 @@
      "base": "Stima interna",
      "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -215,48 +201,11 @@
    "art": "ucraina"
   },
   {
-   "id": "e8babd499dde",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796938543.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Calenda contro tutti, strappa applausi ad Atreju: “Io non mi metto con il Campo Largo perché i 5 Stelle sono la peggiore iattura della storia di questo Paese”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/calenda-contro-tutti-strappa-applausi-ad-atreju-io-non-mi-metto-con-il-campo-largo-perche-i-5-stelle-sono-la-peggiore-iattura-della-storia-di-questo-paese/8599172/",
-     "quando": 1796938543.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
-     "link": "https://tg24.sky.it/politica/2026/12/05/meloni-atreju-2026",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Atreju a Roma, gli interventi di Giorgia Meloni e Carlo Calenda",
-   "riassunto": "Secondo Sky TG24, la premier Giorgia Meloni ha aperto la kermesse di Fratelli d'Italia annunciando un intervento da 2,5 miliardi per le bollette e criticando il campo largo. Il Fatto Quotidiano riporta invece l'intervento di Carlo Calenda, che dal palco di Atreju ha attaccato sia il Movimento 5 Stelle sia i sovranisti.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "energia",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Carlo_Calenda_2022_%28cropped%29.jpg/960px-Carlo_Calenda_2022_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
    "id": "698651c4dedd",
    "sez": "it",
    "n": 2,
    "prima": 1796928235.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "ANSA",
@@ -272,7 +221,7 @@
      "base": "Stima interna",
      "titolo": "Condono, da silenzio assenso a scadenze: come funzionerebbe",
      "link": "https://tg24.sky.it/politica/video/2026/12/03/condono-come-funzionerebbe-1145012",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -287,7 +236,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796891119.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "Domani",
@@ -311,7 +260,7 @@
      "base": "Stima interna",
      "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -328,11 +277,42 @@
    }
   },
   {
-   "id": "3bb0d7ab25a4",
+   "id": "dd4d356d0588",
    "sez": "it",
    "n": 2,
+   "prima": 1796929481.0,
+   "ultima": 1796981922.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
+     "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
+     "quando": 1796929481.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
+     "quando": 1796981922.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
+   "riassunto": "",
+   "titolo_di": "AGI",
+   "tema": "europa",
+   "art": "giustizia"
+  },
+  {
+   "id": "3bb0d7ab25a4",
+   "sez": "it",
+   "n": 3,
    "prima": 1796928680.0,
-   "ultima": 1796967360.0,
+   "ultima": 1796977360.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -349,6 +329,14 @@
      "titolo": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
      "link": "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/",
      "quando": 1796967360.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "David Gatti, chi è il 21enne che ha confessato l’omicidio di Riccardo Argint a Milano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/omicidio-riccardo-argint-david-gatti-milano-notizie/8599336/",
+     "quando": 1796977360.0
     }
    ],
    "blocco": "ultimora",
@@ -356,7 +344,7 @@
    "riassunto": "",
    "titolo_di": "Domani",
    "tema": "giustizia",
-   "art": "giustizia",
+   "art": "governo",
    "media": {
     "tipo": "foto",
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Riccardo_Ricc%C3%B2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -396,158 +384,379 @@
    "art": "governo"
   },
   {
-   "id": "ecd39b751e7b",
+   "id": "6c5891610c94",
    "sez": "it",
    "n": 2,
-   "prima": 1796857260.0,
-   "ultima": 1796939630.0,
+   "prima": 1796932009.0,
+   "ultima": 1796947200.0,
    "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Sì agli aiuti, ma condizionati, Meloni si allontana da Kiev",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
+     "quando": 1796932009.0
+    },
     {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Campo largo in ordine sparso, niente unità in aula su Kiev: “Adesso non è una priorità”",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/campo_largo_niente_unita_aula_kiev-425784036/?rss",
-     "quando": 1796857260.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Campo largo in ordine sparso, Conte insiste su stop armi a Kiev",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/campo-largo-in-ordine-sparso-conte-insiste-su-stop-armi-a-kiev_db0954a2-2016-487c-a06f-12ec364e71aa.html",
-     "quando": 1796939630.0
+     "titolo": "L’ultimatum di Meloni ai vice per frenare le liti a destra: “Dl aiuti a Kiev entro l’anno o urne”",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/ultimatum_vicepremier_aiuti_kiev_urne-425786871/?rss",
+     "quando": 1796947200.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Opposizione divisa in aula sull'Ucraina: nessuna risoluzione comune",
-   "riassunto": "Secondo quanto riportato da la Repubblica e ANSA, i partiti di opposizione non hanno raggiunto una posizione unitaria in Parlamento sulla questione ucraina, portando ad astensioni incrociate. Mentre Giuseppe Conte ribadisce la contrarietà all'invio di armi a Kiev, Elly Schlein sollecita uno sforzo unitario in vista di un nuovo incontro tra i capigruppo.",
-   "titolo_di": null,
-   "tema": "partiti",
+   "titolo": "Sì agli aiuti, ma condizionati, Meloni si allontana da Kiev",
+   "riassunto": "",
+   "titolo_di": "Domani",
+   "tema": "ucraina",
    "art": "ucraina"
   },
   {
-   "id": "5a2555cae608",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796926412.0,
-   "ultima": 1796938608.0,
+   "id": "5a748c9e31ec",
+   "sez": "es",
+   "n": 8,
+   "prima": 1796934930.0,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
-     "nome": "Il Fatto Quotidiano",
+     "nome": "Domani",
      "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni contro Scarpinato, Pirondini (M5s) alla premier: “Viene in Senato e attacca un eroe antimafia, lei è una fascista”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/pirondini-m5s-a-meloni-ha-attaccato-un-simbolo-dellantimafia-si-chiama-squadrismo-lei-e-una-fascista/8598990/",
-     "quando": 1796926412.0
+     "base": "Stima interna",
+     "titolo": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario",
+     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
+     "quando": 1796934930.0
     },
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
+     "nome": "Il Post",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
-     "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
-     "quando": 1796929481.0
+     "titolo": "Il partito ultraortodosso che ha portato Eisenkot al governo di Israele",
+     "link": "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
+     "quando": 1796936352.0
     },
     {
      "nome": "AGI",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
-     "quando": 1796938608.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Tensione al Senato tra Meloni e M5S sul caso Scarpinato",
-   "riassunto": "Durante la replica sul Consiglio Europeo in Senato, la presidente del Consiglio Giorgia Meloni ha criticato il Movimento 5 Stelle in merito al caso Scarpinato. Le parole della premier hanno provocato la protesta dei senatori pentastellati, generando momenti di tensione in Aula.",
-   "titolo_di": null,
-   "tema": "parlamento",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palazzo_Madama_%28Roma%29.jpg/960px-Palazzo_Madama_%28Roma%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "221d821978f9",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796932272.0,
-   "ultima": 1796937480.0,
-   "fonti": [
+     "titolo": "Eisenkot sente Trump e rilancia l'alleanza tra Israele e Stati Uniti",
+     "link": "https://www.agi.it/estero/news/2026-12-11/israele-eisenkot-trump-40380394/",
+     "quando": 1796968907.0
+    },
     {
-     "nome": "Il Fatto Quotidiano",
+     "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Il Milan travolge il Sunderland, goleada per Juventus e Atalanta: bianconeri primi in Europa League",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/europa-league-conference-risultati-juventus-milan-atalanta-nuova-classifica-oggi/8599039/",
-     "quando": 1796932272.0
+     "titolo": "Israele, chi entra e chi esce: ecco la squadra di Eisenkot",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_nuovo_governo_eisenkot_chi_entra_e_chi_esce-425786660/?rss",
+     "quando": 1796973196.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Eisenkot al Muro del Pianto: \"Un dovere portare unità tra il popolo\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml",
+     "quando": 1796974654.0
     },
     {
      "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Tris al Sunderland, tutto facile per il Milan",
-     "link": "https://www.lastampa.it/sport/2026/12/10/news/tris_al_sunderland_tutto_facile_per_il_milan-15824459/",
-     "quando": 1796937480.0
+     "titolo": "Israele, da Trump alla leva: i primi passi del governo Eisenkot",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
+     "quando": 1796974980.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Eisenkot riunisce il primo cdm, 'momento molto difficile per Israele'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/eisenkot-riunisce-il-primo-cdm-momento-molto-difficile-per-israele_255ed86e-373f-4a23-a019-542f0587374a.html",
+     "quando": 1796981260.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Israele, Eisenkot al Muro del Pianto: \"Un dovere portare l'unità tra il popolo\". LIVE",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
+     "quando": 1796985140.373633
     }
    ],
-   "blocco": "ultimora",
-   "titolo": "Risultati positivi per le squadre italiane nelle coppe europee",
-   "riassunto": "Diverse formazioni italiane hanno ottenuto ampie vittorie nei rispettivi incontri internazionali. I risultati consolidano le posizioni delle squadre nelle classifiche dei tornei.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa"
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Eisenkot sente Trump e rilancia l'alleanza tra Israele e Stati Uniti",
+   "riassunto": "",
+   "titolo_di": "AGI",
+   "tema": "israele",
+   "art": "esteri"
   },
   {
-   "id": "0c5e6962734a",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796927775.0,
-   "ultima": 1796933264.0,
+   "id": "a43a511e5462",
+   "sez": "es",
+   "n": 5,
+   "prima": 1796940180.0,
+   "ultima": 1796985140.373633,
    "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Un’auto è esplosa nel centro di Kiev, 4 morti: ipotesi attentato. Un’altra notte di attacchi russi",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+     "quando": 1796940180.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Missili russi su Kiev e Dnipro dopo le parole di Putin. Almeno 4 morti",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+     "quando": 1796971143.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Sindaco Kiev, 'auto esplode nel centro della città, ci sono vittime'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/sindaco-kiev-auto-esplode-nel-centro-della-citta-ci-sono-vittime_1e26ae20-375b-4f3f-a76e-1ff287965c4c.html",
+     "quando": 1796982274.0
+    },
     {
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/scarpinato-meloni-stragi-92-notizie/8599016/",
-     "quando": 1796927775.0
+     "titolo": "Ucraina, auto esplode nel centro di Kiev: “Ci sono almeno 4 morti”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/esplosione-auto-kiev-vittime-notizie/8599459/",
+     "quando": 1796982843.0
     },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Guerra Ucraina, sindaco Kiev: \"Auto esplode nel centro della città, ci sono vittime\". LIVE",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Missili russi su Kiev e Dnipro dopo le parole di Putin. Almeno 4 morti",
+   "riassunto": "",
+   "titolo_di": "AGI",
+   "tema": "ucraina",
+   "art": "sicurezza"
+  },
+  {
+   "id": "582cc7f9d896",
+   "sez": "es",
+   "n": 5,
+   "prima": 1796976014.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Il primo ciclone sulle Maldive dopo quasi 150 anni",
+     "link": "https://www.agi.it/estero/news/2026-12-11/maldive-ciclone-kaani-evacuazioni-turismo-40380968/",
+     "quando": 1796976014.0
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Ciclone sulle Maldive, non accadeva da 150 anni. Oltre 5.000 evacuati",
+     "link": "https://www.ilsole24ore.com/art/ciclone-maldive-non-accadeva-150-anni-oltre-5000-evacuati-AJNQLpiC",
+     "quando": 1796977320.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Maldive, il ciclone Kaani e un’altra tempesta gemella si abbattono sugli atolli: perché è un evento rarissimo",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/maldive_ciclone_kaani_e_tempesta_gemella_si_abbattono_su_atolli_perche_e_evento_rarissimo-425787469/?rss",
+     "quando": 1796979621.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "“Sono in mezzo all’uragano Kaani alle Maldive. È stata una notte di grande apprensione, soprattutto quando sei su un isolotto circondato dal mare”: il video…",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sono-in-mezzo-alluragano-kaani-alle-maldive-e-stata-una-notte-di-grande-apprensione-soprattutto-quando-sei-su-un-isolotto-circondato-dal-mare-il-video-esclusivo-atollo-ari-sud-ciclone/8599343/",
+     "quando": 1796979624.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Ciclone Kaani colpisce le Maldive: evacuate oltre 5mila persone, danni e mareggiate",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/ciclone-kaani-maldive",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Il primo ciclone sulle Maldive dopo quasi 150 anni",
+   "riassunto": "",
+   "titolo_di": "AGI",
+   "tema": "esteri",
+   "art": "clima",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Mal%C3%A9.jpg/960px-Mal%C3%A9.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credito": "Wikimedia",
+    "ritratto": false
+   }
+  },
+  {
+   "id": "18d9896eeac1",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796857260.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Slitta il divieto sui social per gli under 13: “Va avvisata prima la Ue”. I suggerimenti del Colle",
+     "link": "https://www.repubblica.it/politica/2026/12/10/news/divieto_social_minori_slittamento_ue_mattarella-425783743/?rss",
+     "quando": 1796857260.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Uk, divieto social per i minori under 16 da maggio 2027: cosa cambia",
+     "link": "https://tg24.sky.it/mondo/2026/12/09/uk-divieto-social-minori-under-16-2027",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Stretta sui social per i minori tra rinvii in Italia e nuove norme nel Regno Unito",
+   "riassunto": "In Italia il divieto di accesso ai social per gli under 13 slitta di alcuni mesi per consentire la notifica preventiva all'Unione Europea. Nel Regno Unito è invece previsto dal maggio 2027 il blocco per i minori di 16 anni, salvo la rimozione di funzioni come lo scorrimento infinito.",
+   "titolo_di": null,
+   "tema": "digitale",
+   "art": "sicurezza"
+  },
+  {
+   "id": "188d6e027b0c",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796984519.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Bonelli: “Primarie laceranti, imperdonabile andare divisi”. Renzi a Conte: “Basta bandierine”",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/?rss",
+     "quando": 1796984519.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Bonelli: \"Andare uniti alle elezioni\"",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/bonelli-andare-uniti-alle-elezioni-1146756",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Bonelli: “Primarie laceranti, imperdonabile andare divisi”. Renzi a Conte: “Basta bandierine”",
+   "riassunto": "",
+   "titolo_di": "la Repubblica",
+   "tema": "ucraina",
+   "art": "partiti"
+  },
+  {
+   "id": "0dfab8a14ba0",
+   "sez": "es",
+   "n": 3,
+   "prima": 1796909187.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
     {
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "Attacco a Scarpinato: Meloni copre i pm di Caltanissetta",
-     "link": "https://www.editorialedomani.it/idee/commenti/meloni-m5s-attacco-scarpinato-mafia-appalti-pm-di-caltanissetta-stetuuht",
-     "quando": 1796933264.0
+     "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
+     "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
+     "quando": 1796916129.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Barnier, 'sarebbe utile un Consiglio europeo per la difesa'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
+     "quando": 1796926754.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”",
-   "riassunto": "",
-   "titolo_di": "Il Fatto Quotidiano",
-   "tema": "partiti",
-   "art": "sicurezza"
+   "titolo": "Verso il Consiglio europeo del 17 e 18 dicembre, rimandati bilancio e fondi a Kiev",
+   "riassunto": "Il presidente Antonio Costa ha annunciato che il Consiglio europeo del 17 e 18 dicembre sarà una riunione breve, rinviando le discussioni su bilancio e prestito all'Ucraina. In Italia Giorgia Meloni ha tenuto le comunicazioni alla Camera in vista del vertice.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "giustizia",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg/960px-Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "credito": "Wikimedia",
+    "ritratto": true
+   }
   },
   {
-   "id": "da546b01bfe1",
+   "id": "e59ff780f16f",
    "sez": "es",
-   "n": 6,
-   "prima": 1796934032.0,
-   "ultima": 1796974084.9239147,
+   "n": 2,
+   "prima": 1796969640.0,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
-     "nome": "La Verità",
-     "orientamento": "dx",
+     "nome": "La Stampa",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Israele, Gadi Eisenkot è il nuovo premier: domani il passaggio di consegne con Bibi",
-     "link": "https://www.laverita.info/mondo/israele-eisenkot-premier",
-     "quando": 1796934032.0
+     "titolo": "Libano, la rabbia di Hezbollah per le strade di Beirut. “Terre e uliveti, abbiamo perso tutto”",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/news/libano_hezbollah_beirut_protesta-15824658/",
+     "quando": 1796969640.0
     },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Libano, continua la protesta dei sostenitori di Hezbollah",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/11/protesta-sostenitori-hezbollah-libano-beirut-1146766",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Libano, la rabbia di Hezbollah per le strade di Beirut. “Terre e uliveti, abbiamo perso tutto”",
+   "riassunto": "",
+   "titolo_di": "La Stampa",
+   "tema": "partiti",
+   "art": "partiti"
+  },
+  {
+   "id": "272d42526f9a",
+   "sez": "es",
+   "n": 4,
+   "prima": 1796940539.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
     {
      "nome": "AGI",
      "orientamento": "c",
@@ -557,20 +766,12 @@
      "quando": 1796940539.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
+     "nome": "La Stampa",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html",
-     "quando": 1796952581.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Iran, Trump torna all'attacco: \"I dem vogliono ritirarsi proprio quando stiamo per vincere\" | Israele, oggi la fiducia al governo Eisenkot",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-10-dicembre_119961250-202602k.shtml",
-     "quando": 1796967730.0
+     "titolo": "Israele, una svolta radicale per il Paese",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
+     "quando": 1796958000.0
     },
     {
      "nome": "la Repubblica",
@@ -584,13 +785,12 @@
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Al via governo Eisenkot in Israele, Iran: \"Sconfitto Netanyahu, macellaio di Gaza\". LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796974084.9239147
+     "titolo": "Israele, il governo Eisenkot ottiene la fiducia alla Knesset",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/11/israele-governo-eisenkot-fiducia-1146755",
+     "quando": 1796985140.373633
     }
    ],
-   "blocco": "giorno",
-   "pos": 1,
+   "blocco": "ultimora",
    "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
    "riassunto": "",
    "titolo_di": "AGI",
@@ -604,73 +804,50 @@
    }
   },
   {
-   "id": "7449ce9f0958",
+   "id": "c0dbb297b2c0",
    "sez": "es",
-   "n": 5,
-   "prima": 1796909176.0,
-   "ultima": 1796958000.0,
+   "n": 3,
+   "prima": 1796934443.0,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
-     "nome": "ANSA",
-     "orientamento": "c",
+     "nome": "Il Post",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Bilancio Ue rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/bilancio-ue-rinviato-a-nuovo-summit-dei-27-a-meta-gennaio_98082c9c-85d7-4467-8e3a-b463156c217a.html",
-     "quando": 1796909176.0
+     "titolo": "Gadi Eisenkot è il nuovo primo ministro di Israele",
+     "link": "https://www.ilpost.it/2026/12/10/eisenkot-primo-ministro-israele/",
+     "quando": 1796934443.0
     },
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Bilancio Ue rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.tgcom24.mediaset.it/mondo/bilancio-ue-rinviato-meta-gennaio_119977350-202602k.shtml",
-     "quando": 1796909580.0
+     "titolo": "Israele, chi sono i 24 ministri di Eisenkot: da Liberman a Lapid, fino all'ex capo dello Shin Bet",
+     "link": "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml",
+     "quando": 1796943185.0
     },
     {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Consiglio europeo, la discussione sul bilancio rinviata a gennaio. Ma si rischia la paralisi",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/bilancio_ue_consiglio_europeo_costa_sanchez_macron_meloni-425785585/?rss",
-     "quando": 1796915214.0
-    },
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Ue, bilancio rinviato a nuovo summit dei 27 a metà gennaio",
-     "link": "https://www.ilsole24ore.com/art/ue-bilancio-rinviato-nuovo-summit-27-meta-gennaio-AJTmN2hC",
-     "quando": 1796917620.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Bilancio Ue, salta il summit: “Siamo nel caos totale”. Rinviati i fondi all’Ucraina",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
-     "quando": 1796958000.0
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Israele, chi sono i 24 ministri del nuovo governo di Gadi Eisenkot",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/israele-ministri-governo-eisenkot",
+     "quando": 1796985140.373633
     }
    ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Rinviata a metà gennaio la discussione sul bilancio dell'Unione europea",
-   "riassunto": "Il Consiglio europeo ha deciso di rinviare a metà gennaio il vertice sul bilancio comunitario 2028-2034. La decisione è stata presa dal presidente Costa in seguito alla richiesta del premier spagnolo Sanchez.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/960px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": false
-   }
+   "blocco": "ultimora",
+   "titolo": "Gadi Eisenkot è il nuovo primo ministro di Israele",
+   "riassunto": "",
+   "titolo_di": "Il Post",
+   "tema": "israele",
+   "art": "esteri"
   },
   {
    "id": "345f6b77e2b1",
    "sez": "es",
    "n": 4,
    "prima": 1796900496.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "ANSA",
@@ -702,175 +879,22 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
-   "blocco": "giorno",
-   "pos": 3,
+   "blocco": "ultimora",
    "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
    "riassunto": "",
    "titolo_di": "ANSA",
    "tema": "ucraina",
-   "art": "russia"
-  },
-  {
-   "id": "9e773dbddc3a",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796851231.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Il Post",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "A Marine Le Pen non va di imparare l’inglese",
-     "link": "https://www.ilpost.it/2026/12/09/marine-le-pen-inglese/",
-     "quando": 1796851231.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Marine Le Pen spacca il centrodestra. Tajani: Ue a rischio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/07/marine-le-pen-spacca-il-centrodestra-tajani-se-vince-lei-a-rischio-leuropa-1146000",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Le dichiarazioni di Marine Le Pen su Europa e lingua francese",
-   "riassunto": "Marine Le Pen ha espresso la volontà che un presidente francese parli la propria lingua, rifiutando di imparare l'inglese. Le sue proposte per un cambiamento politico a Bruxelles hanno inoltre suscitato reazioni e dibattiti nel centrodestra italiano.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/960px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "18d9896eeac1",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796857260.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Slitta il divieto sui social per gli under 13: “Va avvisata prima la Ue”. I suggerimenti del Colle",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/divieto_social_minori_slittamento_ue_mattarella-425783743/?rss",
-     "quando": 1796857260.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Uk, divieto social per i minori under 16 da maggio 2027: cosa cambia",
-     "link": "https://tg24.sky.it/mondo/2026/12/09/uk-divieto-social-minori-under-16-2027",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Stretta sui social per i minori tra rinvii in Italia e nuove norme nel Regno Unito",
-   "riassunto": "In Italia il divieto di accesso ai social per gli under 13 slitta di alcuni mesi per consentire la notifica preventiva all'Unione Europea. Nel Regno Unito è invece previsto dal maggio 2027 il blocco per i minori di 16 anni, salvo la rimozione di funzioni come lo scorrimento infinito.",
-   "titolo_di": null,
-   "tema": "digitale",
    "art": "sicurezza"
-  },
-  {
-   "id": "0dfab8a14ba0",
-   "sez": "es",
-   "n": 3,
-   "prima": 1796909187.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
-     "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
-     "quando": 1796916129.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Barnier, 'sarebbe utile un Consiglio europeo per la difesa'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
-     "quando": 1796926754.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Verso il Consiglio europeo del 17 e 18 dicembre, rimandati bilancio e fondi a Kiev",
-   "riassunto": "Il presidente Antonio Costa ha annunciato che il Consiglio europeo del 17 e 18 dicembre sarà una riunione breve, rinviando le discussioni su bilancio e prestito all'Ucraina. In Italia Giorgia Meloni ha tenuto le comunicazioni alla Camera in vista del vertice.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "giustizia",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg/960px-Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "e9e1c459aee5",
-   "sez": "es",
-   "n": 3,
-   "prima": 1796938021.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Raid russo su Kiev, 'colpito il ponte Yuzhny'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html",
-     "quando": 1796966316.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Missili russi su Kiev e Dnipro dopo le parole di Putin. Almeno 4 morti",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1796971143.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Guerra Ucraina, raid russi su Dnipro e Kiev: 4 morti. Colpito il ponte Yuzhny. LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Raid russo su Kiev, 'colpito il ponte Yuzhny'",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "ucraina"
   },
   {
    "id": "1e48c209a124",
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "AGI",
@@ -886,7 +910,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -907,7 +931,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796940949.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "ANSA",
@@ -923,7 +947,7 @@
      "base": "Stima interna",
      "titolo": "Terremoto in Venezuela di magnitudo 4,3 al largo di Naiguatá",
      "link": "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -934,89 +958,11 @@
    "art": "clima"
   },
   {
-   "id": "d4712f1e2f05",
-   "sez": "es",
-   "n": 4,
-   "prima": 1796935428.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
-     "quando": 1796935428.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Svolta in Israele, nasce il fragile governo di Eisenkot",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
-     "quando": 1796943033.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Israele, una svolta radicale per il Paese",
-     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Svolta in Israele, il governo Eisenkot ottiene la fiducia con 58 voti a favore",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/israele-governo-eisenkot-voto-fiducia-netanyahu",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Svolta in Israele, nasce il fragile governo di Eisenkot",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "israele",
-   "art": "esteri"
-  },
-  {
-   "id": "92e97ccca7ad",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796928120.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
-     "link": "https://www.lastampa.it/esteri/2026/12/10/news/crans_montana_nuovo_mandato_di_arresto_per_jacques_moretti-15824318/",
-     "quando": 1796928120.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/crans-montana-jacques-moretti-mandato-arresto",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Canton Vallese, nuovo mandato di arresto per Jacques Moretti",
-   "riassunto": "La procura del Cantone del Vallese ha emesso un nuovo mandato di arresto nei confronti di Jacques Moretti per il timore che possa fuggire. Il provvedimento verrebbe eseguito nel caso in cui l'uomo, attualmente detenuto da agosto per un altro procedimento, venisse scarcerato.",
-   "titolo_di": null,
-   "tema": "giustizia",
-   "art": "giustizia"
-  },
-  {
    "id": "de3742f1eb5c",
    "sez": "es",
    "n": 4,
    "prima": 1796907164.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "ANSA",
@@ -1048,7 +994,7 @@
      "base": "Stima interna",
      "titolo": "Dario Amodei è l'uomo dell'anno 2026 per Time",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
@@ -1065,11 +1011,50 @@
    }
   },
   {
+   "id": "46cd842685bc",
+   "sez": "es",
+   "n": 3,
+   "prima": 1796967751.0,
+   "ultima": 1796985140.373633,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Attacco russo su periferia di Kiev, due morti e sei feriti",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_b0601ac4-db12-4ec7-961c-04bc37b8f916.html",
+     "quando": 1796967751.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Guerra Ucraina, attacco russo su Kiev: due morti e sei feriti | Mosca: \"Intercettati 482 droni ucraini durante la notte\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
+     "quando": 1796983816.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Zaporizhzhia, palazzo in fiamme dopo raid russo: due feriti",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/10/guerra-ucraina-raid-russo-zaporizhzhia-feriti-1146625",
+     "quando": 1796985140.373633
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Attacco russo su periferia di Kiev, due morti e sei feriti",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
    "id": "80267e532304",
    "sez": "es",
-   "n": 2,
+   "n": 3,
    "prima": 1796907663.0,
-   "ultima": 1796974084.9239147,
+   "ultima": 1796985140.373633,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -1080,102 +1065,28 @@
      "quando": 1796907663.0
     },
     {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Maldive colpite da un ciclone per la prima volta in 150 anni",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/maldive_colpite_da_un_ciclone_per_la_prima_volta_in_150_anni-425787096/?rss",
+     "quando": 1796964591.0
+    },
+    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "titolo": "Sri Lanka il ciclone “gemello” Kaani si intensifica",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/maldive-ciclone-kaani-1146563",
-     "quando": 1796974084.9239147
+     "quando": 1796985140.373633
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Il ciclone Kaani colpisce lo Sri Lanka",
-   "riassunto": "Il ciclone Kaani ha investito lo Sri Lanka provocando decine di migliaia di persone coinvolte. La perturbazione si sta ora muovendo verso le Maldive.",
-   "titolo_di": null,
+   "titolo": "Sri Lanka travolto dal ciclone Kaani: oltre 23mila persone coinvolte",
+   "riassunto": "",
+   "titolo_di": "Tgcom24",
    "tema": "esteri",
    "art": "clima"
-  },
-  {
-   "id": "241c481e74bd",
-   "sez": "es",
-   "n": 3,
-   "prima": 1796887245.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Putin alla conferenza di fine anno: «Il nostro obiettivo è conquistare il Donetsk»",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-raid-russi-energia-negoziati-pace-usa-putin-conferenza-stampa-xx1u8kca",
-     "quando": 1796887245.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Putin: \"In Ucraina la conquista del Donetsk è l'obiettivo principale\"",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/russia-putin-in-ucraina-la-conquista-del-donetsk-e-l-obiettivo-principale-_119987598-02k.shtml",
-     "quando": 1796927640.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Putin: Russia sta avanzando, obiettivo conquista Donetsk",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Conferenza di fine anno di Putin: l'obiettivo resta la conquista del Donetsk",
-   "riassunto": "Durante la sua tradizionale conferenza stampa di fine anno a Mosca, il presidente Vladimir Putin ha ribadito che la conquista della regione di Donetsk è l'obiettivo principale in Ucraina. L'incontro si è concentrato in larga parte sull'andamento del conflitto.",
-   "titolo_di": null,
-   "tema": "ucraina",
-   "art": "ucraina",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "20ca4b278c41",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796897040.0,
-   "ultima": 1796974084.9239147,
-   "fonti": [
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Colombia, droni contro l'elicottero del presidente: una vittima",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/colombia-droni-conto-l-elicottero-del-presidente-una-vittima_119970089-02k.shtml",
-     "quando": 1796897040.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Colombia, attacco con drone all'elicottero del presidente De la Espriella: morta una donna",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
-     "quando": 1796974084.9239147
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Colombia, attacco con droni contro l'elicottero del presidente",
-   "riassunto": "Un attacco con droni ha colpito l'elicottero del presidente colombiano Abelardo de la Espriella a Pasto, causando una vittima e un ferito grave. Gli Stati Uniti hanno condannato l'accaduto offrendo supporto.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg/960px-Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
   }
  ]
 }

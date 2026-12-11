@@ -1,6 +1,6 @@
-Controllo del 11/12/2026 07:28
+Controllo del 11/12/2026 10:32
 
-OK   ANSA                     it   19 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     it   16 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   45 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
@@ -14,8 +14,8 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                it   63 articoli  https://www.lastampa.it/rss/copertina.xml
-OK   La Stampa                es   63 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                it   61 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                es   39 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      it   25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Fatto Quotidiano      es   25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
@@ -27,7 +27,7 @@ OK   Domani                   es  100 articoli  https://www.editorialedomani.it/
 NO   il manifesto             it  https://ilmanifesto.it/sezioni/politica/feed: HTTPError HTTP Error 404: Not Found; https://ilmanifesto.it/sezioni/politica: nessun feed trovato nella pagina
 NO   il manifesto             es  https://ilmanifesto.it/sezioni/internazionale/feed: HTTPError HTTP Error 404: Not Found; https://ilmanifesto.it/sezioni/internazionale: nessun feed trovato nella pagina
 OK   Il Sole 24 Ore           it   37 articoli  https://www.ilsole24ore.com/rss/italia--politica.xml
-OK   Il Sole 24 Ore           es    9 articoli  https://www.ilsole24ore.com/rss/mondo.xml
+OK   Il Sole 24 Ore           es   10 articoli  https://www.ilsole24ore.com/rss/mondo.xml
 NO   il Giornale              it  https://www.ilgiornale.it/feed/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/sezioni/politica.html: HTTPError HTTP Error 404: Not Found
 NO   il Giornale              es  https://www.ilgiornale.it/feed/esteri.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/sezioni/esteri.html: nessun feed trovato nella pagina
 OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/rss/politica.xml
