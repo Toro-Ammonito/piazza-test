@@ -1,15 +1,15 @@
 {
- "aggiornato": 1796947067.2324543,
- "fonti_attive": 14,
+ "aggiornato": 1796947744.6253388,
+ "fonti_attive": 13,
  "fonti_totali": 20,
- "ai": null,
+ "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
    "id": "eea0f842f56d",
    "sez": "it",
    "n": 4,
    "prima": 1796890546.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "ANSA",
@@ -39,222 +39,25 @@
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle. LIVE",
+     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Meloni, la proposta di bilancio Ue non è ricevibile, accordo lontano",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "manovra",
-   "art": "manovra"
-  },
-  {
-   "id": "0dfab8a14ba0",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796909187.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
-     "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
-     "quando": 1796916129.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni parla in Aula come se fosse ad Atreju: l’intervento sul Consiglio Ue diventa un attacco all’opposizione",
-     "link": "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/",
-     "quando": 1796922046.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Barnier, 'sarebbe utile un Consiglio europeo per la difesa'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
-     "quando": 1796926754.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Barnier, 'sarebbe utile un Consiglio europeo per la difesa'",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "ucraina"
-  },
-  {
-   "id": "51a288c14d18",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796878821.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni: “Aiuti a Ucraina anche nel 2027, ma non sia voce fissa nel bilancio”",
-     "link": "https://www.fanpage.it/live/giorgia-meloni-diretta-10-dicembre-comunicazioni-consiglio-europeo/",
-     "quando": 1796878821.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
-     "quando": 1796891119.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/?rss",
-     "quando": 1796937336.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Meloni: “Aiuti a Ucraina anche nel 2027, ma non sia voce fissa nel bilancio”",
-   "riassunto": "",
-   "titolo_di": "Fanpage",
-   "tema": "ucraina",
-   "art": "ucraina"
-  },
-  {
-   "id": "5ee1e5ee8579",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796883600.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni attacca il M5s su via d'Amelio: “Nessuna lezione da chi ha difeso chi depista”. Conte: “Avete i giorni contati”",
-     "link": "https://www.lastampa.it/politica/2026/12/10/diretta/meloni_camera_consiglio_europeo_news_oggi-15823378/",
-     "quando": 1796883600.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Meloni attacca il M5s su via d'Amelio: “Nessuna lezione da chi ha difeso chi depista”. Conte: “Avete i giorni contati”",
-   "riassunto": "",
-   "titolo_di": "La Stampa",
-   "tema": "manovra",
-   "art": "manovra"
-  },
-  {
-   "id": "15544cbda642",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796841508.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "condono edilizio",
-     "link": "https://www.open.online/2026/12/09/condono-edilizio-vertice-palazzo-chigi-manovra-silenzio-assenso/",
-     "quando": 1796841508.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Condono edilizio, fuori le aree a rischio idrogeologico",
-     "link": "https://tg24.sky.it/politica/video/2026/12/09/condono-edilizio-fuori-le-aree-a-rischio-idrogeologico-1146427",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "condono edilizio",
-   "riassunto": "",
-   "titolo_di": "Open",
-   "tema": "manovra",
-   "art": "manovra"
-  },
-  {
-   "id": "6b5c5caeed6a",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796840160.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Mattarella firma due provvedimenti di grazia",
-     "link": "https://www.ilsole24ore.com/art/mattarella-firma-due-provvedimenti-grazia-AJk974gC",
-     "quando": 1796840160.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Mattarella ha firmato due decreti di grazia individuale",
-     "link": "https://www.repubblica.it/politica/2026/12/09/news/mattarella_firma_due_decreti_grazia_individuale-425783737/?rss",
-     "quando": 1796844054.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Mattarella ha firmato due provvedimenti di grazia",
-     "link": "https://tg24.sky.it/politica/2026/12/09/quirinale-mattarella-provvedimenti-grazia",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Mattarella firma due provvedimenti di grazia",
-   "riassunto": "",
-   "titolo_di": "Il Sole 24 Ore",
-   "tema": "parlamento",
-   "art": "parlamento"
+   "titolo": "Bilancio Ue, Meloni alla Camera: la proposta attuale non è ricevibile",
+   "riassunto": "Secondo quanto riportato dalle testate, la presidente del Consiglio Giorgia Meloni ha dichiarato alla Camera che l'attuale proposta sul bilancio dell'Unione europea non è ricevibile per l'Italia. In vista del Consiglio europeo, la premier ha affermato che un accordo appare ancora lontano, ribadendo il sostegno all'Ucraina ma chiedendo di evitare tagli ai fondi di coesione, tutelare l'agricoltura e non introdurre…",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa"
   },
   {
    "id": "5b7b6807155b",
    "sez": "it",
    "n": 4,
    "prima": 1796820960.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -286,22 +89,23 @@
      "base": "Stima interna",
      "titolo": "Crans-Montana, Mattarella riceve superstiti e familiari",
      "link": "https://tg24.sky.it/politica/video/2026/12/09/crans-montana-mattarella-1146380",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
-   "blocco": "ultimora",
-   "titolo": "Mattarella riceve i giovani sopravvissuti di Crans-Montana: \"Ci avrete sempre vicini\"",
-   "riassunto": "",
-   "titolo_di": "AGI",
-   "tema": "digitale",
-   "art": "digitale"
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Mattarella riceve al Quirinale i sopravvissuti e i familiari di Crans-Montana",
+   "riassunto": "Il Presidente della Repubblica Sergio Mattarella ha incontrato al Quirinale i sopravvissuti e i familiari delle vittime del rogo di Crans-Montana. Durante l'incontro, avvenuto a quasi un anno dalla tragedia, il Capo dello Stato ha assicurato la vicinanza delle istituzioni.",
+   "titolo_di": null,
+   "tema": "altro",
+   "art": "parlamento"
   },
   {
    "id": "c89acd8073dc",
    "sez": "it",
    "n": 4,
    "prima": 1796856131.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -333,22 +137,202 @@
      "base": "Stima interna",
      "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
      "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Manovra, confronto nella maggioranza su condono e Superbonus",
+   "riassunto": "Secondo ANSA e Sky TG24, nella maggioranza manca ancora un'intesa sul condono edilizio previsto nella legge di Bilancio. La Stampa e Sky TG24 riferiscono inoltre che il governo ha presentato un emendamento per fermare la stretta sul Superbonus.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "manovra"
+  },
+  {
+   "id": "5ee1e5ee8579",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796883600.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Meloni attacca il M5s su via d'Amelio: “Nessuna lezione da chi ha difeso chi depista”. Conte: “Avete i giorni contati”",
+     "link": "https://www.lastampa.it/politica/2026/12/10/diretta/meloni_camera_consiglio_europeo_news_oggi-15823378/",
+     "quando": 1796883600.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "manovra",
-   "art": "manovra"
+   "titolo": "Scontro in Parlamento tra Meloni e M5s su via d'Amelio",
+   "riassunto": "Secondo La Stampa e Sky TG24, si è verificato uno scontro in Parlamento tra la premier Giorgia Meloni e il Movimento 5 Stelle sul tema di via d'Amelio. La maggioranza ha approvato la propria risoluzione sulle comunicazioni in vista del vertice Ue, respingendo i testi delle opposizioni.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento"
+  },
+  {
+   "id": "0dfab8a14ba0",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796909187.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
+     "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
+     "quando": 1796916129.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Barnier, 'sarebbe utile un Consiglio europeo per la difesa'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
+     "quando": 1796926754.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Verso il Consiglio europeo del 17 e 18 dicembre",
+   "riassunto": "Il Consiglio europeo del 17 e 18 dicembre è al centro delle comunicazioni di Giorgia Meloni alla Camera. Secondo quanto riportato da Domani, il presidente Antonio Costa ha annunciato il rinvio delle discussioni su bilancio e prestito all'Ucraina, mentre Michel Barnier ha proposto un vertice dedicato alla difesa.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa"
+  },
+  {
+   "id": "0b5b499573c3",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796891119.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
+     "quando": 1796891119.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s",
+     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/?rss",
+     "quando": 1796937336.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Meloni alla Camera sul bilancio Ue e gli aiuti all'Ucraina",
+   "riassunto": "Durante le comunicazioni alla Camera in vista del Consiglio europeo, la premier Giorgia Meloni ha espresso contrarietà all'inserimento degli aiuti all'Ucraina come voce strutturale del bilancio Ue. Il dibattito parlamentare ha registrato momenti di tensione tra la presidente del Consiglio e l'opposizione.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento"
+  },
+  {
+   "id": "15544cbda642",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796841508.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "condono edilizio",
+     "link": "https://www.open.online/2026/12/09/condono-edilizio-vertice-palazzo-chigi-manovra-silenzio-assenso/",
+     "quando": 1796841508.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Condono edilizio, fuori le aree a rischio idrogeologico",
+     "link": "https://tg24.sky.it/politica/video/2026/12/09/condono-edilizio-fuori-le-aree-a-rischio-idrogeologico-1146427",
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Riunione sul condono edilizio: escluse le aree a rischio idrogeologico",
+   "riassunto": "Secondo quanto riportato da Open, il ministro Matteo Salvini ha convocato una riunione sul condono edilizio con diversi ministri e il sottosegretario Fazzolari. Come riferisce Sky TG24, dall'incontro è emerso che le aree a rischio idrogeologico resteranno escluse.",
+   "titolo_di": null,
+   "tema": "altro",
+   "art": "parlamento"
+  },
+  {
+   "id": "6b5c5caeed6a",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796840160.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Mattarella firma due provvedimenti di grazia",
+     "link": "https://www.ilsole24ore.com/art/mattarella-firma-due-provvedimenti-grazia-AJk974gC",
+     "quando": 1796840160.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Mattarella ha firmato due decreti di grazia individuale",
+     "link": "https://www.repubblica.it/politica/2026/12/09/news/mattarella_firma_due_decreti_grazia_individuale-425783737/?rss",
+     "quando": 1796844054.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Mattarella ha firmato due provvedimenti di grazia",
+     "link": "https://tg24.sky.it/politica/2026/12/09/quirinale-mattarella-provvedimenti-grazia",
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Due decreti di grazia firmati dal presidente Mattarella",
+   "riassunto": "Il presidente della Repubblica ha concesso la grazia individuale a due persone condannate. I provvedimenti riguardano una donna condannata per sottrazione di minore all'estero e un uomo detenuto per reati legati agli stupefacenti.",
+   "titolo_di": null,
+   "tema": "giustizia",
+   "art": "parlamento"
   },
   {
    "id": "e8babd499dde",
    "sez": "it",
    "n": 2,
    "prima": 1796938543.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "Il Fatto Quotidiano",
@@ -364,31 +348,23 @@
      "base": "Stima interna",
      "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
      "link": "https://tg24.sky.it/politica/2026/12/05/meloni-atreju-2026",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Calenda contro tutti, strappa applausi ad Atreju: “Io non mi metto con il Campo Largo perché i 5 Stelle sono la peggiore iattura della storia di questo Paese”",
-   "riassunto": "",
-   "titolo_di": "Il Fatto Quotidiano",
-   "tema": "manovra",
-   "art": "manovra"
+   "titolo": "Atreju a Roma, gli interventi di Giorgia Meloni e Carlo Calenda",
+   "riassunto": "Secondo Sky TG24, la premier Giorgia Meloni ha aperto la kermesse di Fratelli d'Italia annunciando un intervento da 2,5 miliardi per le bollette e criticando il campo largo. Il Fatto Quotidiano riporta invece l'intervento di Carlo Calenda, che dal palco di Atreju ha attaccato sia il Movimento 5 Stelle sia i sovranisti.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
   },
   {
-   "id": "34e7a4eff237",
+   "id": "698651c4dedd",
    "sez": "it",
-   "n": 3,
-   "prima": 1796907967.0,
-   "ultima": 1796947067.2324543,
+   "n": 2,
+   "prima": 1796922822.0,
+   "ultima": 1796947744.6253388,
    "fonti": [
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Condono, c’è l’intesa: no silenzio-assenso con rischi idrogeologici, Giuli perde la partita sulle soprintendenze",
-     "link": "https://www.fanpage.it/politica/condono-ce-lintesa-no-silenzio-assenso-con-rischi-idrogeologici-giuli-perde-la-partita-sulle-soprintendenze/",
-     "quando": 1796907967.0
-    },
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -403,13 +379,13 @@
      "base": "Stima interna",
      "titolo": "Condono, da silenzio assenso a scadenze: come funzionerebbe",
      "link": "https://tg24.sky.it/politica/video/2026/12/03/condono-come-funzionerebbe-1145012",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Bozza condono, più tutele antisismiche, resta silenzio-assenso su vincoli paesaggio",
-   "riassunto": "",
-   "titolo_di": "ANSA",
+   "titolo": "Intesa nella maggioranza sulla bozza di condono nella manovra",
+   "riassunto": "La maggioranza ha raggiunto un'intesa su una bozza di condono edilizio legata alla manovra economica, che prevede tutele antisismiche e il silenzio-assenso sui vincoli paesaggistici. Le tempistiche indicate fissano la riattivazione delle vecchie pratiche nel 2027 e la conclusione entro la fine del 2028.",
+   "titolo_di": null,
    "tema": "manovra",
    "art": "manovra"
   },
@@ -418,7 +394,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796928120.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -434,13 +410,13 @@
      "base": "Stima interna",
      "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
      "link": "https://tg24.sky.it/mondo/2026/12/10/crans-montana-jacques-moretti-mandato-arresto",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
-   "riassunto": "",
-   "titolo_di": "La Stampa",
+   "titolo": "Canton Vallese, nuovo mandato di arresto per Jacques Moretti",
+   "riassunto": "La procura del Cantone del Vallese ha emesso un nuovo mandato di arresto nei confronti di Jacques Moretti per il timore che possa fuggire. Il provvedimento verrebbe eseguito nel caso in cui l'uomo, attualmente detenuto da agosto per un altro procedimento, venisse scarcerato.",
+   "titolo_di": null,
    "tema": "giustizia",
    "art": "parlamento"
   },
@@ -449,7 +425,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796921820.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -465,22 +441,22 @@
      "base": "Stima interna",
      "titolo": "Maldive, allerta per l'arrivo del ciclone Kaani: cosa succede",
      "link": "https://tg24.sky.it/mondo/2026/12/09/ciclone-maldive",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Maldive dal paradiso all’inferno, “noi sotto attacco del ciclone Kaani”",
-   "riassunto": "",
-   "titolo_di": "La Stampa",
-   "tema": "altro",
-   "art": "parlamento"
+   "titolo": "Maldive, allerta per l'arrivo del ciclone Kaani",
+   "riassunto": "Il ciclone Kaani si sta spostando verso le Maldive dopo aver colpito lo Sri Lanka. Le autorità hanno adottato misure di sicurezza e invitato la popolazione e i turisti a seguire le raccomandazioni.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "globo"
   },
   {
    "id": "18d9896eeac1",
    "sez": "it",
    "n": 2,
    "prima": 1796857260.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -496,15 +472,15 @@
      "base": "Stima interna",
      "titolo": "Uk, divieto social per i minori under 16 da maggio 2027: cosa cambia",
      "link": "https://tg24.sky.it/mondo/2026/12/09/uk-divieto-social-minori-under-16-2027",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Slitta il divieto sui social per gli under 13: “Va avvisata prima la Ue”. I suggerimenti del Colle",
-   "riassunto": "",
-   "titolo_di": "la Repubblica",
-   "tema": "europa",
-   "art": "europa"
+   "titolo": "Stretta sui social per i minori tra rinvii in Italia e nuove norme nel Regno Unito",
+   "riassunto": "In Italia il divieto di accesso ai social per gli under 13 slitta di alcuni mesi per consentire la notifica preventiva all'Unione Europea. Nel Regno Unito è invece previsto dal maggio 2027 il blocco per i minori di 16 anni, salvo la rimozione di funzioni come lo scorrimento infinito.",
+   "titolo_di": null,
+   "tema": "digitale",
+   "art": "digitale"
   },
   {
    "id": "ecd39b751e7b",
@@ -531,11 +507,11 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Campo largo in ordine sparso, Conte insiste su stop armi a Kiev",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "ucraina"
+   "titolo": "Opposizione divisa in aula sull'Ucraina: nessuna risoluzione comune",
+   "riassunto": "Secondo quanto riportato da la Repubblica e ANSA, i partiti di opposizione non hanno raggiunto una posizione unitaria in Parlamento sulla questione ucraina, portando ad astensioni incrociate. Mentre Giuseppe Conte ribadisce la contrarietà all'invio di armi a Kiev, Elly Schlein sollecita uno sforzo unitario in vista di un nuovo incontro tra i capigruppo.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
   },
   {
    "id": "5a2555cae608",
@@ -570,18 +546,18 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
-   "riassunto": "",
-   "titolo_di": "AGI",
-   "tema": "europa",
-   "art": "europa"
+   "titolo": "Tensione al Senato tra Meloni e M5S sul caso Scarpinato",
+   "riassunto": "Durante la replica sul Consiglio Europeo in Senato, la presidente del Consiglio Giorgia Meloni ha criticato il Movimento 5 Stelle in merito al caso Scarpinato. Le parole della premier hanno provocato la protesta dei senatori pentastellati, generando momenti di tensione in Aula.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento"
   },
   {
    "id": "a3bff72ee135",
    "sez": "es",
-   "n": 10,
+   "n": 9,
    "prima": 1796826148.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -614,14 +590,6 @@
      "titolo": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari",
      "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
      "quando": 1796935428.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
-     "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
-     "quando": 1796938856.0
     },
     {
      "nome": "La Stampa",
@@ -661,14 +629,14 @@
      "base": "Stima interna",
      "titolo": "Israele, il governo Eisenkot ottiene la fiducia alla Knesset con 58 voti a favore",
      "link": "https://tg24.sky.it/mondo/2026/12/10/israele-governo-eisenkot-voto-fiducia-netanyahu",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-   "riassunto": "",
-   "titolo_di": "AGI",
+   "titolo": "Israele, Gadi Eisenkot ottiene la fiducia della Knesset ed è premier",
+   "riassunto": "La Knesset ha approvato la fiducia al nuovo governo guidato da Gadi Eisenkot con 58 voti favorevoli e 50 contrari, segnando la fine dell'esecutivo di Benjamin Netanyahu. Il nuovo primo ministro ha giurato come quindicesimo premier di Israele.",
+   "titolo_di": null,
    "tema": "israele",
    "art": "israele"
   },
@@ -677,7 +645,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796900496.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "Il Fatto Quotidiano",
@@ -707,25 +675,25 @@
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\". LIVE",
+     "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "ucraina"
+   "titolo": "Putin dichiara la superiorità nucleare russa rispetto alla Nato",
+   "riassunto": "Secondo quanto riportato dalle testate, il presidente russo Vladimir Putin ha affermato che l'arsenale nucleare della Russia è superiore a quello dei Paesi della Nato. Le stesse fonti riferiscono che il presidente ucraino Volodymyr Zelensky ha dichiarato che Mosca pianifica l'invio di 40mila uomini a Kaliningrad.",
+   "titolo_di": null,
+   "tema": "russia",
+   "art": "russia"
   },
   {
    "id": "de3742f1eb5c",
    "sez": "es",
    "n": 4,
    "prima": 1796907164.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "ANSA",
@@ -757,23 +725,54 @@
      "base": "Stima interna",
      "titolo": "Dario Amodei è l'uomo dell'anno 2026 per Time",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "giorno",
    "pos": 3,
-   "titolo": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
-   "riassunto": "",
-   "titolo_di": "ANSA",
+   "titolo": "La rivista Time sceglie Dario Amodei come Persona dell'Anno 2026",
+   "riassunto": "L'amministratore delegato di Anthropic è stato scelto per il suo ruolo nello sviluppo dell'intelligenza artificiale e nell'analisi dei suoi rischi. Il riconoscimento arriva un anno dopo la copertina dedicata dalla rivista agli architetti dell'intelligenza artificiale.",
+   "titolo_di": null,
    "tema": "digitale",
    "art": "digitale"
+  },
+  {
+   "id": "1e48c209a124",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796884367.0,
+   "ultima": 1796947744.6253388,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
+     "link": "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/",
+     "quando": 1796884367.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
+     "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
+     "quando": 1796947744.6253388
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Iran, Trump dichiara che gli Stati Uniti sono vicini alla vittoria nel conflitto",
+   "riassunto": "Secondo quanto riportato da AGI e Sky TG24, il presidente statunitense Donald Trump ha affermato che gli Stati Uniti sono sulla buona strada per vincere il conflitto con l'Iran. Mentre Trump non esclude nuovi attacchi e chiede un accordo efficace, Sky TG24 riferisce che Teheran mantiene le forze armate in stato di massima allerta.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "globo"
   },
   {
    "id": "3102827d3904",
    "sez": "es",
    "n": 2,
    "prima": 1796940949.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "ANSA",
@@ -789,53 +788,22 @@
      "base": "Stima interna",
      "titolo": "Terremoto in Venezuela di magnitudo 4,3 al largo di Naiguatá",
      "link": "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "In Venezuela terremoto di magnitudo 4,3 al largo di Naiguatá",
-   "riassunto": "",
-   "titolo_di": "ANSA",
+   "titolo": "Scossa di terremoto di magnitudo 4,3 in Venezuela, nessun danno segnalato",
+   "riassunto": "Un sisma di magnitudo 4,3 ha colpito la costa venezuelana al largo di Naiguatá, venendo avvertito anche nella capitale Caracas. Le autorità locali hanno attivato i protocolli di sicurezza e al momento non si registrano danni significativi.",
+   "titolo_di": null,
    "tema": "esteri",
    "art": "globo"
-  },
-  {
-   "id": "1e48c209a124",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796884367.0,
-   "ultima": 1796947067.2324543,
-   "fonti": [
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
-     "link": "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/",
-     "quando": 1796884367.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\". LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796947067.2324543
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
-   "riassunto": "",
-   "titolo_di": "AGI",
-   "tema": "israele",
-   "art": "israele"
   },
   {
    "id": "80267e532304",
    "sez": "es",
    "n": 2,
    "prima": 1796907663.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -851,13 +819,13 @@
      "base": "Stima interna",
      "titolo": "Sri Lanka il ciclone “gemello” Kaani si intensifica",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/maldive-ciclone-kaani-1146563",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Sri Lanka travolto dal ciclone Kaani: oltre 23mila persone coinvolte",
-   "riassunto": "",
-   "titolo_di": "Tgcom24",
+   "titolo": "Il ciclone Kaani colpisce lo Sri Lanka",
+   "riassunto": "Il ciclone Kaani ha investito lo Sri Lanka provocando decine di migliaia di persone coinvolte. La perturbazione si sta ora muovendo verso le Maldive.",
+   "titolo_di": null,
    "tema": "esteri",
    "art": "globo"
   },
@@ -866,7 +834,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796887245.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "Domani",
@@ -898,13 +866,13 @@
      "base": "Stima interna",
      "titolo": "Putin: Russia sta avanzando, obiettivo conquista Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Putin alla conferenza di fine anno: «Il nostro obiettivo è conquistare il Donetsk»",
-   "riassunto": "",
-   "titolo_di": "Domani",
+   "titolo": "Conferenza stampa di fine anno del presidente russo Putin",
+   "riassunto": "Il presidente russo Vladimir Putin ha tenuto la sua conferenza stampa annuale affrontando vari temi internazionali. Tra gli argomenti principali è stata ribadita la situazione delle operazioni militari in Ucraina.",
+   "titolo_di": null,
    "tema": "ucraina",
    "art": "ucraina"
   },
@@ -913,7 +881,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796863143.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "ANSA",
@@ -937,22 +905,22 @@
      "base": "Stima interna",
      "titolo": "Colombia, attacco con drone all'elicottero del presidente De la Espriella: morta una donna",
      "link": "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Drone russo su centro commerciale a Chernihiv, morta una donna",
-   "riassunto": "",
-   "titolo_di": "ANSA",
-   "tema": "russia",
-   "art": "russia"
+   "titolo": "Attacchi con droni in Ucraina e Colombia",
+   "riassunto": "Un attacco con drone ha colpito la città ucraina di Chernihiv causando una vittima e numerosi feriti. Un episodio simile è avvenuto in Colombia contro l'elicottero presidenziale.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "globo"
   },
   {
    "id": "27e0e333cec5",
    "sez": "es",
    "n": 2,
    "prima": 1796931818.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "ANSA",
@@ -968,13 +936,13 @@
      "base": "Stima interna",
      "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Kast ribadisce il sostegno del Cile a 'soluzione a due Stati' per Israele e Palestina",
-   "riassunto": "",
-   "titolo_di": "ANSA",
+   "titolo": "Dichiarazioni internazionali sul Medioevo e Medio Oriente",
+   "riassunto": "Leader politici internazionali hanno espresso posizioni sul conflitto in Medio Oriente durante eventi ufficiali. Sono stati ribaditi rispettivi sostegni diplomatici e auspici di pace.",
+   "titolo_di": null,
    "tema": "israele",
    "art": "israele"
   },
@@ -983,7 +951,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796861667.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -999,22 +967,22 @@
      "base": "Stima interna",
      "titolo": "Nvidia riduce stipendio di Huang a un dollaro e lo priva di incentivi",
      "link": "https://tg24.sky.it/mondo/2026/12/10/nvidia-taglia-stipendio-huang",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
-   "riassunto": "",
-   "titolo_di": "la Repubblica",
-   "tema": "esteri",
-   "art": "globo"
+   "titolo": "Riduzione dello stipendio per il Ceo di Nvidia Huang",
+   "riassunto": "Il direttore generale di Nvidia Jensen Huang percepirà uno stipendio simbolico e rinuncerà agli incentivi in azioni. La misura rimarrà in vigore fino all'anno fiscale 2028.",
+   "titolo_di": null,
+   "tema": "digitale",
+   "art": "digitale"
   },
   {
    "id": "6d1e5ada5952",
    "sez": "es",
    "n": 2,
    "prima": 1796894100.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -1030,14 +998,14 @@
      "base": "Stima interna",
      "titolo": "La Fed alza i tassi, Trump: distruggono l'economia",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/la-fed-alza-i-tassi-trump-distruggono-leconomia-1146472",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "La Bce dopo la Fed: tra una settimana rialzo dei tassi di interesse",
-   "riassunto": "",
-   "titolo_di": "La Stampa",
-   "tema": "esteri",
+   "titolo": "Decisioni monetarie delle banche centrali",
+   "riassunto": "Le autorità monetarie internazionali hanno adottato nuove misure sui tassi di interesse provocando reazioni politiche. Gli analisti valutano ora i prossimi interventi degli istituti finanziari.",
+   "titolo_di": null,
+   "tema": "altro",
    "art": "globo"
   },
   {
@@ -1045,7 +1013,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796946781.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -1061,13 +1029,13 @@
      "base": "Stima interna",
      "titolo": "Israele, al via governo di Eisenkot: oggi voto di fiducia. Netanyahu all'opposizione",
      "link": "https://tg24.sky.it/mondo/2026/12/09/israele-nuovo-governo-eisenkot-knesset-fiducia-news",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-   "riassunto": "",
-   "titolo_di": "la Repubblica",
+   "titolo": "Nuovo governo in Israele guidato da Eisenkot",
+   "riassunto": "Il Parlamento israeliano ha votato la fiducia a un nuovo esecutivo di minoranza guidato da Gadi Eisenkot. Netanyahu passa così ufficialmente all'opposizione politica.",
+   "titolo_di": null,
    "tema": "israele",
    "art": "israele"
   },
@@ -1076,7 +1044,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796839742.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -1100,22 +1068,22 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Axios: direttore Fbi Patel in visita riservata a Mosca",
      "link": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "“Il capo dell’Fbi Kash Patel sul Boeing Usa volato a Mosca”",
-   "riassunto": "",
-   "titolo_di": "la Repubblica",
-   "tema": "ucraina",
-   "art": "ucraina"
+   "titolo": "Viaggio a Mosca del direttore dell'Fbi Patel",
+   "riassunto": "Il direttore dell'agenzia statunitense Fbi Kash Patel si è recato a Mosca per una visita riservata. Durante il viaggio avrebbe incontrato funzionari dei servizi di sicurezza russi.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "globo"
   },
   {
    "id": "3953d08dff3a",
    "sez": "es",
    "n": 2,
    "prima": 1796866740.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "AGI",
@@ -1131,22 +1099,22 @@
      "base": "Stima interna",
      "titolo": "Lady D, il Revenge Dress diventato leggenda venduto a prezzo record",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/lady-d-il-revenge-dress-diventato-leggenda-venduto-a-prezzo-record-1146435",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Il vestito della vendetta di Diana venduto per 7,9 milioni",
-   "riassunto": "",
-   "titolo_di": "AGI",
-   "tema": "manovra",
-   "art": "manovra"
+   "titolo": "Venduto all'asta il celebre abito della principessa Diana",
+   "riassunto": "Il famoso abito indossato dalla principessa Diana è stato battuto all'asta a New York. Il vestito è stato venduto per diversi milioni di dollari.",
+   "titolo_di": null,
+   "tema": "altro",
+   "art": "globo"
   },
   {
    "id": "22101512a4c4",
    "sez": "es",
    "n": 3,
    "prima": 1796843603.0,
-   "ultima": 1796947067.2324543,
+   "ultima": 1796947744.6253388,
    "fonti": [
     {
      "nome": "Domani",
@@ -1170,15 +1138,15 @@
      "base": "Stima interna",
      "titolo": "Weidel (Afd): \"Olocausto strumentalizzato contro di noi\"",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/weidel-afd-olocausto-1146322",
-     "quando": 1796947067.2324543
+     "quando": 1796947744.6253388
     }
    ],
    "blocco": "ultimora",
-   "titolo": "AfD avverte Italia e Francia: «Non finanzieremo più i debiti degli altri Stati Ue»",
-   "riassunto": "",
-   "titolo_di": "Domani",
-   "tema": "esteri",
-   "art": "globo"
+   "titolo": "Dichiarazioni della leader di Afd Alice Weidel",
+   "riassunto": "La co-presidente del partito tedesco Afd Alice Weidel ha rilasciato dichiarazioni critiche sui finanziamenti europei. Ha inoltre contestato l'uso politico delle vicende storiche legate all'Olocausto.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa"
   }
  ]
 }
