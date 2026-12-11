@@ -1,7 +1,7 @@
-Controllo del 11/12/2026 12:14
+Controllo del 11/12/2026 13:52
 
 OK   ANSA                     it   22 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   45 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   ANSA                     es   44 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
@@ -14,16 +14,16 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  61 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                gen  42 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
-NO   Fanpage                  it  https://www.fanpage.it/politica/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/politica/: HTTPError HTTP Error 403: Forbidden
-NO   Fanpage                  es  https://www.fanpage.it/esteri/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/esteri/: HTTPError HTTP Error 403: Forbidden
+OK   Fanpage                  it   39 articoli  https://www.fanpage.it/politica/feed/
+OK   Fanpage                  es   40 articoli  https://www.fanpage.it/esteri/feed/
 OK   Domani                   gen 100 articoli  https://www.editorialedomani.it/rss
 OK   il manifesto             gen  50 articoli  https://ilmanifesto.it/feed
 OK   Il Sole 24 Ore           it   37 articoli  https://www.ilsole24ore.com/rss/italia--politica.xml
-OK   Il Sole 24 Ore           es    9 articoli  https://www.ilsole24ore.com/rss/mondo.xml
+OK   Il Sole 24 Ore           es   10 articoli  https://www.ilsole24ore.com/rss/mondo.xml
 NO   il Giornale              gen https://www.ilgiornale.it/feed.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/feed/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/feed/esteri.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/: nessun feed trovato nella pagina
 OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/rss/politica.xml
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml

@@ -55,7 +55,8 @@ CONFIG_PREDEFINITA = {
         "tipo": "auto",
         "url": "",
         "modello": "",
-        "modello_fallback": "gemini-3.5-flash-lite",
+        "modello_fallback": "gemini-3.8-flash",
+        "modelli_fallback": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.5-flash-lite"],
         "modello_svg": "gemini-3.5-flash-lite",
         "api_key": "",
         "thinking_level": "LOW",
@@ -355,31 +356,50 @@ def tema_da_parole(testo, sez):
     return "esteri" if sez == "es" else "altro"
 
 
-ART = {"europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina", "manovra": "banche",
-       "partiti": "partiti", "sondaggi": "sondaggi", "russia": "russia", "israele": "esteri",
-       "digitale": "sicurezza", "giustizia": "giustizia", "esteri": "esteri", "altro": "governo"}
+COVER_LIST = [
+    "banche", "clima", "difesa", "digitale", "diplomazia", "diritti",
+    "economia_esteri", "elezioni", "energia", "esteri", "europa", "fisco",
+    "giustizia", "governo", "lavoro", "medio_oriente",
+    "parlamento", "partiti", "piazza", "russia", "sicurezza", "sondaggi",
+    "ucraina", "usa", "welfare",
+]
+
+ART = {
+    "europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina",
+    "manovra": "fisco", "partiti": "partiti", "sondaggi": "sondaggi",
+    "russia": "russia", "israele": "medio_oriente", "digitale": "digitale",
+    "giustizia": "giustizia", "esteri": "esteri", "altro": "governo",
+}
 
 PAROLE_COVER = [
-    ("clima", ["ciclon", "terremot", " sism", "allerta", "maltemp", "alluvion", "clima", "uragano", "tempesta"]),
-    ("energia", ["bollett", "energi", "gas ", "petrolio", "rinnovabil"]),
-    ("sicurezza", ["social", "minori", "under 13", "under 16", "tiktok", "smartphone", "intelligenza artificiale",
-                   "nvidia", "chip", "digitale", "cyber", "dron", "missil", "nucleare", "difesa", "nato",
-                   "esercit", "attacch", "guerra"]),
-    ("giustizia", ["giustizi", "arrest", "mandat", "procura", "magistrat", "tribunal", "grazia", "detenut",
-                   "indagat", "reato", "scarpinato", "via d'amelio"]),
-    ("sondaggi", ["sondagg", "elezion", "voto", "referendum", "seggi"]),
-    ("banche", ["manovra", "legge di bilancio", "tasse", "irpef", "pension", "fisco", "fiscale", "banch",
-                "tassi", "bce", "fed ", "inflazion", "spread", "borsa", "monetari", "mercati"]),
-    ("governo", ["condono", "edilizi", "superbonus", "palazzo chigi", "consiglio dei ministri", "quirinale", "mattarella"]),
-    ("europa", ["consiglio europeo", "bilancio ue", "bruxelles", "commissione europea", "unione europea", " ue "]),
-    ("ucraina", ["ucrain", "kiev", "kyiv", "zelensk"]),
-    ("russia", ["putin", "mosca", "cremlino", "russ"]),
-    ("partiti", ["opposizion", "maggioranz", "partit", "atreju", "schlein", "conte", "calenda", "campo largo",
-                 "congresso", "m5s", "fdi"]),
-    ("parlamento", ["parlament", "camera", "senato", "aula", "fiducia", "risoluzion"]),
-    ("esteri", ["israel", "gaza", "knesset", "netanyahu", "eisenkot", "iran", "teheran", "medio oriente",
-                "trump", "stati uniti", "washington", "esteri", "mondo"]),
+    ("clima", ["ciclon", "terremot", "terremoto", "sismico", "sisma", "alluvion", "maltemp", "clima", "climatic", "uragano", "tempesta", "siccita", "co2", "emission"]),
+    ("energia", ["bollett", "energi", "gas", "petrolio", "rinnovabil", "nucleare civile", "elettric"]),
+    ("digitale", ["digitale", "euro digitale", "portafoglio digitale", "social", "minori", "under 13", "under 16", "tiktok", "smartphone", "intelligenza artificiale", "nvidia", "chip", "privacy", "tech"]),
+    ("difesa", ["missil", "dron", "esercit", "nato", "arsenal", "nucleare", "armamenti", "difesa", "raid", "bombardament", "tank", "flotta", "militar"]),
+    ("medio_oriente", ["israel", "gaza", "netanyahu", "hamas", "eisenkot", "knesset", "cisgiordania", "hezbollah", "libano", "beirut", "iran", "teheran", "medio oriente"]),
+    ("usa", ["trump", "casa bianca", "washington", "stati uniti", "pentagono", "congresso usa", "biden", "dazi usa"]),
+    ("welfare", ["sanita", "ospedal", "medici", "scuola", "universita", "student", "pensioni", "welfare", "inps", "ricover"]),
+    ("lavoro", ["lavor", "sciopero", "sindacat", "salari", "stipend", "cassa integrazione", "licenziament", "ex ilva", "fabbric", "occupazione"]),
+    ("diritti", ["diritti", "dovere coniugale", "divorzio", "aborto", "fine vita", "parita", "lgbt", "cittadinanza", "eutanasia", "migrant", "immigraz", "mediterraneo", "scafist", "asilo", "centri in albania", "sbarchi", "rimpatri"]),
+    ("piazza", ["protest", "corteo", "manifestazion", "scioperanti", "piazza", "scontri in strada"]),
+    ("elezioni", ["elezion", "referendum", "urne", "ballottagg", "seggi", "voto regional", "voto amministrativ"]),
+    ("giustizia", ["giustizi", "arrest", "mandato di cattura", "procura", "magistrat", "tribunal", "grazia", "detenut", "indagat", "reato", "via d'amelio", "nordio", "csm"]),
+    ("sondaggi", ["sondagg", "intenzioni di voto", "swg", "ipsos", "youtrend", "consensi"]),
+    ("fisco", ["manovra", "legge di bilancio", "tasse", "irpef", "condono", "superbonus", "spalma-crediti", "superbollo", "fisco", "fiscale", "iva", "aliquot", "rottamazione"]),
+    ("banche", ["banca centrale", "banche", "tassi", "bce", "fed", "inflazion", "spread", "borsa", "monetari", "mercati", "credito", "mutui"]),
+    ("economi_ph", []),
+    ("economia_esteri", ["dazi", "commercio globale", "wto", "materie prime", "rotte marittime", "export", "importazioni", "recessione"]),
+    ("diplomazia", ["vertice", "g7", "g20", "onu", "trattato", "negoziat", "tregua", "cessate il fuoco", "ambasciat"]),
+    ("sicurezza", ["sicurezza", "polizia", "carabinieri", "terrorismo", "mafia", "criminalita", "cyber", "attacco informatico"]),
+    ("ucraina", ["ucrain", "kiev", "kyiv", "zelensk", "zaporizhzhia", "dnipro", "donbass"]),
+    ("russia", ["putin", "mosca", "cremlino", "russ", "kaliningrad", "lavrov"]),
+    ("europa", ["consiglio europeo", "bilancio ue", "parlamento ue", "consiglio ue", "bruxelles", "commissione europea", "unione europea", "ue", "von der leyen"]),
+    ("partiti", ["opposizion", "maggioranz", "partit", "campo largo", "atreju", "schlein", "conte", "calenda", "vannacci", "salvini", "forza italia", "m5s", "fdi", "pd", "lega"]),
+    ("governo", ["palazzo chigi", "consiglio dei ministri", "quirinale", "mattarella", "governo", "decreto legge", "meloni"]),
+    ("parlamento", ["parlamento", "camera", "senato", "aula", "montecitorio", "palazzo madama", "fiducia", "risoluzion"]),
+    ("esteri", ["esteri", "mondo", "colombia", "cina", "pechino", "francia", "parigi", "germania", "berlino", "londra", "regno unito"]),
 ]
+PAROLE_COVER = [(c, k) for c, k in PAROLE_COVER if c in COVER_LIST and k]
 
 INDIZI_IT = (
     "italian", "meloni", "mattarella", "parlamento italiano", "montecitorio", "palazzo madama",
@@ -413,20 +433,41 @@ def classifica_sez(titolo, riassunto, tema, sez_feed, sez_ai=None):
     return sez_feed
 
 
-def scegli_cover(titolo, riassunto, tema, sez, ultima_cover=None):
-    t = " " + senza_accenti((titolo + " " + riassunto).lower()) + " "
-    candidati = []
-    for cov, chiavi in PAROLE_COVER:
-        if any(senza_accenti(k) in t for k in chiavi):
-            candidati.append(cov)
-    if candidati:
-        for c in candidati:
-            if c != ultima_cover:
-                return c
-        return candidati[0]
+def _match_chiave_cover(testo_norm, chiave):
+    k = senza_accenti(chiave or "").strip().lower()
+    if not k:
+        return False
+    if " " not in k and len(k) <= 3:
+        return bool(re.search(rf"\b{re.escape(k)}\b", testo_norm))
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(k)}", testo_norm))
+
+
+def scegli_cover(titolo, riassunto, tema, sez, ultima_cover=None, cover_ai=None):
+    if cover_ai in COVER_LIST:
+        return cover_ai
+    t_tit = " " + senza_accenti((titolo or "").lower()) + " "
+    t_ria = " " + senza_accenti((riassunto or "").lower()) + " "
+    punteggi = []
+    for idx, (cov, chiavi) in enumerate(PAROLE_COVER):
+        score = 0
+        for k in chiavi:
+            if _match_chiave_cover(t_tit, k):
+                score += 3
+            elif _match_chiave_cover(t_ria, k):
+                score += 1
+        if score > 0:
+            punteggi.append((score, -idx, cov))
+    if punteggi:
+        punteggi.sort(reverse=True)
+        top_score, _, top_cov = punteggi[0]
+        if top_cov == ultima_cover and len(punteggi) > 1 and punteggi[1][0] >= top_score - 1:
+            return punteggi[1][2]
+        return top_cov
     base = ART.get(tema, "esteri" if sez == "es" else "governo")
-    if base == ultima_cover and sez == "it":
-        return "parlamento" if base == "governo" else "governo"
+    if base == ultima_cover:
+        if sez == "it":
+            return "parlamento" if base == "governo" else "governo"
+        return "diplomazia" if base == "esteri" else "esteri"
     return base
 
 
@@ -842,6 +883,21 @@ class AI:
         if esistenti:
             entry["links"] = esistenti[:20]
 
+    def _catena_modelli(self):
+        catena = []
+        candidati = [self.modello]
+        extra = self.cfg.get("modelli_fallback")
+        if isinstance(extra, list):
+            candidati.extend(extra)
+        fb = self.cfg.get("modello_fallback")
+        if fb:
+            candidati.append(fb)
+        for m in candidati:
+            s = str(m or "").strip()
+            if s and s not in catena:
+                catena.append(s)
+        return catena
+
     def _chiama_gemini(self, prompt, schema):
         pausa = float(self.cfg.get("pausa_secondi", 13) or 0)
         if pausa > 0 and self.ultima_chiamata > 0:
@@ -849,8 +905,9 @@ class AI:
             if attesa > 0:
                 time.sleep(attesa)
 
-        modello_corrente = self.modello
-        fallback = str(self.cfg.get("modello_fallback", "")).strip()
+        catena = self._catena_modelli()
+        if not catena:
+            return None
 
         def costruisci_corpo(mod):
             gen_cfg = {
@@ -863,10 +920,11 @@ class AI:
                 gen_cfg["thinkingConfig"] = {"thinkingLevel": tl}
             return {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen_cfg}
 
+        idx = 0
         ritentato_429 = False
         ritentato_err = False
-        usato_fallback_call = False
-        while True:
+        while idx < len(catena):
+            modello_corrente = catena[idx]
             if not self._ha_budget():
                 log(f"AI: raggiunto budget massimo di {self.max_chiamate} chiamate per giro")
                 self.bloccata_quota = True
@@ -875,7 +933,7 @@ class AI:
             corpo = costruisci_corpo(modello_corrente)
             try:
                 self.chiamate_effettuate += 1
-                r = self._post(endpoint, corpo, timeout=120, headers={"x-goog-api-key": self.api_key})
+                r = self._post(endpoint, corpo, timeout=60, headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
                 parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
@@ -886,60 +944,62 @@ class AI:
                 return dati
             except urllib.error.HTTPError as e:
                 self.ultima_chiamata = ora()
+                dettaglio = e.read().decode("utf-8", "replace")
                 if e.code == 429:
-                    if not ritentato_429:
+                    quota_zero = "limit: 0" in dettaglio
+                    if not quota_zero and not ritentato_429:
                         ritentato_429 = True
                         log(f"AI: limite 429 su {modello_corrente}, attendo 15s e riprovo")
                         time.sleep(15)
                         continue
-                    if fallback and modello_corrente != fallback:
-                        log(f"AI: quota 429 su {modello_corrente}, passo al fallback {fallback}")
-                        self.modello = fallback
-                        modello_corrente = fallback
+                    idx += 1
+                    if idx < len(catena):
+                        prossimo = catena[idx]
+                        log(f"AI: quota 429 su {modello_corrente}, passo a {prossimo}")
+                        self.modello = prossimo
+                        ritentato_429 = False
                         ritentato_err = False
                         continue
-                    dettaglio = e.read().decode("utf-8", "replace")[:240]
                     if self.riserva_key and self.riserva_url:
-                        log("AI: quota 429 anche su fallback, attivo ai_riserva per il resto del giro")
+                        log("AI: quota 429 su tutta la catena Gemini, attivo ai_riserva per il resto del giro")
                         self.usando_riserva = True
                         self.tipo = "riserva"
                         return self._chiama_riserva(prompt)
-                    log("AI: quota esaurita (HTTP 429)", dettaglio)
+                    log("AI: quota esaurita su tutta la catena Gemini (HTTP 429)", dettaglio[:240])
                     self.bloccata_quota = True
                     return None
                 if e.code in (401, 403):
-                    dettaglio = e.read().decode("utf-8", "replace")[:240]
-                    log("AI: errore HTTP", e.code, dettaglio)
+                    log("AI: errore HTTP", e.code, dettaglio[:240])
                     self.bloccata_quota = True
                     return None
                 if e.code in (500, 502, 503, 504):
                     if not ritentato_err:
                         ritentato_err = True
-                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, attendo 8s e riprovo")
-                        time.sleep(8)
+                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, attendo 6s e riprovo")
+                        time.sleep(6)
                         continue
-                    if not usato_fallback_call and fallback and modello_corrente != fallback:
-                        usato_fallback_call = True
-                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, uso fallback {fallback} per questo blocco")
-                        modello_corrente = fallback
+                    idx += 1
+                    if idx < len(catena):
+                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
+                        ritentato_err = False
                         continue
-                dettaglio = e.read().decode("utf-8", "replace")[:240]
-                log("AI: errore HTTP", e.code, dettaglio)
+                log("AI: errore HTTP", e.code, dettaglio[:240])
                 return None
             except Exception as e:  # noqa: BLE001
                 self.ultima_chiamata = ora()
                 if not ritentato_err:
                     ritentato_err = True
-                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, attendo 8s e riprovo")
-                    time.sleep(8)
+                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, attendo 6s e riprovo")
+                    time.sleep(6)
                     continue
-                if not usato_fallback_call and fallback and modello_corrente != fallback:
-                    usato_fallback_call = True
-                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, uso fallback {fallback} per questo blocco")
-                    modello_corrente = fallback
+                idx += 1
+                if idx < len(catena):
+                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
+                    ritentato_err = False
                     continue
                 log("AI: errore", e.__class__.__name__, str(e)[:120])
                 return None
+        return None
 
     def _scegli_modello_riserva(self):
         if self.riserva_modello:
@@ -1020,11 +1080,13 @@ class AI:
         riassunto = pulisci(str(dati.get("riassunto", "")))
         tema = str(dati.get("tema", "")).strip().lower()
         sez = str(dati.get("sez", "")).strip().lower()
+        cop = str(dati.get("copertina", "")).strip().lower()
         img_q = pulisci(str(dati.get("immagine_query", "")))[:80]
         if not (8 <= len(titolo) <= 140):
             return None
         out = {"titolo": taglia(titolo, 90), "riassunto": taglia(riassunto, 340),
-               "tema": tema if tema in TEMI else None, "immagine_query": img_q}
+               "tema": tema if tema in TEMI else None, "immagine_query": img_q,
+               "copertina": cop if cop in COVER_LIST else None}
         if sez in ("it", "es"):
             out["sez"] = sez
         return out
@@ -1206,8 +1268,12 @@ class AI:
             "sostiene...\"). Se le testate riportano versioni diverse dei fatti, scrivilo nel riassunto invece di scegliere.\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
             "- sez: 'it' se riguarda soprattutto la politica italiana, 'es' se riguarda soprattutto altri Paesi\n"
+            "- copertina: scegli la più adatta tra " + ", ".join(COVER_LIST) + " in base all'argomento principale della notizia "
+            "(es. usa per Stati Uniti/Trump, medio_oriente per Israele/Iran/Gaza/Libano, digitale per social/AI/tech/euro digitale, "
+            "difesa per missili/droni/NATO/guerra, fisco per manovra/tasse/condono/superbonus, diritti per diritti civili/leggi sociali, "
+            "piazza per proteste/cortei, diplomazia per vertici/G7/ONU)\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo (es. 'Giorgia Meloni', 'Donald Trump', 'Jensen Huang') o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle', 'Knesset'); altrimenti lascia stringa vuota \"\"\n"
-            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}]}\n\n'
+            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "copertina": "...", "immagine_query": "..."}]}\n\n'
             "Notizie:\n" + "\n\n".join(blocchi)
         )
         schema = {
@@ -1223,9 +1289,10 @@ class AI:
                             "riassunto": {"type": "STRING"},
                             "tema": {"type": "STRING", "enum": TEMI},
                             "sez": {"type": "STRING", "enum": ["it", "es"]},
+                            "copertina": {"type": "STRING", "enum": COVER_LIST},
                             "immagine_query": {"type": "STRING"},
                         },
-                        "required": ["indice", "titolo", "riassunto", "tema", "sez", "immagine_query"],
+                        "required": ["indice", "titolo", "riassunto", "tema", "sez", "copertina", "immagine_query"],
                     },
                 }
             },
@@ -1280,8 +1347,9 @@ class AI:
             "sostiene...\"). Se le testate riportano versioni diverse dei fatti, scrivilo nel riassunto invece di scegliere.\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
             "- sez: 'it' se riguarda soprattutto la politica italiana, 'es' se riguarda soprattutto altri Paesi\n"
+            "- copertina: scegli la più adatta tra " + ", ".join(COVER_LIST) + " in base all'argomento principale della notizia\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle'); altrimenti lascia stringa vuota \"\"\n"
-            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}\n\nArticoli:\n' + righe
+            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "copertina": "...", "immagine_query": "..."}\n\nArticoli:\n' + righe
         )
         if self.tipo in ("gemini", "riserva"):
             schema = {
@@ -1291,9 +1359,10 @@ class AI:
                     "riassunto": {"type": "STRING"},
                     "tema": {"type": "STRING", "enum": TEMI},
                     "sez": {"type": "STRING", "enum": ["it", "es"]},
+                    "copertina": {"type": "STRING", "enum": COVER_LIST},
                     "immagine_query": {"type": "STRING"},
                 },
-                "required": ["titolo", "riassunto", "tema", "sez", "immagine_query"],
+                "required": ["titolo", "riassunto", "tema", "sez", "copertina", "immagine_query"],
             }
             dati = self._chiama_json(prompt, schema)
             if not isinstance(dati, dict):
@@ -1546,7 +1615,8 @@ def aggiorna(cfg, scrivi_stato=True):
             x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], taglia(descr_fb, 260), agenzia["nome"]
             x["tema"] = tema_da_parole(testo_tutto, x["sez"])
             x["sez"] = classifica_sez(x["titolo"], testo_tutto, x["tema"], sez_smista or x["sez"], sez_smista)
-        x["art"] = scegli_cover(x["titolo"], x["riassunto"], x["tema"], x["sez"], ultima_cover)
+        x["art"] = scegli_cover(x["titolo"], x["riassunto"], x["tema"], x["sez"], ultima_cover,
+                                cover_ai=(scritto.get("copertina") if scritto else None))
 
         entry = scritto
         media = entry.get("media") if entry else None
