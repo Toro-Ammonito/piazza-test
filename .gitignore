@@ -5,6 +5,7 @@ __pycache__/
 # Chiavi e impostazioni personali: mai sul repository
 .env
 *.env
+chiave_gemini.txt
 
 # File locali creati da piazza.py
 piazza-test/feedback.jsonl

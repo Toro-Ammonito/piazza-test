@@ -260,6 +260,12 @@ def leggi_fonte(fonte, sez):
         art = leggi_feed(byte)
         if not art:
             raise ValueError("feed vuoto o non riconosciuto")
+        if "news.google.com" in url:
+            # ripiego per le testate senza RSS: Google News aggiunge " - Nome testata" al titolo
+            # e mette nel sommario solo un link, che non serve
+            for a in art:
+                a["titolo"] = re.sub(r"\s+[-–|]\s+[^-–|]{2,40}$", "", a["titolo"]).strip()
+                a["descr"] = ""
         return art
 
     for url in candidati:
@@ -791,13 +797,11 @@ class AI:
         self.riserva_key = _leggi_chiave_env(chiave_env, self.riserva_cfg) if self.riserva_cfg else ""
         self.chiamate_effettuate = 0
         self.max_chiamate = max(1, int(cfg.get("max_chiamate_ai") or cfg.get("max_chiamate_per_giro") or 12))
-        cache = carica_json(CACHE_AI, {})
-        self.cache = {k: v for k, v in cache.items()
-                      if isinstance(v, dict) and v.get("v") == VERSIONE_PROMPT}
-        scartate = len(cache) - len(self.cache)
-        if scartate:
-            log(f"AI: cache, {scartate} riassunti scritti con un prompt vecchio verranno riscritti "
-                f"(versione prompt {VERSIONE_PROMPT})")
+        self.cache = {k: v for k, v in carica_json(CACHE_AI, {}).items() if isinstance(v, dict)}
+        vecchie = sum(1 for v in self.cache.values() if not self._aggiornata(v))
+        if vecchie:
+            log(f"AI: cache, {vecchie} riassunti scritti con un prompt vecchio: verranno riscritti "
+                f"man mano che le notizie tornano in pagina (versione prompt {VERSIONE_PROMPT})")
 
     def _ha_budget(self):
         return self.chiamate_effettuate < self.max_chiamate
@@ -874,29 +878,41 @@ class AI:
     def _links_voci(self, voci):
         return sorted({v["link"].split("?")[0] for v in voci if v.get("link")})
 
+    @staticmethod
+    def _aggiornata(voce):
+        try:
+            return int(voce.get("v") or voce.get("prompt_v") or 0) >= VERSIONE_PROMPT
+        except (TypeError, ValueError):
+            return False
+
     def _trova_cache(self, gruppo_id, voci, stretto=False):
         """Cerca un riassunto già scritto per questa notizia.
 
-        stretto=True: va bene solo se il riassunto in cache copriva almeno metà degli articoli di adesso
-        (se la notizia è cresciuta molto, ad esempio dopo un'unione di doppioni, va riscritta).
+        Preferisce sempre le voci scritte con il prompt attuale.
+        stretto=True (si usa per decidere cosa riscrivere): va bene solo una voce col prompt attuale
+        che copriva almeno metà degli articoli di adesso. Le voci vecchie restano usabili come ripiego
+        (stretto=False) finché l'AI non le riscrive, così la cache si rinnova a poco a poco
+        senza superare il tetto di chiamate per giro.
         """
-        chiave = self._chiave_cache(gruppo_id, voci)
-        if chiave in self.cache:
-            return chiave, self.cache[chiave]
         links_set = set(self._links_voci(voci))
-        migliore, k_migliore, comuni_max = None, None, 0
+        migliore, k_migliore, punteggio_max = None, None, (0, 0)
         for k, v in self.cache.items():
             if not isinstance(v, dict):
                 continue
             comuni = len(links_set.intersection(v.get("links") or ()))
             if k == gruppo_id:
                 comuni = max(comuni, 1)
-            if comuni > comuni_max:
-                migliore, k_migliore, comuni_max = v, k, comuni
+            if not comuni:
+                continue
+            punteggio = (1 if self._aggiornata(v) else 0, comuni)
+            if punteggio > punteggio_max:
+                migliore, k_migliore, punteggio_max = v, k, punteggio
         if migliore is None:
             return None, None
-        if stretto and links_set and comuni_max * 2 < len(links_set):
-            return None, None
+        if stretto:
+            aggiornata, comuni = punteggio_max
+            if not aggiornata or (links_set and comuni * 2 < len(links_set)):
+                return None, None
         return k_migliore, migliore
 
     def _unisci_links(self, entry, voci):
@@ -1612,16 +1628,47 @@ def doppioni_evidenti(schede, ai):
     """Senza AI: schede con lo stesso titolo già scritto, o con un articolo in comune."""
     per_chiave, storie = {}, []
     for x in schede:
-        _, cached = ai._trova_cache(x["id"], x["fonti"])
+        chiave_c, cached = ai._trova_cache(x["id"], x["fonti"])
         chiavi = {"l:" + v["link"].split("?")[0] for v in x["fonti"]}
+        if chiave_c:
+            chiavi.add("c:" + chiave_c)
         if cached and cached.get("titolo"):
-            chiavi.add("t:" + re.sub(r"\W+", " ", senza_accenti(cached["titolo"].lower())).strip())
+            chiavi.add("t:" + titolo_normale(cached["titolo"]))
         for k in chiavi:
             per_chiave.setdefault(k, []).append(x["id"])
     for ids in per_chiave.values():
-        if len(set(ids)) >= 2:
-            storie.append(list(dict.fromkeys(ids)))
+        ids = list(dict.fromkeys(ids))
+        if len(ids) >= 2 and ids not in storie:
+            storie.append(ids)
     return storie
+
+
+def titolo_normale(t):
+    return re.sub(r"\W+", " ", senza_accenti((t or "").lower())).strip()
+
+
+def fondi_titoli_uguali(schede):
+    """Rete di sicurezza dopo la scrittura dei titoli: schede con lo stesso titolo diventano una sola."""
+    tenute, per_titolo, fuse = [], {}, 0
+    for x in sorted(schede, key=lambda x: (-x["n"], -x["ultima"])):
+        k = titolo_normale(x.get("titolo"))
+        rep = per_titolo.get(k) if k else None
+        if rep is None:
+            per_titolo[k] = x
+            tenute.append(x)
+            continue
+        per_nome = {v["nome"]: v for v in rep["fonti"]}
+        for v in x["fonti"]:
+            if v["nome"] not in per_nome or v["quando"] > per_nome[v["nome"]]["quando"]:
+                per_nome[v["nome"]] = v
+        rep["fonti"] = sorted(per_nome.values(), key=lambda v: v["quando"])
+        rep["n"] = len(rep["fonti"])
+        rep["prima"] = min(rep["prima"], x["prima"])
+        rep["ultima"] = max(rep["ultima"], x["ultima"])
+        fuse += 1
+    if fuse:
+        log(f"Doppioni con lo stesso titolo fusi dopo la scrittura: {fuse}")
+    return tenute
 
 
 def scegli(notizie, adesso, cfg, extra=0):
@@ -1774,6 +1821,8 @@ def aggiorna(cfg, scrivi_stato=True):
             scritto = ai.scrivi(x["id"], x["fonti"])
             if len(ai.cache) != prima_in_cache or scritto is None:
                 chiamate += 1
+        if scritto and not ai._aggiornata(scritto) and TITOLO_VAGO.match(senza_accenti(scritto["titolo"].lower())):
+            scritto = None  # titolo vecchio e vago: meglio il titolo di un'agenzia finché l'AI non lo riscrive
         sez_smista = x.pop("_sez_smista", None)
         if scritto:
             x["titolo"], x["riassunto"], x["titolo_di"] = scritto["titolo"], scritto["riassunto"], None
@@ -1822,6 +1871,7 @@ def aggiorna(cfg, scrivi_stato=True):
         for v in x["fonti"]:
             v.pop("descr", None)
 
+    scelte = fondi_titoli_uguali(scelte)
     scelte_finali = []
     for sez in ("it", "es"):
         sez_list = [x for x in scelte if x["sez"] == sez]
@@ -1867,7 +1917,8 @@ def aggiorna(cfg, scrivi_stato=True):
     if senza_ai:
         log(f"Attenzione: {senza_ai} notizie su {len(scelte)} mostrano il titolo di una testata invece di quello AI")
     log(f"aggiornato: {len(unici)} articoli, {len(scelte)} notizie in pagina, "
-        f"{len(attive)}/{len(fonti)} testate attive, AI: {ai.nome() or 'nessuna'} ({ora() - t0:.0f}s)")
+        f"{len(attive)}/{len(fonti)} testate attive, AI: {ai.nome() or 'nessuna'}, "
+        f"chiamate AI {ai.chiamate_effettuate}/{ai.max_chiamate} ({ora() - t0:.0f}s)")
 
 
 def ciclo(cfg):
@@ -1949,7 +2000,8 @@ def main():
         for r in leggi_tutto(fonti):
             f = r["fonte"]
             if r["url"]:
-                print(f"OK  {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}")
+                esempio = taglia(r["articoli"][0]["titolo"], 70) if r["articoli"] else ""
+                print(f"OK  {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}  | es.: {esempio}")
             else:
                 print(f"NO  {f['nome']:<24} {r['sez']}  {r['errore']}")
         ai = AI(cfg["ai"])
