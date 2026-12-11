@@ -483,10 +483,10 @@
   }
  },
  "560f720bdce9": {
-  "titolo": "La maggioranza deposita l'emendamento in manovra per l'esenzione del superbollo",
-  "riassunto": "La maggioranza ha depositato un emendamento alla manovra per eliminare il superbollo sulle auto fino a 200 kW a partire dal 2027. La misura ha scatenato polemiche tra le forze politiche, con l'opposizione che critica il provvedimento.",
+  "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
+  "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
   "tema": "manovra",
-  "immagine_query": "",
+  "immagine_query": "Giorgia Meloni",
   "copertina": "fisco",
   "sez": "it",
   "links": [
@@ -498,7 +498,16 @@
    "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
    "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/"
   ],
-  "v": 2
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
+   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+   "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
+   "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/"
+  ],
+  "v": 3
  },
  "0777b8bb1c12": {
   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
@@ -845,18 +854,23 @@
   ]
  },
  "d1cab53f4e13": {
-  "titolo": "L'Assemblea Nazionale francese approva la legge contro il dovere coniugale",
-  "riassunto": "I deputati francesi hanno votato all'unanimità la proposta che cancella il dovere coniugale nel Codice civile. Il testo passa ora all'esame del Senato per il via libera definitivo.",
+  "titolo": "L'Assemblée Nationale abolisce il dovere coniugale: sì unanime con 420 voti",
+  "riassunto": "I deputati francesi hanno approvato all'unanimità la proposta di legge che modifica il Codice civile eliminando il concetto di dovere coniugale. Il testo attende ora il via libera del Senato per sancire definitivamente che nessuno può imporre rapporti sessuali nel matrimonio.",
   "tema": "esteri",
-  "immagine_query": "Assemblee nationale",
+  "immagine_query": "Assemblée nationale",
   "copertina": "diritti",
   "sez": "es",
   "links": [
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtfU1pINEZXN2YxXzBPbjcyZUZUYzNWMGlHUlo3Qm9LYndDdGFRTUlhTkd5RjdMMFZOZTRqdUFKLThlcm5hNnJ2NG9xUGFJcjg5LXBjeDVCNkEwMjBrd1RTakVoSTg2VkVRVU1rYjU3c19INkltQ3hGNExfMHVRaGVBX2tlcjFlc0VxYlQtU0N4UWpESkFOY01vYzBWVnRhbVJRTDRpMFhPWkhVTDhaNF9ZSnZ1NWtZT1FvZWd2RmF1TWpE",
    "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/",
-   "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtfU1pINEZXN2YxXzBPbjcyZUZUYzNWMGlHUlo3Qm9LYndDdGFRTUlhTkd5RjdMMFZOZTRqdUFKLThlcm5hNnJ2NG9xUGFJcjg5LXBjeDVCNkEwMjBrd1RTakVoSTg2VkVRVU1rYjU3c19INkltQ3hGNExfMHVRaGVBX2tlcjFlc0VxYlQtU0N4UWpESkFOY01vYzBWVnRhbVJRTDRpMFhPWkhVTDhaNF9ZSnZ1NWtZT1FvZWd2RmF1TWpE"
+   "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml"
   ],
-  "v": 2
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtfU1pINEZXN2YxXzBPbjcyZUZUYzNWMGlHUlo3Qm9LYndDdGFRTUlhTkd5RjdMMFZOZTRqdUFKLThlcm5hNnJ2NG9xUGFJcjg5LXBjeDVCNkEwMjBrd1RTakVoSTg2VkVRVU1rYjU3c19INkltQ3hGNExfMHVRaGVBX2tlcjFlc0VxYlQtU0N4UWpESkFOY01vYzBWVnRhbVJRTDRpMFhPWkhVTDhaNF9ZSnZ1NWtZT1FvZWd2RmF1TWpE",
+   "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/",
+   "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml"
+  ],
+  "v": 3
  },
  "967ed88002a3": {
   "titolo": "Accordo tra Parlamento e Consiglio Ue su euro e portafoglio digitale",
@@ -1157,27 +1171,33 @@
   "v": 2
  },
  "cc161d475b2a": {
-  "titolo": "Gadi Eisenkot assume la guida del nuovo governo in Israele",
-  "riassunto": "Gadi Eisenkot è il nuovo primo ministro d'Israele e ha tenuto la prima riunione del nuovo gabinetto di governo. Analisti ed esponenti internazionali guardano al nuovo esecutivo per possibili cambiamenti nella strategia regionale.",
+  "titolo": "Israele, la Knesset vota la fiducia al governo Eisenkot con 58 voti",
+  "riassunto": "Con 58 sì e 50 no, la Knesset ha approvato la fiducia al governo di Gadi Eisenkot, nuovo premier israeliano al posto di Netanyahu. Secondo le cronache, l'esecutivo di minoranza nato col sostegno delle liste arabe punta a cambiare linea su Gaza e Cisgiordania.",
   "tema": "israele",
   "immagine_query": "Gadi Eisenkot",
   "copertina": "medio_oriente",
   "sez": "es",
   "links": [
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGtiMDNaNi1pa3AycTVuN01oLWJ0eDZ4Mm5EZTNOZnBjX1VFX2tiSVVCUmtFb3BaZTY3WTZSVHA1NExhSGdrNlNDVDBQTHk4QzJhUWJKdE50MkdDN1I1YlMyQ1J1cVpOTmU5cTNlOUV1dVEyVVl5X1lrcmw0S0YwZlBrdDJyV0V2RDR2dmt4ekNmdDk0UXFiZ2FsQVZFcl9ueXc",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c",
-   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/governo-milei-saluta-insediamento-del-nuovo-gabinetto-di-eisenkot-in-israele_ffd1f312-bf84-4ca6-9f9d-daa8b1a205ba.html",
+   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
    "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
+   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
    "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
    "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
    "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
-   "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj",
-   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
    "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml"
   ],
-  "v": 2,
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c",
+   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+   "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
+   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+   "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
+   "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
+   "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
+   "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml"
+  ],
+  "v": 3,
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1219,27 +1239,32 @@
   "v": 2
  },
  "97559a58deff": {
-  "titolo": "Fontana e La Russa nominano d'ufficio i commissari della Vigilanza Rai",
-  "riassunto": "I presidenti di Camera e Senato hanno proceduto alla nomina d'ufficio dei componenti mancanti della Commissione di Vigilanza Rai dopo le dimissioni dell'opposizione. Secondo Azione, la mossa non risolverà il blocco politico e istituzionale dell'organismo.",
+  "titolo": "La Russa e Fontana inviano le nomine d'ufficio per la Vigilanza Rai",
+  "riassunto": "Fontana e La Russa hanno inviato le nomine d'ufficio dei capigruppo per sbloccare la Vigilanza Rai, ferma da luglio. Le opposizioni contestano la mossa e frenano sul rientro, mentre Azione esclude le dimissioni ma rifiuta la presidenza.",
   "tema": "parlamento",
-  "immagine_query": "Ignazio La Russa",
+  "immagine_query": "Palazzo Montecitorio",
   "copertina": "parlamento",
   "sez": "it",
   "links": [
    "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
-   "https://www.ilfattoquotidiano.it/2026/12/11/vigilanza-rai-nomine-ufficio-opposizione-notizie/8599822/",
-   "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/",
    "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
-   "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/"
+   "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
+   "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/"
   ],
-  "v": 2,
+  "links_scritti": [
+   "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
+   "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
+   "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
+   "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/"
+  ],
+  "v": 3,
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "autore": "LucaFazPhoto",
-   "licenza": "CC BY-SA 4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_(3x4_cropped).jpg",
-   "ritratto": true
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Vlad Lesnov",
+   "licenza": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
+   "ritratto": false
   }
  },
  "842ec40ef46a": {
@@ -1321,18 +1346,23 @@
   "v": 2
  },
  "d2930b1b592b": {
-  "titolo": "Il tribunale condanna Bolognesi a risarcire Chiara Colosimo con 40mila euro",
-  "riassunto": "Il Tribunale civile di Roma ha condannato Bolognesi a risarcire 40mila euro per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Fratelli d'Italia ha espresso soddisfazione, parlando di smentita verso le insinuazioni ricevute.",
+  "titolo": "Il tribunale condanna l'ex deputato Bolognesi a risarcire Colosimo con 40mila euro",
+  "riassunto": "Il Tribunale civile di Roma ha condannato l'ex parlamentare Pd Paolo Bolognesi per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Secondo Fratelli d'Italia, la sentenza da 40mila euro smentisce le accuse mosse dal M5S contro Colosimo.",
   "tema": "giustizia",
   "immagine_query": "Chiara Colosimo",
   "copertina": "giustizia",
   "sez": "it",
   "links": [
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E",
-   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
-   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw"
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw",
+   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/"
   ],
-  "v": 2,
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E",
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw",
+   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/"
+  ],
+  "v": 3,
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -1343,17 +1373,29 @@
   }
  },
  "205b15a570c9": {
-  "titolo": "Elly Schlein rifiuta l'invito ad Atreju e Francesco Lollobrigida replica",
-  "riassunto": "Elly Schlein ha deciso di non partecipare alla kermesse di Atreju al Circo Massimo, scatenando la reazione del ministro Francesco Lollobrigida. Secondo Fratelli d'Italia si tratta di un atteggiamento di chiusura, mentre l'opposizione difende la scelta.",
+  "titolo": "Schlein rifiuta l'invito ad Atreju, Lollobrigida replica dal Circo Massimo",
+  "riassunto": "La segretaria del Pd Elly Schlein ha deciso di non partecipare ad Atreju, la manifestazione di Fratelli d'Italia al Circo Massimo. Secondo il ministro Francesco Lollobrigida, l'assenza dimostra un atteggiamento di superiorità da parte della sinistra.",
   "tema": "partiti",
-  "immagine_query": "Francesco Lollobrigida",
+  "immagine_query": "Elly Schlein",
   "copertina": "partiti",
   "sez": "it",
   "links": [
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw",
    "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/"
   ],
-  "v": 2
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw",
+   "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elly_Schlein_in_2023_%28cropped%29.jpg/960px-Elly_Schlein_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "European Commission (Jennifer Jacquemart)",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Elly_Schlein_in_2023_(cropped).jpg",
+   "ritratto": true
+  }
  },
  "80ac834416b5": {
   "titolo": "Le Pen smentisce tensioni con Meloni; in Manovra spunta la Riserva Alimentare",
@@ -1370,20 +1412,24 @@
  },
  "31dc863e1adc": {
   "titolo": "Ue, gli ambasciatori approvano il 22esimo pacchetto di sanzioni alla Russia",
-  "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul 22esimo pacchetto di sanzioni contro la Russia, riferisce l'AGI. Le misure colpiscono energia e finanza, con rinnovo ogni tre anni e stop alle bandiere russe nello sport, aggiunge Il Fatto Quotidiano.",
+  "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul ventiduesimo pacchetto di sanzioni contro Mosca, come riferito dalla presidenza irlandese. Secondo quanto riportato, le misure colpiscono energia e finanza, estendono i rinnovi a tre anni e vietano le bandiere russe nello sport.",
   "tema": "russia",
   "immagine_query": "",
-  "copertina": "russia",
+  "copertina": "europa",
   "sez": "es",
   "links": [
    "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
    "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/"
   ],
-  "v": 2
+  "links_scritti": [
+   "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/"
+  ],
+  "v": 3
  },
  "24e67dcd7dd3": {
-  "titolo": "Trump propone l'esilio in Turchia ai leader cubani Castro e Díaz-Canel",
-  "riassunto": "L'amministrazione Trump ha offerto l'esilio in Turchia a Raúl Castro e Miguel Díaz-Canel per evitare un intervento militare, rivela il New York Times ripreso da Repubblica. Il Sole 24 Ore sottolinea che la pressione statunitense punta a un cambio di governo a Cuba.",
+  "titolo": "Trump offre l'esilio in Turchia ai leader di Cuba Castro e Díaz-Canel",
+  "riassunto": "L'amministrazione Trump starebbe spingendo Raúl Castro e Miguel Díaz-Canel verso un esilio in Turchia per ottenere un cambio di governo a Cuba. Secondo il New York Times, Washington punta così a evitare un'azione militare diretta delle forze speciali americane sull'isola.",
   "tema": "esteri",
   "immagine_query": "Donald Trump",
   "copertina": "usa",
@@ -1392,15 +1438,11 @@
    "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
    "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/"
   ],
-  "v": 2,
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "autore": "Daniel Torok",
-   "licenza": "Public domain",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-   "ritratto": true
-  }
+  "links_scritti": [
+   "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
+   "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/"
+  ],
+  "v": 3
  },
  "958ccc1dbcf2": {
   "titolo": "Axios: si dimette l'ambasciatore israeliano negli Usa nominato da Netanyahu",
@@ -1497,6 +1539,157 @@
    "licenza": "CC BY 3.0 it",
    "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Valditara.jpg",
    "ritratto": false
+  }
+ },
+ "443f0d7c5488": {
+  "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
+  "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
+  "tema": "parlamento",
+  "immagine_query": "Giorgia Meloni",
+  "copertina": "parlamento",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ",
+   "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+   "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+   "https://www.fanpage.it/politica/bagarre-al-senato-meloni-accusa-scarpinato-di-depistaggio-lex-pm-sciacquatevi-la-bocca-sulle-stragi-fascisti/",
+   "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+   "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
+   "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/"
+  ],
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ",
+   "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+   "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+   "https://www.fanpage.it/politica/bagarre-al-senato-meloni-accusa-scarpinato-di-depistaggio-lex-pm-sciacquatevi-la-bocca-sulle-stragi-fascisti/",
+   "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+   "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
+   "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "autore": "Governo Italiano",
+   "licenza": "CC BY 3.0 it",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+   "ritratto": true
+  }
+ },
+ "81384b2c90ac": {
+  "titolo": "Renzi e Bignami si scontrano sul palco di Atreju tra accuse su Arabia e fisco",
+  "riassunto": "Ospite alla festa di Fratelli d'Italia Atreju, il leader di Italia Viva Matteo Renzi ha avuto un acceso botta e risposta con il capogruppo Galeazzo Bignami. Renzi ha attaccato il governo sulle tasse e sul passato di Bignami, che ha replicato criticando i rapporti di Renzi con l'Arabia Saudita.",
+  "tema": "partiti",
+  "immagine_query": "Matteo Renzi",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDBfQ1BQRVdvbm5acW9TMFN4TXU4T3J4Sl9URXkxUS0yT09IcXBjenF3UUdSVEhZR1VCT3pxblNCZlhzaF9EcG5UQ3RUMmwtNXF2bTU3ZUFaZzNGbHZLcmMxUldzdW41MmJQT2U1enA0dGEtVHdUcVE1ZXNXbUN2WlM5bC1kQXd2MnhDZ0I5UzBqczA4VXVKa1dOVEdZQ2U0Nmc4c1lUaWtqZUdfMTRYTDk2Y1FmdTJtQkFDaWhTeXdiSzVuOXlwa2l3dUFITUVwN3kwWS0wUFNpYkhmeHBvUmFtb0w2WU0",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkhhMTdiWkQ5VGhOUzNfX2NrRFI5QWp6VG9vUmt6dUgzTHlrTUUxekN3TzFVeG14UGI5RXRfMVpLMkEwdG91bGpCcTQ5TXhkWjFiUGg5MzBJYlgtYVFvdnBRM2d3a0tNd1BsblJmVnBwZlpZc2wwV1UyeFVEelZsSmJpS1RUZjQ3dnphSHpTN0xaVDRNZ0pUQk9NLVFfLWRNSXVwcUhtdHpPT09RRlBWUERNUUdfVUlrMVVmZHZ0ZWxXUVNZclhLdU5iN0NnQQ",
+   "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/",
+   "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/"
+  ],
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDBfQ1BQRVdvbm5acW9TMFN4TXU4T3J4Sl9URXkxUS0yT09IcXBjenF3UUdSVEhZR1VCT3pxblNCZlhzaF9EcG5UQ3RUMmwtNXF2bTU3ZUFaZzNGbHZLcmMxUldzdW41MmJQT2U1enA0dGEtVHdUcVE1ZXNXbUN2WlM5bC1kQXd2MnhDZ0I5UzBqczA4VXVKa1dOVEdZQ2U0Nmc4c1lUaWtqZUdfMTRYTDk2Y1FmdTJtQkFDaWhTeXdiSzVuOXlwa2l3dUFITUVwN3kwWS0wUFNpYkhmeHBvUmFtb0w2WU0",
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkhhMTdiWkQ5VGhOUzNfX2NrRFI5QWp6VG9vUmt6dUgzTHlrTUUxekN3TzFVeG14UGI5RXRfMVpLMkEwdG91bGpCcTQ5TXhkWjFiUGg5MzBJYlgtYVFvdnBRM2d3a0tNd1BsblJmVnBwZlpZc2wwV1UyeFVEelZsSmJpS1RUZjQ3dnphSHpTN0xaVDRNZ0pUQk9NLVFfLWRNSXVwcUhtdHpPT09RRlBWUERNUUdfVUlrMVVmZHZ0ZWxXUVNZclhLdU5iN0NnQQ",
+   "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/",
+   "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Matteo_Renzi_2.jpg/960px-Matteo_Renzi_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "PSD Romania",
+   "licenza": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
+   "ritratto": true
+  }
+ },
+ "25d914de9417": {
+  "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
+  "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
+  "tema": "esteri",
+  "immagine_query": "Sergio Mattarella",
+  "copertina": "diplomazia",
+  "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/mattarella-visita-la-mostra-dedicata-a-fanfani-allestita-alliila_1b464fb0-7c5c-4e72-a9bd-97d58ffccc7e.html"
+  ],
+  "links_scritti": [
+   "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/mattarella-visita-la-mostra-dedicata-a-fanfani-allestita-alliila_1b464fb0-7c5c-4e72-a9bd-97d58ffccc7e.html"
+  ],
+  "v": 3
+ },
+ "e65271d5f5ef": {
+  "titolo": "Bonelli e Magi frenano sulle primarie: senza intesa su Kiev non si fanno",
+  "riassunto": "Bonelli e Magi frenano sulle primarie del centrosinistra chiedendo prima un accordo sul programma e sulla politica estera. Renzi critica Conte sulle bandierine, mentre i giornali danno letture diverse sulle posizioni dei partiti riguardo alle armi a Kiev.",
+  "tema": "partiti",
+  "immagine_query": "Angelo Bonelli",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
+   "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
+   "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml"
+  ],
+  "links_scritti": [
+   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
+   "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
+   "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Canale ufficiale",
+   "licenza": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
+   "ritratto": true
+  }
+ },
+ "d023bf56ad8b": {
+  "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
+  "riassunto": "Dopo aver sentito Putin e Zelensky, Trump annuncia una tregua per Capodanno e Natale ortodosso e uno scambio di oltre 3mila prigionieri. Intanto in Ucraina un'autobomba uccide il generale Sirchenko a Kiev e i raid russi provocano almeno 25 morti.",
+  "tema": "ucraina",
+  "immagine_query": "Donald Trump",
+  "copertina": "ucraina",
+  "sez": "es",
+  "links": [
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ",
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+   "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
+   "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
+   "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+   "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
+   "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml"
+  ],
+  "links_scritti": [
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ",
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+   "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
+   "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
+   "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+   "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
+   "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml"
+  ],
+  "v": 3,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Daniel Torok",
+   "licenza": "Public domain",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "ritratto": true
   }
  }
 }

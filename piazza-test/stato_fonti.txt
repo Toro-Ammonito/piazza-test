@@ -1,4 +1,4 @@
-Controllo del 11/12/2026 21:28
+Controllo del 11/12/2026 22:03
 
 OK   ANSA                     it   21 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   51 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
@@ -14,7 +14,7 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  58 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                gen  57 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
@@ -29,7 +29,7 @@ OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
 NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
 NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen  96 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+NO   Il Tempo                 gen https://www.iltempo.it/rss.xml: HTTPError HTTP Error 404: Not Found; https://www.iltempo.it/rss/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.iltempo.it/rss/esteri.xml: HTTPError HTTP Error 404: Not Found; https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it: HTTPError HTTP Error 429: Too Many Requests; https://www.iltempo.it/: nessun feed trovato nella pagina
 OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
 OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss

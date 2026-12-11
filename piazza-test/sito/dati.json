@@ -1,13 +1,13 @@
 {
- "aggiornato": 1797024343.178216,
- "fonti_attive": 22,
+ "aggiornato": 1797026488.425737,
+ "fonti_attive": 21,
  "fonti_totali": 24,
  "copertura": {
   "sx": 2,
   "csx": 7,
   "c": 5,
   "cdx": 4,
-  "dx": 4
+  "dx": 3
  },
  "link_feedback": "",
  "testate": [
@@ -135,7 +135,7 @@
    "orientamento": "dx",
    "base": "Ente esterno",
    "proprieta": "Antonio Angelucci",
-   "attiva": true
+   "attiva": false
   },
   {
    "nome": "Libero",
@@ -183,11 +183,11 @@
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "a7d6d8761da6",
+   "id": "443f0d7c5488",
    "sez": "it",
    "n": 7,
    "prima": 1796907614.0,
-   "ultima": 1797024343.178216,
+   "ultima": 1797026488.425737,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -203,18 +203,9 @@
      "orientamento": "c",
      "base": "Ente esterno",
      "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "bagarre senato",
+     "titolo": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video",
      "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
      "quando": 1796924692.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
-     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
-     "quando": 1796928457.0
     },
     {
      "nome": "AGI",
@@ -235,6 +226,15 @@
      "quando": 1796932904.0
     },
     {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
+     "quando": 1796975404.0
+    },
+    {
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
@@ -250,13 +250,13 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797024343.178216
+     "quando": 1797026488.425737
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Meloni in Parlamento respinge il bilancio Ue, scontro con il M5S al Senato",
-   "riassunto": "Nelle comunicazioni alle Camere in vista del Consiglio europeo, Giorgia Meloni definisce irricevibile la proposta di bilancio Ue e ottiene il via libera dell'Aula. Al Senato scoppia la bagarre con il Movimento 5 Stelle dopo le accuse della premier a Roberto Scarpinato.",
+   "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
+   "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
    "titolo_di": null,
    "tema": "parlamento",
    "art": "parlamento",
@@ -342,8 +342,8 @@
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "La maggioranza deposita l'emendamento in manovra per l'esenzione del superbollo",
-   "riassunto": "La maggioranza ha depositato un emendamento alla manovra per eliminare il superbollo sulle auto fino a 200 kW a partire dal 2027. La misura ha scatenato polemiche tra le forze politiche, con l'opposizione che critica il provvedimento.",
+   "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
+   "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
    "titolo_di": null,
    "tema": "manovra",
    "art": "fisco"
@@ -394,28 +394,27 @@
    ],
    "blocco": "giorno",
    "pos": 3,
-   "titolo": "Bignami replica a Renzi sul palco di Atreju con una battuta",
-   "riassunto": "Galeazzo Bignami ha risposto a Matteo Renzi durante un dibattito alla festa di Atreju con una battuta ironica. L'episodio ha suscitato l'entusiasmo del pubblico presente in sala.",
+   "titolo": "Renzi e Bignami si scontrano sul palco di Atreju tra accuse su Arabia e fisco",
+   "riassunto": "Ospite alla festa di Fratelli d'Italia Atreju, il leader di Italia Viva Matteo Renzi ha avuto un acceso botta e risposta con il capogruppo Galeazzo Bignami. Renzi ha attaccato il governo sulle tasse e sul passato di Bignami, che ha replicato criticando i rapporti di Renzi con l'Arabia Saudita.",
    "titolo_di": null,
    "tema": "partiti",
-   "art": "partiti"
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Matteo_Renzi_2.jpg/960px-Matteo_Renzi_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "PSD Romania",
+    "licenza": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
+    "ritratto": true
+   }
   },
   {
-   "id": "f0ceb1d3d930",
+   "id": "25d914de9417",
    "sez": "it",
-   "n": 3,
-   "prima": 1797001487.0,
-   "ultima": 1797024343.178216,
+   "n": 2,
+   "prima": 1797013680.0,
+   "ultima": 1797026488.425737,
    "fonti": [
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-     "quando": 1797001487.0
-    },
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -432,48 +431,15 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797024343.178216
+     "quando": 1797026488.425737
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Sergio Mattarella avverte: l'aumento della forza militare rievoca tragedie passate",
-   "riassunto": "Il presidente della Repubblica Sergio Mattarella ha dichiarato che il ricorso crescente alla forza armata richiama alla memoria tragedie del passato. L'intervento è avvenuto durante la visita alla sede dell'Organizzazione Internazionale Italo Latino Americana.",
+   "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
+   "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "diplomazia"
-  },
-  {
-   "id": "99133b7389c7",
-   "sez": "it",
-   "n": 2,
-   "prima": 1797007862.0,
-   "ultima": 1797022897.0,
-   "fonti": [
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Fiumicino, ulimi giorni Definizione Agevolata Entrate Comunali - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDBjZkxXcS1JdUY3TWVDWG5nenhlVXZ1NzdYRkxWTkR6NFdmRUttNk5rSTVwTzRFWmxxbDRXalhwVXZXeTdKd1ZYeGlfM1ZYWTh0ZDFBajFpRXkzUVRsRncyMnJpalJtLXRCYy1fR0YtdVR1ZTNmcmpvcFpwSVhVTUlXWEpoSEUxS0ZhcDFkUjhJMk5wVGNRRWlLXzhBNXZ1d1E?oc=5",
-     "quando": 1797007862.0
-    },
-    {
-     "nome": "L'Identità",
-     "orientamento": "cdx",
-     "base": "Da verificare",
-     "proprieta": "",
-     "titolo": "A Fiumicino ultimi giorni Definizione Agevolata Entrate Comunali",
-     "link": "https://www.lidentita.it/a-fiumicino-ultimi-giorni-definizione-agevolata-entrate-comunali/",
-     "quando": 1797022897.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Servizi Civici Fiumicino: ultimi giorni per la definizione agevolata dei tributi",
-   "riassunto": "A Fiumicino si avvicina la scadenza per aderire alla definizione agevolata delle entrate comunali. L'amministratore delegato di Servizi Civici S.p.A., Andrea Mazzillo, ha illustrato le modalità per regolarizzare le posizioni.",
-   "titolo_di": null,
-   "tema": "altro",
-   "art": "fisco"
   },
   {
    "id": "d2930b1b592b",
@@ -511,8 +477,8 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Il tribunale condanna Bolognesi a risarcire Chiara Colosimo con 40mila euro",
-   "riassunto": "Il Tribunale civile di Roma ha condannato Bolognesi a risarcire 40mila euro per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Fratelli d'Italia ha espresso soddisfazione, parlando di smentita verso le insinuazioni ricevute.",
+   "titolo": "Il tribunale condanna l'ex deputato Bolognesi a risarcire Colosimo con 40mila euro",
+   "riassunto": "Il Tribunale civile di Roma ha condannato l'ex parlamentare Pd Paolo Bolognesi per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Secondo Fratelli d'Italia, la sentenza da 40mila euro smentisce le accuse mosse dal M5S contro Colosimo.",
    "titolo_di": null,
    "tema": "giustizia",
    "art": "giustizia",
@@ -570,52 +536,19 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Fontana e La Russa nominano d'ufficio i commissari della Vigilanza Rai",
-   "riassunto": "I presidenti di Camera e Senato hanno proceduto alla nomina d'ufficio dei componenti mancanti della Commissione di Vigilanza Rai dopo le dimissioni dell'opposizione. Secondo Azione, la mossa non risolverà il blocco politico e istituzionale dell'organismo.",
+   "titolo": "La Russa e Fontana inviano le nomine d'ufficio per la Vigilanza Rai",
+   "riassunto": "Fontana e La Russa hanno inviato le nomine d'ufficio dei capigruppo per sbloccare la Vigilanza Rai, ferma da luglio. Le opposizioni contestano la mossa e frenano sul rientro, mentre Azione esclude le dimissioni ma rifiuta la presidenza.",
    "titolo_di": null,
    "tema": "parlamento",
    "art": "parlamento",
    "media": {
     "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "LucaFazPhoto",
-    "licenza": "CC BY-SA 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_(3x4_cropped).jpg",
-    "ritratto": true
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Vlad Lesnov",
+    "licenza": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
+    "ritratto": false
    }
-  },
-  {
-   "id": "80ac834416b5",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796907694.0,
-   "ultima": 1797012119.0,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Marine Le Pen smonta le fake news della sinistra: “Nessuna discordia con Giorgia Meloni, unite dal sovranismo”",
-     "link": "https://www.secoloditalia.it/2026/12/marine-le-pen-smonta-le-fake-news-della-sinistra-nessuna-discordia-con-giorgia-meloni-unite-dal-sovranismo/",
-     "quando": 1796907694.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Giorgia Meloni e Francesco Lollobrigida",
-     "link": "https://www.open.online/2026/12/11/manovra-26-riserva-alimentare-nazionale-scorte-cibo/",
-     "quando": 1797012119.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Le Pen smentisce tensioni con Meloni; in Manovra spunta la Riserva Alimentare",
-   "riassunto": "Marine Le Pen ha smentito dissidi con Giorgia Meloni parlando di unità sul sovranismo, secondo il Secolo d'Italia. Intanto, un emendamento alla legge di Bilancio prevede la Riserva Alimentare Nazionale Spa, riporta Open.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti"
   },
   {
    "id": "e65271d5f5ef",
@@ -653,26 +586,67 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Conte frena sull'invio di armi a Kiev e agita il campo largo in vista del programma comune",
-   "riassunto": "Il leader del M5S Giuseppe Conte ha espresso forti perplessità sul sostegno militare all'Ucraina, bloccando l'intesa con il Partito Democratico. Alleati come Bonelli e Renzi avvertono che senza un accordo programmatico condiviso le primarie non si faranno.",
+   "titolo": "Bonelli e Magi frenano sulle primarie: senza intesa su Kiev non si fanno",
+   "riassunto": "Bonelli e Magi frenano sulle primarie del centrosinistra chiedendo prima un accordo sul programma e sulla politica estera. Renzi critica Conte sulle bandierine, mentre i giornali danno letture diverse sulle posizioni dei partiti riguardo alle armi a Kiev.",
    "titolo_di": null,
-   "tema": "ucraina",
-   "art": "ucraina",
+   "tema": "partiti",
+   "art": "partiti",
    "media": {
     "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Giuseppe_Conte_2020_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "Governo",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Conte_2020_(cropped).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Canale ufficiale",
+    "licenza": "CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "205b15a570c9",
+   "sez": "it",
+   "n": 2,
+   "prima": 1797000429.0,
+   "ultima": 1797004869.0,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Atreju, Schlein diserta il Circo Massimo? Lollobrigida non si straccia le vesti: un atteggiamento di superiorità antropologica, ma sopravviveremo",
+     "link": "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/",
+     "quando": 1797000429.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Atreju, Schlein rifiuta e Lollobrigida la spiana: “Sopravviveremo, ecco perché ha detto no”",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw?oc=5",
+     "quando": 1797004869.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Schlein rifiuta l'invito ad Atreju, Lollobrigida replica dal Circo Massimo",
+   "riassunto": "La segretaria del Pd Elly Schlein ha deciso di non partecipare ad Atreju, la manifestazione di Fratelli d'Italia al Circo Massimo. Secondo il ministro Francesco Lollobrigida, l'assenza dimostra un atteggiamento di superiorità da parte della sinistra.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elly_Schlein_in_2023_%28cropped%29.jpg/960px-Elly_Schlein_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "European Commission (Jennifer Jacquemart)",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elly_Schlein_in_2023_(cropped).jpg",
     "ritratto": true
    }
   },
   {
    "id": "d023bf56ad8b",
    "sez": "es",
-   "n": 13,
+   "n": 11,
    "prima": 1796940180.0,
-   "ultima": 1797022835.0,
+   "ultima": 1797025918.0,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -682,15 +656,6 @@
      "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno",
      "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
      "quando": 1796940180.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Per fermare la guerra va cambiato il paradigma",
-     "link": "https://ilmanifesto.it/per-fermare-la-guerra-va-cambiato-il-paradigma",
-     "quando": 1796943703.0
     },
     {
      "nome": "il Giornale",
@@ -729,6 +694,15 @@
      "quando": 1797012297.0
     },
     {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+     "quando": 1797012747.0
+    },
+    {
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -736,15 +710,6 @@
      "titolo": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
      "quando": 1797013423.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Ucraina, Trump chiama Putin: tregua per le feste e prigionieri liberati. Il punto",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1FDTm1tZVJzaWZ4ODlMZWRqdk9TVGhkaE9GdU9GUmRPWnViZlNwTkVpal9nQXBvYVgyektqQUROcnhTR0RuMy1PLTFlbUVya1BtMFo4bzVqQjlfSFQ4Z05OeW95bmM5dTRYc1V6TnVVRE44V0dlTjNZRHpPdHo1aW9RWU1lRm0zS2ZlRGhsUW9KRGVIMnlMUHJnNHJnb3M2UUIzcmhkQlJoNHZfTTJQeEQtWVU?oc=5",
-     "quando": 1797014079.0
     },
     {
      "nome": "AGI",
@@ -756,15 +721,6 @@
      "quando": 1797014803.0
     },
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1797017398.0
-    },
-    {
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
@@ -774,15 +730,6 @@
      "quando": 1797017896.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Zelensky, 'sosteniamo il cessate il fuoco. È buona occasione per fermare la guerra'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html",
-     "quando": 1797021968.0
-    },
-    {
      "nome": "Fanpage",
      "orientamento": "csx",
      "base": "Stima interna",
@@ -790,22 +737,39 @@
      "titolo": "Ucraina, Trump annuncia una tregua di Natale dopo la telefonata con Putin: “Ha accettato due pause”",
      "link": "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
      "quando": 1797022835.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
+     "quando": 1797025918.0
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Un attentato con autobomba a Kiev uccide un alto ufficiale e raid a Zaporizhzhia",
-   "riassunto": "Un'esplosione in un'auto nel centro di Kiev ha causato la morte di un generale ucraino e di altre persone. Contestualmente, un raid su un minibus a Zaporizhzhia ha provocato almeno venti vittime secondo le autorità locali.",
+   "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
+   "riassunto": "Dopo aver sentito Putin e Zelensky, Trump annuncia una tregua per Capodanno e Natale ortodosso e uno scambio di oltre 3mila prigionieri. Intanto in Ucraina un'autobomba uccide il generale Sirchenko a Kiev e i raid russi provocano almeno 25 morti.",
    "titolo_di": null,
    "tema": "ucraina",
-   "art": "ucraina"
+   "art": "ucraina",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Daniel Torok",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "ritratto": true
+   }
   },
   {
    "id": "cc161d475b2a",
    "sez": "es",
-   "n": 9,
+   "n": 8,
    "prima": 1796934045.0,
-   "ultima": 1797014848.0,
+   "ultima": 1797008580.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -878,21 +842,12 @@
      "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
      "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
      "quando": 1797008580.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Scetticismo e speranze dei palestinesi con il governo Eisenkot",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj?oc=5",
-     "quando": 1797014848.0
     }
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "Gadi Eisenkot assume la guida del nuovo governo in Israele",
-   "riassunto": "Gadi Eisenkot è il nuovo primo ministro d'Israele e ha tenuto la prima riunione del nuovo gabinetto di governo. Analisti ed esponenti internazionali guardano al nuovo esecutivo per possibili cambiamenti nella strategia regionale.",
+   "titolo": "Israele, la Knesset vota la fiducia al governo Eisenkot con 58 voti",
+   "riassunto": "Con 58 sì e 50 no, la Knesset ha approvato la fiducia al governo di Gadi Eisenkot, nuovo premier israeliano al posto di Netanyahu. Secondo le cronache, l'esecutivo di minoranza nato col sostegno delle liste arabe punta a cambiare linea su Gaza e Cisgiordania.",
    "titolo_di": null,
    "tema": "israele",
    "art": "medio_oriente",
@@ -942,8 +897,8 @@
    ],
    "blocco": "giorno",
    "pos": 3,
-   "titolo": "L'Assemblea Nazionale francese approva la legge contro il dovere coniugale",
-   "riassunto": "I deputati francesi hanno votato all'unanimità la proposta che cancella il dovere coniugale nel Codice civile. Il testo passa ora all'esame del Senato per il via libera definitivo.",
+   "titolo": "L'Assemblée Nationale abolisce il dovere coniugale: sì unanime con 420 voti",
+   "riassunto": "I deputati francesi hanno approvato all'unanimità la proposta di legge che modifica il Codice civile eliminando il concetto di dovere coniugale. Il testo attende ora il via libera del Senato per sancire definitivamente che nessuno può imporre rapporti sessuali nel matrimonio.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "diritti"
@@ -976,10 +931,10 @@
    ],
    "blocco": "ultimora",
    "titolo": "Ue, gli ambasciatori approvano il 22esimo pacchetto di sanzioni alla Russia",
-   "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul 22esimo pacchetto di sanzioni contro la Russia, riferisce l'AGI. Le misure colpiscono energia e finanza, con rinnovo ogni tre anni e stop alle bandiere russe nello sport, aggiunge Il Fatto Quotidiano.",
+   "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul ventiduesimo pacchetto di sanzioni contro Mosca, come riferito dalla presidenza irlandese. Secondo quanto riportato, le misure colpiscono energia e finanza, estendono i rinnovi a tre anni e vietano le bandiere russe nello sport.",
    "titolo_di": null,
    "tema": "russia",
-   "art": "russia"
+   "art": "europa"
   },
   {
    "id": "24e67dcd7dd3",
@@ -1008,19 +963,11 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Trump propone l'esilio in Turchia ai leader cubani Castro e Díaz-Canel",
-   "riassunto": "L'amministrazione Trump ha offerto l'esilio in Turchia a Raúl Castro e Miguel Díaz-Canel per evitare un intervento militare, rivela il New York Times ripreso da Repubblica. Il Sole 24 Ore sottolinea che la pressione statunitense punta a un cambio di governo a Cuba.",
+   "titolo": "Trump offre l'esilio in Turchia ai leader di Cuba Castro e Díaz-Canel",
+   "riassunto": "L'amministrazione Trump starebbe spingendo Raúl Castro e Miguel Díaz-Canel verso un esilio in Turchia per ottenere un cambio di governo a Cuba. Secondo il New York Times, Washington punta così a evitare un'azione militare diretta delle forze speciali americane sull'isola.",
    "titolo_di": null,
    "tema": "esteri",
-   "art": "usa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Daniel Torok",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-    "ritratto": true
-   }
+   "art": "usa"
   }
  ]
 }
