@@ -20,6 +20,9 @@ jobs:
       - name: fonti.json e config.json sono JSON validi
         run: |
           python -c "import json; json.load(open('piazza-test/fonti.json', encoding='utf-8')); json.load(open('piazza-test/config.json', encoding='utf-8'))"
+      - name: Sonda indirizzi RSS candidati
+        if: hashFiles('.github/sonda/candidati.txt') != ''
+        run: python .github/sonda/sonda_feed.py .github/sonda/candidati.txt
       - name: Stato dei feed (solo informativo)
         continue-on-error: true
         run: python piazza-test/piazza.py --test-fonti
