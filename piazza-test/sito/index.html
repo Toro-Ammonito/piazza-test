@@ -72,7 +72,7 @@ button:active{transform:scale(.97);opacity:.86}
 .end h2{font-size:32px}.end p{margin:0;color:#c9ccd1;max-width:32ch}
 .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .btns button{min-height:46px;padding:0 18px;border-radius:14px;border:0;font-weight:600}
-.pri{background:var(--stone);color:var(--night)}.sec{background:var(--night2);color:var(--stone);border:1px solid #33373e!important}
+.arch-slot{display:contents}.pri{background:var(--stone);color:var(--night)}.sec{background:var(--night2);color:var(--stone);border:1px solid #33373e!important}
 .stamp{font-size:12px;color:#7a7f88}
 .toast{position:absolute;left:50%;bottom:calc(82px + env(safe-area-inset-bottom));transform:translate(-50%,160%);z-index:7;background:var(--stone);color:var(--night);border:0;border-radius:999px;padding:11px 18px;font-weight:700;font-size:14px;box-shadow:0 8px 24px #000a;transition:transform .3s;opacity:0;pointer-events:none}
 .toast.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
@@ -199,7 +199,7 @@ function cover(st){
 }
 
 function card(st,i,list){const d=dist(st),b=blind(d);
-  const tag=st.blocco==='giorno'?`<span class="chip day">Del giorno · ${st.pos} di 3</span>`:`<span class="chip">Ultim'ora</span>`;
+  const tag=st._giorno?`<span class="chip">${esc(st._giorno)}</span>`:st.blocco==='giorno'?`<span class="chip day">Del giorno · ${st.pos} di 3</span>`:`<span class="chip">Ultim'ora</span>`;
   const btnTxt=st.n===1?'Come la racconta':`Come la raccontano i ${st.n} giornali`;
   const hint=i===0&&list.length>1?'<div class="hint" id="swipeHint">Scorri per la prossima ↑</div>':'';
   return `<article class="card" data-i="${i}" data-id="${esc(st.id)}"><div class="pic">${cover(st)}</div>
@@ -223,9 +223,32 @@ function render(){
   feed.innerHTML=(quanti?list.map(card).join(''):'')+`<section class="card end" data-i="${quanti}"><div class="tick" aria-hidden="true">✓</div><h2>${quanti?'Sei in pari':'Ancora niente'}</h2>
    <p>${quanti?`Hai visto le ${quanti} notizie di ${tab==='it'?'Italia':'Esteri'}. Le nuove arrivano qui durante il giorno.`:'Sto ancora raccogliendo le notizie. Riprova tra qualche minuto.'}</p>
    ${avvisi.map(a=>`<p class="note">${esc(a)}</p>`).join('')}
-   <div class="btns"><button class="pri" data-go="${tab==='it'?'es':'it'}">Passa a ${other}</button>${quanti?'<button class="sec" data-top>Ricomincia</button>':''}</div>
+   <div class="btns"><div class="arch-slot" data-k="0"></div><button class="pri" data-go="${tab==='it'?'es':'it'}">Passa a ${other}</button>${quanti?'<button class="sec" data-top>Ricomincia</button>':''}</div>
    <p class="stamp">Aggiornato alle ${hhmm(D.aggiornato)} · ${D.fonti_attive} testate su ${D.fonti_totali}${D.ai?' · titoli scritti da AI':''}</p></section>`;
-  prog.innerHTML=list.map(()=>'<i></i>').join('');feed.scrollTop=0;cur=0;paint();watch()}
+  prog.innerHTML=list.map(()=>'<i></i>').join('');feed.scrollTop=0;cur=0;paint();watch();slotArch()}
+
+// Notizie dei giorni prima (sito/archivio.json): si aprono solo con il pulsante in fondo, un giorno alla volta.
+let A=null;
+async function caricaArch(){try{const r=await fetch('archivio.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;A=await r.json()}catch(e){A={giorni:[]}}slotArch()}
+const oggiStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function dataDi(s){const[y,m,g]=s.split('-').map(Number);return new Date(y,m-1,g)}
+function nomeGiorno(s){const d=dataDi(s),ieri=new Date();ieri.setDate(ieri.getDate()-1);
+  return d.toDateString()===ieri.toDateString()?'ieri':d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})}
+function chipGiorno(s){const n=nomeGiorno(s);return n==='ieri'?'Ieri':dataDi(s).toLocaleDateString('it-IT',{weekday:'short',day:'numeric',month:'short'})}
+function giorniArch(){if(!A||!D)return[];const oggi=oggiStr(),visti=new Set(D.notizie.map(s=>s.id)),out=[];
+  const gg=(A.giorni||[]).filter(g=>g&&typeof g.data==='string'&&g.data<oggi&&Array.isArray(g.notizie)).sort((a,b)=>a.data<b.data?1:-1);
+  for(const g of gg){const l=g.notizie.filter(s=>s&&s.sez===tab&&s.id&&!visti.has(s.id));l.forEach(s=>visti.add(s.id));if(l.length)out.push({data:g.data,list:l})}
+  return out}
+function slotArch(){const gg=giorniArch();feed.querySelectorAll('.arch-slot:empty').forEach(el=>{const g=gg[+el.dataset.k];if(!g)return;const n=nomeGiorno(g.data);
+  el.innerHTML=`<button class="sec" data-arch="${+el.dataset.k}">Vedi le notizie ${n==='ieri'?'di ieri':'di '+esc(n)}</button>`})}
+function mostraArch(k,btn){const g=giorniArch()[k];if(!g)return;const slot=btn.closest('.arch-slot');if(slot){slot.innerHTML='';slot.dataset.k='x'}
+  const base=feed.querySelectorAll('.card').length,n=nomeGiorno(g.data),chip=chipGiorno(g.data),sez=tab==='it'?'Italia':'Esteri';
+  const fine=`<section class="card end" data-i="${base+g.list.length}"><div class="tick" aria-hidden="true">✓</div><h2>Fine delle notizie di ${esc(n)}</h2>
+   <p>Hai visto anche le ${g.list.length} notizie di ${sez} di ${esc(n)} che non erano più nel feed di oggi.</p>
+   <div class="btns"><div class="arch-slot" data-k="${k+1}"></div><button class="pri" data-top>Torna a oggi</button></div></section>`;
+  feed.insertAdjacentHTML('beforeend',g.list.map((st,i)=>card({...st,_giorno:chip},base+i,g.list)).join('')+fine);watch();slotArch();
+  const prima=feed.querySelectorAll('.card')[base];if(prima)prima.scrollIntoView({behavior:'smooth'})}
+function trova(id){return (D&&D.notizie.find(s=>s.id===id))||(A&&Array.isArray(A.giorni)&&A.giorni.flatMap(g=>Array.isArray(g.notizie)?g.notizie:[]).find(s=>s&&s.id===id))||null}
 function paint(){[...prog.children].forEach((e,i)=>{e.className=i===cur?'on':i<cur?'done':''});const h=$('#swipeHint');if(h&&cur>0)h.classList.add('off')}
 let io,timer;
 function watch(){io&&io.disconnect();io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;cur=+e.target.dataset.i;paint();
@@ -242,7 +265,7 @@ function feedbackBox(id){
   if(!isLocalHost){return ''}
   return `<div class="fb"><h4>Qualcosa non va? Scrivici</h4><input id="fbNome" placeholder="Il tuo nome (facoltativo)" maxlength="60"><textarea id="fbTesto" maxlength="2000" placeholder="Un errore, un'idea, una cosa che non ti piace…"></textarea><button data-send="${esc(id||'')}">Invia</button> <span id="fbEsito"></span></div>`
 }
-function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d=dist(st),b=blind(d);
+function sources(id){const st=trova(id);if(!st)return;const d=dist(st),b=blind(d);
   const src=[...st.fonti].sort((a,c)=>(ORD[a.orientamento]??2)-(ORD[c.orientamento]??2));
   openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}
    <h4>Chi ne parla, per orientamento</h4>${bar(d)}<div class="legend"><span>${d.L} a sinistra</span><span>${d.C} al centro</span><span>${d.R} a destra</span></div>
@@ -256,7 +279,7 @@ function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul cla
   <li><b>La barra colorata:</b> conta i giornali che hanno scritto la notizia: rosso sinistra (S), grigio centro (C), blu destra (D).</li>
   <li><b>Punto cieco:</b> una notizia ripresa da almeno 5 giornali di cui nessuna testata di sinistra (o di destra) parla. Non lo segnaliamo se quel giorno leggiamo meno di 3 testate di quell'area.</li>
   <li><b>Come la titolano:</b> apri una notizia per vedere il titolo di ogni giornale e leggere l'articolo originale.</li>
-  <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li>
+  <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito: se vuoi, da lì puoi aprire le notizie di ieri e dei giorni prima.</li>
   <li><b>La tua comfort zone</b> (il cerchio in alto): se la attivi, ti mostra da quali aree arrivano gli articoli che apri. Resta solo sul tuo telefono.</li></ul>
   <p class="note"><button class="lnk" data-comfort>La tua comfort zone →</button><br><button class="lnk" data-metodo>Il metodo: orientamento, AI, proprietà dei giornali →</button></p>
   ${D?`<p class="note">Ultimo aggiornamento alle ${hhmm(D.aggiornato)}. Testate lette: ${D.fonti_attive} su ${D.fonti_totali}.</p>`:''}${feedbackBox('')}`)}
@@ -391,7 +414,7 @@ function czAzione(a,btn){
     czConf=false;try{localStorage.removeItem(CZ_EV)}catch(e){}return comfort()}
   if(a==='off'){try{localStorage.removeItem(CZ_EV);localStorage.removeItem(CZ_ON)}catch(e){}czConf=false;return comfort()}}
 
-async function shareStory(id,btn){const st=D&&D.notizie.find(s=>s.id===id);if(!st)return;
+async function shareStory(id,btn){const st=trova(id);if(!st)return;
   const url=location.href.split('#')[0],title=st.titolo,text=(st.riassunto?st.titolo+' — '+st.riassunto:st.titolo);
   try{if(navigator.share){await navigator.share({title,text,url});return}
     if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text+'\n'+url)}
@@ -419,11 +442,12 @@ async function send(btn){const t=$('#fbTesto').value.trim(),n=$('#fbNome').value
 
 async function carica(primo){try{const r=await fetch('dati.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();
   if(primo||!D){D=j;render()}else if(j.aggiornato!==D.aggiornato){nuovi=j;toast.classList.add('on')}}catch(e){if(primo)feed.innerHTML='<section class="card end"><h2>Ancora niente</h2><p>Piazza sta raccogliendo le prime notizie. Riprova tra un paio di minuti.</p></section>'}}
-toast.addEventListener('click',()=>{if(nuovi){D=nuovi;nuovi=null;render()}toast.classList.remove('on')});
+toast.addEventListener('click',()=>{if(nuovi){D=nuovi;nuovi=null;render();caricaArch()}toast.classList.remove('on')});
 document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.t===tab)return;tab=b.dataset.t;save();render()});
 feed.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)return sources(o.dataset.open);
   const sh=e.target.closest('[data-share]');if(sh)return shareStory(sh.dataset.share,sh);
   const g=e.target.closest('[data-go]');if(g){tab=g.dataset.go;save();render();return}
+  const ar=e.target.closest('[data-arch]');if(ar)return mostraArch(+ar.dataset.arch,ar);
   if(e.target.closest('[data-top]'))feed.scrollTo({top:0,behavior:'smooth'})});
 sheet.addEventListener('click',e=>{if(e.target.closest('[data-metodo]'))return metodo();
   const sk=e.target.closest('[data-scheda]');if(sk)return scheda(sk.dataset.scheda,sk.dataset.da);
@@ -438,7 +462,7 @@ $('#infoBtn').addEventListener('click',about);veil.addEventListener('click',clos
 document.addEventListener('keydown',e=>{if(e.key==='Escape')return closeSheet();if(sheet.classList.contains('on'))return;
   if(e.key==='ArrowDown'){e.preventDefault();feed.scrollBy({top:feed.clientHeight,behavior:'smooth'})}
   if(e.key==='ArrowUp'){e.preventDefault();feed.scrollBy({top:-feed.clientHeight,behavior:'smooth'})}});
-carica(true);setInterval(()=>carica(false),5*60*1000);
+carica(true).then(caricaArch);setInterval(()=>carica(false),5*60*1000);
 if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(()=>{})}
 }
 </script>

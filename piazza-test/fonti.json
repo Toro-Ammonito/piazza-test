@@ -12,7 +12,7 @@
    "feed": {"it": ["https://xml2.corriereobjects.it/rss/politica.xml"], "es": ["https://xml2.corriereobjects.it/rss/esteri.xml"]},
    "pagine": {"it": "https://www.corriere.it/politica/", "es": "https://www.corriere.it/esteri/"}},
   {"id": "open", "nome": "Open", "orientamento": "c", "base": "Ente esterno", "proprieta": "Open srl, fondata da Enrico Mentana", "tipo_feed": "sezione",
-   "feed": {"it": ["https://www.open.online/c/politica/feed/"], "es": ["https://www.open.online/c/esteri/feed/"]},
+   "feed": {"it": ["https://www.open.online/c/politica/feed/"], "es": ["https://www.open.online/c/esteri/feed/", "https://www.open.online/c/mondo/feed/"]},
    "pagine": {"it": "https://www.open.online/c/politica/", "es": "https://www.open.online/c/esteri/"}},
   {"id": "skytg24", "nome": "Sky TG24", "orientamento": "c", "base": "Stima interna", "proprieta": "Sky Italia (gruppo Comcast)", "tipo_feed": "sezione",
    "feed": {"it": ["https://tg24.sky.it/rss/tg24_politica.xml"], "es": ["https://tg24.sky.it/rss/tg24_mondo.xml"]},
@@ -74,6 +74,21 @@
    "pagine": {"gen": "https://www.huffingtonpost.it/"}},
   {"id": "unita", "nome": "l'Unità", "orientamento": "sx", "base": "Stima interna", "proprieta": "Romeo Editore (Alfredo Romeo)", "tipo_feed": "generale",
    "feed": {"gen": ["https://www.unita.it/feed/"]},
-   "pagine": {"gen": "https://www.unita.it/"}}
+   "pagine": {"gen": "https://www.unita.it/"}},
+  {"id": "rainews", "nome": "Rai News", "orientamento": "c", "base": "Stima interna", "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)", "tipo_feed": "sezione",
+   "feed": {"it": ["https://www.rainews.it/rss/politica"], "es": ["https://www.rainews.it/rss/esteri", "https://www.rainews.it/rss/mondo"]},
+   "pagine": {"it": "https://www.rainews.it/politica", "es": "https://www.rainews.it/esteri"}},
+  {"id": "adnkronos", "nome": "Adnkronos", "orientamento": "c", "base": "Stima interna", "proprieta": "Gruppo Adnkronos (Giuseppe Marra)", "tipo_feed": "generale",
+   "feed": {"gen": ["https://news.google.com/rss/search?q=site:adnkronos.com+when:1d&hl=it&gl=IT&ceid=IT:it"]},
+   "pagine": {"gen": "https://www.adnkronos.com/"}},
+  {"id": "euronews", "nome": "Euronews", "orientamento": "c", "base": "Stima interna", "proprieta": "Euronews SA (Alpac Capital)", "tipo_feed": "sezione",
+   "feed": {"es": ["https://it.euronews.com/rss?level=theme&name=news", "https://it.euronews.com/rss"]},
+   "pagine": {"es": "https://it.euronews.com/notizie/mondo"}},
+  {"id": "internazionale", "nome": "Internazionale", "orientamento": "csx", "base": "Stima interna", "proprieta": "", "tipo_feed": "sezione",
+   "feed": {"es": ["https://www.internazionale.it/sitemaps/rss.xml", "https://www.internazionale.it/rss"]},
+   "pagine": {"es": "https://www.internazionale.it/"}},
+  {"id": "formiche", "nome": "Formiche", "orientamento": "cdx", "base": "Stima interna", "proprieta": "", "tipo_feed": "generale",
+   "feed": {"gen": ["https://formiche.net/feed/"]},
+   "pagine": {"gen": "https://formiche.net/"}}
  ]
 }

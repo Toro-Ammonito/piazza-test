@@ -70,6 +70,7 @@ CONFIG_PREDEFINITA = {
         "api_key": "",
         "thinking_level": "LOW",
         "max_gruppi_smista": 40,
+        "max_gruppi_smista_extra": 30,
         "batch_size": 5,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 12,
@@ -2019,6 +2020,22 @@ def aggiorna(cfg, scrivi_stato=True):
         if esito is not None:
             smista_eseguito = True
             decisioni, storie = esito
+            # Seconda chiamata (al massimo una in più) per i gruppi rimasti fuori dai primi max_g: senza questa
+            # le notizie con poche testate, soprattutto degli Esteri, venivano scartate senza essere lette.
+            # Prima gli Esteri, poi l'Italia; solo gruppi delle ultime 24 ore con almeno min_fonti_ultimora testate.
+            max_extra = int(cfg["ai"].get("max_gruppi_smista_extra", 30) or 0)
+            min_f = int(cfg.get("min_fonti_ultimora", 2) or 1)
+            extra = [x for x in notizie[max_g:] if x["n"] >= min_f and x["ultima"] >= adesso - 24 * 3600]
+            extra.sort(key=lambda x: (x["sez"] != "es", -x["n"], -x["ultima"]))
+            extra = extra[:max_extra]
+            if extra and ai._pronta():
+                log(f"Smistamento extra: {len(extra)} gruppi rimasti fuori "
+                    f"({sum(1 for x in extra if x['sez'] == 'es')} di Esteri)")
+                esito2 = ai.smista(extra)
+                if esito2 is not None:
+                    decisioni = {**decisioni, **esito2[0]}
+                    storie = list(storie) + list(esito2[1])
+                    candidati_smista = candidati_smista + extra
             notizie = applica_smistamento(candidati_smista, decisioni, storie)
 
     # ultimo controllo dei doppioni sulle schede candidate (con un po' di margine per riempire i buchi)
@@ -2186,6 +2203,10 @@ def aggiorna(cfg, scrivi_stato=True):
     except Exception as e:  # noqa: BLE001 - senza schede la pagina funziona lo stesso
         log("schede testate non calcolate:", e.__class__.__name__, e)
     salva_json(DATI, dati)
+    try:
+        aggiorna_archivio(scelte, adesso)
+    except Exception as e:  # noqa: BLE001 - l'archivio dei giorni prima non deve mai fermare il giro
+        log("archivio non aggiornato:", e.__class__.__name__, e)
     if scrivi_stato:
         with open(STATO, "w", encoding="utf-8") as f:
             f.write(f"Controllo del {time.strftime('%d/%m/%Y %H:%M')}\n\n" + "\n".join(righe_stato) + "\n")
@@ -2196,6 +2217,63 @@ def aggiorna(cfg, scrivi_stato=True):
     log(f"aggiornato: {len(unici)} articoli, {len(scelte)} notizie in pagina, "
         f"{len(attive)}/{len(fonti)} testate attive, modelli: {mod_usati}, "
         f"chiamate AI {ai.chiamate_effettuate}/{ai.max_chiamate} (tentativi {ai.tentativi_totali}) ({ora() - t0:.0f}s)")
+
+
+# ------------------------------------------------------------------ archivio dei giorni precedenti
+# Le notizie già pubblicate restano in sito/archivio.json, divise per giorno (ora italiana), così in fondo al
+# feed si possono rileggere quelle di ieri e dei giorni prima. Nessuna chiamata AI: titoli e riassunti sono
+# quelli già scritti. Ogni notizia sta nel giorno in cui è stata mostrata l'ultima volta.
+ARCHIVIO = os.path.join(SITO, "archivio.json")
+GIORNI_ARCHIVIO = 3          # giorni prima di oggi da tenere
+MAX_ARCHIVIO_SEZ = 15        # notizie per sezione e per giorno (le più riprese)
+
+
+def giorno_italiano(t):
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.fromtimestamp(t, ZoneInfo("Europe/Rome")).strftime("%Y-%m-%d")
+    except Exception:  # noqa: BLE001 - senza tzdata: ora solare italiana
+        return time.strftime("%Y-%m-%d", time.gmtime(t + 3600))
+
+
+def aggiorna_archivio(scelte, adesso, percorso=None):
+    percorso = percorso or ARCHIVIO
+    arch = carica_json(percorso, {})
+    giorni = {}
+    for g in arch.get("giorni", []) if isinstance(arch, dict) else []:
+        if isinstance(g, dict) and g.get("data") and isinstance(g.get("notizie"), list):
+            giorni[g["data"]] = g
+    nuove = []
+    for x in scelte:
+        y = {k: v for k, v in x.items() if k not in ("pos", "blocco") and not k.startswith("_")}
+        if isinstance(y.get("media"), dict) and y["media"].get("tipo") == "svg":
+            y.pop("media")  # gli SVG pesano: in archivio basta la copertina
+        nuove.append(y)
+    ids = {x["id"] for x in nuove}
+    titoli = {titolo_normale(x.get("titolo", "")) for x in nuove}
+    link_nuovi = {v.get("link") for x in nuove for v in x.get("fonti", []) if v.get("link")}
+
+    def gia_in_pagina(x):
+        # stessa notizia di una già in pagina: stesso id, stesso titolo o almeno metà degli articoli in comune
+        if x.get("id") in ids or titolo_normale(x.get("titolo", "")) in titoli:
+            return True
+        links = {v.get("link") for v in x.get("fonti", []) if isinstance(v, dict) and v.get("link")}
+        return bool(links) and len(links & link_nuovi) * 2 >= len(links)
+
+    for g in giorni.values():
+        g["notizie"] = [x for x in g["notizie"] if isinstance(x, dict) and not gia_in_pagina(x)]
+    oggi = giorno_italiano(adesso)
+    g_oggi = giorni.setdefault(oggi, {"data": oggi, "notizie": []})
+    g_oggi["notizie"] = nuove + g_oggi["notizie"]
+    for g in giorni.values():
+        tenute = []
+        for sez in ("it", "es"):
+            lista = [x for x in g["notizie"] if x.get("sez") == sez]
+            lista.sort(key=lambda x: (-int(x.get("n", 0) or 0), -float(x.get("ultima", 0) or 0)))
+            tenute += lista[:MAX_ARCHIVIO_SEZ]
+        g["notizie"] = tenute
+    date = [d for d in sorted(giorni, reverse=True) if d <= oggi][:GIORNI_ARCHIVIO + 1]
+    salva_json(percorso, {"aggiornato": adesso, "giorni": [giorni[d] for d in date if giorni[d]["notizie"]]})
 
 
 # ------------------------------------------------------------------ scheda testata (griglia di Astra)

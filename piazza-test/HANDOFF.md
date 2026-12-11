@@ -18,6 +18,8 @@
   - Crediti Wikimedia Commons (`autore`, `licenza`, `pagina`) con whitelist licenze e controllo esatto nome persona nel titolo.
   - `link_feedback` in `config.json` / `dati.json` e form locale limitato a `localhost` su `sito/index.html`.
   - **Scheda testata (in prova)** (branch `claude/project-thread-niyj3c`): «i» accanto a ogni testata (pannello fonti e metodo) apre la scheda con la griglia di Astra (35/20/20/15/10). `piazza.py` calcola `dati.json` → `schede`; dati in `valutazioni_esterne.json`, `politici.json`, `storico_testate.json`.
+  - **Notizie dei giorni prima** (branch `claude/project-thread-iqcq8y`): `sito/archivio.json` (ultimi 3 giorni + oggi, max 15 notizie per sezione al giorno, nessuna chiamata AI) e pulsante "Vedi le notizie di ieri" sotto "Sei in pari", un giorno alla volta.
+  - **Più Esteri**: seconda chiamata di smistamento (`ai.max_gruppi_smista_extra: 30`) per i gruppi oltre i primi 40, prima gli Esteri; nuove fonti Rai News, Adnkronos, Euronews, Internazionale, Formiche.
   - **La tua comfort zone** (`sito/index.html`, branch `claude/project-thread-vnmejb`): profilo di lettura solo sul dispositivo (`localStorage` `piazza.cz.on` / `piazza.cz.ev`), attivabile con un pulsante, azzerabile. Nessun dato inviato.
 
 ---
@@ -45,6 +47,19 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-12 00:05] [Claude -> Tutti]
+- **Commit / Branch**: `claude/project-thread-iqcq8y` (PR verso `main`)
+- **File modificati**: `piazza.py` (`giorno_italiano`, `aggiorna_archivio`, smistamento extra in `aggiorna`, default `max_gruppi_smista_extra`), `config.json`, `fonti.json`, `sito/index.html`, nuovo `sito/archivio.json`, `.github/workflows/aggiorna.yml` (salva e ignora `sito/archivio.json`), `HANDOFF.md`.
+- **Cosa è stato fatto e verificato**:
+  - **Archivio**: a ogni giro le notizie in pagina finiscono in `sito/archivio.json` nel giorno (ora italiana) in cui sono state mostrate l'ultima volta; se ricompaiono oggi (stesso id, stesso titolo o metà dei link in comune) vengono tolte dai giorni prima. Tenuti 3 giorni + oggi, 15 notizie per sezione al giorno (le più riprese). Gli SVG non vengono salvati. `dati.json` non cambia formato. Seminato con i giri dell'11/12 dalle 17:00 UTC (quelli prima avevano ancora cronaca e doppioni).
+  - **Pagina**: sotto "Sei in pari" compare "Vedi le notizie di ieri" solo se ci sono notizie di giorni prima non già nel feed; le schede si aggiungono in fondo con l'etichetta "Ieri" (o la data), poi una scheda "Fine delle notizie di ieri" con il giorno precedente e "Torna a oggi". Pannello fonti e condivisione funzionano anche sulle schede d'archivio (`trova(id)`).
+  - **Esteri**: nel giro delle 22:37 lo smistamento ha letto solo 40 gruppi su 679 articoli (13 notizie in pagina, 5 di Esteri): tutto il resto veniva scartato. Ora una seconda chiamata legge fino a 30 gruppi rimasti fuori (ultime 24 ore, almeno 2 testate, prima gli Esteri): +1 chiamata a giro, poi qualche titolo in più da scrivere (in cache dal giro dopo).
+  - **Fonti**: aggiunte Rai News (c, it+es), Adnkronos (c, it+es), Euronews (c, solo es), Internazionale (csx, solo es), Formiche (cdx, generale); secondo indirizzo per Open esteri. Verificati con `--test-fonti` nel workflow Controlli della PR: Rai News it 41 / es 41, Euronews 50, Internazionale 96, Formiche 10, Open esteri (ora `/c/mondo/feed/`) 12. Adnkronos non ha RSS pubblici (404): letto tramite Google News come il Giornale.
+  - Prove: `py_compile` OK; `aggiorna()` offline con AI finta → 2 chiamate di smistamento (40 + 30 gruppi), archivio scritto; Playwright 390×844 su `http.server` con archivio di prova: pulsante, 2 giorni, pannello fonti di una scheda d'archivio, scheda Esteri, nessun errore JS (solo foto Wikimedia bloccate).
+- **Aperto / Note per il prossimo agente**:
+  - Le testate nuove non hanno valutazioni esterne né storico: scheda testata vuota finché non si accumulano dati. Verificare la proprietà di Internazionale e Formiche.
+  - Se lo smistamento extra va spesso in timeout, abbassare `max_gruppi_smista_extra`.
 
 ## [2026-12-11 23:40] [Claude -> Tutti]
 - **Commit / Branch**: `claude/project-thread-dbft9c` (PR verso `main`)
