@@ -63,7 +63,7 @@ CONFIG_PREDEFINITA = {
         "modello_svg": "gemini-3.5-flash-lite",
         "api_key": "",
         "thinking_level": "LOW",
-        "batch_size": 8,
+        "batch_size": 5,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 12,
         "max_svg_per_giro": 0,
@@ -804,7 +804,10 @@ class AI:
         self.riserva_key = _leggi_chiave_env(chiave_env, self.riserva_cfg) if self.riserva_cfg else ""
         self.chiamate_effettuate = 0
         self.lenti = 0
+        self.tentativi_totali = 0
         self.max_chiamate = max(1, int(cfg.get("max_chiamate_ai") or cfg.get("max_chiamate_per_giro") or 12))
+        self.max_tentativi = max(24, self.max_chiamate * 3)
+        self.modelli_usati = []
         self.cache = {k: v for k, v in carica_json(CACHE_AI, {}).items() if isinstance(v, dict)}
         vecchie = sum(1 for v in self.cache.values() if not self._aggiornata(v))
         if vecchie:
@@ -812,7 +815,7 @@ class AI:
                 f"man mano che le notizie tornano in pagina (versione prompt {VERSIONE_PROMPT})")
 
     def _ha_budget(self):
-        return self.chiamate_effettuate < self.max_chiamate
+        return self.chiamate_effettuate < self.max_chiamate and self.tentativi_totali < self.max_tentativi
 
     def _get(self, url):
         byte, _ = scarica(url, timeout=4)
@@ -996,13 +999,13 @@ class AI:
         while idx < len(catena):
             modello_corrente = catena[idx]
             if not self._ha_budget():
-                log(f"AI: raggiunto budget massimo di {self.max_chiamate} chiamate per giro")
+                log(f"AI: raggiunto budget massimo di {self.max_chiamate} chiamate per giro (tentativi {self.tentativi_totali})")
                 self.bloccata_quota = True
                 return None
             endpoint = f"{self.url}/models/{modello_corrente}:generateContent"
             corpo = costruisci_corpo(modello_corrente)
             try:
-                self.chiamate_effettuate += 1
+                self.tentativi_totali += 1
                 r = self._post(endpoint, corpo, timeout=self._timeout_gemini(), headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
                 parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
@@ -1011,16 +1014,22 @@ class AI:
                 dati = json.loads(m.group(0)) if m else {}
                 if not isinstance(dati, dict) or not dati:
                     raise ValueError("risposta JSON vuota")
+                self.chiamate_effettuate += 1
+                if modello_corrente not in self.modelli_usati:
+                    self.modelli_usati.append(modello_corrente)
                 return dati
             except urllib.error.HTTPError as e:
                 self.ultima_chiamata = ora()
                 dettaglio = e.read().decode("utf-8", "replace")
                 if e.code == 429:
                     quota_zero = "limit: 0" in dettaglio
-                    if not quota_zero and not ritentato_429:
+                    quota_giorno = "per day" in dettaglio.lower()
+                    if not quota_zero and not quota_giorno and not ritentato_429:
                         ritentato_429 = True
-                        log(f"AI: limite 429 su {modello_corrente}, attendo 15s e riprovo")
-                        time.sleep(15)
+                        m_wait = re.search(r"retry in (\d+)", dettaglio, re.I)
+                        attesa_429 = min(35, max(15, int(m_wait.group(1)) if m_wait else 20))
+                        log(f"AI: limite RPM 429 su {modello_corrente}, attendo {attesa_429}s e riprovo")
+                        time.sleep(attesa_429)
                         continue
                     idx += 1
                     if idx < len(catena):
@@ -1054,6 +1063,7 @@ class AI:
                         ritentato_err = False
                         continue
                     return self._passa_a_riserva(prompt, f"errore HTTP {e.code}")
+                self.chiamate_effettuate += 1
                 log("AI: errore HTTP", e.code, dettaglio[:240])
                 return None
             except Exception as e:  # noqa: BLE001
@@ -1415,7 +1425,8 @@ class AI:
             return {}
         blocchi = []
         for idx, (_, voci) in enumerate(elementi):
-            righe = "\n".join(f"  - [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 220)}" for v in voci[:6])
+            voci_sel = _seleziona_voci_prompt(voci, 4)
+            righe = "\n".join(f"  - [{v['nome']}] {v['titolo']} — {taglia(v.get('descr', ''), 160)}" for v in voci_sel)
             blocchi.append(f"[{idx}]\n{righe}")
         prompt = (
             "Sei la redazione di Piazza. Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con titoli e sommari di testate diverse sulla stessa notizia.\n"
@@ -1490,7 +1501,7 @@ class AI:
             salvati[gid] = uscita
             salvati_idx.add(idx)
         mancanti = [elementi[i] for i in range(len(elementi)) if i not in salvati_idx]
-        if _riprova and mancanti and len(mancanti) < len(elementi) and not self.bloccata_quota:
+        if _riprova and mancanti and len(mancanti) < len(elementi) and not self.bloccata_quota and self._ha_budget():
             salvati.update(self.scrivi_batch(mancanti, _riprova=False))
         return salvati
 
@@ -1700,6 +1711,54 @@ def fondi_titoli_uguali(schede):
     return tenute
 
 
+_COMUNI_MAIUSCOLE = {
+    "Italia", "Governo", "Camera", "Senato", "Stato", "Paese", "Roma", "Milano",
+    "Europa", "Unione", "Consiglio", "Parlamento", "Partito", "Partiti",
+    "Legge", "Decreto", "Manovra", "Esteri", "Mondo",
+}
+
+
+def _seleziona_voci_prompt(voci, max_n=4):
+    """Sceglie fino a max_n fonti rappresentative (agenzia + aree politiche diverse + più recenti)."""
+    if len(voci) <= max_n:
+        return list(voci)
+    scelte, visti = [], set()
+
+    def prendi(v):
+        if v and id(v) not in visti and len(scelte) < max_n:
+            scelte.append(v)
+            visti.add(id(v))
+
+    prendi(next((v for v in voci if v.get("nome") in ("ANSA", "AGI", "Adnkronos", "LaPresse")), None))
+    for gruppo in (("sx", "csx"), ("c",), ("cdx", "dx")):
+        prendi(next((v for v in sorted(voci, key=lambda x: -x.get("quando", 0))
+                     if v.get("orientamento") in gruppo and id(v) not in visti), None))
+    for v in sorted(voci, key=lambda x: -x.get("quando", 0)):
+        if len(scelte) >= max_n:
+            break
+        prendi(v)
+    return sorted(scelte, key=lambda x: x.get("quando", 0))
+
+
+def _ha_possibili_doppioni(schede):
+    """Ritorna True se almeno due schede della stessa sezione condividono protagonisti o 2+ parole chiave."""
+    estratti = []
+    for x in schede:
+        t = " ".join(v.get("titolo", "") for v in x.get("fonti", [])[:3])
+        tok = parole(t)
+        nomi = {w for w in re.findall(r"\b[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]{3,}\b", t) if w not in _COMUNI_MAIUSCOLE}
+        estratti.append((x.get("sez"), tok, nomi))
+    for i in range(len(estratti)):
+        si, ti, ni = estratti[i]
+        for j in range(i + 1, len(estratti)):
+            sj, tj, nj = estratti[j]
+            if si != sj:
+                continue
+            if len(ti & tj) >= 2 or (ni & nj):
+                return True
+    return False
+
+
 def scegli(notizie, adesso, cfg, extra=0):
     """Del giorno (3 per sezione, ultime 24 ore) + Ultim'ora (ultime 12 ore, almeno N testate)."""
     scelte = []
@@ -1782,6 +1841,7 @@ def aggiorna(cfg, scrivi_stato=True):
 
     ai = AI(cfg["ai"], cfg.get("ai_riserva"))
     ai.prepara()
+    smista_eseguito = False
     if ai.tipo in ("gemini", "riserva") and notizie:
         notizie.sort(key=lambda x: (x["ultima"] < adesso - 24 * 3600, -x["n"], -x["ultima"]))
         candidati_smista = notizie[:60]
@@ -1795,6 +1855,7 @@ def aggiorna(cfg, scrivi_stato=True):
                     f.write(f"Controllo del {time.strftime('%d/%m/%Y %H:%M')}\n\n" + "\n".join(righe_stato) + "\n")
             return
         if esito is not None:
+            smista_eseguito = True
             decisioni, storie = esito
             notizie = applica_smistamento(candidati_smista, decisioni, storie)
 
@@ -1803,7 +1864,10 @@ def aggiorna(cfg, scrivi_stato=True):
     pool_ids = {x["id"] for x in pool}
     storie = doppioni_evidenti(pool, ai)
     if ai.tipo in ("gemini", "riserva"):
-        storie += ai.controlla_doppioni(pool)
+        if not smista_eseguito or _ha_possibili_doppioni(pool):
+            storie += ai.controlla_doppioni(pool)
+        elif len(pool) >= 2:
+            log(f"Controllo doppioni AI saltato: nessun sospetto doppione tra le {len(pool)} schede")
     if storie:
         prima_n = len(pool)
         uniti, unioni = unisci_storie([x for x in notizie if x["id"] in pool_ids], storie)
@@ -1953,9 +2017,10 @@ def aggiorna(cfg, scrivi_stato=True):
     senza_ai = sum(1 for x in scelte if x.get("titolo_di"))
     if senza_ai:
         log(f"Attenzione: {senza_ai} notizie su {len(scelte)} mostrano il titolo di una testata invece di quello AI")
+    mod_usati = ", ".join(ai.modelli_usati) or (ai.nome() or "nessuna")
     log(f"aggiornato: {len(unici)} articoli, {len(scelte)} notizie in pagina, "
-        f"{len(attive)}/{len(fonti)} testate attive, AI: {ai.nome() or 'nessuna'}, "
-        f"chiamate AI {ai.chiamate_effettuate}/{ai.max_chiamate} ({ora() - t0:.0f}s)")
+        f"{len(attive)}/{len(fonti)} testate attive, modelli: {mod_usati}, "
+        f"chiamate AI {ai.chiamate_effettuate}/{ai.max_chiamate} (tentativi {ai.tentativi_totali}) ({ora() - t0:.0f}s)")
 
 
 def ciclo(cfg):

@@ -5,9 +5,9 @@
 ---
 
 ## Stato attuale
-- **Lavoro in corso**: PR #1 (`claude/project-thread-6jhvqc`) con i 4 interventi qui sotto, da unire su `main`. Dopo l'unione, il primo giro su Actions va controllato nel registro (righe `Smistamento AI`, `Controllo doppioni`, `Titoli e riassunti`, `chiamate AI x/12`).
-- **Ultimo commit verificato su main**: `d789bc8ee9ae1e7314c900deb55d1af0ca61a9a9` (`main`)
-- **Ultimo workflow GitHub Actions**: `48786635185` (`aggiorna-e-pubblica` verde in `1m3s`)
+- **Lavoro in corso**: PR #1, #2 e #3 di Claude unite su `main` (`812b272`). PR di Gemini (`gemini/ottimizza-quote-hydrogen`) aperta con ottimizzazioni quote API e payload per `gemini-4-hydrogen` (senza toccare Wikimedia/`fonti.json`/`index.html`).
+- **Ultimo commit verificato su main**: `812b27298929fa561afeb6469598b9a991c67e11` (`main`, PR #3 unita)
+- **Ultimo workflow GitHub Actions**: `48791281049` (PR #1) / `48793192845` (Controlli PR #2); verificare il log Actions dopo il merge della PR quote.
 - **Sito live verificato**: `https://toro-ammonito.github.io/piazza-test/dati.json` → `15` testate attive, `23` notizie in pagina (`sx: 1, csx: 5, c: 5, cdx: 2, dx: 2`).
 - **Cosa è già implementato e funzionante**:
   - `tipo_feed: "generale" | "sezione"` in `fonti.json` + download singolo per i feed generali (`La Stampa`, `Il Fatto Quotidiano`, `Domani`, `il manifesto`, `Secolo d'Italia`).
@@ -43,6 +43,18 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-11 15:05] [Gemini -> Claude / Tutti]
+- **Commit / Branch**: `gemini/ottimizza-quote-hydrogen` (PR su `main` basata su `812b272`, sopra PR #1/#2/#3 di Claude)
+- **File modificati**: `piazza-test/piazza.py` (solo `CONFIG_PREDEFINITA`, contabilità quote in `AI`, `_seleziona_voci_prompt`, `_ha_possibili_doppioni`, log `aggiornato`), `piazza-test/config.json` (`batch_size: 5`), `piazza-test/HANDOFF.md`. **Nessuna modifica** a `cerca_foto_wikimedia`, `fonti.json`, `sito/index.html`, `cache_ai.json` o `sito/dati.json`.
+- **Cosa è stato fatto** (complementare alla PR #3 di Claude):
+  - I `503`/timeout/errori di rete incrementano `tentativi_totali` (tetto di sicurezza `36`) ma **non consumano** `chiamate_effettuate` (`12`), così il budget reale non viene bruciato dai tentativi a vuoto; preservati `_timeout_gemini()`, `lenti`, `_passa_a_riserva()`, `tieni_pagina_se_ai_ko` e nessun secondo tentativo sullo stesso modello dopo un timeout.
+  - Su `HTTP 429`: se è limite RPM temporaneo (`Please retry in Xs`), ritenta una volta sullo stesso modello (`hydrogen`) rispettando la pausa; se è `limit: 0` o `per day`, passa subito al fallback senza dormire.
+  - `batch_size: 5` (invece di `8`) + `_seleziona_voci_prompt(voci, 4)` (`descr` max `160` caratteri, mantenendo agenzia + copertura aree politiche) per ridurre i token in ingresso e far rispondere `gemini-4-hydrogen` dentro i 45s.
+  - `_ha_possibili_doppioni(pool)`: dopo `AI.smista()`, chiama `AI.controlla_doppioni(pool)` solo se nella stessa sezione ci sono almeno 2 schede con nomi propri o >=2 parole chiave in comune (risparmia 1 chiamata AI sui giri puliti).
+- **Verifiche reali**:
+  - `python -m py_compile piazza.py`: OK.
+  - `verify_quota.py` (mock + giro offline): `503` + `200` resta su `hydrogen` con `chiamate_effettuate == 1` (`tentativi == 2`); `TimeoutError` non ritenta lo stesso modello e incrementa `lenti` (invariante PR #3); `429` RPM ritenta `hydrogen`; `429 limit:0 / per day` salta subito; `_ha_possibili_doppioni` e `_seleziona_voci_prompt` OK; giro offline `ai: nessuna` OK (`30` notizie, `22/24` testate attive, zero chiavi/file `.env`).
 
 ## [2026-12-11 15:00] [Claude -> Tutti]
 - **Problema osservato** (giro Actions `48793940115`, 10 minuti e mezzo): Gemini sovraccarico, timeout di 60 s su tutti e 4 i modelli con un secondo tentativo per modello; lo smistamento è fallito (8 chiamate su 12 bruciate) e la riserva Groq non è partita perché si attivava solo su 429.
