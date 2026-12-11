@@ -134,8 +134,12 @@ try{tab=localStorage.getItem('piazza.tab')||'it';read=JSON.parse(localStorage.ge
 if(tab!=='it'&&tab!=='es')tab='it';
 const save=()=>{try{localStorage.setItem('piazza.tab',tab);localStorage.setItem('piazza.read',JSON.stringify(read))}catch(e){}};
 
-function mancaDx(){return Boolean(D&&D.copertura&&((D.copertura.cdx||0)+(D.copertura.dx||0))===0)}
-function mancaSx(){return Boolean(D&&D.copertura&&((D.copertura.sx||0)+(D.copertura.csx||0))===0)}
+// Punto cieco e avvisi: servono almeno AREA_MIN testate attive in un'area per dire che "manca" quell'area.
+const AREA_MIN=3;
+function nDx(){return D&&D.copertura?(D.copertura.cdx||0)+(D.copertura.dx||0):0}
+function nSx(){return D&&D.copertura?(D.copertura.sx||0)+(D.copertura.csx||0):0}
+function mancaDx(){return Boolean(D&&D.copertura)&&nDx()<AREA_MIN}
+function mancaSx(){return Boolean(D&&D.copertura)&&nSx()<AREA_MIN}
 function dist(st){let L=0,C=0,R=0;for(const f of st.fonti){const s=SIDE[f.orientamento];if(s==='L')L++;else if(s==='R')R++;else C++}
   const t=L+C+R||1,pl=Math.round(L/t*100),pr=Math.round(R/t*100);return{L,C,R,t,pl,pr,pc:100-pl-pr}}
 function blind(d){if(d.t<5)return'';if(d.L===0&&d.R>0&&!mancaSx())return'sinistra';if(d.R===0&&d.L>0&&!mancaDx())return'destra';return''}
@@ -161,7 +165,7 @@ function card(st,i,list){const d=dist(st),b=blind(d);
   const btnTxt=st.n===1?'Come la racconta':`Come la raccontano i ${st.n} giornali`;
   const hint=i===0&&list.length>1?'<div class="hint" id="swipeHint">Scorri per la prossima ↑</div>':'';
   return `<article class="card" data-i="${i}" data-id="${esc(st.id)}"><div class="pic">${cover(st)}</div>
-  <div class="meta">${tag}<span>${esc(TEMA[st.tema]||'Politica')}</span><span>${esc(quando(st.ultima))}</span>${read[st.id]?'<span>· già vista</span>':''}${b?`<span class="blind">Punto cieco: poca ${b}</span>`:''}</div>
+  <div class="meta">${tag}<span>${esc(TEMA[st.tema]||'Politica')}</span><span>${esc(quando(st.ultima))}</span>${read[st.id]?'<span>· già vista</span>':''}${b?`<span class="blind">Punto cieco: nessuna testata di ${b}</span>`:''}</div>
   <h2>${esc(st.titolo)}</h2>${st.titolo_di?`<div class="by">Titolo di ${esc(st.titolo_di)}</div>`:''}
   ${st.riassunto?`<p class="sum">${esc(st.riassunto)}</p>`:''}
   <div><div class="cov"><b>${st.n} ${st.n===1?'testata ne parla':'testate ne parlano'}</b>: ${d.L} di sinistra, ${d.C} di centro, ${d.R} di destra</div>${bar(d)}</div>
@@ -175,6 +179,9 @@ function render(){
   const avvisi=[];
   if(mancaDx())avvisi.push('Oggi leggiamo poche testate di destra: la barra può risultare sbilanciata.');
   if(mancaSx())avvisi.push('Oggi leggiamo poche testate di sinistra: la barra può risultare sbilanciata.');
+  if(!mancaDx()&&!mancaSx()){const s=nSx(),r=nDx();
+    if(s*3>=r*4)avvisi.push(`Oggi leggiamo più testate di sinistra (${s}) che di destra (${r}): la barra può pendere a sinistra.`);
+    else if(r*3>=s*4)avvisi.push(`Oggi leggiamo più testate di destra (${r}) che di sinistra (${s}): la barra può pendere a destra.`)}
   feed.innerHTML=(quanti?list.map(card).join(''):'')+`<section class="card end" data-i="${quanti}"><div class="tick" aria-hidden="true">✓</div><h2>${quanti?'Sei in pari':'Ancora niente'}</h2>
    <p>${quanti?`Hai visto le ${quanti} notizie di ${tab==='it'?'Italia':'Esteri'}. Le nuove arrivano qui durante il giorno.`:'Sto ancora raccogliendo le notizie. Riprova tra qualche minuto.'}</p>
    ${avvisi.map(a=>`<p class="note">${esc(a)}</p>`).join('')}
@@ -209,6 +216,7 @@ function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul cla
   <li><b>Del giorno:</b> le 3 notizie riprese da più giornali nelle ultime 24 ore.</li>
   <li><b>Ultim'ora:</b> le notizie delle ultime 12 ore riprese da almeno 2 giornali. Si aggiorna da sola.</li>
   <li><b>La barra colorata:</b> conta i giornali che hanno scritto la notizia: rosso sinistra (S), grigio centro (C), blu destra (D).</li>
+  <li><b>Punto cieco:</b> compare quando una notizia ripresa da almeno 5 giornali non è stata ripresa da nessuna testata di sinistra (o di destra). Non compare se quel giorno leggiamo meno di 3 testate di quell'area.</li>
   <li><b>Come la titolano:</b> apri una notizia per vedere il titolo di ogni giornale e leggere l'articolo originale.</li>
   <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li></ul>
   ${D?`<p class="note">Ultimo aggiornamento alle ${hhmm(D.aggiornato)}. Testate lette: ${D.fonti_attive} su ${D.fonti_totali}.</p>`:''}${feedbackBox('')}`)}

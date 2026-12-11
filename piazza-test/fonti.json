@@ -64,11 +64,15 @@
   {"id": "secoloditalia", "nome": "Secolo d'Italia", "orientamento": "dx", "base": "Ente esterno", "tipo_feed": "generale",
    "feed": {"gen": ["https://www.secoloditalia.it/feed/"]},
    "pagine": {"gen": "https://www.secoloditalia.it/"}},
-  {"id": "nicolaporro", "nome": "Nicola Porro", "orientamento": "dx", "base": "Stima interna", "tipo_feed": "generale",
-   "feed": {"gen": ["https://www.nicolaporro.it/feed/"]},
-   "pagine": {"gen": "https://www.nicolaporro.it/"}},
   {"id": "identita", "nome": "L'Identità", "orientamento": "cdx", "base": "Da verificare", "tipo_feed": "generale",
    "feed": {"gen": ["https://www.lidentita.it/feed/"]},
    "pagine": {"gen": "https://www.lidentita.it/"}}
+,
+  {"id": "huffpost", "nome": "HuffPost Italia", "orientamento": "csx", "base": "Stima interna", "tipo_feed": "generale",
+   "feed": {"gen": ["https://www.huffingtonpost.it/rss"]},
+   "pagine": {"gen": "https://www.huffingtonpost.it/"}},
+  {"id": "unita", "nome": "l'Unità", "orientamento": "sx", "base": "Stima interna", "tipo_feed": "generale",
+   "feed": {"gen": ["https://www.unita.it/feed/"]},
+   "pagine": {"gen": "https://www.unita.it/"}}
  ]
 }

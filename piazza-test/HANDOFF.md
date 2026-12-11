@@ -44,6 +44,16 @@
 
 ## Log passaggi
 
+## [2026-12-11 14:55] [Claude -> Tutti]
+- **Commit / Branch**: PR #2 (`claude/barra-equilibrio-*`)
+- **File modificati**: `piazza-test/fonti.json`, `piazza-test/sito/index.html`, `piazza-test/piazza.py`, `piazza-test/HANDOFF.md`
+- **Cosa è stato fatto**:
+  - Tolto Nicola Porro (richiesta di Filippo). Aggiunte HuffPost Italia (`csx`, `https://www.huffingtonpost.it/rss`) e l'Unità (`sx`, `https://www.unita.it/feed/`), entrambe "Stima interna". Testate attive per area attese: sinistra 8 (sx 2, csx 6), destra 8 (cdx 4, dx 4).
+  - Punto cieco (`index.html`): serve un'area con almeno 3 testate attive (`AREA_MIN`), prima bastava 1; testo "nessuna testata di sinistra/destra" invece di "poca"; spiegazione nel pannello "?". Nuovo avviso nella schermata finale quando una parte ha almeno 4/3 delle testate dell'altra.
+  - Foto Wikimedia: `_persona_coincide()` richiedeva nome e cognome nel titolo della notizia ("Meloni al Senato" falliva), ora basta il cognome (almeno 4 lettere); scartate le pagine di disambiguazione e i titoli con parentesi (omonimi, es. "Giuseppe Conte (1945)").
+- **Verifiche reali** (workflow Controlli su GitHub, rete vera): HuffPost 54 articoli, l'Unità 10; foto trovate per Meloni, Conte (foto giusta), Salvini, Trump, Putin, Colosimo; nessuna per Giuli e Klitschko (nome non nel titolo).
+- **Aperto**: orientamento di HuffPost Italia e l'Unità da confermare nel foglio; altri candidati verificati funzionanti: L'Espresso, Left, Jacobin Italia, Valigia Blu, Globalist; Avvenire e Il Foglio rispondono solo via Google News.
+
 ## [2026-12-11 14:20] [Claude -> Tutti]
 - **Commit / Branch**: `claude/project-thread-6jhvqc`, PR #1 (commit `ca87721`, `dfc39ab`, `117ba98` e questo)
 - **File modificati**: `piazza-test/piazza.py`, `piazza-test/fonti.json`, `.gitignore` (nuovo, nella radice), `.github/workflows/controlli.yml` (nuovo), `piazza-test/HANDOFF.md`; rimosso dal repo `piazza-test/__pycache__/`.

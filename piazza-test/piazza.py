@@ -640,11 +640,15 @@ def _persona_coincide(page_title, query, titolo_notizia):
         return False
     if any(k in pt or k in qn for k in _LUOGHI_ISTITUZIONI):
         return pt == qn or _titolo_combacia(page_title, [w for w in re.findall(r"[a-z0-9]+", qn) if len(w) >= 3])
-    if pt != qn:
+    if pt != qn or "(" in (page_title or ""):
+        # "Giuseppe Conte (1945)" è un omonimo: per le persone serve la pagina con il nome esatto
         return False
     if titolo_notizia:
+        # i titoli citano quasi sempre solo il cognome ("Meloni al Senato"): basta quello
         tn = senza_accenti(titolo_notizia.lower())
-        return bool(re.search(rf"\b{re.escape(pt)}\b", tn))
+        cognome = pt.split()[-1]
+        return bool(re.search(rf"\b{re.escape(pt)}\b", tn) or
+                    (len(cognome) >= 4 and re.search(rf"\b{re.escape(cognome)}\b", tn)))
     return True
 
 
@@ -659,13 +663,16 @@ def cerca_foto_wikimedia(query, usate=None, titolo_notizia=""):
     for host in ("it.wikipedia.org", "en.wikipedia.org"):
         url = (
             f"https://{host}/w/api.php?action=query&generator=search"
-            f"&gsrsearch={quote(q)}&gsrlimit=2&prop=pageimages&piprop=thumbnail|name&pithumbsize=900&format=json"
+            f"&gsrsearch={quote(q)}&gsrlimit=2&prop=pageimages|pageprops&piprop=thumbnail|name&pithumbsize=900"
+            f"&ppprop=disambiguation&format=json"
         )
         try:
             d = _fetch_json_wm(url)
             pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
             for p in pages:
                 ptitle = p.get("title", "")
+                if "disambiguation" in (p.get("pageprops") or {}):
+                    continue  # pagina di disambiguazione: la foto può essere di un omonimo
                 if not _titolo_combacia(ptitle, toks):
                     continue
                 if not _persona_coincide(ptitle, q, titolo_notizia):
