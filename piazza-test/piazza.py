@@ -662,13 +662,16 @@ def cerca_foto_wikimedia(query, usate=None, titolo_notizia=""):
     for host in ("it.wikipedia.org", "en.wikipedia.org"):
         url = (
             f"https://{host}/w/api.php?action=query&generator=search"
-            f"&gsrsearch={quote(q)}&gsrlimit=2&prop=pageimages&piprop=thumbnail|name&pithumbsize=900&format=json"
+            f"&gsrsearch={quote(q)}&gsrlimit=2&prop=pageimages|pageprops&piprop=thumbnail|name&pithumbsize=900"
+            f"&ppprop=disambiguation&format=json"
         )
         try:
             d = _fetch_json_wm(url)
             pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
             for p in pages:
                 ptitle = p.get("title", "")
+                if "disambiguation" in (p.get("pageprops") or {}):
+                    continue  # pagina di disambiguazione: la foto può essere di un omonimo
                 if not _titolo_combacia(ptitle, toks):
                     continue
                 if not _persona_coincide(ptitle, q, titolo_notizia):
