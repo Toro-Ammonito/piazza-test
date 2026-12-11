@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797013313.7943227,
+ "aggiornato": 1797017861.9375408,
  "fonti_attive": 22,
  "fonti_totali": 24,
  "copertura": {
@@ -10,27 +10,190 @@
   "dx": 4
  },
  "link_feedback": "",
+ "testate": [
+  {
+   "nome": "ANSA",
+   "orientamento": "c",
+   "base": "Ente esterno",
+   "proprieta": "Cooperativa degli editori di quotidiani",
+   "attiva": true
+  },
+  {
+   "nome": "AGI",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Eni",
+   "attiva": true
+  },
+  {
+   "nome": "Corriere della Sera",
+   "orientamento": "c",
+   "base": "Ente esterno",
+   "proprieta": "RCS MediaGroup (Urbano Cairo)",
+   "attiva": true
+  },
+  {
+   "nome": "Open",
+   "orientamento": "c",
+   "base": "Ente esterno",
+   "proprieta": "Open srl, fondata da Enrico Mentana",
+   "attiva": true
+  },
+  {
+   "nome": "Sky TG24",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Sky Italia (gruppo Comcast)",
+   "attiva": true
+  },
+  {
+   "nome": "Avvenire",
+   "orientamento": "c",
+   "base": "Stima interna",
+   "proprieta": "Conferenza Episcopale Italiana",
+   "attiva": false
+  },
+  {
+   "nome": "la Repubblica",
+   "orientamento": "csx",
+   "base": "Ente esterno",
+   "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+   "attiva": true
+  },
+  {
+   "nome": "La Stampa",
+   "orientamento": "csx",
+   "base": "Ente esterno",
+   "proprieta": "Gruppo SAE (Alberto Leonardis)",
+   "attiva": true
+  },
+  {
+   "nome": "Il Fatto Quotidiano",
+   "orientamento": "csx",
+   "base": "Ente esterno",
+   "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
+   "attiva": true
+  },
+  {
+   "nome": "Il Post",
+   "orientamento": "csx",
+   "base": "Ente esterno",
+   "proprieta": "Il Post srl, società indipendente",
+   "attiva": true
+  },
+  {
+   "nome": "Fanpage",
+   "orientamento": "csx",
+   "base": "Stima interna",
+   "proprieta": "Ciaopeople",
+   "attiva": true
+  },
+  {
+   "nome": "Domani",
+   "orientamento": "csx",
+   "base": "Stima interna",
+   "proprieta": "Fondazione Editoriale Domani",
+   "attiva": true
+  },
+  {
+   "nome": "il manifesto",
+   "orientamento": "sx",
+   "base": "Stima interna",
+   "proprieta": "Cooperativa dei giornalisti",
+   "attiva": true
+  },
+  {
+   "nome": "Il Sole 24 Ore",
+   "orientamento": "cdx",
+   "base": "Ente esterno",
+   "proprieta": "Confindustria",
+   "attiva": true
+  },
+  {
+   "nome": "il Giornale",
+   "orientamento": "cdx",
+   "base": "Ente esterno",
+   "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+   "attiva": true
+  },
+  {
+   "nome": "Tgcom24",
+   "orientamento": "cdx",
+   "base": "Ente esterno",
+   "proprieta": "Mediaset (famiglia Berlusconi)",
+   "attiva": true
+  },
+  {
+   "nome": "Il Foglio",
+   "orientamento": "cdx",
+   "base": "Da verificare",
+   "proprieta": "",
+   "attiva": false
+  },
+  {
+   "nome": "Il Tempo",
+   "orientamento": "dx",
+   "base": "Ente esterno",
+   "proprieta": "Antonio Angelucci",
+   "attiva": true
+  },
+  {
+   "nome": "Libero",
+   "orientamento": "dx",
+   "base": "Stima interna",
+   "proprieta": "Antonio Angelucci",
+   "attiva": true
+  },
+  {
+   "nome": "La Verità",
+   "orientamento": "dx",
+   "base": "Ente esterno",
+   "proprieta": "La Verità srl (Maurizio Belpietro)",
+   "attiva": true
+  },
+  {
+   "nome": "Secolo d'Italia",
+   "orientamento": "dx",
+   "base": "Ente esterno",
+   "proprieta": "Fondazione Alleanza Nazionale",
+   "attiva": true
+  },
+  {
+   "nome": "L'Identità",
+   "orientamento": "cdx",
+   "base": "Da verificare",
+   "proprieta": "",
+   "attiva": true
+  },
+  {
+   "nome": "HuffPost Italia",
+   "orientamento": "csx",
+   "base": "Stima interna",
+   "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+   "attiva": true
+  },
+  {
+   "nome": "l'Unità",
+   "orientamento": "sx",
+   "base": "Stima interna",
+   "proprieta": "Romeo Editore (Alfredo Romeo)",
+   "attiva": true
+  }
+ ],
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
    "id": "a7d6d8761da6",
    "sez": "it",
-   "n": 9,
-   "prima": 1796891119.0,
-   "ultima": 1797013313.7943227,
+   "n": 7,
+   "prima": 1796907614.0,
+   "ultima": 1797017861.9375408,
    "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
-     "quando": 1796891119.0
-    },
     {
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
      "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
      "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
      "quando": 1796910699.0
@@ -39,6 +202,7 @@
      "nome": "Open",
      "orientamento": "c",
      "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
      "titolo": "bagarre senato",
      "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
      "quando": 1796924692.0
@@ -47,6 +211,7 @@
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
      "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
      "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
      "quando": 1796928457.0
@@ -55,6 +220,7 @@
      "nome": "AGI",
      "orientamento": "c",
      "base": "Stima interna",
+     "proprieta": "Eni",
      "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
      "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
      "quando": 1796930505.0
@@ -63,6 +229,7 @@
      "nome": "Fanpage",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Ciaopeople",
      "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
      "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
      "quando": 1796972477.0
@@ -71,25 +238,19 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
      "quando": 1796975404.0
     },
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Giorgia incassa il sì dell’Aula. “Il bilancio Ue è irricevibile, Kiev non incide sulla sanità”",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ?oc=5",
-     "quando": 1796986800.0
-    },
-    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797013313.7943227
+     "quando": 1797017861.9375408
     }
    ],
    "blocco": "giorno",
@@ -113,12 +274,13 @@
    "sez": "it",
    "n": 6,
    "prima": 1796930735.0,
-   "ultima": 1797011684.0,
+   "ultima": 1797016639.0,
    "fonti": [
     {
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
      "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
      "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
      "quando": 1796930735.0
@@ -127,6 +289,7 @@
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
      "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
      "quando": 1797004788.0
@@ -135,6 +298,7 @@
      "nome": "Fanpage",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Ciaopeople",
      "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
      "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
      "quando": 1797006245.0
@@ -143,6 +307,7 @@
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Superbollo, arriva l’esenzione per i Suv: ecco i modelli che otterranno lo sconto, l’elenco completo",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ?oc=5",
      "quando": 1797006643.0
@@ -151,6 +316,7 @@
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
      "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
      "quando": 1797009118.0
@@ -159,9 +325,10 @@
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
      "titolo": "Manovra: sbloccato il nodo del superbollo, arriva l'esenzione per i Suv",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
-     "quando": 1797011684.0
+     "quando": 1797016639.0
     }
    ],
    "blocco": "giorno",
@@ -173,16 +340,17 @@
    "art": "fisco"
   },
   {
-   "id": "e65271d5f5ef",
+   "id": "0176e9ad50f9",
    "sez": "it",
    "n": 5,
-   "prima": 1796991722.0,
-   "ultima": 1797013313.7943227,
+   "prima": 1796947200.0,
+   "ultima": 1797017861.9375408,
    "fonti": [
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
      "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
      "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
      "quando": 1796991722.0
@@ -191,6 +359,7 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Bonelli e Magi: “Senza accordo di programma, niente primarie”. Renzi a Conte: “Basta bandierine”",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/?rss",
      "quando": 1796992959.0
@@ -199,25 +368,28 @@
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
      "titolo": "“Senza un accordo di programma...”. Bonelli duro, Conte trema: ufficiale, viene giù tutto",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGFWMGJuQlV6YjducjMxNnpvU0RpS2FJbW0tWUZhZnNLSVViSzNyUDllVVRYZEIxWXVxUHJfMmVWUTFkbXEzV3NJaVZPR3oxVF9uNjJZaTZsS2JfZEF6YkxuZnNfNmI2cWo1VGRzRzllZTczd1psQjcySXgwR0p2VjBfTVNhb0lWUWZJTFM2VHAwLU4wSkxrdWhncjZ0dFRVOHFIZmE2RUt3OVRLTnExeTNYMnZDdHRxUnhWNFg1c2NUMGNRTUE?oc=5",
      "quando": 1797004973.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
      "base": "Ente esterno",
-     "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-     "quando": 1797008258.0
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Ucraina, tutti contro tutti nel Campo largo. Bonelli-Conte contro Schlein: “Niente Primarie senza il no alle armi”",
+     "link": "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
+     "quando": 1797011972.0
     },
     {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Bonelli a Sky TG24: \"Riarmo non sostenibile, senza accordo no primarie\"",
-     "link": "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
-     "quando": 1797013313.7943227
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Ucraina, Campo largo diviso e intesa a rischio. Bonelli (Avs): \"Riarmo non sostenibile\"",
+     "link": "https://tg24.sky.it/politica/2026/12/11/ucraina-aiuti-kiev-2027-campo-largo-bonelli",
+     "quando": 1797017861.9375408
     }
    ],
    "blocco": "giorno",
@@ -239,25 +411,36 @@
   {
    "id": "f0ceb1d3d930",
    "sez": "it",
-   "n": 2,
+   "n": 3,
    "prima": 1797001487.0,
-   "ultima": 1797013313.7943227,
+   "ultima": 1797017861.9375408,
    "fonti": [
     {
      "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
      "quando": 1797001487.0
     },
     {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Mattarella: 'Ostinati nel difendere il diritto contro l'uso della forza'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/mattarella-visita-la-mostra-dedicata-a-fanfani-allestita-alliila_1b464fb0-7c5c-4e72-a9bd-97d58ffccc7e.html",
+     "quando": 1797013680.0
+    },
+    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797013313.7943227
+     "quando": 1797017861.9375408
     }
    ],
    "blocco": "ultimora",
@@ -266,6 +449,39 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "diplomazia"
+  },
+  {
+   "id": "57e2b6628baa",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796994662.0,
+   "ultima": 1797014062.0,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con una battuta",
+     "link": "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/",
+     "quando": 1796994662.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Galeazzo Bignami azzera Renzi sul palco di Atreju: “Piano Mattei e Piano Matteo”, ovazione",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkhhMTdiWkQ5VGhOUzNfX2NrRFI5QWp6VG9vUmt6dUgzTHlrTUUxekN3TzFVeG14UGI5RXRfMVpLMkEwdG91bGpCcTQ5TXhkWjFiUGg5MzBJYlgtYVFvdnBRM2d3a0tNd1BsblJmVnBwZlpZc2wwV1UyeFVEelZsSmJpS1RUZjQ3dnphSHpTN0xaVDRNZ0pUQk9NLVFfLWRNSXVwcUhtdHpPT09RRlBWUERNUUdfVUlrMVVmZHZ0ZWxXUVNZclhLdU5iN0NnQQ?oc=5",
+     "quando": 1797014062.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Bignami replica a Renzi sul palco di Atreju con una battuta",
+   "riassunto": "Galeazzo Bignami ha risposto a Matteo Renzi durante un dibattito alla festa di Atreju con una battuta ironica. L'episodio ha suscitato l'entusiasmo del pubblico presente in sala.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
   },
   {
    "id": "97559a58deff",
@@ -278,6 +494,7 @@
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
      "titolo": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non prendiamo la presidenza»",
      "link": "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
      "quando": 1796997610.0
@@ -286,6 +503,7 @@
      "nome": "Il Sole 24 Ore",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Confindustria",
      "titolo": "Vigilanza Rai, nomine d’ufficio ma le opposizioni fanno muro",
      "link": "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
      "quando": 1797004844.0
@@ -294,6 +512,7 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
      "quando": 1797006006.0
@@ -302,6 +521,7 @@
      "nome": "L'Identità",
      "orientamento": "cdx",
      "base": "Da verificare",
+     "proprieta": "",
      "titolo": "Commissione vigilanza Rai, arrivano le nomine (d’ufficio)",
      "link": "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
      "quando": 1797013067.0
@@ -333,6 +553,7 @@
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
      "titolo": "Marine Le Pen smonta le fake news della sinistra: “Nessuna discordia con Giorgia Meloni, unite dal sovranismo”",
      "link": "https://www.secoloditalia.it/2026/12/marine-le-pen-smonta-le-fake-news-della-sinistra-nessuna-discordia-con-giorgia-meloni-unite-dal-sovranismo/",
      "quando": 1796907694.0
@@ -341,6 +562,7 @@
      "nome": "Open",
      "orientamento": "c",
      "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
      "titolo": "Giorgia Meloni e Francesco Lollobrigida",
      "link": "https://www.open.online/2026/12/11/manovra-26-riserva-alimentare-nazionale-scorte-cibo/",
      "quando": 1797012119.0
@@ -364,6 +586,7 @@
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
      "titolo": "“Colosimo come Messina Denaro”, risarcita la presidente dell’Antimafia",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E?oc=5",
      "quando": 1796996252.0
@@ -372,6 +595,7 @@
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
      "titolo": "Antimafia, Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione. FdI: “Smentita ogni insinuazione del M5S”",
      "link": "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
      "quando": 1797005588.0
@@ -403,6 +627,7 @@
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
      "titolo": "Atreju, Schlein diserta il Circo Massimo? Lollobrigida non si straccia le vesti: un atteggiamento di superiorità antropologica, ma sopravviveremo",
      "link": "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/",
      "quando": 1797000429.0
@@ -411,6 +636,7 @@
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Atreju, Schlein rifiuta e Lollobrigida la spiana: “Sopravviveremo, ecco perché ha detto no”",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw?oc=5",
      "quando": 1797004869.0
@@ -424,16 +650,17 @@
    "art": "partiti"
   },
   {
-   "id": "3fc8f6db4727",
+   "id": "a43a511e5462",
    "sez": "es",
-   "n": 8,
+   "n": 11,
    "prima": 1796940180.0,
-   "ultima": 1797010060.0,
+   "ultima": 1797017398.0,
    "fonti": [
     {
      "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
      "titolo": "Telefonata Trump-Putin, sì alla tregua per le feste. A Kiev morti tre ufficiali per un’autobomba",
      "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
      "quando": 1796940180.0
@@ -442,6 +669,7 @@
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
      "titolo": "Autobomba nel cuore di Kiev: ucciso il generale ucraino Sirchenko",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn?oc=5",
      "quando": 1797000504.0
@@ -450,6 +678,7 @@
      "nome": "La Verità",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "La Verità srl (Maurizio Belpietro)",
      "titolo": "Autobomba esplode nel centro di Kiev, 4 morti. Ucciso il generale del Comando nord",
      "link": "https://www.laverita.info/mondo/autobomba-kiev-ucciso-generale",
      "quando": 1797003271.0
@@ -458,41 +687,73 @@
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Kiev, esplode un’autobomba, ucciso il generale ucraino Sirchenko: “Atto terroristico”",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ?oc=5",
      "quando": 1797005095.0
     },
     {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1797005458.0
-    },
-    {
      "nome": "HuffPost Italia",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
      "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
      "quando": 1797006840.0
     },
     {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "proprieta": "",
+     "titolo": "Ucraina, Trump annuncia la tregua di Capodanno",
+     "link": "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
+     "quando": 1797012297.0
+    },
+    {
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Trump, 'Putin ha accettato una tregua per le feste'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/trump-putin-ha-accettato-una-tregua-per-le-feste_5f958260-50e9-4804-9de7-9ee6af861fb5.html",
-     "quando": 1797009319.0
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
+     "quando": 1797012747.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
+     "titolo": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
+     "quando": 1797013423.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Ucraina, Trump chiama Putin: tregua per le feste e prigionieri liberati. Il punto",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1FDTm1tZVJzaWZ4ODlMZWRqdk9TVGhkaE9GdU9GUmRPWnViZlNwTkVpal9nQXBvYVgyektqQUROcnhTR0RuMy1PLTFlbUVya1BtMFo4bzVqQjlfSFQ4Z05OeW95bmM5dTRYc1V6TnVVRE44V0dlTjNZRHpPdHo1aW9RWU1lRm0zS2ZlRGhsUW9KRGVIMnlMUHJnNHJnb3M2UUIzcmhkQlJoNHZfTTJQeEQtWVU?oc=5",
+     "quando": 1797014079.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+     "link": "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+     "quando": 1797014803.0
     },
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti | A Kiev esplode un'auto in centro: morto un generale ucraino e altre tre persone",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
      "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1797010060.0
+     "quando": 1797017398.0
     }
    ],
    "blocco": "giorno",
@@ -514,6 +775,7 @@
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
      "titolo": "La priorità di Eisenkot? Salvare la faccia al paese dopo i disastri di Netanyahu",
      "link": "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
      "quando": 1796934045.0
@@ -522,6 +784,7 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
      "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
      "quando": 1796973630.0
@@ -530,6 +793,7 @@
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
      "titolo": "Israele, Netanyahu invita i suoi sostenitori a protestare contro il governo",
      "link": "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml",
      "quando": 1796980888.0
@@ -538,6 +802,7 @@
      "nome": "Il Post",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Il Post srl, società indipendente",
      "titolo": "Cambierà qualcosa con il governo Eisenkot?",
      "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
      "quando": 1796982012.0
@@ -546,6 +811,7 @@
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Israele, Eisenkot è il nuovo premier: finita l’era Netanyahu",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c?oc=5",
      "quando": 1796987184.0
@@ -554,6 +820,7 @@
      "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
      "titolo": "Israele, nasce il governo Eisenkot: prima riunione di gabinetto",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGtiMDNaNi1pa3AycTVuN01oLWJ0eDZ4Mm5EZTNOZnBjX1VFX2tiSVVCUmtFb3BaZTY3WTZSVHA1NExhSGdrNlNDVDBQTHk4QzJhUWJKdE50MkdDN1I1YlMyQ1J1cVpOTmU5cTNlOUV1dVEyVVl5X1lrcmw0S0YwZlBrdDJyV0V2RDR2dmt4ekNmdDk0UXFiZ2FsQVZFcl9ueXc?oc=5",
      "quando": 1797001646.0
@@ -562,6 +829,7 @@
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
      "titolo": "Governo Milei saluta insediamento del nuovo gabinetto di Eisenkot in Israele",
      "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/governo-milei-saluta-insediamento-del-nuovo-gabinetto-di-eisenkot-in-israele_ffd1f312-bf84-4ca6-9f9d-daa8b1a205ba.html",
      "quando": 1797005682.0
@@ -570,6 +838,7 @@
      "nome": "HuffPost Italia",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
      "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
      "quando": 1797008580.0
@@ -602,6 +871,7 @@
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
      "titolo": "La Francia dice basta al sesso come \"dovere coniugale\"",
      "link": "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml",
      "quando": 1796965200.0
@@ -610,6 +880,7 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "La Francia dice basta al sesso come dovere coniugale: approvata all’unanimità la proposta di legge",
      "link": "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/?rss",
      "quando": 1796986119.0
@@ -618,6 +889,7 @@
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
      "titolo": "Francia, addio al sesso come dovere coniugale: passa la proposta di legge",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWtfU1pINEZXN2YxXzBPbjcyZUZUYzNWMGlHUlo3Qm9LYndDdGFRTUlhTkd5RjdMMFZOZTRqdUFKLThlcm5hNnJ2NG9xUGFJcjg5LXBjeDVCNkEwMjBrd1RTakVoSTg2VkVRVU1rYjU3c19INkltQ3hGNExfMHVRaGVBX2tlcjFlc0VxYlQtU0N4UWpESkFOY01vYzBWVnRhbVJRTDRpMFhPWkhVTDhaNF9ZSnZ1NWtZT1FvZWd2RmF1TWpE?oc=5",
      "quando": 1797000073.0
@@ -642,6 +914,7 @@
      "nome": "AGI",
      "orientamento": "c",
      "base": "Stima interna",
+     "proprieta": "Eni",
      "titolo": "Ue, accordo sul 22esimo pacchetto di sanzioni alla Russia",
      "link": "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
      "quando": 1797005917.0
@@ -650,6 +923,7 @@
      "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
      "titolo": "Accordo in Ue sul 22esimo pacchetto di sanzioni a Mosca: da oggi saranno rinnovate ogni 3 anni. “Vietate anche le bandiere russe nello sport”",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/",
      "quando": 1797010657.0
@@ -673,6 +947,7 @@
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "\"Esilio in Turchia per Raúl Castro e Miguel Díaz-Canel”, l’offerta di Trump ai leader di Cuba",
      "link": "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/?rss",
      "quando": 1797007005.0
@@ -681,6 +956,7 @@
      "nome": "Il Sole 24 Ore",
      "orientamento": "cdx",
      "base": "Ente esterno",
+     "proprieta": "Confindustria",
      "titolo": "Cuba sotto pressione, Trump: «Leader in esilio in Turchia o rischio di invasione»",
      "link": "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
      "quando": 1797010231.0
@@ -702,45 +978,6 @@
    }
   },
   {
-   "id": "958ccc1dbcf2",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796998578.0,
-   "ultima": 1797006660.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_72f000ad-9d71-4ed8-b09b-c477ed4cb6ff.html",
-     "quando": 1796998606.0
-    },
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Minerali e gas in “cambio” del G20? Il blitz dell’ambasciatore sudafricano negli Usa",
-     "link": "https://www.ilsole24ore.com/art/minerali-e-gas-cambio-g20-blitz-dell-ambasciatore-sudafricano-usa-AJiKN8iC",
-     "quando": 1797006660.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Axios: si dimette l'ambasciatore israeliano negli Usa nominato da Netanyahu",
-   "riassunto": "L'ambasciatore di Israele negli Stati Uniti, Leiter, si è dimesso secondo quanto riportato da Axios e ripreso dall'ANSA. Sul fronte sudafricano, Il Sole 24 Ore segnala invece un'iniziativa dell'ambasciatore negli Usa su minerali e gas frenata da Pretoria.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "diplomazia",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/960px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Avi Ohayon",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
-    "ritratto": true
-   }
-  },
-  {
    "id": "15c8fac824d2",
    "sez": "es",
    "n": 2,
@@ -751,6 +988,7 @@
      "nome": "AGI",
      "orientamento": "c",
      "base": "Stima interna",
+     "proprieta": "Eni",
      "titolo": "Le Pen smette di studiare inglese: \"Il presidente francese deve parlare francese\"",
      "link": "https://www.agi.it/estero/news/2026-12-10/le-pen-inglese-40373048/",
      "quando": 1796912181.0
@@ -759,6 +997,7 @@
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
      "titolo": "Le Pen non vuole parlare inglese. Da De Gaulle a Macron: se la lingua è politica",
      "link": "https://www.editorialedomani.it/politica/mondo/marine-le-pen-inglese-francese-storia-presidenti-aneddoti-de-gaulle-macron-lingua-politica-nv54e64z",
      "quando": 1797006148.0
@@ -770,6 +1009,39 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "esteri"
+  },
+  {
+   "id": "84d20ee43ced",
+   "sez": "es",
+   "n": 2,
+   "prima": 1797002153.0,
+   "ultima": 1797004808.0,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Gaza, 'neonata di 11 giorni morta di freddo a Khan Yunis'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/gaza-neonata-di-11-giorni-morta-di-freddo-a-khan-yunis_d8aec6d6-bd75-426e-877e-d98994ff432b.html",
+     "quando": 1797002153.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Una bimba di 11 giorni è morta di freddo a Gaza",
+     "link": "https://www.agi.it/estero/news/2026-12-11/bimba-ipotermia-striscia-gaza-40386860/",
+     "quando": 1797004808.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Una neonata di undici giorni muore di freddo nella Striscia di Gaza",
+   "riassunto": "Una bambina di undici giorni è deceduta a causa dell'ipotermia a Khan Yunis, nella Striscia di Gaza. La denuncia arriva dal ministero della Salute palestinese, che evidenzia le drammatiche condizioni dei rifugiati nelle tende.",
+   "titolo_di": null,
+   "tema": "israele",
+   "art": "medio_oriente"
   }
  ]
 }
