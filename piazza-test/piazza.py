@@ -34,7 +34,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SITO = os.path.join(BASE, "sito")
@@ -55,11 +55,14 @@ CONFIG_PREDEFINITA = {
         "url": "",
         "modello": "",
         "modello_fallback": "gemini-3.5-flash-lite",
+        "modello_svg": "gemini-3.5-flash-lite",
         "api_key": "",
         "thinking_level": "LOW",
         "batch_size": 15,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 30,
+        "max_svg_per_giro": 20,
+        "media_attivi": True,
     },
 }
 
@@ -379,6 +382,159 @@ def _leggi_chiave_gemini(cfg):
     return ""
 
 
+WIKIMEDIA_UA = "PiazzaNewsApp/0.2 (https://github.com/Toro-Ammonito/piazza-test)"
+MEDIA_SCARTA = (
+    ".svg", ".gif", ".tif", ".tiff", ".pdf", ".ogv", ".webm",
+    "logo", "flag_of", "flag ", "bandiera", "coat_of_arms", "stemma",
+    "emblem", "seal", "icon", "map", "mappa", "locator", "diagram",
+    "chart", "graph", "blank", "screenshot", "signature", "firma",
+    "autograph", "wikinews", "commons-logo",
+)
+_NO_QUERY = {
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "da", "in",
+    "su", "per", "con", "tra", "fra", "del", "della", "dei", "delle", "al",
+    "alla", "nel", "nella", "sul", "sulla", "nuovo", "nuova", "nuovi", "due",
+    "tre", "intesa", "scontro", "stretta", "riunione", "scossa", "venduto",
+    "dichiarazioni", "decisioni", "conferenza", "attacchi", "riduzione",
+    "opposizione", "tensione", "viaggio", "consiglio", "bilancio", "manovra",
+    "fiducia", "governo", "decreto", "stato", "paese", "leader", "rivista",
+    "condono", "superbonus", "aula", "parlamento", "camera", "senato",
+}
+_ALIAS_QUERY = {"ue": "European Union", "fbi": "FBI", "nato": "NATO", "ceo": ""}
+
+
+def _media_valida(url, etichetta, w, h, usate):
+    if not url or not url.startswith("https://") or url in usate:
+        return False
+    if w < 420 or h < 240:
+        return False
+    ratio = w / float(h)
+    if ratio < 0.55 or ratio > 2.6:
+        return False
+    testo = (url + " " + (etichetta or "")).lower()
+    return not any(b in testo for b in MEDIA_SCARTA)
+
+
+def _fetch_json_wm(url):
+    req = urllib.request.Request(url, headers={"User-Agent": WIKIMEDIA_UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def _titolo_combacia(titolo, toks):
+    t = senza_accenti((titolo or "").lower())
+    if not toks:
+        return False
+    trovati = sum(1 for tok in toks if re.search(rf"\b{re.escape(tok)}\b", t))
+    if len(toks) == 1:
+        return trovati == 1
+    if len(toks) == 2:
+        return trovati == 2
+    return trovati >= max(2, len(toks) - 1)
+
+
+def cerca_foto_wikimedia(query, usate=None):
+    q = pulisci(query)
+    if not q:
+        return None
+    toks = [t for t in re.findall(r"[a-z0-9]+", senza_accenti(q.lower())) if len(t) >= 3]
+    if not toks:
+        return None
+    usate = usate if usate is not None else set()
+    for host in ("it.wikipedia.org", "en.wikipedia.org"):
+        url = (
+            f"https://{host}/w/api.php?action=query&generator=search"
+            f"&gsrsearch={quote(q)}&gsrlimit=2&prop=pageimages&piprop=thumbnail|name&pithumbsize=900&format=json"
+        )
+        try:
+            d = _fetch_json_wm(url)
+            pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+            for p in pages:
+                if not _titolo_combacia(p.get("title", ""), toks):
+                    continue
+                th = p.get("thumbnail") or {}
+                src = th.get("source", "")
+                w, h = int(th.get("width") or 0), int(th.get("height") or 0)
+                eti = (p.get("title") or "") + " " + (p.get("pageimage") or "")
+                if _media_valida(src, eti, w, h, usate):
+                    return {"tipo": "foto", "url": src, "credito": "Wikimedia", "ritratto": h > w * 1.05}
+        except Exception:  # noqa: BLE001
+            pass
+
+    commons_url = (
+        "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6"
+        f"&gsrsearch={quote('filetype:bitmap ' + q)}&gsrlimit=8&prop=imageinfo&iiprop=url|size|mime&iiurlwidth=900&format=json"
+    )
+    try:
+        d = _fetch_json_wm(commons_url)
+        pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        for p in pages:
+            if not _titolo_combacia(p.get("title", ""), toks):
+                continue
+            ii = (p.get("imageinfo") or [{}])[0]
+            if ii.get("mime") not in ("image/jpeg", "image/png", "image/webp"):
+                continue
+            src = ii.get("thumburl") or ii.get("url") or ""
+            w = int(ii.get("thumbwidth") or ii.get("width") or 0)
+            h = int(ii.get("thumbheight") or ii.get("height") or 0)
+            if _media_valida(src, p.get("title") or "", w, h, usate):
+                return {"tipo": "foto", "url": src, "credito": "Wikimedia", "ritratto": h > w * 1.05}
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
+def _query_da_titolo(titolo):
+    parole_t = re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ][A-Za-zÀ-ÖØ-öø-ÿ'-]{1,}", titolo or "")
+    scelte = []
+    for idx, w in enumerate(parole_t):
+        low = w.lower().strip("'-")
+        if low in _ALIAS_QUERY:
+            val = _ALIAS_QUERY[low]
+            if val and val not in scelte:
+                scelte.append(val)
+            continue
+        if not w[0].isupper() or low in _NO_QUERY:
+            continue
+        if idx == 0 and len(low) < 5:
+            continue
+        if w not in scelte:
+            scelte.append(w)
+        if len(scelte) >= 3:
+            break
+    return " ".join(scelte)
+
+
+def pulisci_svg(raw, prefisso):
+    if not raw or not isinstance(raw, str):
+        return None
+    m = re.search(r"<svg\b[^>]*>.*?</svg>", raw, re.I | re.S)
+    if not m:
+        return None
+    svg = m.group(0).strip()
+    if len(svg) > 14000:
+        return None
+    svg = re.sub(r"<\s*(script|foreignObject|iframe|object|embed|image)\b[^>]*>.*?</\s*\1\s*>", "", svg, flags=re.I | re.S)
+    svg = re.sub(r"<\s*(script|foreignObject|iframe|object|embed|image)\b[^>]*/>", "", svg, flags=re.I)
+    svg = re.sub(r"\s+on[a-z]+\s*=\s*(?:\"[^\"]*\"|'[^']*'|[^\s>]+)", "", svg, flags=re.I)
+    svg = re.sub(r"javascript:", "", svg, flags=re.I)
+    svg = re.sub(
+        r"^<svg\b[^>]*>",
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">',
+        svg,
+        count=1,
+        flags=re.I,
+    )
+    safe_p = re.sub(r"[^a-zA-Z0-9_-]", "", str(prefisso or "x"))[:12] or "x"
+    ids = re.findall(r'\bid\s*=\s*["\']([^"\']+)["\']', svg)
+    for oid in sorted(set(ids), key=len, reverse=True):
+        nid = f"s{safe_p}_{oid}"
+        svg = re.sub(rf'\bid\s*=\s*(["\']){re.escape(oid)}\1', f'id="{nid}"', svg)
+        svg = svg.replace(f"url(#{oid})", f"url(#{nid})")
+        svg = re.sub(rf'href\s*=\s*(["\'])#{re.escape(oid)}\1', f'href="#{nid}"', svg)
+    return svg
+
+
 class AI:
     def __init__(self, cfg):
         self.cfg = cfg
@@ -387,6 +543,7 @@ class AI:
         self.modello = None
         self.api_key = None
         self.ultima_chiamata = 0.0
+        self.ultima_svg = 0.0
         self.bloccata_quota = False
         self.cache = carica_json(CACHE_AI, {})
 
@@ -525,10 +682,120 @@ class AI:
         titolo = pulisci(str(dati.get("titolo", "")))
         riassunto = pulisci(str(dati.get("riassunto", "")))
         tema = str(dati.get("tema", "")).strip().lower()
+        img_q = pulisci(str(dati.get("immagine_query", "")))[:80]
         if not (8 <= len(titolo) <= 140):
             return None
-        return {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 420),
-                "tema": tema if tema in TEMI else None}
+        return {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 700),
+                "tema": tema if tema in TEMI else None, "immagine_query": img_q}
+
+    def genera_svg(self, gid, titolo, riassunto, tema):
+        if self.tipo != "gemini" or not self.api_key:
+            return None
+        modello_svg = str(self.cfg.get("modello_svg") or "gemini-3.5-flash-lite").strip()
+        if not modello_svg:
+            return None
+        if self.ultima_svg > 0:
+            attesa = 2.2 - (ora() - self.ultima_svg)
+            if attesa > 0:
+                time.sleep(attesa)
+        prompt = (
+            "Disegna un'illustrazione editoriale d'impatto in SVG (viewBox=\"0 0 400 240\"), stile copertina di rivista "
+            "moderna (The Economist / Il Post / Monocle), per questa notizia politica.\n"
+            f"Titolo: {titolo}\nRiassunto: {riassunto}\nTema: {tema}\n\n"
+            "Regole visive:\n"
+            "- Sfondo con gradiente scuro drammatico (<defs><linearGradient>), forte metafora visiva centrale legata "
+            "alla notizia specifica (es. edifici, sagome, simboli politici, onde, orbite, mappe stilizzate, aule).\n"
+            "- Contrasto alto con accenti (#f1ece3, #c8362e, #f0c867, #4f8fe0, #38bdf8) e luce/profondità geometrica.\n"
+            "- Usa tra 12 e 26 elementi SVG puliti (rect, circle, ellipse, path, polygon, line).\n"
+            "- VIETATO inserire testo o lettere (<text>) nell'SVG.\n"
+            'Rispondi solo con JSON: {"svg": "<svg viewBox=\\"0 0 400 240\\">...</svg>"}'
+        )
+        corpo = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.55,
+                "responseMimeType": "application/json",
+                "responseSchema": {
+                    "type": "OBJECT",
+                    "properties": {"svg": {"type": "STRING"}},
+                    "required": ["svg"],
+                },
+            },
+        }
+        endpoint = f"{self.url}/models/{modello_svg}:generateContent"
+        try:
+            r = self._post(endpoint, corpo, timeout=60, headers={"x-goog-api-key": self.api_key})
+            self.ultima_svg = ora()
+            parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
+            m = re.search(r"\{.*\}", testo, re.S)
+            dati = json.loads(m.group(0)) if m else {}
+            svg = pulisci_svg(dati.get("svg", ""), gid)
+            return {"tipo": "svg", "svg": svg} if svg else None
+        except Exception as e:  # noqa: BLE001
+            self.ultima_svg = ora()
+            log("AI SVG: errore", e.__class__.__name__, str(e)[:100])
+            return None
+
+    def completa_query_immagini(self, elementi):
+        if self.tipo != "gemini" or not self.api_key or not elementi:
+            return
+        modello_svg = str(self.cfg.get("modello_svg") or "gemini-3.5-flash-lite").strip()
+        if not modello_svg:
+            return
+        righe = "\n".join(f"[{i}] {tit} — {taglia(rias, 140)}" for i, (_, tit, rias) in enumerate(elementi))
+        prompt = (
+            "Per ciascuna notizia [0], [1], ... indica `immagine_query`: 2-3 parole chiave esatte per cercare una FOTO "
+            "reale su Wikipedia/Wikimedia del protagonista principale, luogo concreto o istituzione della notizia "
+            "(usa sempre nome completo per persone, es. 'Giorgia Meloni', 'Sergio Mattarella', 'Palazzo Montecitorio', "
+            "'European Parliament hemicycle', 'Jensen Huang', 'Vladimir Putin', 'Gadi Eisenkot', 'Alice Weidel', "
+            "'Donald Trump'; varia soggetto se più notizie parlano della stessa persona, es. luogo o altro leader). "
+            "Se la notizia è astratta (manovra, condono, social, tassi) o non ha un soggetto fotografabile univoco, "
+            'lascia "".\n'
+            'Rispondi solo con JSON: {"risultati": [{"indice": 0, "immagine_query": "..."}]}\n\nNotizie:\n' + righe
+        )
+        corpo = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.2,
+                "responseMimeType": "application/json",
+                "responseSchema": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "risultati": {
+                            "type": "ARRAY",
+                            "items": {
+                                "type": "OBJECT",
+                                "properties": {
+                                    "indice": {"type": "INTEGER"},
+                                    "immagine_query": {"type": "STRING"},
+                                },
+                                "required": ["indice", "immagine_query"],
+                            },
+                        }
+                    },
+                    "required": ["risultati"],
+                },
+            },
+        }
+        endpoint = f"{self.url}/models/{modello_svg}:generateContent"
+        try:
+            r = self._post(endpoint, corpo, timeout=60, headers={"x-goog-api-key": self.api_key})
+            parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
+            m = re.search(r"\{.*\}", testo, re.S)
+            dati = json.loads(m.group(0)) if m else {}
+            for item in dati.get("risultati", []):
+                try:
+                    idx = int(item.get("indice"))
+                except (TypeError, ValueError):
+                    continue
+                if 0 <= idx < len(elementi):
+                    chiave = elementi[idx][0]
+                    if chiave in self.cache:
+                        self.cache[chiave]["immagine_query"] = pulisci(str(item.get("immagine_query", "")))[:80]
+        except Exception as e:  # noqa: BLE001
+            log("AI query immagini: errore", e.__class__.__name__, str(e)[:100])
 
     def scrivi_batch(self, elementi):
         if not self.tipo or self.bloccata_quota or not elementi:
@@ -543,9 +810,10 @@ class AI:
             "Per OGNI blocco scrivi in italiano:\n"
             "- indice: il numero intero del blocco\n"
             "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di giudizio, non copiare il titolo di nessuna testata\n"
-            "- riassunto: due frasi brevi e neutrali, con parole tue\n"
+            "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "..."}]}\n\n'
+            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia del protagonista, luogo o oggetto concreto della notizia (es. 'Giorgia Meloni', 'European Parliament Brussels', 'Jensen Huang', 'Quirinale Roma'); lascia stringa vuota \"\" se la notizia è astratta e rende meglio un'illustrazione editoriale\n"
+            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}]}\n\n'
             "Notizie:\n" + "\n\n".join(blocchi)
         )
         schema = {
@@ -560,8 +828,9 @@ class AI:
                             "titolo": {"type": "STRING"},
                             "riassunto": {"type": "STRING"},
                             "tema": {"type": "STRING", "enum": TEMI},
+                            "immagine_query": {"type": "STRING"},
                         },
-                        "required": ["indice", "titolo", "riassunto", "tema"],
+                        "required": ["indice", "titolo", "riassunto", "tema", "immagine_query"],
                     },
                 }
             },
@@ -604,9 +873,10 @@ class AI:
             "Scrivi in italiano:\n"
             "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di "
             "giudizio, non copiare il titolo di nessuna testata\n"
-            "- riassunto: due frasi brevi e neutrali, con parole tue\n"
+            "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "..."}\n\nArticoli:\n' + righe
+            "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia del protagonista, luogo o oggetto concreto della notizia; lascia stringa vuota \"\" se astratta\n"
+            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}\n\nArticoli:\n' + righe
         )
         if self.tipo == "gemini":
             schema = {
@@ -615,8 +885,9 @@ class AI:
                     "titolo": {"type": "STRING"},
                     "riassunto": {"type": "STRING"},
                     "tema": {"type": "STRING", "enum": TEMI},
+                    "immagine_query": {"type": "STRING"},
                 },
-                "required": ["titolo", "riassunto", "tema"],
+                "required": ["titolo", "riassunto", "tema", "immagine_query"],
             }
             dati = self._chiama_gemini(prompt, schema)
             if not isinstance(dati, dict):
@@ -744,12 +1015,27 @@ def aggiorna(cfg, scrivi_stato=True):
                 break
             ai.scrivi_batch(da_fare[i:i + batch_size])
 
+    media_attivi = bool(cfg["ai"].get("media_attivi", True))
+    if ai.tipo == "gemini" and media_attivi:
+        mancanti_q, visti_q = [], set()
+        for x in scelte:
+            chiave = ai._chiave_cache(x["id"], x["fonti"])
+            if chiave in ai.cache and chiave not in visti_q and "immagine_query" not in ai.cache[chiave]:
+                visti_q.add(chiave)
+                mancanti_q.append((chiave, ai.cache[chiave].get("titolo", ""), ai.cache[chiave].get("riassunto", "")))
+        if mancanti_q:
+            ai.completa_query_immagini(mancanti_q)
+
     chiamate = 0
+    foto_usate = set()
+    svg_fatti = 0
+    max_svg = int(cfg["ai"].get("max_svg_per_giro", 20))
     for x in scelte:
         testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
         scritto = None
+        chiave = ai._chiave_cache(x["id"], x["fonti"]) if ai.tipo else None
         if ai.tipo == "gemini":
-            scritto = ai.cache.get(ai._chiave_cache(x["id"], x["fonti"]))
+            scritto = ai.cache.get(chiave)
         elif ai.tipo and chiamate < cfg["ai"].get("max_chiamate_per_giro", 20):
             prima_in_cache = len(ai.cache)
             scritto = ai.scrivi(x["id"], x["fonti"])
@@ -763,6 +1049,25 @@ def aggiorna(cfg, scrivi_stato=True):
             x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], "", agenzia["nome"]
             x["tema"] = tema_da_parole(testo_tutto, x["sez"])
         x["art"] = ART.get(x["tema"], "globo" if x["sez"] == "es" else "parlamento")
+
+        entry = ai.cache.get(chiave) if (ai.tipo and chiave) else None
+        media = entry.get("media") if entry else None
+        if media and (media.get("tipo") != "foto" or media.get("url") not in foto_usate):
+            if media.get("tipo") == "foto":
+                foto_usate.add(media["url"])
+        elif media_attivi:
+            q = entry.get("immagine_query") if (entry and "immagine_query" in entry) else _query_da_titolo(x["titolo"])
+            media = cerca_foto_wikimedia(q, foto_usate) if q else None
+            if media:
+                foto_usate.add(media["url"])
+            elif ai.tipo == "gemini" and svg_fatti < max_svg:
+                media = ai.genera_svg(x["id"], x["titolo"], x["riassunto"], x["tema"])
+                svg_fatti += 1
+            if media and entry is not None:
+                entry["media"] = media
+        if media:
+            x["media"] = media
+
         for v in x["fonti"]:
             v.pop("descr", None)
     if ai.tipo:
