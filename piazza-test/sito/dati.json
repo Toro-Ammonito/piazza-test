@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796963366.2072341,
+ "aggiornato": 1796974084.9239147,
  "fonti_attive": 13,
  "fonti_totali": 20,
  "ai": "gemini-4-hydrogen (Gemini API)",
@@ -9,7 +9,7 @@
    "sez": "it",
    "n": 4,
    "prima": 1796890546.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "ANSA",
@@ -41,7 +41,7 @@
      "base": "Stima interna",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "giorno",
@@ -57,54 +57,6 @@
     "credito": "Wikimedia",
     "ritratto": false
    }
-  },
-  {
-   "id": "c89acd8073dc",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796856131.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Manovra, retromarcia sul Superbonus: cambia ancora il condono, ecco come funziona",
-     "link": "https://www.lastampa.it/economia/2026/12/10/news/retromarcia_sul_superbonus_cambia_ancora_il_condono-15823897/",
-     "quando": 1796912160.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-     "quando": 1796930735.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
-     "quando": 1796937624.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
-     "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Manovra, confronto nella maggioranza su condono e Superbonus",
-   "riassunto": "Secondo ANSA e Sky TG24, nella maggioranza manca ancora un'intesa sul condono edilizio previsto nella legge di Bilancio. La Stampa e Sky TG24 riferiscono inoltre che il governo ha presentato un emendamento per fermare la stretta sul Superbonus.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "banche"
   },
   {
    "id": "9ff1d62f3f25",
@@ -147,7 +99,7 @@
     }
    ],
    "blocco": "giorno",
-   "pos": 3,
+   "pos": 2,
    "titolo": "Scontro tra Meloni e M5S al Senato durante le comunicazioni sul Consiglio europeo",
    "riassunto": "In Senato si è acceso uno scontro tra Giorgia Meloni e il Movimento 5 Stelle durante le comunicazioni sul Consiglio europeo. Dopo l'intervento di Dolores Bevilacqua, la premier ha replicato citando Roberto Scarpinato e ha chiuso in anticipo la seduta.",
    "titolo_di": null,
@@ -161,11 +113,51 @@
    }
   },
   {
+   "id": "560f720bdce9",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796856131.0,
+   "ultima": 1796974084.9239147,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
+     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+     "quando": 1796930735.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
+     "quando": 1796937624.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
+     "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
+     "quando": 1796974084.9239147
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "manovra",
+   "art": "banche"
+  },
+  {
    "id": "5ee1e5ee8579",
    "sez": "it",
    "n": 2,
    "prima": 1796883600.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -181,7 +173,7 @@
      "base": "Stima interna",
      "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -192,130 +184,42 @@
    "art": "giustizia"
   },
   {
-   "id": "15544cbda642",
+   "id": "0777b8bb1c12",
    "sez": "it",
    "n": 2,
-   "prima": 1796841508.0,
-   "ultima": 1796963366.2072341,
+   "prima": 1796958000.0,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "condono edilizio",
-     "link": "https://www.open.online/2026/12/09/condono-edilizio-vertice-palazzo-chigi-manovra-silenzio-assenso/",
-     "quando": 1796841508.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Condono edilizio, fuori le aree a rischio idrogeologico",
-     "link": "https://tg24.sky.it/politica/video/2026/12/09/condono-edilizio-fuori-le-aree-a-rischio-idrogeologico-1146427",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Riunione sul condono edilizio: escluse le aree a rischio idrogeologico",
-   "riassunto": "Secondo quanto riportato da Open, il ministro Matteo Salvini ha convocato una riunione sul condono edilizio con diversi ministri e il sottosegretario Fazzolari. Come riferisce Sky TG24, dall'incontro è emerso che le aree a rischio idrogeologico resteranno escluse.",
-   "titolo_di": null,
-   "tema": "altro",
-   "art": "governo",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matteo_Salvini_in_2026_%28cropped%29.jpg/960px-Matteo_Salvini_in_2026_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "6b5c5caeed6a",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796840160.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Mattarella firma due provvedimenti di grazia",
-     "link": "https://www.ilsole24ore.com/art/mattarella-firma-due-provvedimenti-grazia-AJk974gC",
-     "quando": 1796840160.0
-    },
-    {
-     "nome": "la Repubblica",
+     "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Mattarella ha firmato due decreti di grazia individuale",
-     "link": "https://www.repubblica.it/politica/2026/12/09/news/mattarella_firma_due_decreti_grazia_individuale-425783737/?rss",
-     "quando": 1796844054.0
+     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
+     "quando": 1796958000.0
     },
     {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Mattarella ha firmato due provvedimenti di grazia",
-     "link": "https://tg24.sky.it/politica/2026/12/09/quirinale-mattarella-provvedimenti-grazia",
-     "quando": 1796963366.2072341
+     "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Due decreti di grazia firmati dal presidente Mattarella",
-   "riassunto": "Il presidente della Repubblica ha concesso la grazia individuale a due persone condannate. I provvedimenti riguardano una donna condannata per sottrazione di minore all'estero e un uomo detenuto per reati legati agli stupefacenti.",
-   "titolo_di": null,
-   "tema": "giustizia",
-   "art": "governo",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg/960px-Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "03443459df99",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796838437.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Mattarella riceve i giovani sopravvissuti di Crans-Montana: \"Ci avrete sempre vicini\"",
-     "link": "https://www.agi.it/politica/news/2026-12-09/mattarella-crans-montana-40358955/",
-     "quando": 1796838437.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Crans-Montana, Mattarella riceve superstiti e familiari",
-     "link": "https://tg24.sky.it/politica/video/2026/12/09/crans-montana-mattarella-1146380",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Mattarella incontra al Quirinale i superstiti e i familiari di Crans-Montana",
-   "riassunto": "Il Presidente della Repubblica Sergio Mattarella ha ricevuto al Quirinale i giovani sopravvissuti al rogo di Crans-Montana e i familiari delle vittime. Nel corso dell'incontro ha espresso la vicinanza delle istituzioni a quasi un anno dalla tragedia.",
-   "titolo_di": null,
-   "tema": "altro",
-   "art": "governo",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Sergio_Mattarella_Presidente_della_Repubblica_Italiana.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
+   "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
+   "riassunto": "",
+   "titolo_di": "La Stampa",
+   "tema": "ucraina",
+   "art": "ucraina"
   },
   {
    "id": "e8babd499dde",
    "sez": "it",
    "n": 2,
    "prima": 1796938543.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Il Fatto Quotidiano",
@@ -331,7 +235,7 @@
      "base": "Stima interna",
      "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
      "link": "https://tg24.sky.it/politica/2026/12/05/meloni-atreju-2026",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -352,7 +256,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796928235.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "ANSA",
@@ -368,7 +272,7 @@
      "base": "Stima interna",
      "titolo": "Condono, da silenzio assenso a scadenze: come funzionerebbe",
      "link": "https://tg24.sky.it/politica/video/2026/12/03/condono-come-funzionerebbe-1145012",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -383,7 +287,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796891119.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Domani",
@@ -407,7 +311,7 @@
      "base": "Stima interna",
      "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -427,8 +331,8 @@
    "id": "3bb0d7ab25a4",
    "sez": "it",
    "n": 2,
-   "prima": 1796906640.0,
-   "ultima": 1796958000.0,
+   "prima": 1796928680.0,
+   "ultima": 1796967360.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -442,17 +346,23 @@
      "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Riccardo, ucciso a 16 anni per 500 euro di hashish: le minacce, la trappola e la confessione",
-     "link": "https://www.lastampa.it/cronaca/2026/12/11/news/riccardo_ucciso_a_16_anni_per_500_euro_di_hashish_le_minacce_la_trappola_e_la_confessione-15824476/",
-     "quando": 1796958000.0
+     "titolo": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
+     "link": "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/",
+     "quando": 1796967360.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Omicidio di un sedicenne, un ventunenne confessa l'aggressione",
-   "riassunto": "Un ragazzo di 21 anni ha confessato di aver ucciso un sedicenne di nome Riccardo al termine di una lite legata alla droga. Le indagini hanno portato all'iscrizione di un altro coetaneo nel registro degli indagati con l'accusa di omicidio aggravato.",
-   "titolo_di": null,
+   "titolo": "La droga e il manganello, un 21enne confessa: «Ho ucciso io Riccardo»",
+   "riassunto": "",
+   "titolo_di": "Domani",
    "tema": "giustizia",
-   "art": "giustizia"
+   "art": "giustizia",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Riccardo_Ricc%C3%B2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "credito": "Wikimedia",
+    "ritratto": true
+   }
   },
   {
    "id": "5b0828be19dc",
@@ -562,20 +472,74 @@
    }
   },
   {
-   "id": "a3bff72ee135",
-   "sez": "es",
-   "n": 9,
-   "prima": 1796852316.0,
-   "ultima": 1796963366.2072341,
+   "id": "221d821978f9",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796932272.0,
+   "ultima": 1796937480.0,
    "fonti": [
     {
-     "nome": "la Repubblica",
+     "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Israele, chi entra e chi esce: ecco la squadra di Eisenkot",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/israele_nuovo_governo_eisenkot_chi_entra_e_chi_esce-425786660/?rss",
-     "quando": 1796934031.0
+     "titolo": "Il Milan travolge il Sunderland, goleada per Juventus e Atalanta: bianconeri primi in Europa League",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/europa-league-conference-risultati-juventus-milan-atalanta-nuova-classifica-oggi/8599039/",
+     "quando": 1796932272.0
     },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Tris al Sunderland, tutto facile per il Milan",
+     "link": "https://www.lastampa.it/sport/2026/12/10/news/tris_al_sunderland_tutto_facile_per_il_milan-15824459/",
+     "quando": 1796937480.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Risultati positivi per le squadre italiane nelle coppe europee",
+   "riassunto": "Diverse formazioni italiane hanno ottenuto ampie vittorie nei rispettivi incontri internazionali. I risultati consolidano le posizioni delle squadre nelle classifiche dei tornei.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa"
+  },
+  {
+   "id": "0c5e6962734a",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796927775.0,
+   "ultima": 1796933264.0,
+   "fonti": [
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/scarpinato-meloni-stragi-92-notizie/8599016/",
+     "quando": 1796927775.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Attacco a Scarpinato: Meloni copre i pm di Caltanissetta",
+     "link": "https://www.editorialedomani.it/idee/commenti/meloni-m5s-attacco-scarpinato-mafia-appalti-pm-di-caltanissetta-stetuuht",
+     "quando": 1796933264.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Scarpinato dopo l’attacco di Meloni: “Sciacquatevi la bocca quando parlate delle stragi del ’92, fascisti!”",
+   "riassunto": "",
+   "titolo_di": "Il Fatto Quotidiano",
+   "tema": "partiti",
+   "art": "sicurezza"
+  },
+  {
+   "id": "da546b01bfe1",
+   "sez": "es",
+   "n": 6,
+   "prima": 1796934032.0,
+   "ultima": 1796974084.9239147,
+   "fonti": [
     {
      "nome": "La Verità",
      "orientamento": "dx",
@@ -583,30 +547,6 @@
      "titolo": "Israele, Gadi Eisenkot è il nuovo premier: domani il passaggio di consegne con Bibi",
      "link": "https://www.laverita.info/mondo/israele-eisenkot-premier",
      "quando": 1796934032.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
-     "quando": 1796934930.0
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
-     "quando": 1796935428.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Israele svolta, Eisenkot è premier. “Darò speranza”, avanti sull’Iran",
-     "link": "https://www.lastampa.it/esteri/2026/12/10/news/israele_eisenkot_premier-15824482/",
-     "quando": 1796939220.0
     },
     {
      "nome": "AGI",
@@ -620,99 +560,45 @@
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Svolta in Israele, nasce il fragile governo di Eisenkot",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
-     "quando": 1796943033.0
+     "titolo": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html",
+     "quando": 1796952581.0
     },
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Israele, chi sono i 24 ministri di Eisenkot: da Liberman a Lapid, fino all'ex capo dello Shin Bet",
-     "link": "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml",
-     "quando": 1796943185.0
+     "titolo": "Iran, Trump torna all'attacco: \"I dem vogliono ritirarsi proprio quando stiamo per vincere\" | Israele, oggi la fiducia al governo Eisenkot",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-10-dicembre_119961250-202602k.shtml",
+     "quando": 1796967730.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+     "quando": 1796973630.0
     },
     {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Israele, il governo Eisenkot ottiene la fiducia alla Knesset con 58 voti a favore",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/israele-governo-eisenkot-voto-fiducia-netanyahu",
-     "quando": 1796963366.2072341
+     "titolo": "Al via governo Eisenkot in Israele, Iran: \"Sconfitto Netanyahu, macellaio di Gaza\". LIVE",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Israele, la Knesset vota la fiducia al nuovo governo di Gadi Eisenkot",
-   "riassunto": "Gadi Eisenkot ha ottenuto la fiducia della Knesset con 58 voti a favore e 50 contrari, diventando il nuovo primo ministro di Israele. Si conclude così il mandato di Benjamin Netanyahu alla guida del Paese.",
-   "titolo_di": null,
+   "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+   "riassunto": "",
+   "titolo_di": "AGI",
    "tema": "israele",
-   "art": "giustizia",
+   "art": "parlamento",
    "media": {
     "tipo": "foto",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "cc4dc6a240c4",
-   "sez": "es",
-   "n": 5,
-   "prima": 1796900496.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Putin: “La Russia ha un arsenale nucleare di gran lunga superiore alla Nato”. Ma il vantaggio riguarda solo le armi tattiche",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/10/arsenale-nucleare-russia-nato-dati-notizie/8598881/",
-     "quando": 1796924950.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
-     "quando": 1796927603.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Putin: \"Nostro arsenale nucleare di gran lunga superiore alla Nato\" | Merz risponde: \"Non ci lasciamo intimidire\"",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-10-dicembre_119965073-202602k.shtml",
-     "quando": 1796928415.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Putin non parla di pace e sfida la Nato: “Il nostro arsenale atomico è superiore”",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Putin rivendica la superiorità nucleare russa rispetto alla Nato",
-   "riassunto": "Il presidente russo Vladimir Putin ha dichiarato che l'arsenale nucleare della Russia, considerando le armi tattiche, è superiore a quello della Nato. Il presidente ucraino Volodymyr Zelensky ha invece segnalato possibili movimenti di truppe russe verso Kaliningrad.",
-   "titolo_di": null,
-   "tema": "russia",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vladimir_Putin_2_September_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "credito": "Wikimedia",
     "ritratto": true
    }
@@ -766,7 +652,7 @@
     }
    ],
    "blocco": "giorno",
-   "pos": 3,
+   "pos": 2,
    "titolo": "Rinviata a metà gennaio la discussione sul bilancio dell'Unione europea",
    "riassunto": "Il Consiglio europeo ha deciso di rinviare a metà gennaio il vertice sul bilancio comunitario 2028-2034. La decisione è stata presa dal presidente Costa in seguito alla richiesta del premier spagnolo Sanchez.",
    "titolo_di": null,
@@ -780,11 +666,59 @@
    }
   },
   {
+   "id": "345f6b77e2b1",
+   "sez": "es",
+   "n": 4,
+   "prima": 1796900496.0,
+   "ultima": 1796974084.9239147,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+     "quando": 1796927603.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Putin: \"Nostro arsenale nucleare di gran lunga superiore alla Nato\" | Merz risponde: \"Non ci lasciamo intimidire\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-10-dicembre_119965073-202602k.shtml",
+     "quando": 1796928415.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Putin non parla di pace e sfida la Nato: “Il nostro arsenale atomico è superiore”",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
+     "quando": 1796958000.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
+     "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
+     "quando": 1796974084.9239147
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "ucraina",
+   "art": "russia"
+  },
+  {
    "id": "9e773dbddc3a",
    "sez": "es",
    "n": 2,
    "prima": 1796851231.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Il Post",
@@ -800,7 +734,7 @@
      "base": "Stima interna",
      "titolo": "Marine Le Pen spacca il centrodestra. Tajani: Ue a rischio",
      "link": "https://tg24.sky.it/politica/video/2026/12/07/marine-le-pen-spacca-il-centrodestra-tajani-se-vince-lei-a-rischio-leuropa-1146000",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -821,7 +755,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796857260.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -837,7 +771,7 @@
      "base": "Stima interna",
      "titolo": "Uk, divieto social per i minori under 16 da maggio 2027: cosa cambia",
      "link": "https://tg24.sky.it/mondo/2026/12/09/uk-divieto-social-minori-under-16-2027",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -852,7 +786,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796909187.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Domani",
@@ -876,7 +810,7 @@
      "base": "Stima interna",
      "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -893,11 +827,50 @@
    }
   },
   {
+   "id": "e9e1c459aee5",
+   "sez": "es",
+   "n": 3,
+   "prima": 1796938021.0,
+   "ultima": 1796974084.9239147,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Raid russo su Kiev, 'colpito il ponte Yuzhny'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/raid-russo-su-kiev-colpito-il-ponte-yuzhny_a7511728-df80-4d21-bc09-a0b8a681648d.html",
+     "quando": 1796966316.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Missili russi su Kiev e Dnipro dopo le parole di Putin. Almeno 4 morti",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+     "quando": 1796971143.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Guerra Ucraina, raid russi su Dnipro e Kiev: 4 morti. Colpito il ponte Yuzhny. LIVE",
+     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
+     "quando": 1796974084.9239147
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Raid russo su Kiev, 'colpito il ponte Yuzhny'",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
    "id": "1e48c209a124",
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "AGI",
@@ -913,7 +886,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -934,7 +907,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796940949.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "ANSA",
@@ -950,7 +923,7 @@
      "base": "Stima interna",
      "titolo": "Terremoto in Venezuela di magnitudo 4,3 al largo di Naiguatá",
      "link": "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -961,11 +934,58 @@
    "art": "clima"
   },
   {
+   "id": "d4712f1e2f05",
+   "sez": "es",
+   "n": 4,
+   "prima": 1796935428.0,
+   "ultima": 1796974084.9239147,
+   "fonti": [
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Eisenkot è il nuovo primo ministro di Israele: arriva la fiducia della Knesset con 58 voti favorevoli e 50 contrari",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/10/eisenkot-premier-israele-fiducia-knesset-notizie/8599096/",
+     "quando": 1796935428.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Svolta in Israele, nasce il fragile governo di Eisenkot",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/svolta-in-israele-nasce-il-fragile-governo-di-eisenkot_1c837db4-252a-4c07-9319-defd4a7518ec.html",
+     "quando": 1796943033.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Israele, una svolta radicale per il Paese",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
+     "quando": 1796958000.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Svolta in Israele, il governo Eisenkot ottiene la fiducia con 58 voti a favore",
+     "link": "https://tg24.sky.it/mondo/2026/12/10/israele-governo-eisenkot-voto-fiducia-netanyahu",
+     "quando": 1796974084.9239147
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Svolta in Israele, nasce il fragile governo di Eisenkot",
+   "riassunto": "",
+   "titolo_di": "ANSA",
+   "tema": "israele",
+   "art": "esteri"
+  },
+  {
    "id": "92e97ccca7ad",
    "sez": "es",
    "n": 2,
    "prima": 1796928120.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -981,7 +1001,7 @@
      "base": "Stima interna",
      "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
      "link": "https://tg24.sky.it/mondo/2026/12/10/crans-montana-jacques-moretti-mandato-arresto",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -996,7 +1016,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796907164.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "ANSA",
@@ -1028,7 +1048,7 @@
      "base": "Stima interna",
      "titolo": "Dario Amodei è l'uomo dell'anno 2026 per Time",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -1049,7 +1069,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796907663.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -1065,7 +1085,7 @@
      "base": "Stima interna",
      "titolo": "Sri Lanka il ciclone “gemello” Kaani si intensifica",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/maldive-ciclone-kaani-1146563",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -1080,7 +1100,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796887245.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Domani",
@@ -1104,7 +1124,7 @@
      "base": "Stima interna",
      "titolo": "Putin: Russia sta avanzando, obiettivo conquista Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -1125,7 +1145,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796897040.0,
-   "ultima": 1796963366.2072341,
+   "ultima": 1796974084.9239147,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -1141,7 +1161,7 @@
      "base": "Stima interna",
      "titolo": "Colombia, attacco con drone all'elicottero del presidente De la Espriella: morta una donna",
      "link": "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
-     "quando": 1796963366.2072341
+     "quando": 1796974084.9239147
     }
    ],
    "blocco": "ultimora",
@@ -1153,74 +1173,6 @@
    "media": {
     "tipo": "foto",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg/960px-Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "credito": "Wikimedia",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "27e0e333cec5",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796931818.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Kast ribadisce il sostegno del Cile a 'soluzione a due Stati' per Israele e Palestina",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/kast-ribadisce-il-sostegno-del-cile-a-soluzione-a-due-stati-per-israele_987df6d4-ddd9-498a-b5bd-249caa2f2b1f.html",
-     "quando": 1796931818.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Dichiarazioni internazionali sul Medioevo e Medio Oriente",
-   "riassunto": "Leader politici internazionali hanno espresso posizioni sul conflitto in Medio Oriente durante eventi ufficiali. Sono stati ribaditi rispettivi sostegni diplomatici e auspici di pace.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "esteri"
-  },
-  {
-   "id": "dff023a69b98",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796861667.0,
-   "ultima": 1796963366.2072341,
-   "fonti": [
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Nvidia, Huang avrà uno stipendio da un dollaro. E rinuncia a 189 milioni in azioni",
-     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nvidia_huang_avra_uno_stipendio_da_un_dollaro_e_rinuncia_a_189_milioni_in_azioni-425784255/?rss",
-     "quando": 1796861667.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Nvidia riduce stipendio di Huang a un dollaro e lo priva di incentivi",
-     "link": "https://tg24.sky.it/mondo/2026/12/10/nvidia-taglia-stipendio-huang",
-     "quando": 1796963366.2072341
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Riduzione dello stipendio per il Ceo di Nvidia Huang",
-   "riassunto": "Il direttore generale di Nvidia Jensen Huang percepirà uno stipendio simbolico e rinuncerà agli incentivi in azioni. La misura rimarrà in vigore fino all'anno fiscale 2028.",
-   "titolo_di": null,
-   "tema": "digitale",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "credito": "Wikimedia",
     "ritratto": true
    }
