@@ -47,7 +47,8 @@ button:active{transform:scale(.97);opacity:.86}
 .pic img{object-fit:cover;object-position:center 35%;filter:contrast(1.06) saturate(1.08);opacity:0;transition:opacity .35s ease}
 .pic img.ok{opacity:1}
 .pic img.pos-top{object-position:center 18%}
-.pic .credit{position:absolute;right:8px;bottom:6px;z-index:2;font-size:10px;letter-spacing:.02em;color:rgba(241,236,227,.72);background:rgba(15,17,20,.55);padding:2px 6px;border-radius:5px;backdrop-filter:blur(6px)}
+.pic .credit{position:absolute;right:8px;bottom:6px;z-index:2;font-size:10px;letter-spacing:.02em;color:rgba(241,236,227,.82);background:rgba(15,17,20,.65);padding:2px 6px;border-radius:5px;backdrop-filter:blur(6px);text-decoration:none;max-width:88%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pic a.credit:hover{text-decoration:underline;color:#fff}
 .meta{display:flex;flex-wrap:wrap;gap:6px 9px;align-items:center;font-size:13px;color:var(--mute)}
 .chip{padding:3px 9px;border-radius:999px;background:var(--night2);color:var(--stone);font-weight:600}
 .chip.day{background:var(--stone);color:var(--night)}
@@ -94,7 +95,7 @@ button:active{transform:scale(.97);opacity:.86}
 .fb textarea,.fb input{width:100%;font-size:16px;border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--sheet2);color:var(--ink)}
 .fb input::placeholder,.fb textarea::placeholder{color:#7c828e}
 .fb textarea{min-height:92px;resize:vertical;margin-top:8px}
-.fb button{margin-top:8px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--dx);color:#fff;font-weight:700}
+.fb button,.fb-btn{margin-top:8px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--dx);color:#fff;font-weight:700;display:inline-grid;place-items:center;text-decoration:none}
 .fb .ok{color:#62d18a;font-weight:600}
 .how{padding-left:18px;margin:0;color:var(--soft)}.how li{margin-bottom:8px}.how b{color:var(--ink)}
 @media (max-height:680px){.card{padding-top:calc(68px + env(safe-area-inset-top));padding-bottom:calc(74px + env(safe-area-inset-bottom));gap:8px}.sum{font-size:14.5px}.pic{flex-basis:19dvh;min-height:80px;max-height:21dvh}}
@@ -133,16 +134,21 @@ try{tab=localStorage.getItem('piazza.tab')||'it';read=JSON.parse(localStorage.ge
 if(tab!=='it'&&tab!=='es')tab='it';
 const save=()=>{try{localStorage.setItem('piazza.tab',tab);localStorage.setItem('piazza.read',JSON.stringify(read))}catch(e){}};
 
+function mancaDx(){return Boolean(D&&D.copertura&&((D.copertura.cdx||0)+(D.copertura.dx||0))===0)}
+function mancaSx(){return Boolean(D&&D.copertura&&((D.copertura.sx||0)+(D.copertura.csx||0))===0)}
 function dist(st){let L=0,C=0,R=0;for(const f of st.fonti){const s=SIDE[f.orientamento];if(s==='L')L++;else if(s==='R')R++;else C++}
   const t=L+C+R||1,pl=Math.round(L/t*100),pr=Math.round(R/t*100);return{L,C,R,t,pl,pr,pc:100-pl-pr}}
-function blind(d){if(d.t<5)return'';if(d.L===0&&d.R>0)return'sinistra';if(d.R===0&&d.L>0)return'destra';return''}
+function blind(d){if(d.t<5)return'';if(d.L===0&&d.R>0&&!mancaSx())return'sinistra';if(d.R===0&&d.L>0&&!mancaDx())return'destra';return''}
 function bar(d){const seg=(c,p,l)=>p?`<i class="${c}" style="width:${p}%">${p>=9?l+' '+p+'%':''}</i>`:'';
   return `<div class="bar" role="img" aria-label="Fonti: sinistra ${d.pl}%, centro ${d.pc}%, destra ${d.pr}%">${seg('L',d.pl,'S')}${seg('C',d.pc,'C')}${seg('R',d.pr,'D')}</div>`}
 function fbCover(art,tema){const k=/^[a-z_]+$/.test(art||'')?art:'parlamento';return `<img src="cover/${k}.jpg" alt="${esc(TEMA[tema]||'Politica')}" loading="lazy" decoding="async" onload="this.classList.add('ok')" onerror="this.remove()">`}
 window._fbCover=fbCover;
 function cover(st){
   if(st.media&&st.media.tipo==='foto'&&safeUrl(st.media.url)!=='#'){
-    return `<img src="${esc(safeUrl(st.media.url))}" alt="${esc(st.titolo)}" loading="lazy" decoding="async" class="${st.media.ritratto?'pos-top':''}" onload="this.classList.add('ok')" onerror="this.closest('.pic').innerHTML=window._fbCover(this.dataset.art,this.dataset.tema)" data-art="${esc(st.art)}" data-tema="${esc(st.tema)}"><span class="credit">${esc(st.media.credito||'Wikimedia')}</span>`;
+    const m=st.media,pagina=safeUrl(m.pagina);
+    const txt=m.autore&&m.licenza?`Foto: ${m.autore} · ${m.licenza}`:(m.credito||'Wikimedia');
+    const cred=pagina!=='#'?`<a class="credit" href="${esc(pagina)}" target="_blank" rel="noopener noreferrer">${esc(txt)}</a>`:`<span class="credit">${esc(txt)}</span>`;
+    return `<img src="${esc(safeUrl(m.url))}" alt="${esc(st.titolo)}" loading="lazy" decoding="async" class="${m.ritratto?'pos-top':''}" onload="this.classList.add('ok')" onerror="this.closest('.pic').innerHTML=window._fbCover(this.dataset.art,this.dataset.tema)" data-art="${esc(st.art)}" data-tema="${esc(st.tema)}">${cred}`;
   }
   if(st.media&&st.media.tipo==='svg'&&typeof st.media.svg==='string'&&st.media.svg.startsWith('<svg')){
     return st.media.svg;
@@ -166,8 +172,12 @@ function render(){
   if(!D){return}
   const list=D.notizie.filter(s=>s.sez===tab),other=tab==='it'?'Esteri':'Italia';
   const quanti=list.length;
+  const avvisi=[];
+  if(mancaDx())avvisi.push('Oggi leggiamo poche testate di destra: la barra può risultare sbilanciata.');
+  if(mancaSx())avvisi.push('Oggi leggiamo poche testate di sinistra: la barra può risultare sbilanciata.');
   feed.innerHTML=(quanti?list.map(card).join(''):'')+`<section class="card end" data-i="${quanti}"><div class="tick" aria-hidden="true">✓</div><h2>${quanti?'Sei in pari':'Ancora niente'}</h2>
    <p>${quanti?`Hai visto le ${quanti} notizie di ${tab==='it'?'Italia':'Esteri'}. Le nuove arrivano qui durante il giorno.`:'Sto ancora raccogliendo le notizie. Riprova tra qualche minuto.'}</p>
+   ${avvisi.map(a=>`<p class="note">${esc(a)}</p>`).join('')}
    <div class="btns"><button class="pri" data-go="${tab==='it'?'es':'it'}">Passa a ${other}</button>${quanti?'<button class="sec" data-top>Ricomincia</button>':''}</div>
    <p class="stamp">Aggiornato alle ${hhmm(D.aggiornato)} · ${D.fonti_attive} testate su ${D.fonti_totali}${D.ai?' · titoli scritti da AI':''}</p></section>`;
   prog.innerHTML=list.map(()=>'<i></i>').join('');feed.scrollTop=0;cur=0;paint();watch()}
@@ -180,7 +190,13 @@ function watch(){io&&io.disconnect();io=new IntersectionObserver(es=>{for(const 
 function resetSheetStyles(){sheet.style.transition='';sheet.style.transform='';veil.style.opacity=''}
 function openSheet(h){resetSheetStyles();shBody.innerHTML=h;sheet.classList.add('on');veil.classList.add('on');sheet.scrollTop=0}
 function closeSheet(){resetSheetStyles();sheet.classList.remove('on');veil.classList.remove('on')}
-function feedbackBox(id){return `<div class="fb"><h4>Qualcosa non va? Scrivici</h4><input id="fbNome" placeholder="Il tuo nome (facoltativo)" maxlength="60"><textarea id="fbTesto" maxlength="2000" placeholder="Un errore, un'idea, una cosa che non ti piace…"></textarea><button data-send="${esc(id||'')}">Invia</button> <span id="fbEsito"></span></div>`}
+const isLocalHost=location.hostname==='localhost'||location.hostname==='127.0.0.1';
+function feedbackBox(id){
+  const link=safeUrl(D&&D.link_feedback);
+  if(link!=='#'){return `<div class="fb"><h4>Qualcosa non va? Scrivici</h4><a class="fb-btn" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Invia feedback ↗</a></div>`}
+  if(!isLocalHost){return ''}
+  return `<div class="fb"><h4>Qualcosa non va? Scrivici</h4><input id="fbNome" placeholder="Il tuo nome (facoltativo)" maxlength="60"><textarea id="fbTesto" maxlength="2000" placeholder="Un errore, un'idea, una cosa che non ti piace…"></textarea><button data-send="${esc(id||'')}">Invia</button> <span id="fbEsito"></span></div>`
+}
 function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d=dist(st),b=blind(d);
   const src=[...st.fonti].sort((a,c)=>(ORD[a.orientamento]??2)-(ORD[c.orientamento]??2));
   openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}

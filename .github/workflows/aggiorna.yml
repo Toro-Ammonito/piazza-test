@@ -38,6 +38,7 @@ jobs:
       - name: Aggiorna notizie e riassunti Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python piazza-test/piazza.py --una-volta
 
       - name: Salva cache e dati aggiornati

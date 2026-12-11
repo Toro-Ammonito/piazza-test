@@ -50,6 +50,7 @@ CONFIG_PREDEFINITA = {
     "ore_finestra": 36,
     "min_fonti_ultimora": 2,
     "max_ultimora": 12,
+    "link_feedback": "",
     "ai": {
         "tipo": "auto",
         "url": "",
@@ -60,9 +61,15 @@ CONFIG_PREDEFINITA = {
         "thinking_level": "LOW",
         "batch_size": 8,
         "pausa_secondi": 13,
-        "max_chiamate_per_giro": 30,
+        "max_chiamate_per_giro": 12,
         "max_svg_per_giro": 0,
         "media_attivi": True,
+    },
+    "ai_riserva": {
+        "tipo": "openai",
+        "url": "https://api.groq.com/openai/v1",
+        "modello": "",
+        "chiave_env": "GROQ_API_KEY",
     },
 }
 
@@ -268,7 +275,16 @@ def leggi_fonte(fonte, sez):
 
 
 def leggi_tutto(fonti):
-    lavori = [(f, s) for f in fonti for s in ("it", "es") if f.get("feed", {}).get(s) or f.get("pagine", {}).get(s)]
+    lavori = []
+    for f in fonti:
+        if f.get("tipo_feed") == "generale":
+            sez = "gen" if (f.get("feed", {}).get("gen") or f.get("pagine", {}).get("gen")) else "it"
+            if f.get("feed", {}).get(sez) or f.get("pagine", {}).get(sez):
+                lavori.append((f, sez))
+        else:
+            for s in ("it", "es"):
+                if f.get("feed", {}).get(s) or f.get("pagine", {}).get(s):
+                    lavori.append((f, s))
     risultati = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         for (f, s), (url, art, err) in zip(lavori, pool.map(lambda fs: leggi_fonte(*fs), lavori)):
@@ -416,13 +432,14 @@ def scegli_cover(titolo, riassunto, tema, sez, ultima_cover=None):
 
 # ------------------------------------------------------------------ AI (Gemini API o locale)
 
-def _leggi_chiave_gemini(cfg):
-    chiave = os.environ.get("GEMINI_API_KEY", "").strip()
+def _leggi_chiave_env(nome_env, cfg=None, chiave_cfg="api_key"):
+    chiave = os.environ.get(nome_env, "").strip()
     if chiave:
         return chiave
-    chiave = str(cfg.get("api_key", "")).strip()
-    if chiave:
-        return chiave
+    if isinstance(cfg, dict):
+        chiave = str(cfg.get(chiave_cfg, "")).strip()
+        if chiave:
+            return chiave
     env_path = os.path.join(BASE, ".env")
     if os.path.isfile(env_path):
         try:
@@ -431,7 +448,7 @@ def _leggi_chiave_gemini(cfg):
                     s = riga.strip()
                     if not s or s.startswith("#"):
                         continue
-                    if s.startswith("GEMINI_API_KEY="):
+                    if s.startswith(nome_env + "="):
                         val = s.split("=", 1)[1].strip()
                         if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
                             val = val[1:-1].strip()
@@ -439,6 +456,13 @@ def _leggi_chiave_gemini(cfg):
                             return val
         except OSError:
             pass
+    return ""
+
+
+def _leggi_chiave_gemini(cfg):
+    chiave = _leggi_chiave_env("GEMINI_API_KEY", cfg)
+    if chiave:
+        return chiave
     txt_path = os.path.join(BASE, "chiave_gemini.txt")
     if os.path.isfile(txt_path):
         try:
@@ -496,6 +520,57 @@ def _fetch_json_wm(url):
         return json.loads(r.read().decode("utf-8"))
 
 
+_LUOGHI_ISTITUZIONI = (
+    "palazzo", "montecitorio", "madama", "quirinale", "chigi", "parlamento", "parliament",
+    "senato", "camera", "knesset", "consiglio", "commissione", "unione", "european",
+    "banca", "bank", "casa bianca", "white house", "cremlino", "kremlin", "nato", "onu",
+)
+
+
+def _licenza_ammessa(licenza):
+    s = re.sub(r"\s+", " ", (licenza or "").strip()).lower()
+    if not s:
+        return False
+    if s in ("cc0", "cc-zero", "public domain", "pd") or s.startswith(("cc0 ", "public domain", "pd-")):
+        return True
+    if "nc" in s or "nd" in s:
+        return False
+    return bool(re.match(r"^cc[- ]by(?:[- ]sa)?(?:[- ]\d+(?:\.\d+)?)?(?:[ -].*)?$", s))
+
+
+def _estrai_crediti_imageinfo(ii):
+    em = ii.get("extmetadata") or {}
+    autore_raw = (em.get("Artist") or {}).get("value") or (em.get("Credit") or {}).get("value") or ""
+    autore = taglia(pulisci(autore_raw), 60) or "Wikimedia Commons"
+    licenza = taglia(pulisci((em.get("LicenseShortName") or {}).get("value", "")), 40)
+    pagina = ii.get("descriptionurl") or ""
+    if not _licenza_ammessa(licenza) or not pagina.startswith("https://"):
+        return None
+    return {"autore": autore, "licenza": licenza, "pagina": pagina}
+
+
+def _metadati_commons(nome_file):
+    if not nome_file:
+        return None
+    titolo_file = nome_file if nome_file.startswith("File:") else "File:" + nome_file
+    url = (
+        "https://commons.wikimedia.org/w/api.php?action=query"
+        f"&titles={quote(titolo_file)}&prop=imageinfo&iiprop=url|extmetadata&format=json"
+    )
+    try:
+        d = _fetch_json_wm(url)
+        pages = d.get("query", {}).get("pages", {}).values()
+        for p in pages:
+            if p.get("missing") is not None:
+                continue
+            ii = (p.get("imageinfo") or [None])[0]
+            if ii:
+                return _estrai_crediti_imageinfo(ii)
+    except Exception:  # noqa: BLE001
+        pass
+    return None
+
+
 def _titolo_combacia(titolo, toks):
     t = senza_accenti((titolo or "").lower())
     if not toks:
@@ -508,7 +583,22 @@ def _titolo_combacia(titolo, toks):
     return trovati >= max(2, len(toks) - 1)
 
 
-def cerca_foto_wikimedia(query, usate=None):
+def _persona_coincide(page_title, query, titolo_notizia):
+    pt = senza_accenti(re.sub(r"\s*\([^)]*\)$", "", page_title or "").strip().lower())
+    qn = senza_accenti((query or "").strip().lower())
+    if not pt:
+        return False
+    if any(k in pt or k in qn for k in _LUOGHI_ISTITUZIONI):
+        return pt == qn or _titolo_combacia(page_title, [w for w in re.findall(r"[a-z0-9]+", qn) if len(w) >= 3])
+    if pt != qn:
+        return False
+    if titolo_notizia:
+        tn = senza_accenti(titolo_notizia.lower())
+        return bool(re.search(rf"\b{re.escape(pt)}\b", tn))
+    return True
+
+
+def cerca_foto_wikimedia(query, usate=None, titolo_notizia=""):
     q = pulisci(query)
     if not q:
         return None
@@ -525,20 +615,34 @@ def cerca_foto_wikimedia(query, usate=None):
             d = _fetch_json_wm(url)
             pages = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
             for p in pages:
-                if not _titolo_combacia(p.get("title", ""), toks):
+                ptitle = p.get("title", "")
+                if not _titolo_combacia(ptitle, toks):
+                    continue
+                if not _persona_coincide(ptitle, q, titolo_notizia):
                     continue
                 th = p.get("thumbnail") or {}
                 src = th.get("source", "")
                 w, h = int(th.get("width") or 0), int(th.get("height") or 0)
-                eti = (p.get("title") or "") + " " + (p.get("pageimage") or "")
-                if _media_valida(src, eti, w, h, usate):
-                    return {"tipo": "foto", "url": src, "credito": "Wikimedia", "ritratto": h > w * 1.05}
+                eti = ptitle + " " + (p.get("pageimage") or "")
+                if not _media_valida(src, eti, w, h, usate):
+                    continue
+                cred = _metadati_commons(p.get("pageimage"))
+                if not cred:
+                    continue
+                return {
+                    "tipo": "foto", "url": src,
+                    "autore": cred["autore"], "licenza": cred["licenza"], "pagina": cred["pagina"],
+                    "ritratto": h > w * 1.05,
+                }
         except Exception:  # noqa: BLE001
             pass
 
+    qn = senza_accenti(q.lower())
+    if not any(k in qn for k in _LUOGHI_ISTITUZIONI):
+        return None
     commons_url = (
         "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6"
-        f"&gsrsearch={quote('filetype:bitmap ' + q)}&gsrlimit=8&prop=imageinfo&iiprop=url|size|mime&iiurlwidth=900&format=json"
+        f"&gsrsearch={quote('filetype:bitmap ' + q)}&gsrlimit=8&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=900&format=json"
     )
     try:
         d = _fetch_json_wm(commons_url)
@@ -552,8 +656,16 @@ def cerca_foto_wikimedia(query, usate=None):
             src = ii.get("thumburl") or ii.get("url") or ""
             w = int(ii.get("thumbwidth") or ii.get("width") or 0)
             h = int(ii.get("thumbheight") or ii.get("height") or 0)
-            if _media_valida(src, p.get("title") or "", w, h, usate):
-                return {"tipo": "foto", "url": src, "credito": "Wikimedia", "ritratto": h > w * 1.05}
+            if not _media_valida(src, p.get("title") or "", w, h, usate):
+                continue
+            cred = _estrai_crediti_imageinfo(ii)
+            if not cred:
+                continue
+            return {
+                "tipo": "foto", "url": src,
+                "autore": cred["autore"], "licenza": cred["licenza"], "pagina": cred["pagina"],
+                "ritratto": h > w * 1.05,
+            }
     except Exception:  # noqa: BLE001
         pass
     return None
@@ -611,8 +723,9 @@ def pulisci_svg(raw, prefisso):
 
 
 class AI:
-    def __init__(self, cfg):
+    def __init__(self, cfg, cfg_riserva=None):
         self.cfg = cfg
+        self.riserva_cfg = cfg_riserva or {}
         self.tipo = None
         self.url = None
         self.modello = None
@@ -620,7 +733,17 @@ class AI:
         self.ultima_chiamata = 0.0
         self.ultima_svg = 0.0
         self.bloccata_quota = False
+        self.usando_riserva = False
+        self.riserva_url = str(self.riserva_cfg.get("url") or "https://api.groq.com/openai/v1").rstrip("/")
+        self.riserva_modello = str(self.riserva_cfg.get("modello") or "").strip()
+        chiave_env = str(self.riserva_cfg.get("chiave_env") or "GROQ_API_KEY").strip()
+        self.riserva_key = _leggi_chiave_env(chiave_env, self.riserva_cfg) if self.riserva_cfg else ""
+        self.chiamate_effettuate = 0
+        self.max_chiamate = max(1, int(cfg.get("max_chiamate_ai") or cfg.get("max_chiamate_per_giro") or 12))
         self.cache = carica_json(CACHE_AI, {})
+
+    def _ha_budget(self):
+        return self.chiamate_effettuate < self.max_chiamate
 
     def _get(self, url):
         byte, _ = scarica(url, timeout=4)
@@ -677,6 +800,8 @@ class AI:
                 pass
 
     def nome(self):
+        if self.usando_riserva:
+            return f"{self.riserva_modello or 'Groq'} (riserva)"
         if self.tipo == "gemini":
             etichetta = "Vertex AI" if "aiplatform.googleapis.com" in (self.url or "") else "Gemini API"
             return f"{self.modello} ({etichetta})"
@@ -742,9 +867,14 @@ class AI:
         ritentato_err = False
         usato_fallback_call = False
         while True:
+            if not self._ha_budget():
+                log(f"AI: raggiunto budget massimo di {self.max_chiamate} chiamate per giro")
+                self.bloccata_quota = True
+                return None
             endpoint = f"{self.url}/models/{modello_corrente}:generateContent"
             corpo = costruisci_corpo(modello_corrente)
             try:
+                self.chiamate_effettuate += 1
                 r = self._post(endpoint, corpo, timeout=120, headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
                 parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
@@ -769,6 +899,11 @@ class AI:
                         ritentato_err = False
                         continue
                     dettaglio = e.read().decode("utf-8", "replace")[:240]
+                    if self.riserva_key and self.riserva_url:
+                        log("AI: quota 429 anche su fallback, attivo ai_riserva per il resto del giro")
+                        self.usando_riserva = True
+                        self.tipo = "riserva"
+                        return self._chiama_riserva(prompt)
                     log("AI: quota esaurita (HTTP 429)", dettaglio)
                     self.bloccata_quota = True
                     return None
@@ -806,6 +941,80 @@ class AI:
                 log("AI: errore", e.__class__.__name__, str(e)[:120])
                 return None
 
+    def _scegli_modello_riserva(self):
+        if self.riserva_modello:
+            return self.riserva_modello
+        try:
+            req = urllib.request.Request(
+                f"{self.riserva_url}/models",
+                headers={"Authorization": f"Bearer {self.riserva_key}", "User-Agent": UA},
+            )
+            with urllib.request.urlopen(req, timeout=8) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            nomi = [m.get("id", "") for m in data.get("data", []) if m.get("id")]
+            escludi = ("whisper", "guard", "embed", "tts", "prompt")
+            chat = [n for n in nomi if not any(x in n.lower() for x in escludi)]
+            for pref in ("llama-3.3-70b-versatile", "llama-3.1-8b-instant"):
+                if pref in chat:
+                    self.riserva_modello = pref
+                    return pref
+            if chat:
+                self.riserva_modello = chat[0]
+                return self.riserva_modello
+        except Exception:  # noqa: BLE001
+            pass
+        self.riserva_modello = "llama-3.3-70b-versatile"
+        return self.riserva_modello
+
+    def _chiama_riserva(self, prompt):
+        if not self.riserva_key or not self.riserva_url:
+            self.bloccata_quota = True
+            return None
+        if not self._ha_budget():
+            log(f"AI riserva: raggiunto budget massimo di {self.max_chiamate} chiamate per giro")
+            self.bloccata_quota = True
+            return None
+        if self.ultima_chiamata > 0:
+            attesa = 2.0 - (ora() - self.ultima_chiamata)
+            if attesa > 0:
+                time.sleep(attesa)
+        modello = self._scegli_modello_riserva()
+        corpo = {
+            "model": modello,
+            "temperature": 0.2,
+            "response_format": {"type": "json_object"},
+            "messages": [{"role": "user", "content": prompt}],
+        }
+        headers = {"Authorization": f"Bearer {self.riserva_key}", "User-Agent": UA}
+        try:
+            self.chiamate_effettuate += 1
+            r = self._post(f"{self.riserva_url}/chat/completions", corpo, timeout=90, headers=headers)
+            self.ultima_chiamata = ora()
+            testo = ((r or {}).get("choices") or [{}])[0].get("message", {}).get("content", "")
+            m = re.search(r"\{.*\}", testo, re.S)
+            dati = json.loads(m.group(0)) if m else {}
+            if not isinstance(dati, dict) or not dati:
+                raise ValueError("risposta JSON riserva vuota")
+            return dati
+        except urllib.error.HTTPError as e:
+            self.ultima_chiamata = ora()
+            dettaglio = e.read().decode("utf-8", "replace")[:240]
+            log("AI riserva: errore HTTP", e.code, dettaglio)
+            if e.code in (401, 403, 429):
+                self.bloccata_quota = True
+            return None
+        except Exception as e:  # noqa: BLE001
+            self.ultima_chiamata = ora()
+            log("AI riserva: errore", e.__class__.__name__, str(e)[:120])
+            return None
+
+    def _chiama_json(self, prompt, schema):
+        if self.usando_riserva or self.tipo == "riserva":
+            return self._chiama_riserva(prompt)
+        if self.tipo == "gemini":
+            return self._chiama_gemini(prompt, schema)
+        return None
+
     def _valida_uscita(self, dati):
         titolo = pulisci(str(dati.get("titolo", "")))
         riassunto = pulisci(str(dati.get("riassunto", "")))
@@ -814,7 +1023,7 @@ class AI:
         img_q = pulisci(str(dati.get("immagine_query", "")))[:80]
         if not (8 <= len(titolo) <= 140):
             return None
-        out = {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 700),
+        out = {"titolo": taglia(titolo, 90), "riassunto": taglia(riassunto, 340),
                "tema": tema if tema in TEMI else None, "immagine_query": img_q}
         if sez in ("it", "es"):
             out["sez"] = sez
@@ -870,7 +1079,7 @@ class AI:
             return None
 
     def completa_query_immagini(self, elementi):
-        if self.tipo != "gemini" or not self.api_key or not elementi:
+        if self.tipo != "gemini" or not self.api_key or not elementi or not self._ha_budget():
             return
         modello_svg = str(self.cfg.get("modello_svg") or "gemini-3.5-flash-lite").strip()
         if not modello_svg:
@@ -911,6 +1120,7 @@ class AI:
         }
         endpoint = f"{self.url}/models/{modello_svg}:generateContent"
         try:
+            self.chiamate_effettuate += 1
             r = self._post(endpoint, corpo, timeout=60, headers={"x-goog-api-key": self.api_key})
             parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
             testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
@@ -928,22 +1138,74 @@ class AI:
         except Exception as e:  # noqa: BLE001
             log("AI query immagini: errore", e.__class__.__name__, str(e)[:100])
 
+    def smista(self, gruppi):
+        if self.tipo not in ("gemini", "riserva") or self.bloccata_quota or not gruppi or not self._ha_budget():
+            return None
+        candidati = gruppi[:60]
+        righe = []
+        for g in candidati:
+            titoli = " ; ".join(f"[{v['nome']}] {taglia(v['titolo'], 110)}" for v in g["fonti"][:8])
+            righe.append(f"- id={g['id']} | {titoli}")
+        prompt = (
+            "Sei il caporedattore di Piazza, un'app che confronta come le testate italiane coprono "
+            "le notizie POLITICHE. Ti do un elenco di gruppi di articoli; ogni gruppo ha un id e i titoli "
+            "delle testate. Per ogni gruppo rispondi:\n"
+            "- politica: true se riguarda politica, istituzioni, governo, partiti, elezioni, leggi, "
+            "economia pubblica, relazioni internazionali, guerre e diplomazia; false per cronaca nera, "
+            "meteo, disastri naturali senza risvolto politico, sport, spettacolo, costume.\n"
+            '- sezione: "it" se riguarda soprattutto la politica italiana, "es" se riguarda soprattutto '
+            "altri Paesi (anche se ne parla un politico italiano, scegli in base al fatto principale).\n"
+            "- unisci_con: l'id di un altro gruppo dell'elenco che racconta LO STESSO FATTO "
+            "(stesso evento, stessi protagonisti, stesso giorno), altrimenti null. "
+            "Due notizie sullo stesso tema ma su fatti diversi NON vanno unite.\n"
+            'Rispondi solo con il JSON richiesto nel formato {"gruppi": [{"id": "...", "politica": true, "sezione": "it", "unisci_con": null}]}.\n\n'
+            "Gruppi:\n" + "\n".join(righe)
+        )
+        schema = {
+            "type": "OBJECT",
+            "properties": {
+                "gruppi": {
+                    "type": "ARRAY",
+                    "items": {
+                        "type": "OBJECT",
+                        "properties": {
+                            "id": {"type": "STRING"},
+                            "politica": {"type": "BOOLEAN"},
+                            "sezione": {"type": "STRING", "enum": ["it", "es"]},
+                            "unisci_con": {"type": "STRING", "nullable": True},
+                        },
+                        "required": ["id", "politica", "sezione", "unisci_con"],
+                    },
+                }
+            },
+            "required": ["gruppi"],
+        }
+        dati = self._chiama_json(prompt, schema)
+        if not isinstance(dati, dict) or not isinstance(dati.get("gruppi"), list) or not dati["gruppi"]:
+            return None
+        return dati["gruppi"]
+
     def scrivi_batch(self, elementi, _riprova=True):
-        if not self.tipo or self.bloccata_quota or not elementi:
+        if self.tipo not in ("gemini", "riserva") or self.bloccata_quota or not elementi or not self._ha_budget():
             return {}
         blocchi = []
         for idx, (_, voci) in enumerate(elementi):
             righe = "\n".join(f"  - [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 220)}" for v in voci[:6])
             blocchi.append(f"[{idx}]\n{righe}")
         prompt = (
-            "Sei la redazione di Piazza, un'app che raccoglie notizie di politica da giornali di ogni orientamento.\n"
-            "Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con titoli e sommari di testate diverse sulla stessa notizia.\n"
+            "Sei la redazione di Piazza. Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con titoli e sommari di testate diverse sulla stessa notizia.\n"
             "Per OGNI blocco scrivi in italiano:\n"
             "- indice: il numero intero del blocco\n"
-            "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di giudizio, non copiare il titolo di nessuna testata\n"
-            "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
+            "- titolo: massimo 85 caratteri. Deve dire CHI ha fatto COSA, con almeno un dettaglio concreto "
+            "(un nome, un numero, un luogo, una decisione). Vietati titoli generici come \"dibattito\", "
+            "\"confronto\", \"tensioni\" senza dire su cosa e tra chi. Usa solo fatti presenti in almeno due "
+            "testate, oppure in una agenzia (ANSA, AGI, Adnkronos, LaPresse). Niente aggettivi di giudizio, "
+            "niente virgolette prese dai titoli, non copiare il titolo di nessuna testata.\n"
+            "- riassunto: due frasi, massimo 300 caratteri in tutto. La prima: il fatto. La seconda: il "
+            "contesto o la reazione principale, attribuita (\"secondo l'opposizione...\", \"il governo "
+            "sostiene...\"). Se le testate riportano versioni diverse dei fatti, scrivilo nel riassunto invece di scegliere.\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            "- sez: 'it' se riguarda politica/cronaca italiana o l'Italia, 'es' se riguarda esteri/altri Paesi\n"
+            "- sez: 'it' se riguarda soprattutto la politica italiana, 'es' se riguarda soprattutto altri Paesi\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo (es. 'Giorgia Meloni', 'Donald Trump', 'Jensen Huang') o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle', 'Knesset'); altrimenti lascia stringa vuota \"\"\n"
             'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}]}\n\n'
             "Notizie:\n" + "\n\n".join(blocchi)
@@ -969,7 +1231,7 @@ class AI:
             },
             "required": ["risultati"],
         }
-        dati = self._chiama_gemini(prompt, schema)
+        dati = self._chiama_json(prompt, schema)
         if not isinstance(dati, dict):
             return {}
         salvati, salvati_idx = {}, set()
@@ -1006,18 +1268,22 @@ class AI:
             return None
         righe = "\n".join(f"- [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 280)}" for v in voci[:8])
         prompt = (
-            "Sei la redazione di Piazza, un'app che raccoglie notizie di politica da giornali di ogni orientamento.\n"
-            "Qui sotto ci sono titoli e sommari di articoli di testate diverse sulla stessa notizia.\n"
+            "Sei la redazione di Piazza. Qui sotto ci sono titoli e sommari di articoli di testate diverse sulla stessa notizia.\n"
             "Scrivi in italiano:\n"
-            "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di "
-            "giudizio, non copiare il titolo di nessuna testata\n"
-            "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
+            "- titolo: massimo 85 caratteri. Deve dire CHI ha fatto COSA, con almeno un dettaglio concreto "
+            "(un nome, un numero, un luogo, una decisione). Vietati titoli generici come \"dibattito\", "
+            "\"confronto\", \"tensioni\" senza dire su cosa e tra chi. Usa solo fatti presenti in almeno due "
+            "testate, oppure in una agenzia (ANSA, AGI, Adnkronos, LaPresse). Niente aggettivi di giudizio, "
+            "niente virgolette prese dai titoli, non copiare il titolo di nessuna testata.\n"
+            "- riassunto: due frasi, massimo 300 caratteri in tutto. La prima: il fatto. La seconda: il "
+            "contesto o la reazione principale, attribuita (\"secondo l'opposizione...\", \"il governo "
+            "sostiene...\"). Se le testate riportano versioni diverse dei fatti, scrivilo nel riassunto invece di scegliere.\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
-            "- sez: 'it' se riguarda politica/cronaca italiana o l'Italia, 'es' se riguarda esteri/altri Paesi\n"
+            "- sez: 'it' se riguarda soprattutto la politica italiana, 'es' se riguarda soprattutto altri Paesi\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle'); altrimenti lascia stringa vuota \"\"\n"
             'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}\n\nArticoli:\n' + righe
         )
-        if self.tipo == "gemini":
+        if self.tipo in ("gemini", "riserva"):
             schema = {
                 "type": "OBJECT",
                 "properties": {
@@ -1029,7 +1295,7 @@ class AI:
                 },
                 "required": ["titolo", "riassunto", "tema", "sez", "immagine_query"],
             }
-            dati = self._chiama_gemini(prompt, schema)
+            dati = self._chiama_json(prompt, schema)
             if not isinstance(dati, dict):
                 return None
             uscita = self._valida_uscita(dati)
@@ -1073,6 +1339,72 @@ class AI:
 
 # ------------------------------------------------------------------ un giro di aggiornamento
 
+def applica_smistamento(notizie, decisioni):
+    """Filtra i gruppi non politici, unisce quelli sullo stesso fatto e assegna la sezione."""
+    if not decisioni:
+        return notizie
+    dec = {}
+    for d in decisioni:
+        if isinstance(d, dict) and d.get("id"):
+            dec[str(d["id"]).strip()] = d
+
+    tenuti = [g for g in notizie if dec.get(g["id"], {}).get("politica", True) is not False]
+    per_id = {g["id"]: g for g in tenuti}
+    parent = {gid: gid for gid in per_id}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    for gid in per_id:
+        tgt = dec.get(gid, {}).get("unisci_con")
+        if isinstance(tgt, str):
+            tgt = tgt.strip()
+        else:
+            tgt = ""
+        if tgt and tgt.lower() != "null" and tgt in per_id and tgt != gid:
+            union(gid, tgt)
+
+    gruppi_uniti = {}
+    for g in tenuti:
+        gruppi_uniti.setdefault(find(g["id"]), []).append(g)
+
+    risultato = []
+    for comp in gruppi_uniti.values():
+        comp.sort(key=lambda x: (-x["n"], -x["ultima"]))
+        rep = comp[0]
+        per_nome = {}
+        for g in comp:
+            for v in g["fonti"]:
+                prev = per_nome.get(v["nome"])
+                if prev is None or v["quando"] > prev["quando"]:
+                    per_nome[v["nome"]] = v
+        voci = sorted(per_nome.values(), key=lambda v: v["quando"])
+        sez = dec.get(rep["id"], {}).get("sezione")
+        if sez not in ("it", "es"):
+            sez = next((dec.get(g["id"], {}).get("sezione") for g in comp
+                        if dec.get(g["id"], {}).get("sezione") in ("it", "es")), rep["sez"])
+        ha_dec = any(g["id"] in dec for g in comp)
+        merged = dict(rep)
+        merged["fonti"] = voci
+        merged["n"] = len(voci)
+        merged["prima"] = min(g["prima"] for g in comp)
+        merged["ultima"] = max(g["ultima"] for g in comp)
+        merged["sez"] = sez if sez in ("it", "es") else rep["sez"]
+        if ha_dec and sez in ("it", "es"):
+            merged["_sez_smista"] = sez
+        risultato.append(merged)
+    risultato.sort(key=lambda x: (-x["n"], -x["ultima"]))
+    return risultato
+
+
 def aggiorna(cfg, scrivi_stato=True):
     fonti = carica_json(os.path.join(BASE, "fonti.json"), {}).get("fonti", [])
     if not fonti:
@@ -1089,9 +1421,9 @@ def aggiorna(cfg, scrivi_stato=True):
         if r["url"]:
             attive.add(f["id"])
             url_per_fonte.setdefault(f["id"], {})[r["sez"]] = r["url"]
-            righe_stato.append(f"OK   {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}")
+            righe_stato.append(f"OK   {f['nome']:<24} {r['sez']:<3} {len(r['articoli']):>3} articoli  {r['url']}")
         else:
-            righe_stato.append(f"NO   {f['nome']:<24} {r['sez']}  {r['errore']}")
+            righe_stato.append(f"NO   {f['nome']:<24} {r['sez']:<3} {r['errore']}")
         for a in r["articoli"]:
             q = a["quando"] or adesso
             if q > adesso + 3600:
@@ -1117,7 +1449,7 @@ def aggiorna(cfg, scrivi_stato=True):
         for a in sorted(g, key=lambda x: -x["quando"]):
             per_fonte.setdefault(a["fonte"], a)
         voci = sorted(per_fonte.values(), key=lambda x: x["quando"])
-        non_misti = [a for a in g if a["fonte"] not in fonti_miste]
+        non_misti = [a for a in g if a["sez"] in ("it", "es") and a["fonte"] not in fonti_miste]
         if non_misti:
             sez_it = sum(1 for a in non_misti if a["sez"] == "it")
             sez = "it" if sez_it * 2 >= len(non_misti) else "es"
@@ -1135,6 +1467,15 @@ def aggiorna(cfg, scrivi_stato=True):
                        "descr": v["descr"]} for v in voci],
         })
 
+    ai = AI(cfg["ai"], cfg.get("ai_riserva"))
+    ai.prepara()
+    if ai.tipo in ("gemini", "riserva") and notizie:
+        notizie.sort(key=lambda x: (x["ultima"] < adesso - 24 * 3600, -x["n"], -x["ultima"]))
+        candidati_smista = notizie[:60]
+        decisioni = ai.smista(candidati_smista)
+        if decisioni is not None:
+            notizie = applica_smistamento(candidati_smista, decisioni)
+
     # scelta: le 3 del giorno + ultim'ora, per sezione
     scelte = []
     for sez in ("it", "es"):
@@ -1150,10 +1491,7 @@ def aggiorna(cfg, scrivi_stato=True):
         for x in resto[: cfg["max_ultimora"]]:
             scelte.append({**x, "blocco": "ultimora"})
 
-    ai = AI(cfg["ai"])
-    ai.prepara()
-    if ai.tipo == "gemini":
-        max_notizie = int(cfg["ai"].get("max_chiamate_per_giro", 30))
+    if ai.tipo in ("gemini", "riserva"):
         batch_size = max(1, int(cfg["ai"].get("batch_size", 8)))
         da_fare = []
         for x in scelte:
@@ -1162,15 +1500,13 @@ def aggiorna(cfg, scrivi_stato=True):
                 ai._unisci_links(cached, x["fonti"])
                 continue
             da_fare.append((x["id"], x["fonti"]))
-            if len(da_fare) >= max_notizie:
-                break
         for i in range(0, len(da_fare), batch_size):
-            if ai.bloccata_quota:
+            if ai.bloccata_quota or not ai._ha_budget():
                 break
             ai.scrivi_batch(da_fare[i:i + batch_size])
 
     media_attivi = bool(cfg["ai"].get("media_attivi", True))
-    if ai.tipo == "gemini" and media_attivi:
+    if ai.tipo == "gemini" and media_attivi and not ai.bloccata_quota and ai._ha_budget():
         mancanti_q, visti_q = [], set()
         for x in scelte:
             chiave_q, cached = ai._trova_cache(x["id"], x["fonti"])
@@ -1188,17 +1524,18 @@ def aggiorna(cfg, scrivi_stato=True):
     for x in scelte:
         testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
         scritto = None
-        if ai.tipo == "gemini":
+        if ai.tipo in ("gemini", "riserva"):
             _, scritto = ai._trova_cache(x["id"], x["fonti"])
-        elif ai.tipo and chiamate < cfg["ai"].get("max_chiamate_per_giro", 20):
+        elif ai.tipo and chiamate < ai.max_chiamate:
             prima_in_cache = len(ai.cache)
             scritto = ai.scrivi(x["id"], x["fonti"])
             if len(ai.cache) != prima_in_cache or scritto is None:
                 chiamate += 1
+        sez_smista = x.pop("_sez_smista", None)
         if scritto:
             x["titolo"], x["riassunto"], x["titolo_di"] = scritto["titolo"], scritto["riassunto"], None
             x["tema"] = scritto["tema"] or tema_da_parole(testo_tutto, x["sez"])
-            x["sez"] = classifica_sez(x["titolo"], x["riassunto"], x["tema"], x["sez"], scritto.get("sez"))
+            x["sez"] = classifica_sez(x["titolo"], x["riassunto"], x["tema"], sez_smista or x["sez"], scritto.get("sez") or sez_smista)
         else:
             agenzia = next((v for v in x["fonti"] if v["nome"] in ("ANSA", "AGI", "Adnkronos", "LaPresse")), x["fonti"][0])
             descr_fb = next(
@@ -1208,26 +1545,31 @@ def aggiorna(cfg, scrivi_stato=True):
             )
             x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], taglia(descr_fb, 260), agenzia["nome"]
             x["tema"] = tema_da_parole(testo_tutto, x["sez"])
-            x["sez"] = classifica_sez(x["titolo"], testo_tutto, x["tema"], x["sez"])
+            x["sez"] = classifica_sez(x["titolo"], testo_tutto, x["tema"], sez_smista or x["sez"], sez_smista)
         x["art"] = scegli_cover(x["titolo"], x["riassunto"], x["tema"], x["sez"], ultima_cover)
 
         entry = scritto
         media = entry.get("media") if entry else None
         if media and media.get("tipo") == "svg":
             media = None
+        if media and media.get("tipo") == "foto" and (not media.get("licenza") or not media.get("pagina")):
+            media = None
         if media and (media.get("tipo") != "foto" or _chiave_foto(media.get("url")) not in foto_usate):
             if media.get("tipo") == "foto":
                 foto_usate.add(_chiave_foto(media["url"]))
         elif media_attivi:
             q = entry.get("immagine_query") if (entry and "immagine_query" in entry) else _query_da_titolo(x["titolo"])
-            media = cerca_foto_wikimedia(q, foto_usate) if q else None
+            media = cerca_foto_wikimedia(q, foto_usate, x["titolo"]) if q else None
             if media:
                 foto_usate.add(_chiave_foto(media["url"]))
             elif ai.tipo == "gemini" and svg_fatti < max_svg:
                 media = ai.genera_svg(x["id"], x["titolo"], x["riassunto"], x["tema"])
                 svg_fatti += 1
-            if media and entry is not None:
-                entry["media"] = media
+            if entry is not None:
+                if media:
+                    entry["media"] = media
+                elif "media" in entry:
+                    entry.pop("media", None)
         if media:
             x["media"] = media
         else:
@@ -1254,13 +1596,22 @@ def aggiorna(cfg, scrivi_stato=True):
             scelte_finali.append(x)
     scelte = scelte_finali
 
-    if ai.tipo:
+    if ai.tipo or ai.usando_riserva:
         ai.salva()
+
+    copertura = {"sx": 0, "csx": 0, "c": 0, "cdx": 0, "dx": 0}
+    for f in fonti:
+        if f["id"] in attive:
+            o = f.get("orientamento", "c")
+            if o in copertura:
+                copertura[o] += 1
 
     dati = {
         "aggiornato": adesso,
         "fonti_attive": len(attive),
         "fonti_totali": len(fonti),
+        "copertura": copertura,
+        "link_feedback": str(cfg.get("link_feedback", "") or "").strip(),
         "ai": ai.nome(),
         "notizie": scelte,
     }

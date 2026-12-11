@@ -5,6 +5,7 @@
  "ore_finestra": 36,
  "min_fonti_ultimora": 2,
  "max_ultimora": 12,
+ "link_feedback": "",
  "ai": {
   "tipo": "gemini",
   "url": "",
@@ -14,8 +15,14 @@
   "thinking_level": "LOW",
   "batch_size": 8,
   "pausa_secondi": 13,
-  "max_chiamate_per_giro": 30,
+  "max_chiamate_per_giro": 12,
   "max_svg_per_giro": 0,
   "media_attivi": true
+ },
+ "ai_riserva": {
+  "tipo": "openai",
+  "url": "https://api.groq.com/openai/v1",
+  "modello": "",
+  "chiave_env": "GROQ_API_KEY"
  }
 }

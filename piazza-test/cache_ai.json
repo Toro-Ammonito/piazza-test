@@ -21,12 +21,6 @@
   "riassunto": "Nelle comunicazioni alle Camere in vista del Consiglio europeo, la premier Giorgia Meloni ha ribadito il sostegno all'Ucraina, dichiarandosi contraria a rendere tali fondi una voce strutturale del bilancio Ue. Al termine del dibattito parlamentare, la risoluzione del centrodestra è stata approvata sia alla Camera sia al Senato.",
   "tema": "europa",
   "immagine_query": "Giorgia Meloni",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Giorgia_Meloni_Official_2023_%28cropped%29.jpg/960px-Giorgia_Meloni_Official_2023_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": true
-  },
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
    "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
@@ -202,12 +196,6 @@
   "riassunto": "Secondo quanto riportato da AGI e Sky TG24, il presidente statunitense Donald Trump ha affermato che gli Stati Uniti sono sulla buona strada per vincere il conflitto con l'Iran. Mentre Trump non esclude nuovi attacchi e chiede un accordo efficace, Sky TG24 riferisce che Teheran mantiene le forze armate in stato di massima allerta.",
   "tema": "esteri",
   "immagine_query": "Donald Trump",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": true
-  },
   "links": [
    "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
    "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/"
@@ -247,7 +235,11 @@
   "titolo": "Dichiarazioni internazionali sul Medioevo e Medio Oriente",
   "riassunto": "Leader politici internazionali hanno espresso posizioni sul conflitto in Medio Oriente durante eventi ufficiali. Sono stati ribaditi rispettivi sostegni diplomatici e auspici di pace.",
   "tema": "israele",
-  "immagine_query": ""
+  "immagine_query": "",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/kast-ribadisce-il-sostegno-del-cile-a-soluzione-a-due-stati-per-israele_987df6d4-ddd9-498a-b5bd-249caa2f2b1f.html"
+  ]
  },
  "59e2a77880dd788f8f50368ad78efc23ffdc5a81": {
   "titolo": "Riduzione dello stipendio per il Ceo di Nvidia Huang",
@@ -320,17 +312,9 @@
   "riassunto": "La presidente del Consiglio Giorgia Meloni ha tenuto le comunicazioni alla Camera in vista della riunione del Consiglio europeo. L'intervento ha acceso il dibattito politico tra la maggioranza e i gruppi di opposizione.",
   "tema": "europa",
   "immagine_query": "Giorgia Meloni",
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Giorgia_Meloni_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  },
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-   "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/",
-   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/barnier-sarebbe-utile-un-consiglio-europeo-per-la-difesa_6e21cf8a-f522-4c2f-9c6d-9eb9ea3c16ea.html",
-   "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu"
+   "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/"
   ]
  },
  "e61703f14de241ba3a3bb9cf43f063103cfdad34": {
@@ -355,9 +339,15 @@
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
+   "autore": "Diliff",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
    "ritratto": false
-  }
+  },
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/09/parlamento-ue-intesa-popolari-socialisti-liberali-1146326",
+   "https://www.ilsole24ore.com/art/parlamento-ue-patto-rinnovato-popolari-socialisti-e-liberali-AJNp21gC"
+  ]
  },
  "b54c3b696962e095de64b2e09c348af7d23aa42e": {
   "titolo": "Colombia, attacco con droni contro l'elicottero del presidente",
@@ -365,12 +355,10 @@
   "tema": "esteri",
   "immagine_query": "Abelardo de la Espriella",
   "sez": "es",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg/960px-Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
+   "https://www.tgcom24.mediaset.it/2026/video/colombia-droni-conto-l-elicottero-del-presidente-una-vittima_119970089-02k.shtml"
+  ]
  },
  "804c0b2becfc34883a8db7561abe1dc0102fdb77": {
   "titolo": "Axios: il direttore dell'Fbi Kash Patel in visita riservata a Mosca",
@@ -442,12 +430,18 @@
    "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
    "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
    "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
-   "https://www.tgcom24.mediaset.it/2026/video/bagarre-al-senato-scontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_119988064-02k.shtml"
+   "https://www.tgcom24.mediaset.it/2026/video/bagarre-al-senato-scontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_119988064-02k.shtml",
+   "https://tg24.sky.it/politica/video/2026/12/10/stragi-mafia-bagarre-in-aula-scontro-tra-meloni-e-m5s-1146650",
+   "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
+   "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
+   "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml"
   ],
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palazzo_Madama_%28Roma%29.jpg/960px-Palazzo_Madama_%28Roma%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
+   "autore": "Merulana",
+   "licenza": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Madama_(Roma).jpg",
    "ritratto": false
   }
  },
@@ -465,7 +459,9 @@
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
+   "autore": "Governo Italiano",
+   "licenza": "CC BY 3.0 it",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
    "ritratto": true
   }
  },
@@ -478,7 +474,10 @@
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
    "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
-   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59"
+   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+   "https://www.fanpage.it/politica/condono-ce-lintesa-no-silenzio-assenso-con-rischi-idrogeologici-giuli-perde-la-partita-sulle-soprintendenze/",
+   "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
+   "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/"
   ]
  },
  "0777b8bb1c12": {
@@ -490,13 +489,7 @@
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
    "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/"
-  ],
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elly_Schlein_in_2023_%28cropped%29.jpg/960px-Elly_Schlein_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+  ]
  },
  "3bb0d7ab25a4": {
   "titolo": "Confessione per l'omicidio di Riccardo Argint in seguito a un incontro sfociato in lite",
@@ -574,14 +567,14 @@
   "sez": "it",
   "links": [
    "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
-   "https://www.repubblica.it/politica/2026/12/11/news/ultimatum_vicepremier_aiuti_kiev_urne-425786871/"
-  ],
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Giorgia_Meloni_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+   "https://www.repubblica.it/politica/2026/12/11/news/ultimatum_vicepremier_aiuti_kiev_urne-425786871/",
+   "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/bilancio-ue-rinviato-a-nuovo-summit-dei-27-a-meta-gennaio_98082c9c-85d7-4467-8e3a-b463156c217a.html",
+   "https://www.ilsole24ore.com/art/ue-bilancio-rinviato-nuovo-summit-27-meta-gennaio-AJTmN2hC",
+   "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
+   "https://www.secoloditalia.it/2026/12/bilancio-europeo-e-aiuti-allucraina-clamoroso-rinvio-al-2027-la-sconfitta-di-sanchez-ha-bloccato-tutto/",
+   "https://www.tgcom24.mediaset.it/mondo/bilancio-ue-rinviato-meta-gennaio_119977350-202602k.shtml"
+  ]
  },
  "5a748c9e31ec": {
   "titolo": "Gadi Eisenkot assume la guida del governo israeliano",
@@ -597,12 +590,16 @@
    "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
    "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
    "https://www.repubblica.it/esteri/2026/12/11/news/hannah_chi_e_la_moglie_hawaiana_di_eisenkot_incontro_scuola_vela-425787939/",
-   "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml"
+   "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml",
+   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+   "https://www.secoloditalia.it/2026/12/israele-riparte-dal-generale-eisenkot-lapertura-di-meloni-lassist-di-trump-e-il-veleno-di-teheran/"
   ],
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credito": "Wikimedia",
+   "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
    "ritratto": true
   }
  },
@@ -617,14 +614,9 @@
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/sindaco-kiev-auto-esplode-nel-centro-della-citta-ci-sono-vittime_1e26ae20-375b-4f3f-a76e-1ff287965c4c.html",
    "https://www.ilfattoquotidiano.it/2026/12/11/esplosione-auto-kiev-vittime-notizie/8599459/",
    "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
-   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml"
-  ],
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/EPP_Congress_2025_Valencia_Day_1_%2854483888272%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
+   "https://www.secoloditalia.it/2026/12/attentato-nel-cuore-di-kiev-salta-in-aria-unauto-in-pieno-centro-almeno-quattro-vittime-video/"
+  ]
  },
  "d8dcf54f682c": {
   "titolo": "Il nuovo governo israeliano ottiene la fiducia alla Knesset",
@@ -656,9 +648,7 @@
    "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
    "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
    "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
-   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-se-non-ce-un-accordo-di-programma-le-primarie-non-si-fanno_34726756-01b7-4fab-b867-799f3598f729.html",
-   "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
-   "https://tg24.sky.it/politica/2026/12/11/ucraina-aiuti-kiev-2027-campo-largo-bonelli"
+   "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/"
   ]
  },
  "e59ff780f16f": {
@@ -718,7 +708,9 @@
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vladimir_Putin_2_September_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
+   "autore": "kremlin.ru",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_2_September_2026.jpg",
    "ritratto": true
   }
  },
@@ -759,45 +751,106 @@
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
+   "autore": "Kremlin.ru",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
    "ritratto": true
   }
  },
- "1ff6e81d871d": {
-  "titolo": "Scontro verbale al Senato tra la presidente del Consiglio Meloni e il M5S",
-  "riassunto": "Al termine delle comunicazioni al Senato in vista del Consiglio europeo, la presidente del Consiglio Giorgia Meloni e i parlamentari del M5S sono stati protagonisti di una vivace polemica. Il confronto si è acceso sulle questioni istituzionali e politiche emerse durante il dibattito.",
+ "437fd571d1f9": {
+  "titolo": "Giorgia Meloni attacca il campo largo: dia risposte o resta vuoto",
+  "riassunto": "La presidente del Consiglio Giorgia Meloni ha criticato le opposizioni chiedendo risposte concrete sul campo largo. Secondo la premier, senza proposte chiare la coalizione resta un contenitore vuoto, ribadendo inoltre il no al bilancio europeo e la conferma degli aiuti a Kiev.",
   "tema": "partiti",
   "immagine_query": "Giorgia Meloni",
   "sez": "it",
   "links": [
-   "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
-   "https://www.tgcom24.mediaset.it/2026/video/meloni-attacca-il-m5s-dopo-scarpinato-non-avete-la-faccia-per-darci-lezioni-_119983478-02k.shtml"
-  ],
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-campo-largo-dia-risposte-altrimenti-e-campo-vuoto-1146542",
+   "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/"
+  ]
  },
- "7449ce9f0958": {
-  "titolo": "Rinviato a gennaio il vertice del Consiglio europeo sul bilancio comunitario",
-  "riassunto": "La discussione del Consiglio europeo dedicata al bilancio comunitario è stata posticipata a un nuovo vertice previsto per metà gennaio. La decisione è giunta in seguito alla richiesta di alcuni leader europei di avere più tempo per definire la posizione dei rispettivi governi.",
+ "d174fcafa05c": {
+  "titolo": "Meloni alla Camera: accordo sul bilancio Ue ancora lontano",
+  "riassunto": "Intervenendo alla Camera in vista del Consiglio europeo, Giorgia Meloni ha dichiarato che l'intesa sul bilancio Ue è ancora lontana. La premier ha assicurato che l'Italia firmerà solo di fronte a un accordo ritenuto giusto per il Paese e sensato per l'Europa.",
   "tema": "europa",
-  "immagine_query": "European Council",
+  "immagine_query": "Giorgia Meloni",
+  "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-lontana-possibilita-di-accordo-su-bilancio-ue-1146527",
+   "https://www.secoloditalia.it/2026/12/consiglio-ue-meloni-ue-meloni-sul-bilancio-vedo-lontana-possibilita-di-un-accordo-non-firmeremo-per-una-scadenza-artificiale/"
+  ]
+ },
+ "068666f550b1": {
+  "titolo": "Salvini attacca Vannacci da Atreju: vota come Schlein e Conte",
+  "riassunto": "Dal palco di Atreju, Matteo Salvini ha criticato Roberto Vannacci accusandolo di votare come Elly Schlein e Giuseppe Conte. Vannacci ha replicato sostenendo di non essere stato invitato alla manifestazione per paura.",
+  "tema": "partiti",
+  "immagine_query": "Matteo Salvini",
+  "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
+   "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/"
+  ]
+ },
+ "3385c9b7d19a": {
+  "titolo": "Manovra, il governo ritira lo spalma-crediti del Superbonus",
+  "riassunto": "Il governo ha presentato il secondo pacchetto di emendamenti alla manovra finanziaria stralciando la norma sullo spalma-crediti del Superbonus in dieci anni. La decisione arriva dopo le polemiche, mentre resta fuori anche la proposta sul condono edilizio.",
+  "tema": "manovra",
+  "immagine_query": "",
+  "sez": "it",
+  "links": [
+   "https://ilmanifesto.it/manovra-dietrofront-sui-crediti-del-superbonus",
+   "https://www.fanpage.it/politica/manovra-2027-salta-lo-spalma-crediti-del-superbonus-stralciata-la-norma-sulle-rate-in-10-anni/"
+  ]
+ },
+ "ceab72465b10": {
+  "titolo": "Missili russi su Kiev e Dnipro, almeno nove morti negli attacchi",
+  "riassunto": "La Russia ha lanciato missili balistici contro Kiev, Dnipro e Zaporizhzhia, provocando almeno nove vittime secondo le autorità locali. Il presidente ucraino Volodymyr Zelensky ha denunciato che l'obiettivo di Mosca sono le infrastrutture civili.",
+  "tema": "ucraina",
+  "immagine_query": "Volodymyr Zelensky",
   "sez": "es",
   "links": [
-   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/bilancio-ue-rinviato-a-nuovo-summit-dei-27-a-meta-gennaio_98082c9c-85d7-4467-8e3a-b463156c217a.html",
-   "https://www.ilsole24ore.com/art/ue-bilancio-rinviato-nuovo-summit-27-meta-gennaio-AJTmN2hC",
-   "https://www.lastampa.it/esteri/2026/12/11/news/bilancio_ue_salta_il_summit_siamo_nel_caos_totale_rinviati_i_fondi_all_ucraina-15824438/",
-   "https://www.repubblica.it/politica/2026/12/10/news/bilancio_ue_consiglio_europeo_costa_sanchez_macron_meloni-425785585/",
-   "https://www.tgcom24.mediaset.it/mondo/bilancio-ue-rinviato-meta-gennaio_119977350-202602k.shtml"
+   "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-i-russi-hanno-colpito-kiev-e-dnipro-con-missili-balistici_d1b2d4ed-4f28-4945-abf0-a7475c592220.html"
+  ]
+ },
+ "d1cab53f4e13": {
+  "titolo": "Francia, l'Assemblea nazionale abolisce il dovere coniugale",
+  "riassunto": "L'Assemblea nazionale francese ha approvato all'unanimità, con 420 voti favorevoli, la proposta di legge che elimina il sesso come dovere coniugale dal Codice civile. Il testo, che sancisce la libertà di ciascun coniuge, passa ora all'esame del Senato.",
+  "tema": "esteri",
+  "immagine_query": "",
+  "sez": "es",
+  "links": [
+   "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/",
+   "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml"
+  ]
+ },
+ "967ed88002a3": {
+  "titolo": "Accordo tra Parlamento e Consiglio Ue su euro e portafoglio digitale",
+  "riassunto": "Parlamento europeo e Consiglio dell'Ue hanno raggiunto un'intesa sul fronte digitale comunitario. Secondo Domani l'accordo riguarda l'euro digitale della Bce previsto per il 2029, mentre il Secolo d'Italia riferisce dell'intesa sul portafoglio digitale per le imprese.",
+  "tema": "digitale",
+  "immagine_query": "European Parliament hemicycle",
+  "sez": "es",
+  "links": [
+   "https://www.editorialedomani.it/politica/europa/accordo-parlamento-consiglio-unione-europea-bce-euro-digitale-pagamenti-d0vm5gqo",
+   "https://www.secoloditalia.it/2026/12/portafoglio-digitale-per-le-imprese-accordo-nella-notte-tra-parlamento-ue-e-consiglio-cosa-cambia-per-le-aziende/"
   ],
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/960px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Wikimedia",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/European_Parliament_-_Hemicycle.jpg/960px-European_Parliament_-_Hemicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Ash Crow",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_-_Hemicycle.jpg",
    "ritratto": false
   }
+ },
+ "fec1669fd6ab": {
+  "titolo": "Putin rilancia su Donbass e Kaliningrad, tensione con l'Europa",
+  "riassunto": "Il presidente russo Vladimir Putin ha ribadito che la guerra continuerà senza concessioni sul Donbass, mentre cresce la pressione su Kaliningrad. Secondo il presidente ucraino Zelensky Mosca prepara 40mila soldati, mentre il cancelliere tedesco Merz assicura che l'Europa non si farà intimidire.",
+  "tema": "russia",
+  "immagine_query": "Vladimir Putin",
+  "sez": "es",
+  "links": [
+   "https://www.editorialedomani.it/politica/mondo/putin-ucraina-donbass-guerra-conferenza-t00gtuky",
+   "https://www.fanpage.it/esteri/dal-donbass-a-kaliningrad-cosi-putin-sta-cambiando-il-racconto-della-guerra-pericolo-nucleare-per-leuropa/"
+  ]
  }
 }
