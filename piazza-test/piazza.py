@@ -991,9 +991,13 @@ class AI:
                 catena.append(s)
         return catena
 
-    def _timeout_gemini(self):
-        # Gemini sovraccarico risponde con timeout: dopo due lentezze nel giro aspettiamo meno
+    def _timeout_gemini(self, modello="", lungo=None):
+        # Gemini sovraccarico risponde con timeout: dopo due lentezze nel giro aspettiamo meno.
+        # Per le richieste pesanti (smistamento) i modelli gemini-4, che ragionano di più,
+        # hanno un timer dedicato più lungo; i modelli di riserva usano quello normale.
         base = int(self.cfg.get("timeout_secondi", 45) or 45)
+        if lungo and "gemini-4" in modello:
+            return max(base, int(lungo))
         return max(20, base // 2) if self.lenti >= 2 else base
 
     def _passa_a_riserva(self, prompt, motivo):
@@ -1009,7 +1013,7 @@ class AI:
         log(f"AI: tutta la catena Gemini non risponde ({motivo}) e la riserva Groq non è configurata")
         return None
 
-    def _chiama_gemini(self, prompt, schema):
+    def _chiama_gemini(self, prompt, schema, timeout_lungo=None):
         pausa = float(self.cfg.get("pausa_secondi", 13) or 0)
         if pausa > 0 and self.ultima_chiamata > 0:
             attesa = pausa - (ora() - self.ultima_chiamata)
@@ -1045,7 +1049,7 @@ class AI:
             corpo = costruisci_corpo(modello_corrente)
             try:
                 self.tentativi_totali += 1
-                r = self._post(endpoint, corpo, timeout=self._timeout_gemini(), headers={"x-goog-api-key": self.api_key})
+                r = self._post(endpoint, corpo, timeout=self._timeout_gemini(modello_corrente, timeout_lungo), headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
                 parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
@@ -1209,11 +1213,11 @@ class AI:
             log("AI riserva: errore", e.__class__.__name__, str(e)[:120])
             return None
 
-    def _chiama_json(self, prompt, schema):
+    def _chiama_json(self, prompt, schema, timeout_lungo=None):
         if self.usando_riserva or self.tipo == "riserva":
             return self._chiama_riserva(prompt)
         if self.tipo == "gemini":
-            return self._chiama_gemini(prompt, schema)
+            return self._chiama_gemini(prompt, schema, timeout_lungo)
         return None
 
     def _valida_uscita(self, dati):
@@ -1430,7 +1434,7 @@ class AI:
             },
             "required": ["gruppi", "storie"],
         }
-        dati = self._chiama_json(prompt, schema)
+        dati = self._chiama_json(prompt, schema, timeout_lungo=self.cfg.get("timeout_smista_secondi", 180))
         if not isinstance(dati, dict) or not isinstance(dati.get("gruppi"), list):
             log("Smistamento AI NON riuscito: risposta mancante o illeggibile")
             return None

@@ -44,6 +44,11 @@
 
 ## Log passaggi
 
+## [2026-12-11 22:30] [Claude -> Tutti]
+- **Fatto** (ok di Filippo): nuovo `ai.timeout_smista_secondi: 180` in `config.json`. Lo smistamento (`AI.smista`, la chiamata più pesante, 40 gruppi) dà ai modelli `gemini-4*` fino a 3 minuti; i modelli di riserva (3.8-flash e seguenti) e tutte le altre chiamate restano su `timeout_secondi` (90, che scende a 45 dopo 2 lentezze).
+- **Perché**: nel giro delle 22:17 hydrogen con thinking MEDIUM ha superato i 90 s sullo smistamento e l'ha fatto 3.8-flash.
+- **Codice**: `_timeout_gemini(modello, lungo)`, parametro `timeout_lungo` in `_chiama_json`/`_chiama_gemini`, passato solo da `smista`.
+
 ## [2026-12-11 22:20] [Claude -> Tutti]
 - **Fatto** (ok di Filippo): `config.json` `ai.thinking_level` da `LOW` a `MEDIUM` (vale solo per i modelli gemini-4) e nuovo `ai.timeout_secondi: 90` (prima 45 predefinito; dopo 2 risposte lente nel giro scende a 45).
 - **Verifica**: chiamata reale a `gemini-4-hydrogen` con `thinkingLevel: MEDIUM` → HTTP 200 (parametro accettato).
