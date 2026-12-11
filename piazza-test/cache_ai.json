@@ -457,19 +457,22 @@
   }
  },
  "a7d6d8761da6": {
-  "titolo": "Giorgia Meloni interviene alla Camera sul bilancio dell'Unione europea",
-  "riassunto": "La presidente del Consiglio ha definito irricevibile la proposta attuale per il bilancio comunitario. Ha confermato il sostegno all'Ucraina ma ribadito il rifiuto di nuovi finanziamenti strutturali.",
-  "tema": "europa",
+  "titolo": "Meloni in Parlamento respinge il bilancio Ue, scontro con il M5S al Senato",
+  "riassunto": "Nelle comunicazioni alle Camere in vista del Consiglio europeo, Giorgia Meloni definisce irricevibile la proposta di bilancio Ue e ottiene il via libera dell'Aula. Al Senato scoppia la bagarre con il Movimento 5 Stelle dopo le accuse della premier a Roberto Scarpinato.",
+  "tema": "parlamento",
   "immagine_query": "Giorgia Meloni",
+  "copertina": "parlamento",
   "sez": "it",
   "links": [
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ",
    "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
    "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-   "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
-   "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
-   "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/",
-   "https://www.secoloditalia.it/2026/12/consiglio-ue-meloni-ue-meloni-sul-bilancio-vedo-lontana-possibilita-di-un-accordo-non-firmeremo-per-una-scadenza-artificiale/"
+   "https://www.fanpage.it/politica/bagarre-al-senato-meloni-accusa-scarpinato-di-depistaggio-lex-pm-sciacquatevi-la-bocca-sulle-stragi-fascisti/",
+   "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+   "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
+   "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml"
   ],
+  "v": 2,
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -492,7 +495,8 @@
    "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
    "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
    "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
-   "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/"
+   "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
+   "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/"
   ],
   "v": 2
  },
@@ -1167,7 +1171,11 @@
    "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
    "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
    "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
-   "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml"
+   "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGF5dFN5Z1dHbnktcEstMGhXd0ZjVWtlR2tFYXF2bXJfbjJFeXgtclRLZlNERThtSlFNLWJjUW81bGtJNGpzOGFFeE5YZ28xQ093VWNIb3FRcVhkQ0lWckt3eFJvUTQ2WXlrMGZJcGRkSzczVTFSLUMzZng5T1hweFhkSzBvbk5DM2RySTVQNTZNeDhHTnJ3OXpNX3Mwdk9zc0pj",
+   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+   "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml"
   ],
   "v": 2,
   "media": {
@@ -1203,7 +1211,10 @@
    "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
    "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
-   "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/"
+   "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
+   "https://ilmanifesto.it/per-fermare-la-guerra-va-cambiato-il-paradigma",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/zelensky-sosteniamo-il-cessate-il-fuoco.-e-buona-occasione-per-fermare-la-guerra_1542d3be-c41e-4cbd-9ddc-afd6323c8260.html",
+   "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/"
   ],
   "v": 2
  },
@@ -1318,7 +1329,8 @@
   "sez": "it",
   "links": [
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E",
-   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/"
+   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw"
   ],
   "v": 2,
   "media": {
@@ -1433,7 +1445,9 @@
   "sez": "it",
   "links": [
    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkhhMTdiWkQ5VGhOUzNfX2NrRFI5QWp6VG9vUmt6dUgzTHlrTUUxekN3TzFVeG14UGI5RXRfMVpLMkEwdG91bGpCcTQ5TXhkWjFiUGg5MzBJYlgtYVFvdnBRM2d3a0tNd1BsblJmVnBwZlpZc2wwV1UyeFVEelZsSmJpS1RUZjQ3dnphSHpTN0xaVDRNZ0pUQk9NLVFfLWRNSXVwcUhtdHpPT09RRlBWUERNUUdfVUlrMVVmZHZ0ZWxXUVNZclhLdU5iN0NnQQ",
-   "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/"
+   "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/",
+   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDBfQ1BQRVdvbm5acW9TMFN4TXU4T3J4Sl9URXkxUS0yT09IcXBjenF3UUdSVEhZR1VCT3pxblNCZlhzaF9EcG5UQ3RUMmwtNXF2bTU3ZUFaZzNGbHZLcmMxUldzdW41MmJQT2U1enA0dGEtVHdUcVE1ZXNXbUN2WlM5bC1kQXd2MnhDZ0I5UzBqczA4VXVKa1dOVEdZQ2U0Nmc4c1lUaWtqZUdfMTRYTDk2Y1FmdTJtQkFDaWhTeXdiSzVuOXlwa2l3dUFITUVwN3kwWS0wUFNpYkhmeHBvUmFtb0w2WU0",
+   "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/"
   ],
   "v": 2
  },
@@ -1449,5 +1463,40 @@
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/gaza-neonata-di-11-giorni-morta-di-freddo-a-khan-yunis_d8aec6d6-bd75-426e-877e-d98994ff432b.html"
   ],
   "v": 2
+ },
+ "99133b7389c7": {
+  "titolo": "Servizi Civici Fiumicino: ultimi giorni per la definizione agevolata dei tributi",
+  "riassunto": "A Fiumicino si avvicina la scadenza per aderire alla definizione agevolata delle entrate comunali. L'amministratore delegato di Servizi Civici S.p.A., Andrea Mazzillo, ha illustrato le modalità per regolarizzare le posizioni.",
+  "tema": "altro",
+  "immagine_query": "",
+  "copertina": "fisco",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDBjZkxXcS1JdUY3TWVDWG5nenhlVXZ1NzdYRkxWTkR6NFdmRUttNk5rSTVwTzRFWmxxbDRXalhwVXZXeTdKd1ZYeGlfM1ZYWTh0ZDFBajFpRXkzUVRsRncyMnJpalJtLXRCYy1fR0YtdVR1ZTNmcmpvcFpwSVhVTUlXWEpoSEUxS0ZhcDFkUjhJMk5wVGNRRWlLXzhBNXZ1d1E",
+   "https://www.lidentita.it/a-fiumicino-ultimi-giorni-definizione-agevolata-entrate-comunali/"
+  ],
+  "v": 2
+ },
+ "af4cdcf09dbe": {
+  "titolo": "Urbino, studente accoltella compagno e docente; Valditara interviene sul caso",
+  "riassunto": "A Urbino uno studente quindicenne ha ferito un compagno e una professoressa a scuola prima di fuggire, ma i feriti sono fuori pericolo. Il ministro Valditara riferisce che il ragazzo frequentava siti violenti, mentre altre testate riportano il suo intervento ad Atreju sulla scuola.",
+  "tema": "altro",
+  "immagine_query": "Giuseppe Valditara",
+  "copertina": "sicurezza",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTjhZb2w4eE1tVVhTdUVmamNVd3dETEt4ZDR6alVzUVFaWmdfUVVidFdyc09PVEZxS01Zc2MyWDcxcWZMZ1JLUm9VZExQTjRJeFBzeXJfS3UwRmZFNmlXWlpaVmpjUEhpQmdxWVhHN1k4VmpyRmdXYlMycVQ3cUtyTW81bGowYU10MGcxMG42bmZKaGx5SUNDcg",
+   "https://www.lastampa.it/cronaca/2026/12/11/news/urbania_studente_accoltella_compagno_ferisce_insegnante-15825206/",
+   "https://www.secoloditalia.it/2026/12/atreju-lezione-di-valditara-alla-sinistra-blinda-natale-identita-e-integrazione-la-scuola-educhi-al-merito-non-allindottrinamento/"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Giuseppe_Valditara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "autore": "Ministero dell’Istruzione",
+   "licenza": "CC BY 3.0 it",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppe_Valditara.jpg",
+   "ritratto": false
+  }
  }
 }

@@ -1,7 +1,7 @@
-Controllo del 11/12/2026 19:41
+Controllo del 11/12/2026 21:21
 
-OK   ANSA                     it   20 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   55 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   ANSA                     it   21 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     es   56 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
@@ -14,7 +14,7 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  44 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                gen  58 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
@@ -29,7 +29,7 @@ OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
 NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
 NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen  93 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Il Tempo                 gen  95 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
 OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss
