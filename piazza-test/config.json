@@ -5,7 +5,8 @@
  "ore_finestra": 36,
  "max_articoli_sezione": 30,
  "max_articoli_generale": 60,
- "min_fonti_ultimora": 3,
+ "min_fonti_giorno": 3,
+ "min_fonti_ultimora": 2,
  "max_ultimora": 12,
  "link_feedback": "",
  "ai": {
