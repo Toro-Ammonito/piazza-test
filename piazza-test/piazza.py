@@ -803,6 +803,7 @@ class AI:
         chiave_env = str(self.riserva_cfg.get("chiave_env") or "GROQ_API_KEY").strip()
         self.riserva_key = _leggi_chiave_env(chiave_env, self.riserva_cfg) if self.riserva_cfg else ""
         self.chiamate_effettuate = 0
+        self.lenti = 0
         self.max_chiamate = max(1, int(cfg.get("max_chiamate_ai") or cfg.get("max_chiamate_per_giro") or 12))
         self.cache = {k: v for k, v in carica_json(CACHE_AI, {}).items() if isinstance(v, dict)}
         vecchie = sum(1 for v in self.cache.values() if not self._aggiornata(v))
@@ -949,6 +950,21 @@ class AI:
                 catena.append(s)
         return catena
 
+    def _timeout_gemini(self):
+        # Gemini sovraccarico risponde con timeout: dopo due lentezze nel giro aspettiamo meno
+        base = int(self.cfg.get("timeout_secondi", 45) or 45)
+        return max(20, base // 2) if self.lenti >= 2 else base
+
+    def _passa_a_riserva(self, prompt, motivo):
+        """Tutta la catena Gemini ha fallito per sovraccarico: passa a Groq per il resto del giro."""
+        if self.riserva_key and self.riserva_url:
+            log(f"AI: tutta la catena Gemini non risponde ({motivo}), attivo ai_riserva per il resto del giro")
+            self.usando_riserva = True
+            self.tipo = "riserva"
+            return self._chiama_riserva(prompt)
+        log(f"AI: tutta la catena Gemini non risponde ({motivo}) e la riserva Groq non è configurata")
+        return None
+
     def _chiama_gemini(self, prompt, schema):
         pausa = float(self.cfg.get("pausa_secondi", 13) or 0)
         if pausa > 0 and self.ultima_chiamata > 0:
@@ -984,7 +1000,7 @@ class AI:
             corpo = costruisci_corpo(modello_corrente)
             try:
                 self.chiamate_effettuate += 1
-                r = self._post(endpoint, corpo, timeout=60, headers={"x-goog-api-key": self.api_key})
+                r = self._post(endpoint, corpo, timeout=self._timeout_gemini(), headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
                 parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
@@ -1034,11 +1050,15 @@ class AI:
                         log(f"AI: errore HTTP {e.code} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
                         ritentato_err = False
                         continue
+                    return self._passa_a_riserva(prompt, f"errore HTTP {e.code}")
                 log("AI: errore HTTP", e.code, dettaglio[:240])
                 return None
             except Exception as e:  # noqa: BLE001
                 self.ultima_chiamata = ora()
-                if not ritentato_err:
+                lento = isinstance(e, TimeoutError) or "timed out" in str(e)
+                if lento:
+                    self.lenti += 1
+                if not ritentato_err and not lento:
                     ritentato_err = True
                     log(f"AI: {e.__class__.__name__} su {modello_corrente}, attendo 6s e riprovo")
                     time.sleep(6)
@@ -1048,8 +1068,7 @@ class AI:
                     log(f"AI: {e.__class__.__name__} su {modello_corrente}, passo a {catena[idx]} per questo blocco")
                     ritentato_err = False
                     continue
-                log("AI: errore", e.__class__.__name__, str(e)[:120])
-                return None
+                return self._passa_a_riserva(prompt, e.__class__.__name__)
         return None
 
     def _scegli_modello_riserva(self):

@@ -44,6 +44,12 @@
 
 ## Log passaggi
 
+## [2026-12-11 15:00] [Claude -> Tutti]
+- **Problema osservato** (giro Actions `48793940115`, 10 minuti e mezzo): Gemini sovraccarico, timeout di 60 s su tutti e 4 i modelli con un secondo tentativo per modello; lo smistamento è fallito (8 chiamate su 12 bruciate) e la riserva Groq non è partita perché si attivava solo su 429.
+- **Fatto**: timeout Gemini 45 s (configurabile con `ai.timeout_secondi`), 22 s dopo due lentezze nel giro; niente secondo tentativo sullo stesso modello dopo un timeout; se tutta la catena fallisce per timeout o 5xx si passa ad `ai_riserva` (Groq) per il resto del giro, come già succedeva per il 429.
+- **Verifica**: prova offline con Gemini finto che va sempre in timeout: 4 tentativi (45, 45, 22, 22 s), poi riserva; il tetto di 12 chiamate resta.
+- **Aperto**: non posso vedere i secrets da qui: se nel registro compare "la riserva Groq non è configurata", va aggiunto il secret `GROQ_API_KEY`.
+
 ## [2026-12-11 14:55] [Claude -> Tutti]
 - **Commit / Branch**: PR #2 (`claude/barra-equilibrio-*`)
 - **File modificati**: `piazza-test/fonti.json`, `piazza-test/sito/index.html`, `piazza-test/piazza.py`, `piazza-test/HANDOFF.md`
