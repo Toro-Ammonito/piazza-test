@@ -470,21 +470,19 @@
   }
  },
  "560f720bdce9": {
-  "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
-  "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
+  "titolo": "Manovra, alta tensione nella maggioranza sul condono edilizio e sulla proroga al 2027",
+  "riassunto": "La legge di Bilancio registra nuovi rallentamenti a causa delle divisioni nella maggioranza sulla sanatoria edilizia e sulle norme connesse. Secondo le opposizioni e alcune forze di governo, permangono nodi irrisolti legati ai vincoli e alle coperture.",
   "tema": "manovra",
   "immagine_query": "",
+  "copertina": "fisco",
   "sez": "it",
   "links": [
    "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
    "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
    "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-   "https://www.fanpage.it/politica/condono-ce-lintesa-no-silenzio-assenso-con-rischi-idrogeologici-giuli-perde-la-partita-sulle-soprintendenze/",
-   "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/",
-   "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
-   "https://tg24.sky.it/politica/video/2026/12/09/manovra-condono-edilizio-autocertificazione-1146268",
-   "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_c7868f21-69af-4130-8d10-6d98977bc0a0.html"
-  ]
+   "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/"
+  ],
+  "v": 2
  },
  "0777b8bb1c12": {
   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
@@ -907,5 +905,135 @@
    "https://tg24.sky.it/politica/video/2026/12/04/meloni-incalza-von-der-leyenbilancio-ue-sia-equilibrato-1145134",
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/von-der-leyen-si-congratula-con-eisenkot-ora-rilanciare-relazioni-tra_7da8018b-ac1a-4549-9d0d-76313015f1a1.html"
   ]
+ },
+ "9ff1d62f3f25": {
+  "titolo": "Meloni al Senato: no a un bilancio Ue iniquo e ok al prestito a Kiev fino al 2027",
+  "riassunto": "La premier Meloni ha ribadito in Senato il rifiuto della proposta di bilancio europeo e il sostegno limitato agli aiuti per l'Ucraina. Durante le comunicazioni si è accesa una dura bagarre con i parlamentari del M5S sullo scontro giudiziario.",
+  "tema": "europa",
+  "immagine_query": "Giorgia Meloni",
+  "copertina": "europa",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGJNZnY5cXVYY2tiWktsa3ctUDhQdHhBdVN5NGJmaW1vRmRmcXpXbjkzemk0SEJxNlJvSk5rMzJSN0lLZnpwaFp4SzJDOVZoVzk2M3NPVW9DXy00Q001WGxvQjhrZ09WMDhVSXMzMFdGdXYxVC1GcTJFWmo3blVMcUNEYTFhSFNsS05kLXNsY2x0LXkwOEphNThlYXowX3dQcmtLQVBrbmg",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmVhQWd5N0xXRFBMci1qMDBSTnNTY1BraFBPbElJdFRJbThWMTJDZVN0SjdIZ3p5WVNmZjZ4YnVpb2ctTTFKSHpfTFNESE5SLTdLVVNYcm85RUtmTGd5RmJjckdXb0o4WHFXMmlBSWpKd0JfblRQREZBSDV0amIyaW5MQ2ZPSEx4TGEyQ0RjU3VhWlBDbTZCQTZQVVJScW1jZldkWk5QQXlwVHN6cVJDMmctRjRkcEc2Qld5Yi1KMlpsNkhyUnNqbThR",
+   "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+   "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+   "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
+   "https://www.ilsole24ore.com/art/meloni-proposta-bilancio-ue-non-e-ricevibile-accordo-lontano-AJA7pWhC",
+   "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
+   "https://www.nicolaporro.it/zuppa-di-porro/zuppa-di-porro-11-dicembre-2026/",
+   "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+   "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
+   "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
+   "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml"
+  ],
+  "v": 2
+ },
+ "6e2d23b60978": {
+  "titolo": "Conte frena sull'invio di armi a Kiev e agita il campo largo in vista del programma comune",
+  "riassunto": "Il leader del M5S Giuseppe Conte ha espresso forti perplessità sul sostegno militare all'Ucraina, bloccando l'intesa con il Partito Democratico. Alleati come Bonelli e Renzi avvertono che senza un accordo programmatico condiviso le primarie non si faranno.",
+  "tema": "ucraina",
+  "immagine_query": "Giuseppe Conte",
+  "copertina": "ucraina",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjlkQTc1a2l6UkZnaHBlZVo3RHdnWDMzeTctWHFvY0VabEtTeVp3QnIxY3NKS2pOWEVSaGtjX2JtM0JRMkhjaVVwVE5DU0VrTW1iY3BzazBRcW14UGJoWE1MbW1hRkxGYzh4cElNdUxiOHlWOXExczhWTktBM1o1Ym5OZVpCaWhScDMzWTQ2T3ZGR2pTd1k2aF9mTU56V242",
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-kiev-non-puo-estendere-guerra-a-mediterraneo-1146497",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+   "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
+   "https://www.lastampa.it/politica/2026/12/11/news/basta_armi_avvisate_zelensky_conte_mette_la_pietra_tombale_all_accordo_con_il_pd_sull_ucraina-15824433/",
+   "https://www.lidentita.it/ucraina-bonaccini-troveremo-accordo-irresponsabile-dividerci/",
+   "https://www.nicolaporro.it/non-daremo-piu-armi-allucraina/",
+   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/",
+   "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml"
+  ],
+  "v": 2
+ },
+ "19be08165fbc": {
+  "titolo": "Salvini attacca Vannacci ad Atreju: vota in Parlamento come Schlein e Conte",
+  "riassunto": "Il leader della Lega Matteo Salvini ha criticato duramente il generale Roberto Vannacci durante la manifestazione Atreju, paragonando le sue posizioni in Parlamento a quelle delle opposizioni. Dal canto suo, Vannacci ha replicato parlando di esclusione per timore.",
+  "tema": "partiti",
+  "immagine_query": "Matteo Salvini",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3NULUttcmNzOVZvMElXRFRtRXRzQVoxMDFxLWZVanhCM2FjT095dG9hbVFMMDhKZ3ZEZnI3c25XVkFQU0RjSjZMV3AyTWpkUm5pRWYwUG8zeEU4NDhjaXV2bWV1UHNqRkNfTkY1ZjBkQlRxcmg2Qkhna0RzM2hOSnZpQWlVM09GWHlLR2RIaERud01xZzlxTDR6R0VSR0N5UldoNWxLcEZ0cFJudHdBU3ZVRnI0NnJMRVFoV1U3R1JJdjhhSW9PdWZ3",
+   "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
+   "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/"
+  ],
+  "v": 2
+ },
+ "dfbe6f43234a": {
+  "titolo": "Giuli apre a Roma la decima edizione del Forum delle Antiche Civiltà",
+  "riassunto": "Il ministro della Cultura Alessandro Giuli ha inaugurato a Roma la decima edizione del Forum delle Antiche Civiltà, la prima sotto la presidenza italiana. L'evento punta a rilanciare la cooperazione internazionale e la tutela delle identità culturali.",
+  "tema": "esteri",
+  "immagine_query": "Alessandro Giuli",
+  "copertina": "diplomazia",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVpLRFRDcEYtY0psWXJrS216U0c5S3BrR201ZlJ0NHBTNUpBQlFRVzJVRjRsWm5kV3JWRGxkbWxQbVMzQjVHTnkxQU1MazJLUDFtUEFpZU9kZXVaQm05V3BoTjc4bmY2VWFkTDF6Yy1BSThZLWxKc0tzbkZaUERNMzkyNktfODF1elVjbDhsaW5LVmI0LVdRUVM2VElXcDJUYnU4QXd2ODBJdWYtSGY5cUVZZDJuam5SbDByT2VGUzY1M3poajczLXVDM2RRb3RZOTlR",
+   "https://tg24.sky.it/politica/2026/12/10/forum-antiche-civilta-roma"
+  ],
+  "v": 2
+ },
+ "0db9eb633d1b": {
+  "titolo": "Colosimo rivendica il modello antimafia italiano nella lotta al narcotraffico",
+  "riassunto": "La presidente della Commissione Antimafia Chiara Colosimo ha sottolineato come l'esperienza investigativa italiana rappresenti un punto di riferimento internazionale nel contrasto al narcotraffico. Le dichiarazioni arrivano a margine delle recenti missioni istituzionali all'estero.",
+  "tema": "giustizia",
+  "immagine_query": "Chiara Colosimo",
+  "copertina": "giustizia",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3lCYlB0RVpWbXdtYVlYZ1dkMjd2WFNrWVE4OU11RUhaUFRMSzVhOEFNczhFdVNxUERlZWVaNldqa3czSC1xOXFSNVhOUG1DckJha1EwaWtSRF9uejIwQ2xIUk9jNUdyNzJXakZqWlZFYTVmRF9SNFpmd0dDdkNNUDBEWF9RLXg2MkE5bUVoeGIwYkVFcGw4czZLU0FSQ21nOEFjbTNIT1RCbHc4TmZDbW9Vd3JFVTF0SFk0Z0w4bmZWS3lILUttX3kxeGw",
+   "https://www.secoloditalia.it/2026/12/lotta-al-narcotraffico-colosimo-lancia-la-sfida-litalia-fa-scuola-al-mondo-esportiamo-il-nostro-modello-antimafia/"
+  ],
+  "v": 2
+ },
+ "070223c7e7a0": {
+  "titolo": "Bologna, l'assunzione di Mattia Santori nello staff del sindaco Lepore scatena polemiche",
+  "riassunto": "L'ex leader delle Sardine Mattia Santori è stato assunto nello staff del sindaco di Bologna Matteo Lepore, sollevando critiche e dibattiti politici locali. La nomina rilancia le discussioni sulla gestione delle carriere politiche all'interno delle amministrazioni dem.",
+  "tema": "partiti",
+  "immagine_query": "Mattia Santori",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3ZKZVZJTnBpcEVoVWtKX2hEWVJFUTRwamh3ajFDeXphemZhQmNsTnZNQW9CU3ZmcmpsYjE0NUFzanBtQzVqcE1Ra0F1eHcweXZRRWwzQ3AzemZmbTdEMmdqWWZnZHhxcWQtOTZYUFRBbm5mSDYxSFF5QmhVSGFTMFhtLXZXQXdKczVVMmtqYnFFOWxOSG1uMzNobTlreEJmb2ctUEpyTGtoZVpOZDlBdzdEUllIbjRBT1NiN2dsTQ",
+   "https://www.nicolaporro.it/politicoquotidiano/anche-la-sardina-santori-tiene-famiglia/"
+  ],
+  "v": 2
+ },
+ "dd6a66917088": {
+  "titolo": "Gadi Eisenkot è il nuovo primo ministro di Israele dopo la fine dell'era Netanyahu",
+  "riassunto": "L'ex generale Gadi Eisenkot ha ottenuto la fiducia alla Knesset con 58 voti favorevoli, inaugurando un nuovo esecutivo e ponendo fine al lungo governo di Benjamin Netanyahu. Subito dopo l'incarico, il neo premier ha sentito al telefono il presidente statunitense Donald Trump.",
+  "tema": "israele",
+  "immagine_query": "Gadi Eisenkot",
+  "copertina": "medio_oriente",
+  "sez": "es",
+  "links": [
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQandDSVh6UHBLMUdVRXowU2Z0c1dYRXBKSlc3bGc4NzdPaEZjcmhITzhyeV9YbG5ZSTViMWxzak5mZHdsSmhkRFljNUJNcS1lYU1XZTRwakVuem94aWNCc1ZsRDk2ZHN6cW80dTYyM041Um9ROWJsR3Z2R0c3UjcwbzdTUEpqR3hWRDRnYldjSHZJZUtOQTJxdjdFaEtTNjBsS0pjLWxsaHJEWW5zNVRHS0o0a1VuU3kxcHlialNCN2dxRllFUHdTZ1RveHYyeDVnQzh4V1Q0QzUwQloyNGJPYWV2QURzbDZ3UVgzYVpQMVlMUW9kUjkwWm13VEI",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c",
+   "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
+   "https://www.agi.it/estero/news/2026-12-11/israele-eisenkot-trump-40380394/",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/eisenkot-riunisce-il-primo-cdm-momento-molto-difficile-per-israele_255ed86e-373f-4a23-a019-542f0587374a.html",
+   "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
+   "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
+   "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
+   "https://www.nicolaporro.it/eisenkot-ce-lha-fatta-e-primo-ministro-di-israele-estromesso-netanyahu/",
+   "https://www.repubblica.it/esteri/2026/12/11/news/hannah_chi_e_la_moglie_hawaiana_di_eisenkot_incontro_scuola_vela-425787939/",
+   "https://www.secoloditalia.it/2026/12/israele-riparte-dal-generale-eisenkot-lapertura-di-meloni-lassist-di-trump-e-il-veleno-di-teheran/",
+   "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+   "ritratto": true
+  }
  }
 }
