@@ -1,10 +1,10 @@
 {
- "aggiornato": 1796990647.3490536,
- "fonti_attive": 16,
+ "aggiornato": 1796991136.6681623,
+ "fonti_attive": 15,
  "fonti_totali": 21,
  "copertura": {
   "sx": 1,
-  "csx": 6,
+  "csx": 5,
   "c": 5,
   "cdx": 2,
   "dx": 2
@@ -12,94 +12,6 @@
  "link_feedback": "",
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
-  {
-   "id": "9326ec775df6",
-   "sez": "it",
-   "n": 8,
-   "prima": 1796924692.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "bagarre senato",
-     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
-     "quando": 1796924692.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-     "quando": 1796926378.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
-     "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
-     "quando": 1796929481.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
-     "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
-     "quando": 1796972477.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
-     "quando": 1796975404.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
-     "quando": 1796981922.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni al M5S: \"Dopo aver difeso Scarpinato, non avete autorevolezza morale\"",
-     "link": "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
-     "quando": 1796985900.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Stragi mafia, bagarre in Aula: scontro tra Meloni e M5s",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/stragi-mafia-bagarre-in-aula-scontro-tra-meloni-e-m5s-1146650",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "Tensioni in Senato durante le comunicazioni della premier in vista del Consiglio europeo",
-   "riassunto": "Scontro verbale a Palazzo Madama tra la maggioranza e il Movimento 5 Stelle. La discussione ha coinvolto vari temi politici e istituzionali.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "sicurezza",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palazzo_Madama_%28Roma%29.jpg/960px-Palazzo_Madama_%28Roma%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Merulana",
-    "licenza": "CC BY-SA 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Madama_(Roma).jpg",
-    "ritratto": false
-   }
-  },
   {
    "id": "7449ce9f0958",
    "sez": "it",
@@ -173,7 +85,7 @@
     }
    ],
    "blocco": "giorno",
-   "pos": 2,
+   "pos": 1,
    "titolo": "Dibattito politico sugli aiuti internazionali e posizioni dei partiti",
    "riassunto": "La maggioranza discute sulle tempistiche e sulle condizioni relative agli aiuti internazionali. Si registrano posizioni differenti tra le forze politiche in merito alla stabilità dei conti.",
    "titolo_di": null,
@@ -181,28 +93,156 @@
    "art": "partiti"
   },
   {
-   "id": "560f720bdce9",
+   "id": "9326ec775df6",
    "sez": "it",
    "n": 6,
-   "prima": 1796907967.0,
-   "ultima": 1796990647.3490536,
+   "prima": 1796924692.0,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
-     "nome": "Fanpage",
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "bagarre senato",
+     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+     "quando": 1796924692.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+     "quando": 1796926378.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
+     "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
+     "quando": 1796929481.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
+     "quando": 1796975404.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
+     "quando": 1796981922.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Stragi mafia, bagarre in Aula: scontro tra Meloni e M5s",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/stragi-mafia-bagarre-in-aula-scontro-tra-meloni-e-m5s-1146650",
+     "quando": 1796991136.6681623
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Tensioni in Senato durante le comunicazioni della premier in vista del Consiglio europeo",
+   "riassunto": "Scontro verbale a Palazzo Madama tra la maggioranza e il Movimento 5 Stelle. La discussione ha coinvolto vari temi politici e istituzionali.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "sicurezza",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palazzo_Madama_%28Roma%29.jpg/960px-Palazzo_Madama_%28Roma%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Merulana",
+    "licenza": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Madama_(Roma).jpg",
+    "ritratto": false
+   }
+  },
+  {
+   "id": "a7d6d8761da6",
+   "sez": "it",
+   "n": 6,
+   "prima": 1796891119.0,
+   "ultima": 1796991136.6681623,
+   "fonti": [
+    {
+     "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "Condono, c’è l’intesa: no silenzio-assenso con rischi idrogeologici, Giuli perde la partita sulle soprintendenze",
-     "link": "https://www.fanpage.it/politica/condono-ce-lintesa-no-silenzio-assenso-con-rischi-idrogeologici-giuli-perde-la-partita-sulle-soprintendenze/",
-     "quando": 1796907967.0
+     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
+     "quando": 1796891119.0
     },
     {
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
      "base": "Ente esterno",
-     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
-     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
-     "quando": 1796928278.0
+     "titolo": "Consiglio Ue, intesa sul bilancio lontana. Meloni alla Camera: “Firmeremo solo quando avremo davanti un accordo giusto per l’Italia e sensato per l’Europa “",
+     "link": "https://www.secoloditalia.it/2026/12/consiglio-ue-meloni-ue-meloni-sul-bilancio-vedo-lontana-possibilita-di-un-accordo-non-firmeremo-per-una-scadenza-artificiale/",
+     "quando": 1796907614.0
     },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
+     "quando": 1796928457.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+     "quando": 1796930505.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s",
+     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/?rss",
+     "quando": 1796937336.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+     "quando": 1796991136.6681623
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Giorgia Meloni interviene alla Camera sul bilancio dell'Unione europea",
+   "riassunto": "La presidente del Consiglio ha definito irricevibile la proposta attuale per il bilancio comunitario. Ha confermato il sostegno all'Ucraina ma ribadito il rifiuto di nuovi finanziamenti strutturali.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "Governo Italiano",
+    "licenza": "CC BY 3.0 it",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "560f720bdce9",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796928259.0,
+   "ultima": 1796991136.6681623,
+   "fonti": [
     {
      "nome": "Domani",
      "orientamento": "csx",
@@ -233,11 +273,10 @@
      "base": "Stima interna",
      "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
      "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
-   "blocco": "giorno",
-   "pos": 3,
+   "blocco": "ultimora",
    "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
    "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
    "titolo_di": null,
@@ -245,291 +284,11 @@
    "art": "banche"
   },
   {
-   "id": "51a288c14d18",
+   "id": "0b5b0ff0de72",
    "sez": "it",
    "n": 4,
-   "prima": 1796878821.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni: “Aiuti a Ucraina anche nel 2027, ma non sia voce fissa nel bilancio”",
-     "link": "https://www.fanpage.it/live/giorgia-meloni-diretta-10-dicembre-comunicazioni-consiglio-europeo/",
-     "quando": 1796878821.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
-     "quando": 1796891119.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni, sì ai fondi a Kiev: “Ma non siano strutturali”. Bagarre in aula con i 5s",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/?rss",
-     "quando": 1796937336.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Meloni in Parlamento: sì agli aiuti a Kiev, ma non come voce fissa nel bilancio Ue",
-   "riassunto": "Nelle comunicazioni alle Camere in vista del Consiglio europeo, la premier Giorgia Meloni ha ribadito il sostegno all'Ucraina, dichiarandosi contraria a rendere tali fondi una voce strutturale del bilancio Ue. Al termine del dibattito parlamentare, la risoluzione del centrodestra è stata approvata sia alla Camera sia al Senato.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "sicurezza"
-  },
-  {
-   "id": "a7d6d8761da6",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796927880.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
-     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
-     "quando": 1796928457.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-     "quando": 1796930505.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Giorgia Meloni interviene alla Camera sul bilancio dell'Unione europea",
-   "riassunto": "La presidente del Consiglio ha definito irricevibile la proposta attuale per il bilancio comunitario. Ha confermato il sostegno all'Ucraina ma ribadito il rifiuto di nuovi finanziamenti strutturali.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "Governo Italiano",
-    "licenza": "CC BY 3.0 it",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "5ee1e5ee8579",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796883600.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Meloni attacca il M5s su via d'Amelio: “Nessuna lezione da chi ha difeso chi depista”. Conte: “Avete i giorni contati”",
-     "link": "https://www.lastampa.it/politica/2026/12/10/diretta/meloni_camera_consiglio_europeo_news_oggi-15823378/",
-     "quando": 1796883600.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Scontro in Parlamento tra Meloni e M5s su via d'Amelio",
-   "riassunto": "Secondo La Stampa e Sky TG24, si è verificato uno scontro in Parlamento tra la premier Giorgia Meloni e il Movimento 5 Stelle sul tema di via d'Amelio. La maggioranza ha approvato la propria risoluzione sulle comunicazioni in vista del vertice Ue, respingendo i testi delle opposizioni.",
-   "titolo_di": null,
-   "tema": "parlamento",
-   "art": "giustizia"
-  },
-  {
-   "id": "0777b8bb1c12",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796958000.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
-     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
-   "riassunto": "Le opposizioni hanno criticato la linea del governo in Europa e le alleanze internazionali. Secondo le forze di minoranza, le posizioni della maggioranza penalizzano il Paese.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "europa"
-  },
-  {
-   "id": "437fd571d1f9",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796910699.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
-     "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
-     "quando": 1796910699.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni: Campo largo dia risposte, altrimenti è campo vuoto",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-campo-largo-dia-risposte-altrimenti-e-campo-vuoto-1146542",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Giorgia Meloni attacca il campo largo: dia risposte o resta vuoto",
-   "riassunto": "La presidente del Consiglio Giorgia Meloni ha criticato le opposizioni chiedendo risposte concrete sul campo largo. Secondo la premier, senza proposte chiare la coalizione resta un contenitore vuoto, ribadendo inoltre il no al bilancio europeo e la conferma degli aiuti a Kiev.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "ucraina"
-  },
-  {
-   "id": "d174fcafa05c",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796907614.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Consiglio Ue, intesa sul bilancio lontana. Meloni alla Camera: “Firmeremo solo quando avremo davanti un accordo giusto per l’Italia e sensato per l’Europa “",
-     "link": "https://www.secoloditalia.it/2026/12/consiglio-ue-meloni-ue-meloni-sul-bilancio-vedo-lontana-possibilita-di-un-accordo-non-firmeremo-per-una-scadenza-artificiale/",
-     "quando": 1796907614.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni: lontana possibilità di accordo su bilancio Ue",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-lontana-possibilita-di-accordo-su-bilancio-ue-1146527",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Meloni alla Camera: accordo sul bilancio Ue ancora lontano",
-   "riassunto": "Intervenendo alla Camera in vista del Consiglio europeo, Giorgia Meloni ha dichiarato che l'intesa sul bilancio Ue è ancora lontana. La premier ha assicurato che l'Italia firmerà solo di fronte a un accordo ritenuto giusto per il Paese e sensato per l'Europa.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa"
-  },
-  {
-   "id": "21564b4d08e1",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796922046.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Meloni parla in Aula come se fosse ad Atreju: l’intervento sul Consiglio Ue diventa un attacco all’opposizione",
-     "link": "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/",
-     "quando": 1796922046.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Giorgia Meloni riferisce alla Camera in vista del Consiglio europeo",
-   "riassunto": "La presidente del Consiglio Giorgia Meloni ha tenuto le comunicazioni alla Camera in vista della riunione del Consiglio europeo. L'intervento ha acceso il dibattito politico tra la maggioranza e i gruppi di opposizione.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "partiti"
-  },
-  {
-   "id": "068666f550b1",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796929947.0,
-   "ultima": 1796990647.3490536,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Salvini a tutto campo ad Atreju, dal Ponte all’affondo su Vannacci: “Vota come Schlein e Conte”",
-     "link": "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/",
-     "quando": 1796929947.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
-     "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
-     "quando": 1796990647.3490536
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Salvini attacca Vannacci da Atreju: vota come Schlein e Conte",
-   "riassunto": "Dal palco di Atreju, Matteo Salvini ha criticato Roberto Vannacci accusandolo di votare come Elly Schlein e Giuseppe Conte. Vannacci ha replicato sostenendo di non essere stato invitato alla manifestazione per paura.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti"
-  },
-  {
-   "id": "188d6e027b0c",
-   "sez": "it",
-   "n": 3,
    "prima": 1796939630.0,
-   "ultima": 1796989629.0,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -554,6 +313,14 @@
      "titolo": "Armi a Kiev, lo strappo di Conte agita il campo largo. Bonelli: “No alle primarie senza accordo”. Renzi: “Stop bandierine”",
      "link": "https://www.ilfattoquotidiano.it/2026/12/11/armi-a-kiev-il-no-di-conte-agita-il-campo-largo-bonelli-no-alle-primarie-senza-un-accordo-renzi-basta-bandierine/8599540/",
      "quando": 1796989629.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Ucraina, Campo largo diviso e intesa a rischio. Bonelli (Avs): \"Riarmo non sostenibile\"",
+     "link": "https://tg24.sky.it/politica/2026/12/11/ucraina-aiuti-kiev-2027-campo-largo-bonelli",
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -564,73 +331,182 @@
    "art": "partiti"
   },
   {
-   "id": "3385c9b7d19a",
+   "id": "5ee1e5ee8579",
    "sez": "it",
-   "n": 2,
-   "prima": 1796943723.0,
-   "ultima": 1796988355.0,
+   "n": 3,
+   "prima": 1796883600.0,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "titolo": "Manovra, dietrofront sui crediti del Superbonus",
-     "link": "https://ilmanifesto.it/manovra-dietrofront-sui-crediti-del-superbonus",
-     "quando": 1796943723.0
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Meloni attacca il M5s: \"Dopo Scarpinato, non avete la faccia per darci lezioni\"",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/meloni-attacca-il-m5s-dopo-scarpinato-non-avete-la-faccia-per-darci-lezioni-_119983478-02k.shtml",
+     "quando": 1796927940.0
     },
     {
-     "nome": "Fanpage",
+     "nome": "La Stampa",
      "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Meloni al M5S: \"Dopo aver difeso Scarpinato, non avete autorevolezza morale\"",
+     "link": "https://www.lastampa.it/politica/2026/12/11/video/meloni_m5s_scarpinato_bagarre_senato-15824980/",
+     "quando": 1796985900.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Manovra 2027, salta lo spalma-crediti del Superbonus: stralciata la norma sulle rate in 10 anni",
-     "link": "https://www.fanpage.it/politica/manovra-2027-salta-lo-spalma-crediti-del-superbonus-stralciata-la-norma-sulle-rate-in-10-anni/",
-     "quando": 1796988355.0
+     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Manovra, il governo ritira lo spalma-crediti del Superbonus",
-   "riassunto": "Il governo ha presentato il secondo pacchetto di emendamenti alla manovra finanziaria stralciando la norma sullo spalma-crediti del Superbonus in dieci anni. La decisione arriva dopo le polemiche, mentre resta fuori anche la proposta sul condono edilizio.",
+   "titolo": "Scontro in Parlamento tra Meloni e M5s su via d'Amelio",
+   "riassunto": "Secondo La Stampa e Sky TG24, si è verificato uno scontro in Parlamento tra la premier Giorgia Meloni e il Movimento 5 Stelle sul tema di via d'Amelio. La maggioranza ha approvato la propria risoluzione sulle comunicazioni in vista del vertice Ue, respingendo i testi delle opposizioni.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "giustizia"
+  },
+  {
+   "id": "589fe5e2990b",
+   "sez": "it",
+   "n": 3,
+   "prima": 1796928235.0,
+   "ultima": 1796991136.6681623,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Bozza condono, più tutele antisismiche, resta silenzio-assenso su vincoli paesaggio",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bozza-condono-piu-tutele-antisismiche-resta-silenzio-assenso-su-vincoli-paesaggio_9695231f-f9ed-4383-a638-1d73736709d4.html",
+     "quando": 1796928235.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
+     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
+     "quando": 1796928278.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "In manovra spunta l'autocertificazione sul condono edilizio",
+     "link": "https://tg24.sky.it/politica/video/2026/12/09/manovra-condono-edilizio-autocertificazione-1146268",
+     "quando": 1796991136.6681623
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Intesa nella maggioranza sul condono, resta il silenzio-assenso sul paesaggio",
+   "riassunto": "Secondo le fonti, la maggioranza ha raggiunto un'intesa sulla bozza del condono edilizio legato alla manovra, mantenendo il silenzio-assenso sui vincoli paesaggistici. Il testo prevede tutele per i rischi idrogeologici e antisismici, mentre sindaci e opposizioni esprimono proteste contro la misura.",
    "titolo_di": null,
    "tema": "manovra",
    "art": "banche"
   },
   {
-   "id": "fae05480f61e",
+   "id": "0777b8bb1c12",
    "sez": "it",
    "n": 2,
-   "prima": 1796906958.0,
-   "ultima": 1796967055.0,
+   "prima": 1796958000.0,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
-     "nome": "la Repubblica",
+     "nome": "La Stampa",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Sondaggi politici: crescono i 5s, calo per FdI e Pd. Il campo largo conferma il vantaggio",
-     "link": "https://www.repubblica.it/politica/2026/12/10/news/sondaggi_politici_fdi_pd_m5s_campo_largo_vantaggio-425785344/?rss",
-     "quando": 1796906958.0
+     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
+     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
+     "quando": 1796958000.0
     },
     {
-     "nome": "Fanpage",
-     "orientamento": "csx",
+     "nome": "Sky TG24",
+     "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Sondaggi politici, Fratelli d’Italia in calo: campo largo cresce e aumenta lo stacco con il centrodestra",
-     "link": "https://www.fanpage.it/politica/sondaggi-politici-fratelli-ditalia-in-calo-campo-largo-cresce-e-aumenta-lo-stacco-con-il-centrodestra/",
-     "quando": 1796967055.0
+     "titolo": "Schlein a Meloni: voi siete divisi su tutto, vostre alleanze danneggiano interesse nazionale",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Variazioni nei consensi dei partiti secondo i recenti sondaggi politici",
-   "riassunto": "Le rilevazioni demoscopiche registrano fluttuazioni per le principali forze politiche italiane. Si evidenziano i rapporti di forza tra gli schieramenti.",
+   "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
+   "riassunto": "Le opposizioni hanno criticato la linea del governo in Europa e le alleanze internazionali. Secondo le forze di minoranza, le posizioni della maggioranza penalizzano il Paese.",
    "titolo_di": null,
-   "tema": "sondaggi",
-   "art": "sondaggi"
+   "tema": "partiti",
+   "art": "europa"
+  },
+  {
+   "id": "437fd571d1f9",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796910699.0,
+   "ultima": 1796991136.6681623,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
+     "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
+     "quando": 1796910699.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni: Campo largo dia risposte, altrimenti è campo vuoto",
+     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-campo-largo-dia-risposte-altrimenti-e-campo-vuoto-1146542",
+     "quando": 1796991136.6681623
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Giorgia Meloni attacca il campo largo: dia risposte o resta vuoto",
+   "riassunto": "La presidente del Consiglio Giorgia Meloni ha criticato le opposizioni chiedendo risposte concrete sul campo largo. Secondo la premier, senza proposte chiare la coalizione resta un contenitore vuoto, ribadendo inoltre il no al bilancio europeo e la conferma degli aiuti a Kiev.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "ucraina"
+  },
+  {
+   "id": "068666f550b1",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796929947.0,
+   "ultima": 1796991136.6681623,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Salvini a tutto campo ad Atreju, dal Ponte all’affondo su Vannacci: “Vota come Schlein e Conte”",
+     "link": "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/",
+     "quando": 1796929947.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
+     "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
+     "quando": 1796991136.6681623
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Salvini attacca Vannacci da Atreju: vota come Schlein e Conte",
+   "riassunto": "Dal palco di Atreju, Matteo Salvini ha criticato Roberto Vannacci accusandolo di votare come Elly Schlein e Giuseppe Conte. Vannacci ha replicato sostenendo di non essere stato invitato alla manifestazione per paura.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
   },
   {
    "id": "5a748c9e31ec",
    "sez": "es",
-   "n": 10,
+   "n": 9,
    "prima": 1796934443.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "Domani",
@@ -647,14 +523,6 @@
      "titolo": "Il partito ultraortodosso che ha portato Eisenkot al governo di Israele",
      "link": "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
      "quando": 1796936352.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
-     "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
-     "quando": 1796938856.0
     },
     {
      "nome": "AGI",
@@ -710,7 +578,7 @@
      "base": "Stima interna",
      "titolo": "Israele, Eisenkot al Muro del Pianto: \"Un dovere portare l'unità tra il popolo\". LIVE",
      "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "giorno",
@@ -732,9 +600,9 @@
   {
    "id": "a43a511e5462",
    "sez": "es",
-   "n": 6,
+   "n": 8,
    "prima": 1796940180.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -777,12 +645,28 @@
      "quando": 1796987048.0
     },
     {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Missili russi su Kiev, Dnipro e Zaporizhzhia dopo le parole di Putin. Almeno 9 morti",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+     "quando": 1796987587.0
+    },
+    {
+     "nome": "La Verità",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Autobomba esplode nel centro di Kiev, 4 morti. I media ucraini: «Un colonnello nel mirino»",
+     "link": "https://www.laverita.info/mondo/autobomba-kiev-colonnello",
+     "quando": 1796989665.0
+    },
+    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, sindaco Kiev: \"Auto esplode nel centro della città, ci sono vittime\". LIVE",
      "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "giorno",
@@ -798,7 +682,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796927603.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "ANSA",
@@ -830,7 +714,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "giorno",
@@ -838,7 +722,7 @@
    "riassunto": "Il presidente russo Vladimir Putin ha dichiarato che l'arsenale nucleare del Paese è superiore a quello della Nato. Volodymyr Zelensky ha segnalato movimenti di truppe a Kaliningrad.",
    "titolo_di": null,
    "tema": "russia",
-   "art": "ucraina",
+   "art": "sicurezza",
    "media": {
     "tipo": "foto",
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vladimir_Putin_2_September_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -854,7 +738,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796887245.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "Domani",
@@ -878,7 +762,7 @@
      "base": "Stima interna",
      "titolo": "Putin: Russia sta avanzando, obiettivo conquista Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -901,7 +785,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796969640.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -917,7 +801,7 @@
      "base": "Stima interna",
      "titolo": "Libano, continua la protesta dei sostenitori di Hezbollah",
      "link": "https://tg24.sky.it/mondo/video/2026/12/11/protesta-sostenitori-hezbollah-libano-beirut-1146766",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -932,7 +816,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "AGI",
@@ -948,7 +832,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -963,7 +847,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796966316.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "ANSA",
@@ -979,7 +863,7 @@
      "base": "Stima interna",
      "titolo": "Zaporizhzhia, palazzo in fiamme dopo raid russo: due feriti",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/guerra-ucraina-raid-russo-zaporizhzhia-feriti-1146625",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -994,7 +878,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796897040.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -1010,7 +894,7 @@
      "base": "Stima interna",
      "titolo": "Colombia, attacco con drone all'elicottero del presidente De la Espriella: morta una donna",
      "link": "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -1025,7 +909,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796931818.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "ANSA",
@@ -1041,7 +925,7 @@
      "base": "Stima interna",
      "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -1056,7 +940,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796897165.0,
-   "ultima": 1796990647.3490536,
+   "ultima": 1796991136.6681623,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -1072,7 +956,7 @@
      "base": "Stima interna",
      "titolo": "Parlamento Ue: intesa tra Popolari, Socialisti e Liberali",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/parlamento-ue-intesa-popolari-socialisti-liberali-1146326",
-     "quando": 1796990647.3490536
+     "quando": 1796991136.6681623
     }
    ],
    "blocco": "ultimora",
@@ -1089,37 +973,6 @@
     "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
     "ritratto": false
    }
-  },
-  {
-   "id": "ceab72465b10",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796938021.0,
-   "ultima": 1796987587.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Zelensky, 'i russi hanno colpito Kiev e Dnipro con missili balistici'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-i-russi-hanno-colpito-kiev-e-dnipro-con-missili-balistici_d1b2d4ed-4f28-4945-abf0-a7475c592220.html",
-     "quando": 1796938021.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Missili russi su Kiev, Dnipro e Zaporizhzhia dopo le parole di Putin. Almeno 9 morti",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1796987587.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Missili russi su Kiev e Dnipro, almeno nove morti negli attacchi",
-   "riassunto": "La Russia ha lanciato missili balistici contro Kiev, Dnipro e Zaporizhzhia, provocando almeno nove vittime secondo le autorità locali. Il presidente ucraino Volodymyr Zelensky ha denunciato che l'obiettivo di Mosca sono le infrastrutture civili.",
-   "titolo_di": null,
-   "tema": "ucraina",
-   "art": "sicurezza"
   },
   {
    "id": "d1cab53f4e13",
@@ -1150,7 +1003,7 @@
    "riassunto": "L'Assemblea nazionale francese ha approvato all'unanimità, con 420 voti favorevoli, la proposta di legge che elimina il sesso come dovere coniugale dal Codice civile. Il testo, che sancisce la libertà di ciascun coniuge, passa ora all'esame del Senato.",
    "titolo_di": null,
    "tema": "esteri",
-   "art": "parlamento"
+   "art": "sicurezza"
   },
   {
    "id": "967ed88002a3",
@@ -1181,7 +1034,7 @@
    "riassunto": "Parlamento europeo e Consiglio dell'Ue hanno raggiunto un'intesa sul fronte digitale comunitario. Secondo Domani l'accordo riguarda l'euro digitale della Bce previsto per il 2029, mentre il Secolo d'Italia riferisce dell'intesa sul portafoglio digitale per le imprese.",
    "titolo_di": null,
    "tema": "digitale",
-   "art": "sicurezza",
+   "art": "banche",
    "media": {
     "tipo": "foto",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/European_Parliament_-_Hemicycle.jpg/960px-European_Parliament_-_Hemicycle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1192,35 +1045,51 @@
    }
   },
   {
-   "id": "fec1669fd6ab",
+   "id": "ece33a235ece",
    "sez": "es",
-   "n": 2,
-   "prima": 1796933129.0,
-   "ultima": 1796971096.0,
+   "n": 3,
+   "prima": 1796952581.0,
+   "ultima": 1796967694.0,
    "fonti": [
     {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Putin non fa sconti all’Ucraina: «Il Donbass o la guerra continua»",
-     "link": "https://www.editorialedomani.it/politica/mondo/putin-ucraina-donbass-guerra-conferenza-t00gtuky",
-     "quando": 1796933129.0
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_e39aa028-1da8-4432-9823-a39d6ee5b4ff.html",
+     "quando": 1796952581.0
     },
     {
-     "nome": "Fanpage",
+     "nome": "la Repubblica",
      "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Dal Donbass a Kaliningrad, così Putin sta cambiando il racconto della guerra: “Pericolo nucleare per l’Europa”",
-     "link": "https://www.fanpage.it/esteri/dal-donbass-a-kaliningrad-cosi-putin-sta-cambiando-il-racconto-della-guerra-pericolo-nucleare-per-leuropa/",
-     "quando": 1796971096.0
+     "base": "Ente esterno",
+     "titolo": "Iran celebra sconfitta di Netanyahu: “Macellaio di Gaza”",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/iran_celebra_sconfitta_di_netanyahu_macellaio_di_gaza-425787068/?rss",
+     "quando": 1796954384.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Medio Oriente, Teheran celebra sconfitta di Netanyahu \"macellaio di Gaza\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-11-dicembre_119998028-202602k.shtml",
+     "quando": 1796967694.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Putin rilancia su Donbass e Kaliningrad, tensione con l'Europa",
-   "riassunto": "Il presidente russo Vladimir Putin ha ribadito che la guerra continuerà senza concessioni sul Donbass, mentre cresce la pressione su Kaliningrad. Secondo il presidente ucraino Zelensky Mosca prepara 40mila soldati, mentre il cancelliere tedesco Merz assicura che l'Europa non si farà intimidire.",
+   "titolo": "L'Iran celebra la sconfitta elettorale di Benjamin Netanyahu",
+   "riassunto": "Secondo ANSA e la Repubblica, l'Iran ha celebrato la sconfitta di Benjamin Netanyahu. Teheran ha paragonato la sorte dell'ex premier israeliano a quella dei suoi sostenitori a Washington.",
    "titolo_di": null,
-   "tema": "russia",
-   "art": "sicurezza"
+   "tema": "israele",
+   "art": "esteri",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/960px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Avi Ohayon",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "ritratto": true
+   }
   }
  ]
 }

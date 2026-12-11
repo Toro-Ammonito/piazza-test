@@ -1,4 +1,4 @@
-Controllo del 11/12/2026 13:09
+Controllo del 11/12/2026 12:14
 
 OK   ANSA                     it   22 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   45 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
@@ -14,12 +14,12 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  63 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                gen  61 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
-OK   Fanpage                  it   39 articoli  https://www.fanpage.it/politica/feed/
-OK   Fanpage                  es   40 articoli  https://www.fanpage.it/esteri/feed/
+NO   Fanpage                  it  https://www.fanpage.it/politica/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/politica/: HTTPError HTTP Error 403: Forbidden
+NO   Fanpage                  es  https://www.fanpage.it/esteri/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/esteri/: HTTPError HTTP Error 403: Forbidden
 OK   Domani                   gen 100 articoli  https://www.editorialedomani.it/rss
 OK   il manifesto             gen  50 articoli  https://ilmanifesto.it/feed
 OK   Il Sole 24 Ore           it   37 articoli  https://www.ilsole24ore.com/rss/italia--politica.xml
