@@ -1,4 +1,4 @@
-Controllo del 11/12/2026 01:48
+Controllo del 11/12/2026 00:53
 
 OK   ANSA                     it   19 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   44 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
@@ -20,8 +20,8 @@ OK   Il Fatto Quotidiano      it   25 articoli  https://www.ilfattoquotidiano.it
 OK   Il Fatto Quotidiano      es   25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
-OK   Fanpage                  it   40 articoli  https://www.fanpage.it/politica/feed/
-OK   Fanpage                  es   40 articoli  https://www.fanpage.it/esteri/feed/
+NO   Fanpage                  it  https://www.fanpage.it/politica/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/politica/: HTTPError HTTP Error 403: Forbidden
+NO   Fanpage                  es  https://www.fanpage.it/esteri/feed/: HTTPError HTTP Error 403: Forbidden; https://www.fanpage.it/esteri/: HTTPError HTTP Error 403: Forbidden
 OK   Domani                   it  100 articoli  https://www.editorialedomani.it/rss
 OK   Domani                   es  100 articoli  https://www.editorialedomani.it/rss
 NO   il manifesto             it  https://ilmanifesto.it/sezioni/politica/feed: HTTPError HTTP Error 404: Not Found; https://ilmanifesto.it/sezioni/politica: nessun feed trovato nella pagina

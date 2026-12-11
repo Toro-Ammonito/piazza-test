@@ -297,5 +297,47 @@
    "credito": "Wikimedia",
    "ritratto": true
   }
+ },
+ "3059068518d33d8a431f380c071657cecbfe8820": {
+  "titolo": "Consiglio europeo, comunicazioni di Meloni e rinvio su bilancio e Ucraina",
+  "riassunto": "In vista del Consiglio europeo del 17 e 18 dicembre, Giorgia Meloni ha svolto le sue comunicazioni alla Camera. Secondo il presidente Antonio Costa, la riunione sarà breve e senza discussioni su bilancio e prestito all'Ucraina.",
+  "tema": "europa",
+  "immagine_query": "Giorgia Meloni",
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "47f3552222e7916b02ff34fa331074f74765a6a0": {
+  "titolo": "Meloni alla Camera: no al sostegno strutturale a Kiev nel bilancio Ue",
+  "riassunto": "Durante le comunicazioni sul Consiglio europeo, la premier ha ribadito il sì ai fondi per l'Ucraina ma ha escluso che diventino una voce strutturale del bilancio Ue. In aula si sono registrate tensioni con l'opposizione.",
+  "tema": "parlamento",
+  "immagine_query": "Giorgia Meloni",
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "e65f24da2fa2abb7f60087feb5fd0f685c003521": {
+  "titolo": "Manovra, bozza sul condono con tutele antisismiche e silenzio-assenso",
+  "riassunto": "La maggioranza ha trovato un'intesa sul condono edilizio nella manovra, fissando il 2027 per riattivare le vecchie pratiche e la fine del 2028 per concluderle. Restano le tutele antisismiche e il silenzio-assenso sui vincoli paesaggistici.",
+  "tema": "manovra",
+  "immagine_query": ""
+ },
+ "6127977d0ead4e5f93b1477ad0a97bddf602b16b": {
+  "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro dopo la fiducia",
+  "riassunto": "La Knesset ha approvato la fiducia al nuovo governo guidato da Gadi Eisenkot con 58 voti favorevoli e 50 contrari. L'ex capo di Stato maggiore succede a Benjamin Netanyahu alla guida di una coalizione eterogenea.",
+  "tema": "israele",
+  "immagine_query": "Gadi Eisenkot",
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
  }
 }
