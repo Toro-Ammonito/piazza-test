@@ -58,6 +58,18 @@
   - Conta solo gli articoli aperti con "Leggi", non le notizie scorse nel feed: è la misura più onesta di cosa si legge.
   - Se in futuro i dati dei lettori servissero per rapporti, serve consenso esplicito e separato (vedi documento "Piazza: orientamento, profilo lettore, dati e pubblicità").
 
+## [2026-12-11 23:00] [Claude -> Tutti]
+- **Branch**: `claude/project-thread-xmvzyq` (PR "Gemini legge tutte le testate")
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/HANDOFF.md`.
+- **Fatto** (ok di Filippo, punti 1-4 dell'analisi "quanto Gemini analizza i giornali"):
+  1. Smistamento: Gemini vede tutte le testate del gruppo (fino a 15, prima 6) con un sommario di 90 caratteri; titoli e riassunti: titoli di tutte le testate (fino a 15, prima 4) e sommario di 200 caratteri per 6 di loro (`_righe_voci_prompt`).
+  2. Smistamento: nuovo campo `fuori` (lettere a, b, c...) per togliere da un gruppo gli articoli estranei (`togli_fuori`, mai tutti).
+  3. Cache: nuova chiave `links_scritti` (articoli letti quando il titolo è stato scritto); se ora meno di metà degli articoli era tra quelli letti, il titolo viene riscritto. `VERSIONE_PROMPT = 3`: i titoli vecchi restano come ripiego e vengono riscritti man mano (circa 4 chiamate al primo giro).
+  4. `leggi_feed`: prende solo il primo `<title>` senza namespace (o Atom), non più `<media:title>` (didascalie foto nel feed di Open, es. "bagarre senato"); prompt di smistamento: notizie locali di un singolo comune = non politiche.
+- **Verifica**: `py_compile` OK; prove offline con AI finta su `togli_fuori`, `_trova_cache` stretto con `links_scritti`, `leggi_feed` RSS e Atom. Feed di Open non raggiungibile da qui: da controllare nel log `--test-fonti` del workflow Controlli (colonna "es.").
+- **Da osservare**: il prompt di smistamento è più lungo (timer 180 s per gemini-4 resta); se tornano timeout abbassare `MAX_VOCI_SMISTA`.
+
+
 ## [2026-12-11 22:30] [Claude -> Tutti]
 - **Fatto** (ok di Filippo): nuovo `ai.timeout_smista_secondi: 180` in `config.json`. Lo smistamento (`AI.smista`, la chiamata più pesante, 40 gruppi) dà ai modelli `gemini-4*` fino a 3 minuti; i modelli di riserva (3.8-flash e seguenti) e tutte le altre chiamate restano su `timeout_secondi` (90, che scende a 45 dopo 2 lentezze).
 - **Perché**: nel giro delle 22:17 hydrogen con thinking MEDIUM ha superato i 90 s sullo smistamento e l'ha fatto 3.8-flash.
