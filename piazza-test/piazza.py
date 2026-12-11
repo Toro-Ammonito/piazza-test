@@ -339,9 +339,79 @@ def tema_da_parole(testo, sez):
     return "esteri" if sez == "es" else "altro"
 
 
-ART = {"europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina", "manovra": "manovra",
-       "partiti": "partiti", "sondaggi": "sondaggi", "russia": "russia", "israele": "israele",
-       "digitale": "digitale", "giustizia": "giustizia", "esteri": "globo"}
+ART = {"europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina", "manovra": "banche",
+       "partiti": "partiti", "sondaggi": "sondaggi", "russia": "russia", "israele": "esteri",
+       "digitale": "sicurezza", "giustizia": "giustizia", "esteri": "esteri", "altro": "governo"}
+
+PAROLE_COVER = [
+    ("clima", ["ciclon", "terremot", " sism", "allerta", "maltemp", "alluvion", "clima", "uragano", "tempesta"]),
+    ("energia", ["bollett", "energi", "gas ", "petrolio", "rinnovabil"]),
+    ("sicurezza", ["social", "minori", "under 13", "under 16", "tiktok", "smartphone", "intelligenza artificiale",
+                   "nvidia", "chip", "digitale", "cyber", "dron", "missil", "nucleare", "difesa", "nato",
+                   "esercit", "attacch", "guerra"]),
+    ("giustizia", ["giustizi", "arrest", "mandat", "procura", "magistrat", "tribunal", "grazia", "detenut",
+                   "indagat", "reato", "scarpinato", "via d'amelio"]),
+    ("sondaggi", ["sondagg", "elezion", "voto", "referendum", "seggi"]),
+    ("banche", ["manovra", "legge di bilancio", "tasse", "irpef", "pension", "fisco", "fiscale", "banch",
+                "tassi", "bce", "fed ", "inflazion", "spread", "borsa", "monetari", "mercati"]),
+    ("governo", ["condono", "edilizi", "superbonus", "palazzo chigi", "consiglio dei ministri", "quirinale", "mattarella"]),
+    ("europa", ["consiglio europeo", "bilancio ue", "bruxelles", "commissione europea", "unione europea", " ue "]),
+    ("ucraina", ["ucrain", "kiev", "kyiv", "zelensk"]),
+    ("russia", ["putin", "mosca", "cremlino", "russ"]),
+    ("partiti", ["opposizion", "maggioranz", "partit", "atreju", "schlein", "conte", "calenda", "campo largo",
+                 "congresso", "m5s", "fdi"]),
+    ("parlamento", ["parlament", "camera", "senato", "aula", "fiducia", "risoluzion"]),
+    ("esteri", ["israel", "gaza", "knesset", "netanyahu", "eisenkot", "iran", "teheran", "medio oriente",
+                "trump", "stati uniti", "washington", "esteri", "mondo"]),
+]
+
+INDIZI_IT = (
+    "italian", "meloni", "mattarella", "parlamento italiano", "montecitorio", "palazzo madama",
+    "quirinale", "palazzo chigi", "salvini", "tajani", "schlein", "giuseppe conte", "calenda",
+    " pd ", " fdi ", " m5s ", " lega ", "forza italia", "manovra", "condono",
+    "superbonus", "atreju", "roma", "milano", "bollett",
+)
+INDIZI_ES = (
+    "maldive", "sri lanka", "venezuela", "caracas", "canton vallese", "svizzera",
+    "trump", "stati uniti", "washington", "knesset", "israele", "gaza", "netanyahu",
+    "eisenkot", "putin", "mosca", "cremlino", "iran", "teheran", "colombia", "nvidia",
+    "huang", " fbi ", "patel", " afd ", "weidel", "regno unito", "diana", "amodei",
+    "chernihiv", "banche centrali",
+)
+
+
+def classifica_sez(titolo, riassunto, tema, sez_feed, sez_ai=None):
+    if sez_ai in ("it", "es"):
+        return sez_ai
+    t = " " + senza_accenti((titolo + " " + riassunto).lower()) + " "
+    ha_it = any(k in t for k in INDIZI_IT)
+    ha_es = any(k in t for k in INDIZI_ES)
+    if tema in ("esteri", "ucraina", "russia", "israele") and not ha_it:
+        return "es"
+    if ha_es and not ha_it:
+        return "es"
+    if ha_it and not ha_es:
+        return "it"
+    if tema in ("esteri", "ucraina", "russia", "israele"):
+        return "es"
+    return sez_feed
+
+
+def scegli_cover(titolo, riassunto, tema, sez, ultima_cover=None):
+    t = " " + senza_accenti((titolo + " " + riassunto).lower()) + " "
+    candidati = []
+    for cov, chiavi in PAROLE_COVER:
+        if any(senza_accenti(k) in t for k in chiavi):
+            candidati.append(cov)
+    if candidati:
+        for c in candidati:
+            if c != ultima_cover:
+                return c
+        return candidati[0]
+    base = ART.get(tema, "esteri" if sez == "es" else "governo")
+    if base == ultima_cover and sez == "it":
+        return "parlamento" if base == "governo" else "governo"
+    return base
 
 
 # ------------------------------------------------------------------ AI (Gemini API o locale)
@@ -687,11 +757,15 @@ class AI:
         titolo = pulisci(str(dati.get("titolo", "")))
         riassunto = pulisci(str(dati.get("riassunto", "")))
         tema = str(dati.get("tema", "")).strip().lower()
+        sez = str(dati.get("sez", "")).strip().lower()
         img_q = pulisci(str(dati.get("immagine_query", "")))[:80]
         if not (8 <= len(titolo) <= 140):
             return None
-        return {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 700),
-                "tema": tema if tema in TEMI else None, "immagine_query": img_q}
+        out = {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 700),
+               "tema": tema if tema in TEMI else None, "immagine_query": img_q}
+        if sez in ("it", "es"):
+            out["sez"] = sez
+        return out
 
     def genera_svg(self, gid, titolo, riassunto, tema):
         if self.tipo != "gemini" or not self.api_key:
@@ -816,8 +890,9 @@ class AI:
             "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di giudizio, non copiare il titolo di nessuna testata\n"
             "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
+            "- sez: 'it' se riguarda politica/cronaca italiana o l'Italia, 'es' se riguarda esteri/altri Paesi\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo (es. 'Giorgia Meloni', 'Donald Trump', 'Jensen Huang') o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle', 'Knesset'); altrimenti lascia stringa vuota \"\"\n"
-            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}]}\n\n'
+            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}]}\n\n'
             "Notizie:\n" + "\n\n".join(blocchi)
         )
         schema = {
@@ -832,9 +907,10 @@ class AI:
                             "titolo": {"type": "STRING"},
                             "riassunto": {"type": "STRING"},
                             "tema": {"type": "STRING", "enum": TEMI},
+                            "sez": {"type": "STRING", "enum": ["it", "es"]},
                             "immagine_query": {"type": "STRING"},
                         },
-                        "required": ["indice", "titolo", "riassunto", "tema", "immagine_query"],
+                        "required": ["indice", "titolo", "riassunto", "tema", "sez", "immagine_query"],
                     },
                 }
             },
@@ -879,8 +955,9 @@ class AI:
             "giudizio, non copiare il titolo di nessuna testata\n"
             "- riassunto: due frasi brevi, chiare e complete (massimo 260 caratteri totali), neutrali, con parole tue\n"
             "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
+            "- sez: 'it' se riguarda politica/cronaca italiana o l'Italia, 'es' se riguarda esteri/altri Paesi\n"
             "- immagine_query: 1-3 parole chiave precise per trovare una FOTO reale su Wikipedia/Wikimedia SOLO se c'è un protagonista con nome completo o un palazzo/istituzione iconica (es. 'Palazzo Montecitorio', 'European Parliament hemicycle'); altrimenti lascia stringa vuota \"\"\n"
-            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "immagine_query": "..."}\n\nArticoli:\n' + righe
+            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "...", "sez": "it", "immagine_query": "..."}\n\nArticoli:\n' + righe
         )
         if self.tipo == "gemini":
             schema = {
@@ -889,9 +966,10 @@ class AI:
                     "titolo": {"type": "STRING"},
                     "riassunto": {"type": "STRING"},
                     "tema": {"type": "STRING", "enum": TEMI},
+                    "sez": {"type": "STRING", "enum": ["it", "es"]},
                     "immagine_query": {"type": "STRING"},
                 },
-                "required": ["titolo", "riassunto", "tema", "immagine_query"],
+                "required": ["titolo", "riassunto", "tema", "sez", "immagine_query"],
             }
             dati = self._chiama_gemini(prompt, schema)
             if not isinstance(dati, dict):
@@ -945,11 +1023,12 @@ def aggiorna(cfg, scrivi_stato=True):
     adesso = ora()
     limite = adesso - cfg["ore_finestra"] * 3600
 
-    articoli, righe_stato, attive = [], [], set()
+    articoli, righe_stato, attive, url_per_fonte = [], [], set(), {}
     for r in risultati:
         f = r["fonte"]
         if r["url"]:
             attive.add(f["id"])
+            url_per_fonte.setdefault(f["id"], {})[r["sez"]] = r["url"]
             righe_stato.append(f"OK   {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}")
         else:
             righe_stato.append(f"NO   {f['nome']:<24} {r['sez']}  {r['errore']}")
@@ -961,6 +1040,8 @@ def aggiorna(cfg, scrivi_stato=True):
                 continue
             articoli.append({**a, "quando": q, "sez": r["sez"], "fonte": f["id"], "nome": f["nome"],
                              "orientamento": f.get("orientamento", "c"), "base": f.get("base", "Stima interna")})
+
+    fonti_miste = {fid for fid, m in url_per_fonte.items() if m.get("it") and m.get("it") == m.get("es")}
 
     # stessa testata, stesso link: tienine uno
     visti, unici = set(), []
@@ -976,8 +1057,15 @@ def aggiorna(cfg, scrivi_stato=True):
         for a in sorted(g, key=lambda x: -x["quando"]):
             per_fonte.setdefault(a["fonte"], a)
         voci = sorted(per_fonte.values(), key=lambda x: x["quando"])
-        sez_it = sum(1 for a in g if a["sez"] == "it")
-        sez = "it" if sez_it * 2 >= len(g) else "es"
+        non_misti = [a for a in g if a["fonte"] not in fonti_miste]
+        if non_misti:
+            sez_it = sum(1 for a in non_misti if a["sez"] == "it")
+            sez = "it" if sez_it * 2 >= len(non_misti) else "es"
+        else:
+            sez = "it"
+        testo_pre = " ".join(v["titolo"] + " " + v["descr"] for v in voci)
+        tema_pre = tema_da_parole(testo_pre, sez)
+        sez = classifica_sez(" ".join(v["titolo"] for v in voci), " ".join(v["descr"] for v in voci), tema_pre, sez)
         prima = min(a["quando"] for a in g)
         gid = hashlib.sha1(voci[0]["link"].encode()).hexdigest()[:12]
         notizie.append({
@@ -1033,6 +1121,7 @@ def aggiorna(cfg, scrivi_stato=True):
     chiamate = 0
     foto_usate = set()
     svg_fatti = 0
+    ultima_cover = None
     max_svg = int(cfg["ai"].get("max_svg_per_giro", 0))
     for x in scelte:
         testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
@@ -1048,11 +1137,13 @@ def aggiorna(cfg, scrivi_stato=True):
         if scritto:
             x["titolo"], x["riassunto"], x["titolo_di"] = scritto["titolo"], scritto["riassunto"], None
             x["tema"] = scritto["tema"] or tema_da_parole(testo_tutto, x["sez"])
+            x["sez"] = classifica_sez(x["titolo"], x["riassunto"], x["tema"], x["sez"], scritto.get("sez"))
         else:
             agenzia = next((v for v in x["fonti"] if v["nome"] in ("ANSA", "AGI", "Adnkronos", "LaPresse")), x["fonti"][0])
             x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], "", agenzia["nome"]
             x["tema"] = tema_da_parole(testo_tutto, x["sez"])
-        x["art"] = ART.get(x["tema"], "globo" if x["sez"] == "es" else "parlamento")
+            x["sez"] = classifica_sez(x["titolo"], testo_tutto, x["tema"], x["sez"])
+        x["art"] = scegli_cover(x["titolo"], x["riassunto"], x["tema"], x["sez"], ultima_cover)
 
         entry = ai.cache.get(chiave) if (ai.tipo and chiave) else None
         media = entry.get("media") if entry else None
@@ -1073,9 +1164,30 @@ def aggiorna(cfg, scrivi_stato=True):
                 entry["media"] = media
         if media:
             x["media"] = media
+        else:
+            ultima_cover = x["art"]
 
         for v in x["fonti"]:
             v.pop("descr", None)
+
+    scelte_finali = []
+    for sez in ("it", "es"):
+        sez_list = [x for x in scelte if x["sez"] == sez]
+        cand_g = [x for x in sez_list if x["ultima"] >= adesso - 24 * 3600]
+        cand_g.sort(key=lambda x: (-x["n"], -x["ultima"]))
+        giorno = cand_g[:3]
+        ids_g = {x["id"] for x in giorno}
+        resto = [x for x in sez_list if x["id"] not in ids_g]
+        resto.sort(key=lambda x: -x["ultima"])
+        for i, x in enumerate(giorno):
+            x["blocco"], x["pos"] = "giorno", i + 1
+            scelte_finali.append(x)
+        for x in resto[: cfg["max_ultimora"]]:
+            x["blocco"] = "ultimora"
+            x.pop("pos", None)
+            scelte_finali.append(x)
+    scelte = scelte_finali
+
     if ai.tipo:
         ai.salva()
 
