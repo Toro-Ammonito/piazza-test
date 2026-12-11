@@ -480,16 +480,19 @@
   }
  },
  "560f720bdce9": {
-  "titolo": "Governo diviso sugli emendamenti alla manovra tra condono e crediti Superbonus",
-  "riassunto": "L'esecutivo affronta tensioni nella maggioranza sui nuovi emendamenti alla legge di Bilancio, che includono la soppressione dello spalma-crediti e il dibattito sul condono. Secondo le opposizioni e alcune forze di governo, le misure rischiano di subire ulteriori modifiche o rinvii.",
+  "titolo": "La maggioranza deposita l'emendamento in manovra per l'esenzione del superbollo",
+  "riassunto": "La maggioranza ha depositato un emendamento alla manovra per eliminare il superbollo sulle auto fino a 200 kW a partire dal 2027. La misura ha scatenato polemiche tra le forze politiche, con l'opposizione che critica il provvedimento.",
   "tema": "manovra",
   "immagine_query": "",
   "copertina": "fisco",
   "sez": "it",
   "links": [
-   "https://ilmanifesto.it/manovra-dietrofront-sui-crediti-del-superbonus",
-   "https://tg24.sky.it/politica/2026/12/11/manovra-musumeci-condono-dichiarazione",
-   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59"
+   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
+   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+   "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/"
   ],
   "v": 2
  },
@@ -978,7 +981,8 @@
    "https://www.huffingtonpost.it/politica/2026/12/11/news/angelo_bonelli_se_non_ce_un_accordo_sul_programma_niente_primarie-23668540/",
    "https://tg24.sky.it/politica/video/2026/12/11/angelo-bonelli-avs-ospite-di-start-1146792",
    "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
-   "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772"
+   "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
+   "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGFWMGJuQlV6YjducjMxNnpvU0RpS2FJbW0tWUZhZnNLSVViSzNyUDllVVRYZEIxWXVxUHJfMmVWUTFkbXEzV3NJaVZPR3oxVF9uNjJZaTZsS2JfZEF6YkxuZnNfNmI2cWo1VGRzRzllZTczd1psQjcySXgwR0p2VjBfTVNhb0lWUWZJTFM2VHAwLU4wSkxrdWhncjZ0dFRVOHFIZmE2RUt3OVRLTnExeTNYMnZDdHRxUnhWNFg1c2NUMGNRTUE"
   ],
   "v": 2,
   "media": {
@@ -1147,34 +1151,30 @@
   "v": 2
  },
  "cc161d475b2a": {
-  "titolo": "La Knesset approva la fiducia al nuovo governo guidato da Gadi Eisenkot",
-  "riassunto": "La Knesset ha votato la fiducia al nuovo esecutivo guidato dal primo ministro Gadi Eisenkot, succeduto a Netanyahu. Il premier ha convocato il primo Consiglio dei ministri definendo il momento molto difficile.",
+  "titolo": "Gadi Eisenkot assume la guida del nuovo governo in Israele",
+  "riassunto": "Gadi Eisenkot è il nuovo primo ministro d'Israele e ha tenuto la prima riunione del nuovo gabinetto di governo. Analisti ed esponenti internazionali guardano al nuovo esecutivo per possibili cambiamenti nella strategia regionale.",
   "tema": "israele",
-  "immagine_query": "Knesset",
+  "immagine_query": "Gadi Eisenkot",
   "copertina": "medio_oriente",
   "sez": "es",
   "links": [
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGtiMDNaNi1pa3AycTVuN01oLWJ0eDZ4Mm5EZTNOZnBjX1VFX2tiSVVCUmtFb3BaZTY3WTZSVHA1NExhSGdrNlNDVDBQTHk4QzJhUWJKdE50MkdDN1I1YlMyQ1J1cVpOTmU5cTNlOUV1dVEyVVl5X1lrcmw0S0YwZlBrdDJyV0V2RDR2dmt4ekNmdDk0UXFiZ2FsQVZFcl9ueXc",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c",
-   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/trump-a-channel-12-sul-passaggio-da-bibi-a-eisenkot-era-ora_eccd33ba-72ea-4418-a699-0f7d04474372.html",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/governo-milei-saluta-insediamento-del-nuovo-gabinetto-di-eisenkot-in-israele_ffd1f312-bf84-4ca6-9f9d-daa8b1a205ba.html",
    "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
-   "https://www.huffingtonpost.it/esteri/2026/12/11/news/il_re_e_caduto_il_regno_resta_israele_archivia_netanyahu_lamerica_la_sua_guerra-23669926/",
-   "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
-   "https://www.laverita.info/video/mondo-video/eisenkot-primo-governo-israele",
+   "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
+   "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
    "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/",
-   "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQandDSVh6UHBLMUdVRXowU2Z0c1dYRXBKSlc3bGc4NzdPaEZjcmhITzhyeV9YbG5ZSTViMWxzak5mZHdsSmhkRFljNUJNcS1lYU1XZTRwakVuem94aWNCc1ZsRDk2ZHN6cW80dTYyM041Um9ROWJsR3Z2R0c3UjcwbzdTUEpqR3hWRDRnYldjSHZJZUtOQTJxdjdFaEtTNjBsS0pjLWxsaHJEWW5zNVRHS0o0a1VuU3kxcHlialNCN2dxRllFUHdTZ1RveHYyeDVnQzh4V1Q0QzUwQloyNGJPYWV2QURzbDZ3UVgzYVpQMVlMUW9kUjkwWm13VEI",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0VFck5mODBNa3hlXzJpc05lalhZdlM4bXgxS1JnRmdGRmdSQ1pyRFBKbWRIN0FZeGpNX0xHS245TWJ5UDBsQV9GRkZxd2dBUnQ2TlBBZnR6VE1EMHcwQXRKOE5HOExfeUEzd1c5QjQ4WGU4YTBuNGNYckc3UUl3S3hNWWJ2SUdsYWE1NHlPcjZPT3BoT0xudTQ4TXRGYmtoZEdn"
+   "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml"
   ],
   "v": 2,
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/960px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "autore": "Clema12",
-   "licenza": "CC BY-SA 4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
-   "ritratto": false
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+   "ritratto": true
   }
  },
  "3fc8f6db4727": {
@@ -1192,7 +1192,11 @@
    "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn",
    "https://www.ilfattoquotidiano.it/2026/12/11/raid-zaporizhzhia-minibus-vittime-notizie/8599880/",
-   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml"
+   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
+   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/trump-putin-ha-accettato-una-tregua-per-le-feste_5f958260-50e9-4804-9de7-9ee6af861fb5.html",
+   "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+   "https://www.laverita.info/mondo/autobomba-kiev-ucciso-generale"
   ],
   "v": 2
  },
@@ -1206,7 +1210,9 @@
   "links": [
    "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
    "https://www.ilfattoquotidiano.it/2026/12/11/vigilanza-rai-nomine-ufficio-opposizione-notizie/8599822/",
-   "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/"
+   "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/",
+   "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
+   "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/"
   ],
   "v": 2,
   "media": {
@@ -1281,5 +1287,133 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
    "ritratto": true
   }
+ },
+ "f0ceb1d3d930": {
+  "titolo": "Sergio Mattarella avverte: l'aumento della forza militare rievoca tragedie passate",
+  "riassunto": "Il presidente della Repubblica Sergio Mattarella ha dichiarato che il ricorso crescente alla forza armata richiama alla memoria tragedie del passato. L'intervento è avvenuto durante la visita alla sede dell'Organizzazione Internazionale Italo Latino Americana.",
+  "tema": "esteri",
+  "immagine_query": "Sergio Mattarella",
+  "copertina": "diplomazia",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw",
+   "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787"
+  ],
+  "v": 2
+ },
+ "d2930b1b592b": {
+  "titolo": "Il tribunale condanna Bolognesi a risarcire Chiara Colosimo con 40mila euro",
+  "riassunto": "Il Tribunale civile di Roma ha condannato Bolognesi a risarcire 40mila euro per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Fratelli d'Italia ha espresso soddisfazione, parlando di smentita verso le insinuazioni ricevute.",
+  "tema": "giustizia",
+  "immagine_query": "Chiara Colosimo",
+  "copertina": "giustizia",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E",
+   "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Chiara Colosimo",
+   "licenza": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+   "ritratto": true
+  }
+ },
+ "205b15a570c9": {
+  "titolo": "Elly Schlein rifiuta l'invito ad Atreju e Francesco Lollobrigida replica",
+  "riassunto": "Elly Schlein ha deciso di non partecipare alla kermesse di Atreju al Circo Massimo, scatenando la reazione del ministro Francesco Lollobrigida. Secondo Fratelli d'Italia si tratta di un atteggiamento di chiusura, mentre l'opposizione difende la scelta.",
+  "tema": "partiti",
+  "immagine_query": "Francesco Lollobrigida",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw",
+   "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/"
+  ],
+  "v": 2
+ },
+ "80ac834416b5": {
+  "titolo": "Le Pen smentisce tensioni con Meloni; in Manovra spunta la Riserva Alimentare",
+  "riassunto": "Marine Le Pen ha smentito dissidi con Giorgia Meloni parlando di unità sul sovranismo, secondo il Secolo d'Italia. Intanto, un emendamento alla legge di Bilancio prevede la Riserva Alimentare Nazionale Spa, riporta Open.",
+  "tema": "partiti",
+  "immagine_query": "Marine Le Pen",
+  "copertina": "partiti",
+  "sez": "it",
+  "links": [
+   "https://www.open.online/2026/12/11/manovra-26-riserva-alimentare-nazionale-scorte-cibo/",
+   "https://www.secoloditalia.it/2026/12/marine-le-pen-smonta-le-fake-news-della-sinistra-nessuna-discordia-con-giorgia-meloni-unite-dal-sovranismo/"
+  ],
+  "v": 2
+ },
+ "31dc863e1adc": {
+  "titolo": "Ue, gli ambasciatori approvano il 22esimo pacchetto di sanzioni alla Russia",
+  "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul 22esimo pacchetto di sanzioni contro la Russia, riferisce l'AGI. Le misure colpiscono energia e finanza, con rinnovo ogni tre anni e stop alle bandiere russe nello sport, aggiunge Il Fatto Quotidiano.",
+  "tema": "russia",
+  "immagine_query": "",
+  "copertina": "russia",
+  "sez": "es",
+  "links": [
+   "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
+   "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/"
+  ],
+  "v": 2
+ },
+ "24e67dcd7dd3": {
+  "titolo": "Trump propone l'esilio in Turchia ai leader cubani Castro e Díaz-Canel",
+  "riassunto": "L'amministrazione Trump ha offerto l'esilio in Turchia a Raúl Castro e Miguel Díaz-Canel per evitare un intervento militare, rivela il New York Times ripreso da Repubblica. Il Sole 24 Ore sottolinea che la pressione statunitense punta a un cambio di governo a Cuba.",
+  "tema": "esteri",
+  "immagine_query": "Donald Trump",
+  "copertina": "usa",
+  "sez": "es",
+  "links": [
+   "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
+   "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Daniel Torok",
+   "licenza": "Public domain",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "ritratto": true
+  }
+ },
+ "958ccc1dbcf2": {
+  "titolo": "Axios: si dimette l'ambasciatore israeliano negli Usa nominato da Netanyahu",
+  "riassunto": "L'ambasciatore di Israele negli Stati Uniti, Leiter, si è dimesso secondo quanto riportato da Axios e ripreso dall'ANSA. Sul fronte sudafricano, Il Sole 24 Ore segnala invece un'iniziativa dell'ambasciatore negli Usa su minerali e gas frenata da Pretoria.",
+  "tema": "israele",
+  "immagine_query": "Benjamin Netanyahu",
+  "copertina": "diplomazia",
+  "sez": "es",
+  "links": [
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_72f000ad-9d71-4ed8-b09b-c477ed4cb6ff.html",
+   "https://www.ilsole24ore.com/art/minerali-e-gas-cambio-g20-blitz-dell-ambasciatore-sudafricano-usa-AJiKN8iC"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/960px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Avi Ohayon",
+   "licenza": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+   "ritratto": true
+  }
+ },
+ "15c8fac824d2": {
+  "titolo": "Le Pen smette di studiare l'inglese: il presidente francese parli francese",
+  "riassunto": "Marine Le Pen ha rinunciato a imparare l'inglese sostenendo che il presidente francese debba parlare francese, riferisce l'AGI. Secondo Domani, la scelta della leader del Rassemblement national assume un valore politico nei rapporti con gli omologhi esteri.",
+  "tema": "esteri",
+  "immagine_query": "Marine Le Pen",
+  "copertina": "esteri",
+  "sez": "es",
+  "links": [
+   "https://www.agi.it/estero/news/2026-12-10/le-pen-inglese-40373048/",
+   "https://www.editorialedomani.it/politica/mondo/marine-le-pen-inglese-francese-storia-presidenti-aneddoti-de-gaulle-macron-lingua-politica-nv54e64z"
+  ],
+  "v": 2
  }
 }

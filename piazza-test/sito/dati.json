@@ -1,10 +1,10 @@
 {
- "aggiornato": 1797002965.3463504,
- "fonti_attive": 21,
+ "aggiornato": 1797013313.7943227,
+ "fonti_attive": 22,
  "fonti_totali": 24,
  "copertura": {
   "sx": 2,
-  "csx": 6,
+  "csx": 7,
   "c": 5,
   "cdx": 4,
   "dx": 4
@@ -13,20 +13,12 @@
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "11afc92b0d25",
+   "id": "a7d6d8761da6",
    "sez": "it",
-   "n": 13,
-   "prima": 1796890800.0,
-   "ultima": 1797002965.3463504,
+   "n": 9,
+   "prima": 1796891119.0,
+   "ultima": 1797013313.7943227,
    "fonti": [
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Meloni: ok al prestito a Kiev ma limitato al 2027. La premier attacca il M5s, bagarre al Senato",
-     "link": "https://www.ilsole24ore.com/art/meloni-proposta-bilancio-ue-non-e-ricevibile-accordo-lontano-AJA7pWhC",
-     "quando": 1796890800.0
-    },
     {
      "nome": "Domani",
      "orientamento": "csx",
@@ -44,14 +36,6 @@
      "quando": 1796910699.0
     },
     {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Al Senato accuse incrociate tra Meloni e M5s. Poi scoppia il caos",
-     "link": "https://www.huffingtonpost.it/video/2026/12/10/video/al_senato_accuse_incrociate_tra_meloni_e_m5s_e_scoppia_il_caos-23654047/",
-     "quando": 1796920740.0
-    },
-    {
      "nome": "Open",
      "orientamento": "c",
      "base": "Ente esterno",
@@ -63,25 +47,25 @@
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
-     "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
-     "quando": 1796929481.0
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile | Sì al sostegno all'Ucraina, ma no ai finanziamenti strutturali\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
+     "quando": 1796928457.0
     },
     {
-     "nome": "La Stampa",
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+     "quando": 1796930505.0
+    },
+    {
+     "nome": "Fanpage",
      "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "L’Ucraina, l’Europa e l’interesse nazionale smarrito",
-     "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Senato, Meloni nella replica attacca il M5s: scoppia il caos in aula",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGJNZnY5cXVYY2tiWktsa3ctUDhQdHhBdVN5NGJmaW1vRmRmcXpXbjkzemk0SEJxNlJvSk5rMzJSN0lLZnpwaFp4SzJDOVZoVzk2M3NPVW9DXy00Q001WGxvQjhrZ09WMDhVSXMzMFdGdXYxVC1GcTJFWmo3blVMcUNEYTFhSFNsS05kLXNsY2x0LXkwOEphNThlYXowX3dQcmtLQVBrbmg?oc=5",
-     "quando": 1796970031.0
+     "base": "Stima interna",
+     "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
+     "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+     "quando": 1796972477.0
     },
     {
      "nome": "la Repubblica",
@@ -92,36 +76,20 @@
      "quando": 1796975404.0
     },
     {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Meloni attacca M5s sul caso Scarpinato, caos al Senato. Espulso Licheri",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
-     "quando": 1796981922.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "“Non vi è consentito criticare la Russia”: Giorgia Meloni demolisce il M5S sulla guerra in Ucraina",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWRVY1k4cHhQbFg4cFpCT2tBSU1ITnVyRkhpMDdtNmRkeUp1aElxaTVjYWZSSTBMMFBsNzJXLV92NVQ5elJrX0tuN2FKc1k5UnIzdkM5Wk1UdGFMRkpELWs1SGFBN2FpSFRRR3BtWHhWekFsU1pyYVVhQXpwUlpWVlJoWWNZRHdHODB2eU5JQmlVclVpNnJZazlyVVVEWGtqZmZTRlZhemhmY2FJV0wweXJ1Z05MOVl3alEwdVRIQk5oMENNdU9nLWZBMWFGSTN6dExEZVVwUVRsdw?oc=5",
-     "quando": 1796985391.0
-    },
-    {
      "nome": "il Giornale",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
+     "titolo": "Giorgia incassa il sì dell’Aula. “Il bilancio Ue è irricevibile, Kiev non incide sulla sanità”",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOFFzQTIyc0NDYkJmVmNxWjJZVDlnaXRuYlVfLURWdVdDR2ZCVUhhWmZLUmlKRkZ1RzJtRzI0a1o3cFRwZFlBUUZwLWtEcmVoTUlWd1BhTERxRTB6SERiVnZkSzE0VGdrMGNMM2lHVXhrd2tQTG9oR0Vwd2djZV9zSlBnYkk2NjNmY1JXWUdCMUotdHVQMXo4cjJmQjFCWVBxdVV3QXF4YklrckFrWndqQ3ZhWFlGeFpuVXkyeXhqamhKWnVneGdjaQ?oc=5",
      "quando": 1796986800.0
     },
     {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1797002965.3463504
+     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+     "quando": 1797013313.7943227
     }
    ],
    "blocco": "giorno",
@@ -141,36 +109,76 @@
    }
   },
   {
-   "id": "e65271d5f5ef",
+   "id": "560f720bdce9",
    "sez": "it",
-   "n": 7,
-   "prima": 1796947200.0,
-   "ultima": 1797002965.3463504,
+   "n": 6,
+   "prima": 1796930735.0,
+   "ultima": 1797011684.0,
    "fonti": [
     {
-     "nome": "La Stampa",
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
+     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+     "quando": 1796930735.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
+     "quando": 1797004788.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
+     "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+     "quando": 1797006245.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Superbollo, arriva l’esenzione per i Suv: ecco i modelli che otterranno lo sconto, l’elenco completo",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ?oc=5",
+     "quando": 1797006643.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "“Basta armi, avvisate Zelensky”. Conte mette la pietra tombale all’accordo con il Pd sull’Ucraina",
-     "link": "https://www.lastampa.it/politica/2026/12/11/news/basta_armi_avvisate_zelensky_conte_mette_la_pietra_tombale_all_accordo_con_il_pd_sull_ucraina-15824433/",
-     "quando": 1796958000.0
+     "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
+     "quando": 1797009118.0
     },
     {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
+     "nome": "ANSA",
+     "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Ucraina, Bonaccini: troveremo accordo, irresponsabile dividerci - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjlkQTc1a2l6UkZnaHBlZVo3RHdnWDMzeTctWHFvY0VabEtTeVp3QnIxY3NKS2pOWEVSaGtjX2JtM0JRMkhjaVVwVE5DU0VrTW1iY3BzazBRcW14UGJoWE1MbW1hRkxGYzh4cElNdUxiOHlWOXExczhWTktBM1o1Ym5OZVpCaWhScDMzWTQ2T3ZGR2pTd1k2aF9mTU56V242?oc=5",
-     "quando": 1796983532.0
-    },
-    {
-     "nome": "L'Identità",
-     "orientamento": "cdx",
-     "base": "Da verificare",
-     "titolo": "Ucraina, Bonaccini: troveremo accordo, irresponsabile dividerci",
-     "link": "https://www.lidentita.it/ucraina-bonaccini-troveremo-accordo-irresponsabile-dividerci/",
-     "quando": 1796990504.0
-    },
+     "titolo": "Manovra: sbloccato il nodo del superbollo, arriva l'esenzione per i Suv",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
+     "quando": 1797011684.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "La maggioranza deposita l'emendamento in manovra per l'esenzione del superbollo",
+   "riassunto": "La maggioranza ha depositato un emendamento alla manovra per eliminare il superbollo sulle auto fino a 200 kW a partire dal 2027. La misura ha scatenato polemiche tra le forze politiche, con l'opposizione che critica il provvedimento.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco"
+  },
+  {
+   "id": "e65271d5f5ef",
+   "sez": "it",
+   "n": 5,
+   "prima": 1796991722.0,
+   "ultima": 1797013313.7943227,
+   "fonti": [
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
@@ -188,12 +196,20 @@
      "quando": 1796992959.0
     },
     {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "“Senza un accordo di programma...”. Bonelli duro, Conte trema: ufficiale, viene giù tutto",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGFWMGJuQlV6YjducjMxNnpvU0RpS2FJbW0tWUZhZnNLSVViSzNyUDllVVRYZEIxWXVxUHJfMmVWUTFkbXEzV3NJaVZPR3oxVF9uNjJZaTZsS2JfZEF6YkxuZnNfNmI2cWo1VGRzRzllZTczd1psQjcySXgwR0p2VjBfTVNhb0lWUWZJTFM2VHAwLU4wSkxrdWhncjZ0dFRVOHFIZmE2RUt3OVRLTnExeTNYMnZDdHRxUnhWNFg1c2NUMGNRTUE?oc=5",
+     "quando": 1797004973.0
+    },
+    {
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
      "titolo": "Bonelli: 'Se non c'è un accordo di programma le primarie non si fanno'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
-     "quando": 1797000817.0
+     "quando": 1797008258.0
     },
     {
      "nome": "Sky TG24",
@@ -201,11 +217,11 @@
      "base": "Stima interna",
      "titolo": "Bonelli a Sky TG24: \"Riarmo non sostenibile, senza accordo no primarie\"",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
-     "quando": 1797002965.3463504
+     "quando": 1797013313.7943227
     }
    ],
    "blocco": "giorno",
-   "pos": 2,
+   "pos": 3,
    "titolo": "Conte frena sull'invio di armi a Kiev e agita il campo largo in vista del programma comune",
    "riassunto": "Il leader del M5S Giuseppe Conte ha espresso forti perplessità sul sostegno militare all'Ucraina, bloccando l'intesa con il Partito Democratico. Alleati come Bonelli e Renzi avvertono che senza un accordo programmatico condiviso le primarie non si faranno.",
    "titolo_di": null,
@@ -221,11 +237,42 @@
    }
   },
   {
-   "id": "97559a58deff",
+   "id": "f0ceb1d3d930",
    "sez": "it",
    "n": 2,
+   "prima": 1797001487.0,
+   "ultima": 1797013313.7943227,
+   "fonti": [
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+     "quando": 1797001487.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
+     "quando": 1797013313.7943227
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Sergio Mattarella avverte: l'aumento della forza militare rievoca tragedie passate",
+   "riassunto": "Il presidente della Repubblica Sergio Mattarella ha dichiarato che il ricorso crescente alla forza armata richiama alla memoria tragedie del passato. L'intervento è avvenuto durante la visita alla sede dell'Organizzazione Internazionale Italo Latino Americana.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "diplomazia"
+  },
+  {
+   "id": "97559a58deff",
+   "sez": "it",
+   "n": 4,
    "prima": 1796997610.0,
-   "ultima": 1797001570.0,
+   "ultima": 1797013067.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -236,12 +283,28 @@
      "quando": 1796997610.0
     },
     {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Vigilanza Rai, nomine d’ufficio ma le opposizioni fanno muro",
+     "link": "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
+     "quando": 1797004844.0
+    },
+    {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
      "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
-     "quando": 1797001570.0
+     "quando": 1797006006.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "titolo": "Commissione vigilanza Rai, arrivano le nomine (d’ufficio)",
+     "link": "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
+     "quando": 1797013067.0
     }
    ],
    "blocco": "ultimora",
@@ -260,50 +323,192 @@
    }
   },
   {
-   "id": "787377d3effe",
+   "id": "80ac834416b5",
    "sez": "it",
    "n": 2,
-   "prima": 1796989445.0,
-   "ultima": 1796997635.0,
+   "prima": 1796907694.0,
+   "ultima": 1797012119.0,
    "fonti": [
     {
-     "nome": "ANSA",
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Marine Le Pen smonta le fake news della sinistra: “Nessuna discordia con Giorgia Meloni, unite dal sovranismo”",
+     "link": "https://www.secoloditalia.it/2026/12/marine-le-pen-smonta-le-fake-news-della-sinistra-nessuna-discordia-con-giorgia-meloni-unite-dal-sovranismo/",
+     "quando": 1796907694.0
+    },
+    {
+     "nome": "Open",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Botta e risposta Renzi-Bignami ad Atreju sulle tasse, 'con Meloni sono aumentate'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/botta-e-risposta-renzi-bignami-ad-atreju-sulle-tasse-con-meloni-sono_6496abee-5466-4c79-aded-3fa000d30614.html",
-     "quando": 1796989445.0
+     "titolo": "Giorgia Meloni e Francesco Lollobrigida",
+     "link": "https://www.open.online/2026/12/11/manovra-26-riserva-alimentare-nazionale-scorte-cibo/",
+     "quando": 1797012119.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Le Pen smentisce tensioni con Meloni; in Manovra spunta la Riserva Alimentare",
+   "riassunto": "Marine Le Pen ha smentito dissidi con Giorgia Meloni parlando di unità sul sovranismo, secondo il Secolo d'Italia. Intanto, un emendamento alla legge di Bilancio prevede la Riserva Alimentare Nazionale Spa, riporta Open.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti"
+  },
+  {
+   "id": "d2930b1b592b",
+   "sez": "it",
+   "n": 2,
+   "prima": 1796996252.0,
+   "ultima": 1797005588.0,
+   "fonti": [
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "“Colosimo come Messina Denaro”, risarcita la presidente dell’Antimafia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E?oc=5",
+     "quando": 1796996252.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Antimafia, Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione. FdI: “Smentita ogni insinuazione del M5S”",
+     "link": "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
+     "quando": 1797005588.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Il tribunale condanna Bolognesi a risarcire Chiara Colosimo con 40mila euro",
+   "riassunto": "Il Tribunale civile di Roma ha condannato Bolognesi a risarcire 40mila euro per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Fratelli d'Italia ha espresso soddisfazione, parlando di smentita verso le insinuazioni ricevute.",
+   "titolo_di": null,
+   "tema": "giustizia",
+   "art": "giustizia",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Chiara Colosimo",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "205b15a570c9",
+   "sez": "it",
+   "n": 2,
+   "prima": 1797000429.0,
+   "ultima": 1797004869.0,
+   "fonti": [
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Atreju, Schlein diserta il Circo Massimo? Lollobrigida non si straccia le vesti: un atteggiamento di superiorità antropologica, ma sopravviveremo",
+     "link": "https://www.secoloditalia.it/2026/12/atreju-schlein-diserta-il-circo-massimo-lollobrigida-non-si-straccia-le-vesti-un-atteggiamento-di-superiorita-antropologica-ma-sopravviveremo/",
+     "quando": 1797000429.0
     },
     {
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
-     "titolo": "Bignami-Renzi, botta e risposta ad Atreju: “Un sovranista che se ne andava in Arabia”, “Portate sfiga”",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDlrUFdUYlRBS3Fsa2R4WmRDVGc2Yi1JYzYyYlVlUm9VTGFkUXh2X2doZDVkdVlBbG44NTNDeElnU0hPSHpFVUpFMUp0Q3JHNlRJWWpXdmhWQ0ROUUk2OFhHN0R3WmgtT183alFuQ2dqYW5XMG1lcnh6enFNUjlzbDc1MjBnR0VudmtOSDcwS19LS2Nra1pzM21HM2FrbWFjdkEyVUNuTmdEcm9lVEFRWUVzVmpaTXJ3WVFlYzRTaFIxd0lMZzZNRWY5OFdZQWIwYWs4c0xVVVlGQQ?oc=5",
-     "quando": 1796997635.0
+     "titolo": "Atreju, Schlein rifiuta e Lollobrigida la spiana: “Sopravviveremo, ecco perché ha detto no”",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWhfMnNUQUVmUEUyQnA0QjNZaEhRV3NvVnA3U0JidTV2VGwzLTItRTdkT05QZ01JOHhZZVNZNzVyWFM1eGxVV2dhdFRUcnJlWi1pb1lGVXdseTlodFRjMndyMDlmR1JUMXN0bXVJWE1CRHRkVUhWdDBJdXhUOGg2dWs1OE1UbTVLemlzZ2hvTm40X2YybmluNjY5NlVVSDFRUGhmLWRDNDZtaGJCRW52V1pWdWYyVElkREU0Y2JIWXNLcEgyYjVlMGdOT0xOdw?oc=5",
+     "quando": 1797004869.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Renzi e Bignami si scontrano ad Atreju sulle tasse e sul governo Meloni",
-   "riassunto": "Matteo Renzi e Galeazzo Bignami si sono scontrati sul palco di Atreju riguardo all'aumento delle tasse e alle scelte politiche dell'esecutivo. I presenti in sala hanno rumoreggiato durante il confronto tra il leader di Italia Viva e il capogruppo di Fratelli d'Italia.",
+   "titolo": "Elly Schlein rifiuta l'invito ad Atreju e Francesco Lollobrigida replica",
+   "riassunto": "Elly Schlein ha deciso di non partecipare alla kermesse di Atreju al Circo Massimo, scatenando la reazione del ministro Francesco Lollobrigida. Secondo Fratelli d'Italia si tratta di un atteggiamento di chiusura, mentre l'opposizione difende la scelta.",
    "titolo_di": null,
    "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Matteo_Renzi_2.jpg/960px-Matteo_Renzi_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "PSD Romania",
-    "licenza": "CC BY 2.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
-    "ritratto": true
-   }
+   "art": "partiti"
+  },
+  {
+   "id": "3fc8f6db4727",
+   "sez": "es",
+   "n": 8,
+   "prima": 1796940180.0,
+   "ultima": 1797010060.0,
+   "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "Telefonata Trump-Putin, sì alla tregua per le feste. A Kiev morti tre ufficiali per un’autobomba",
+     "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+     "quando": 1796940180.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Autobomba nel cuore di Kiev: ucciso il generale ucraino Sirchenko",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn?oc=5",
+     "quando": 1797000504.0
+    },
+    {
+     "nome": "La Verità",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Autobomba esplode nel centro di Kiev, 4 morti. Ucciso il generale del Comando nord",
+     "link": "https://www.laverita.info/mondo/autobomba-kiev-ucciso-generale",
+     "quando": 1797003271.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "Kiev, esplode un’autobomba, ucciso il generale ucraino Sirchenko: “Atto terroristico”",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ?oc=5",
+     "quando": 1797005095.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+     "quando": 1797005458.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
+     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+     "quando": 1797006840.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "titolo": "Trump, 'Putin ha accettato una tregua per le feste'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/trump-putin-ha-accettato-una-tregua-per-le-feste_5f958260-50e9-4804-9de7-9ee6af861fb5.html",
+     "quando": 1797009319.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti | A Kiev esplode un'auto in centro: morto un generale ucraino e altre tre persone",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
+     "quando": 1797010060.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Un attentato con autobomba a Kiev uccide un alto ufficiale e raid a Zaporizhzhia",
+   "riassunto": "Un'esplosione in un'auto nel centro di Kiev ha causato la morte di un generale ucraino e di altre persone. Contestualmente, un raid su un minibus a Zaporizhzhia ha provocato almeno venti vittime secondo le autorità locali.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina"
   },
   {
    "id": "cc161d475b2a",
    "sez": "es",
-   "n": 11,
+   "n": 8,
    "prima": 1796934045.0,
-   "ultima": 1796999078.0,
+   "ultima": 1797008580.0,
    "fonti": [
     {
      "nome": "Domani",
@@ -314,22 +519,6 @@
      "quando": 1796934045.0
     },
     {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-     "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-     "quando": 1796940539.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Israele, finisce l’era Netanyahu: Eisenkot conquista il governo con l’appoggio dei partiti arabi. E Trump lo invita negli Usa",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQandDSVh6UHBLMUdVRXowU2Z0c1dYRXBKSlc3bGc4NzdPaEZjcmhITzhyeV9YbG5ZSTViMWxzak5mZHdsSmhkRFljNUJNcS1lYU1XZTRwakVuem94aWNCc1ZsRDk2ZHN6cW80dTYyM041Um9ROWJsR3Z2R0c3UjcwbzdTUEpqR3hWRDRnYldjSHZJZUtOQTJxdjdFaEtTNjBsS0pjLWxsaHJEWW5zNVRHS0o0a1VuU3kxcHlialNCN2dxRllFUHdTZ1RveHYyeDVnQzh4V1Q0QzUwQloyNGJPYWV2QURzbDZ3UVgzYVpQMVlMUW9kUjkwWm13VEI?oc=5",
-     "quando": 1796972464.0
-    },
-    {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -338,28 +527,20 @@
      "quando": 1796973630.0
     },
     {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Israele, Netanyahu - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0VFck5mODBNa3hlXzJpc05lalhZdlM4bXgxS1JnRmdGRmdSQ1pyRFBKbWRIN0FZeGpNX0xHS245TWJ5UDBsQV9GRkZxd2dBUnQ2TlBBZnR6VE1EMHcwQXRKOE5HOExfeUEzd1c5QjQ4WGU4YTBuNGNYckc3UUl3S3hNWWJ2SUdsYWE1NHlPcjZPT3BoT0xudTQ4TXRGYmtoZEdn?oc=5",
-     "quando": 1796974330.0
+     "titolo": "Israele, Netanyahu invita i suoi sostenitori a protestare contro il governo",
+     "link": "https://www.tgcom24.mediaset.it/mondo/israele-netanyahu-protesta-governo_120004984-202602k.shtml",
+     "quando": 1796980888.0
     },
     {
-     "nome": "La Stampa",
+     "nome": "Il Post",
      "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Israele, da Trump alla leva: i primi passi del governo Eisenkot. E il tycoon scarica Bibi: “Era ora”",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
-     "quando": 1796974980.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Trump a Channel 12 sul passaggio da Bibi a Eisenkot, 'era ora'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/trump-a-channel-12-sul-passaggio-da-bibi-a-eisenkot-era-ora_eccd33ba-72ea-4418-a699-0f7d04474372.html",
-     "quando": 1796985829.0
+     "titolo": "Cambierà qualcosa con il governo Eisenkot?",
+     "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
+     "quando": 1796982012.0
     },
     {
      "nome": "Libero",
@@ -370,109 +551,45 @@
      "quando": 1796987184.0
     },
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Israele volta pagina, il nuovo governo ha ottenuto la fiducia della Knesset",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml",
-     "quando": 1796992889.0
-    },
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Il re è caduto, il regno resta. Israele archivia Netanyahu, l'America la sua guerra",
-     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/il_re_e_caduto_il_regno_resta_israele_archivia_netanyahu_lamerica_la_sua_guerra-23669926/",
-     "quando": 1796993220.0
-    },
-    {
-     "nome": "La Verità",
+     "nome": "Il Tempo",
      "orientamento": "dx",
      "base": "Ente esterno",
-     "titolo": "Israele, Eisenkot riunisce il primo Consiglio dei ministri: «Momento molto difficile»",
-     "link": "https://www.laverita.info/video/mondo-video/eisenkot-primo-governo-israele",
-     "quando": 1796999078.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "La Knesset approva la fiducia al nuovo governo guidato da Gadi Eisenkot",
-   "riassunto": "La Knesset ha votato la fiducia al nuovo esecutivo guidato dal primo ministro Gadi Eisenkot, succeduto a Netanyahu. Il premier ha convocato il primo Consiglio dei ministri definendo il momento molto difficile.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "medio_oriente",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/960px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autore": "Clema12",
-    "licenza": "CC BY-SA 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "a43a511e5462",
-   "sez": "es",
-   "n": 6,
-   "prima": 1796940180.0,
-   "ultima": 1797001135.0,
-   "fonti": [
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Autobomba a Kiev, ucciso un generale ucraino e due alti ufficiali",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
-     "quando": 1796940180.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Attentato nel cuore di Kiev, salta in aria un’auto in pieno centro: almeno quattro vittime (video)",
-     "link": "https://www.secoloditalia.it/2026/12/attentato-nel-cuore-di-kiev-salta-in-aria-unauto-in-pieno-centro-almeno-quattro-vittime-video/",
-     "quando": 1796985911.0
+     "titolo": "Israele, nasce il governo Eisenkot: prima riunione di gabinetto",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMGtiMDNaNi1pa3AycTVuN01oLWJ0eDZ4Mm5EZTNOZnBjX1VFX2tiSVVCUmtFb3BaZTY3WTZSVHA1NExhSGdrNlNDVDBQTHk4QzJhUWJKdE50MkdDN1I1YlMyQ1J1cVpOTmU5cTNlOUV1dVEyVVl5X1lrcmw0S0YwZlBrdDJyV0V2RDR2dmt4ekNmdDk0UXFiZ2FsQVZFcl9ueXc?oc=5",
+     "quando": 1797001646.0
     },
     {
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
-     "quando": 1796998513.0
+     "titolo": "Governo Milei saluta insediamento del nuovo gabinetto di Eisenkot in Israele",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/governo-milei-saluta-insediamento-del-nuovo-gabinetto-di-eisenkot-in-israele_ffd1f312-bf84-4ca6-9f9d-daa8b1a205ba.html",
+     "quando": 1797005682.0
     },
     {
-     "nome": "Il Fatto Quotidiano",
+     "nome": "HuffPost Italia",
      "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Zaporizhzhia, due raid su un taxi collettivo e un bus di linea : “Almeno 25 morti”. Zelensky: “Attacco folle e bestiale, chi non ci aiuta è complice dei russi”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/raid-zaporizhzhia-minibus-vittime-notizie/8599880/",
-     "quando": 1796999825.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-     "quando": 1797000480.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Autobomba nel cuore di Kiev: ucciso il generale ucraino Sirchenko",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn?oc=5",
-     "quando": 1797001135.0
+     "base": "Stima interna",
+     "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
+     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
+     "quando": 1797008580.0
     }
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "Un attentato con autobomba a Kiev uccide un alto ufficiale e raid a Zaporizhzhia",
-   "riassunto": "Un'esplosione in un'auto nel centro di Kiev ha causato la morte di un generale ucraino e di altre persone. Contestualmente, un raid su un minibus a Zaporizhzhia ha provocato almeno venti vittime secondo le autorità locali.",
+   "titolo": "Gadi Eisenkot assume la guida del nuovo governo in Israele",
+   "riassunto": "Gadi Eisenkot è il nuovo primo ministro d'Israele e ha tenuto la prima riunione del nuovo gabinetto di governo. Analisti ed esponenti internazionali guardano al nuovo esecutivo per possibili cambiamenti nella strategia regionale.",
    "titolo_di": null,
-   "tema": "ucraina",
-   "art": "ucraina"
+   "tema": "israele",
+   "art": "medio_oriente",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "ritratto": true
+   }
   },
   {
    "id": "d1cab53f4e13",
@@ -515,82 +632,144 @@
    "art": "diritti"
   },
   {
-   "id": "842ec40ef46a",
+   "id": "31dc863e1adc",
    "sez": "es",
    "n": 2,
-   "prima": 1796980712.0,
-   "ultima": 1796995395.0,
+   "prima": 1797005917.0,
+   "ultima": 1797010657.0,
    "fonti": [
     {
-     "nome": "Libero",
-     "orientamento": "dx",
+     "nome": "AGI",
+     "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Arriva l’euro digitale: ecco come funziona",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmNQaVNhSXZQdmNtYXFNSFZhNFZXY3FYSzRDTGsyNl9OWnp1cWdyeUktSDRZNzZIRWhJVXBGc2JDVFptRjAyangwV08wdzd5UlFYRGFXeUVjWjIxY1pxbXFZR3hqdHpNOWJlaWpYa1J1Rjd2OUh3Q2QtU1NNLTlLd2Q1WWsySEVudXBDRjlicjM?oc=5",
-     "quando": 1796980712.0
+     "titolo": "Ue, accordo sul 22esimo pacchetto di sanzioni alla Russia",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
+     "quando": 1797005917.0
     },
     {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Arriva Sirio, l’assistente digitale di FdI per rispondere alle fake news. Filini scherza: “Sarà un alleato a Natale a cena con i parenti comunisti”",
-     "link": "https://www.secoloditalia.it/2026/12/arriva-sirio-lassistente-digitale-di-fdi-per-rispondere-alle-fake-news-filini-scherza-sara-un-alleato-a-natale-a-cena-con-i-parenti-comunisti/",
-     "quando": 1796995395.0
+     "titolo": "Accordo in Ue sul 22esimo pacchetto di sanzioni a Mosca: da oggi saranno rinnovate ogni 3 anni. “Vietate anche le bandiere russe nello sport”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/",
+     "quando": 1797010657.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Parlamento e Consiglio Ue trovano l'intesa sull'introduzione dell'euro digitale",
-   "riassunto": "Le istituzioni europee hanno raggiunto un accordo per l'introduzione della moneta elettronica della Bce prevista per il 2029 con servizi di base gratuiti. Secondo i legislatori, l'iniziativa garantirà pagamenti elettronici sicuri in tutta l'Unione.",
+   "titolo": "Ue, gli ambasciatori approvano il 22esimo pacchetto di sanzioni alla Russia",
+   "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul 22esimo pacchetto di sanzioni contro la Russia, riferisce l'AGI. Le misure colpiscono energia e finanza, con rinnovo ogni tre anni e stop alle bandiere russe nello sport, aggiunge Il Fatto Quotidiano.",
    "titolo_di": null,
-   "tema": "europa",
-   "art": "digitale",
+   "tema": "russia",
+   "art": "russia"
+  },
+  {
+   "id": "24e67dcd7dd3",
+   "sez": "es",
+   "n": 2,
+   "prima": 1797007005.0,
+   "ultima": 1797010231.0,
+   "fonti": [
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "titolo": "\"Esilio in Turchia per Raúl Castro e Miguel Díaz-Canel”, l’offerta di Trump ai leader di Cuba",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/?rss",
+     "quando": 1797007005.0
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "titolo": "Cuba sotto pressione, Trump: «Leader in esilio in Turchia o rischio di invasione»",
+     "link": "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
+     "quando": 1797010231.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Trump propone l'esilio in Turchia ai leader cubani Castro e Díaz-Canel",
+   "riassunto": "L'amministrazione Trump ha offerto l'esilio in Turchia a Raúl Castro e Miguel Díaz-Canel per evitare un intervento militare, rivela il New York Times ripreso da Repubblica. Il Sole 24 Ore sottolinea che la pressione statunitense punta a un cambio di governo a Cuba.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "usa",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Diliff",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
-    "ritratto": false
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Daniel Torok",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "ritratto": true
    }
   },
   {
-   "id": "d0abe7b9951c",
+   "id": "958ccc1dbcf2",
    "sez": "es",
    "n": 2,
-   "prima": 1796987400.0,
-   "ultima": 1796992871.0,
+   "prima": 1796998578.0,
+   "ultima": 1797006660.0,
    "fonti": [
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
+     "nome": "ANSA",
+     "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "L’Ue finanzia pure studi sull’“eco-islam”",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1dMelpxMDJlNjNuRE5PUDNGVFJGUE9aMHgyRzVkN0ZuM3ZZZG5ITjNNU2RRX01xbVltNHAyX0FXcHF6VEJuVFdIajZwaTlXd25TMS16SVJYMEFuWEp4eW40ejdhbGVoMWJFemtTVm5sRjZHbUg4Tkx5cE1KR3dIVHd3?oc=5",
-     "quando": 1796987400.0
+     "titolo": "Axios, 'si è dimesso l'ambasciatore di Israele negli Usa'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/axios-si-e-dimesso-lambasciatore-di-israele-negli-usa_72f000ad-9d71-4ed8-b09b-c477ed4cb6ff.html",
+     "quando": 1796998606.0
     },
     {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Eurofollie, la Ue dichiara guerra ai Fratelli musulmani, ma finanzia con 13 milioni l’eco-islam e progetti contro l’islamofobia",
-     "link": "https://www.secoloditalia.it/2026/12/eurofollie-la-ue-dichiara-guerra-ai-fratelli-musulmani-ma-finanzia-con-13-milioni-leco-islam-e-progetti-contro-lislamofobia/",
-     "quando": 1796992871.0
+     "titolo": "Minerali e gas in “cambio” del G20? Il blitz dell’ambasciatore sudafricano negli Usa",
+     "link": "https://www.ilsole24ore.com/art/minerali-e-gas-cambio-g20-blitz-dell-ambasciatore-sudafricano-usa-AJiKN8iC",
+     "quando": 1797006660.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "L'Unione Europea finanzia con 13 milioni di euro progetti legati all'eco-islam",
-   "riassunto": "La Commissione Europea stanzia 13 milioni per studi e iniziative sull'eco-islam e contro l'islamofobia. Critiche e polemiche emergono per la presunta contraddizione nelle politiche comunitarie.",
+   "titolo": "Axios: si dimette l'ambasciatore israeliano negli Usa nominato da Netanyahu",
+   "riassunto": "L'ambasciatore di Israele negli Stati Uniti, Leiter, si è dimesso secondo quanto riportato da Axios e ripreso dall'ANSA. Sul fronte sudafricano, Il Sole 24 Ore segnala invece un'iniziativa dell'ambasciatore negli Usa su minerali e gas frenata da Pretoria.",
    "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
+   "tema": "israele",
+   "art": "diplomazia",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/960px-European_Parliament_Hemicycle_-_Brussels_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autore": "Profpcde",
-    "licenza": "CC0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg",
-    "ritratto": false
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/960px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Avi Ohayon",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "ritratto": true
    }
+  },
+  {
+   "id": "15c8fac824d2",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796912181.0,
+   "ultima": 1797006148.0,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "titolo": "Le Pen smette di studiare inglese: \"Il presidente francese deve parlare francese\"",
+     "link": "https://www.agi.it/estero/news/2026-12-10/le-pen-inglese-40373048/",
+     "quando": 1796912181.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Le Pen non vuole parlare inglese. Da De Gaulle a Macron: se la lingua è politica",
+     "link": "https://www.editorialedomani.it/politica/mondo/marine-le-pen-inglese-francese-storia-presidenti-aneddoti-de-gaulle-macron-lingua-politica-nv54e64z",
+     "quando": 1797006148.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Le Pen smette di studiare l'inglese: il presidente francese parli francese",
+   "riassunto": "Marine Le Pen ha rinunciato a imparare l'inglese sostenendo che il presidente francese debba parlare francese, riferisce l'AGI. Secondo Domani, la scelta della leader del Rassemblement national assume un valore politico nei rapporti con gli omologhi esteri.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "esteri"
   }
  ]
 }
