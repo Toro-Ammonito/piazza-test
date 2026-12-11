@@ -23,16 +23,26 @@
   "immagine_query": "Giorgia Meloni",
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Giorgia_Meloni_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Giorgia_Meloni_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
-  }
+  },
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
+   "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
+   "https://www.fanpage.it/live/giorgia-meloni-diretta-10-dicembre-comunicazioni-consiglio-europeo/",
+   "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/"
+  ]
  },
  "ce88d74b7b393dba60bff574ecc7dd5e0ef24002": {
   "titolo": "Scontro in Parlamento tra Meloni e M5s su via d'Amelio",
   "riassunto": "Secondo La Stampa e Sky TG24, si è verificato uno scontro in Parlamento tra la premier Giorgia Meloni e il Movimento 5 Stelle sul tema di via d'Amelio. La maggioranza ha approvato la propria risoluzione sulle comunicazioni in vista del vertice Ue, respingendo i testi delle opposizioni.",
   "tema": "parlamento",
-  "immagine_query": ""
+  "immagine_query": "",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+   "https://www.lastampa.it/politica/2026/12/10/diretta/meloni_camera_consiglio_europeo_news_oggi-15823378/"
+  ]
  },
  "43a99f6b8456ab70406415ac44034236bb601aa8": {
   "titolo": "Riunione sul condono edilizio: escluse le aree a rischio idrogeologico",
@@ -92,7 +102,12 @@
   "titolo": "Intesa nella maggioranza sul condono, resta il silenzio-assenso sul paesaggio",
   "riassunto": "Secondo le fonti, la maggioranza ha raggiunto un'intesa sulla bozza del condono edilizio legato alla manovra, mantenendo il silenzio-assenso sui vincoli paesaggistici. Il testo prevede tutele per i rischi idrogeologici e antisismici, mentre sindaci e opposizioni esprimono proteste contro la misura.",
   "tema": "manovra",
-  "immagine_query": ""
+  "immagine_query": "",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/03/condono-come-funzionerebbe-1145012",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/10/bozza-condono-piu-tutele-antisismiche-resta-silenzio-assenso-su-vincoli-paesaggio_9695231f-f9ed-4383-a638-1d73736709d4.html",
+   "https://www.fanpage.it/politica/condono-ce-lintesa-no-silenzio-assenso-con-rischi-idrogeologici-giuli-perde-la-partita-sulle-soprintendenze/"
+  ]
  },
  "29f408097d4d8912e00acb09b73d7db4104b484e": {
   "titolo": "Canton Vallese, nuovo mandato di arresto per Jacques Moretti",
@@ -164,13 +179,23 @@
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg/960px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "credito": "Wikimedia",
    "ritratto": true
-  }
+  },
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
+   "https://www.agi.it/estero/news/2026-12-10/time-dario-amodei-persona-anno-40372557/",
+   "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/10/dario-amodei-di-anthropic-e-la-persona-dellanno-di-time_af64a776-dc8e-4df2-a9ec-9bc8468d1f09.html",
+   "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/"
+  ]
  },
  "4c3033834e2ea2b90cbe53387268611b7c7390ce": {
   "titolo": "Scossa di terremoto di magnitudo 4,3 in Venezuela, nessun danno segnalato",
   "riassunto": "Un sisma di magnitudo 4,3 ha colpito la costa venezuelana al largo di Naiguatá, venendo avvertito anche nella capitale Caracas. Le autorità locali hanno attivato i protocolli di sicurezza e al momento non si registrano danni significativi.",
   "tema": "esteri",
-  "immagine_query": ""
+  "immagine_query": "",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/in-venezuela-terremoto-di-magnitudo-43-al-largo-di-naiguata_d1bd301f-9d96-4bfe-847a-3e8eb122b318.html"
+  ]
  },
  "60ac5b074e4d1039d39541db3b339f464d167180": {
   "titolo": "Iran, Trump dichiara che gli Stati Uniti sono vicini alla vittoria nel conflitto",
@@ -182,7 +207,11 @@
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "credito": "Wikimedia",
    "ritratto": true
-  }
+  },
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
+   "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/"
+  ]
  },
  "b0804d2f40e1fcbeca44e34642782b641f8e5827": {
   "titolo": "Il ciclone Kaani colpisce lo Sri Lanka",
@@ -296,7 +325,11 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
-  }
+  },
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
+   "https://www.fanpage.it/nel-caso-te-lo-fossi-perso/meloni-parla-in-aula-come-se-fosse-ad-atreju-lintervento-sul-consiglio-ue-diventa-un-attacco-allopposizione/"
+  ]
  },
  "e61703f14de241ba3a3bb9cf43f063103cfdad34": {
   "titolo": "Mattarella riceve al Quirinale i superstiti di Crans-Montana",
@@ -396,12 +429,37 @@
    "ritratto": true
   }
  },
- "734a497d81f6c38eb7247d24ebef240e9af97275": {
-  "titolo": "Scontro tra Meloni e M5S al Senato durante le comunicazioni sul Consiglio europeo",
-  "riassunto": "In Senato si è acceso uno scontro tra Giorgia Meloni e il Movimento 5 Stelle durante le comunicazioni sul Consiglio europeo. Dopo l'intervento di Dolores Bevilacqua, la premier ha replicato citando Roberto Scarpinato e ha chiuso in anticipo la seduta.",
-  "tema": "parlamento",
+ "9326ec775df6": {
+  "titolo": "Tensioni in Senato durante le comunicazioni della premier in vista del Consiglio europeo",
+  "riassunto": "Scontro verbale a Palazzo Madama tra la maggioranza e il Movimento 5 Stelle. La discussione ha coinvolto vari temi politici e istituzionali.",
+  "tema": "partiti",
+  "immagine_query": "Palazzo Madama",
+  "sez": "it",
+  "links": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
+   "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+   "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+   "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/",
+   "https://www.tgcom24.mediaset.it/2026/video/bagarre-al-senato-scontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_119988064-02k.shtml"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Palazzo_Madama_%28Roma%29.jpg/960px-Palazzo_Madama_%28Roma%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": false
+  }
+ },
+ "a7d6d8761da6": {
+  "titolo": "Giorgia Meloni interviene alla Camera sul bilancio dell'Unione europea",
+  "riassunto": "La presidente del Consiglio ha definito irricevibile la proposta attuale per il bilancio comunitario. Ha confermato il sostegno all'Ucraina ma ribadito il rifiuto di nuovi finanziamenti strutturali.",
+  "tema": "europa",
   "immagine_query": "Giorgia Meloni",
   "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+   "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+   "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml"
+  ],
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -409,32 +467,136 @@
    "ritratto": true
   }
  },
- "e65f24da2fa2abb7f60087feb5fd0f685c003521": {
-  "titolo": "Manovra, nella bozza sul condono restano silenzio-assenso e scadenze al 2028",
-  "riassunto": "La bozza sul condono legata alla manovra prevede maggiori tutele antisismiche e mantiene il silenzio-assenso sui vincoli paesaggistici. Le vecchie pratiche potranno essere riattivate nel 2027 con conclusione prevista entro la fine del 2028.",
+ "560f720bdce9": {
+  "titolo": "Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo",
+  "riassunto": "Prosegue il confronto tra i partiti della coalizione di governo sui temi fiscali. L'iter parlamentare della manovra registra nuovi rallentamenti.",
   "tema": "manovra",
   "immagine_query": "",
-  "sez": "it"
- },
- "062503697b8c4bbc63b1d3cc942063018e965342": {
-  "titolo": "Scarpinato replica a Meloni in Senato sulle stragi del 1992",
-  "riassunto": "Il senatore del Movimento 5 Stelle Roberto Scarpinato è intervenuto in Senato per fatto personale dopo le accuse di Giorgia Meloni. Nel suo intervento ha respinto le affermazioni della premier in merito alle stragi del 1992.",
-  "tema": "parlamento",
-  "immagine_query": "Roberto Scarpinato",
   "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
+   "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59"
+  ]
+ },
+ "0777b8bb1c12": {
+  "titolo": "Dibattito parlamentare sulla politica estera e sui rapporti con l'Unione europea",
+  "riassunto": "Le opposizioni hanno criticato la linea del governo in Europa e le alleanze internazionali. Secondo le forze di minoranza, le posizioni della maggioranza penalizzano il Paese.",
+  "tema": "partiti",
+  "immagine_query": "Elly Schlein",
+  "sez": "it",
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/10/schlein-a-meloni-voi-siete-divisi-su-tutto-vostre-alleanze-danneggiano-interesse-nazionale-1146558",
+   "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/"
+  ],
   "media": {
    "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Roberto_Scarpinato_XIX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Elly_Schlein_in_2023_%28cropped%29.jpg/960px-Elly_Schlein_in_2023_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
    "credito": "Wikimedia",
    "ritratto": true
   }
  },
- "6127977d0ead4e5f93b1477ad0a97bddf602b16b": {
-  "titolo": "Israele, la Knesset vota la fiducia al nuovo governo di Gadi Eisenkot",
-  "riassunto": "Gadi Eisenkot ha ottenuto la fiducia della Knesset con 58 voti a favore e 50 contrari, diventando il nuovo primo ministro di Israele. Si conclude così il mandato di Benjamin Netanyahu alla guida del Paese.",
+ "3bb0d7ab25a4": {
+  "titolo": "Confessione per l'omicidio di Riccardo Argint in seguito a un incontro sfociato in lite",
+  "riassunto": "Un ventunenne ha confessato la responsabilità nella morte del sedicenne. Gli inquirenti procedono con le richieste di custodia cautelare.",
+  "tema": "altro",
+  "immagine_query": "",
+  "sez": "it",
+  "links": [
+   "https://www.editorialedomani.it/fatti/allappuntamento-col-manganello-cosi-e-morto-il-16enne-riccardo-argint-m8hedfsy",
+   "https://www.ilfattoquotidiano.it/2026/12/11/omicidio-riccardo-argint-la-procura-chiedera-il-carcere-per-david-gatti/8599570/",
+   "https://www.lastampa.it/cronaca/2026/12/11/news/david-gatti-chi-e-omicidio-riccardo-argint-milano-precedenti-spaccio-15824623/"
+  ]
+ },
+ "40a84383ab61": {
+  "titolo": "Alessandro Di Battista racconta pubblicamente la sua recente esperienza con la malattia",
+  "riassunto": "L'ex politico ha condiviso i dettagli del malore improvviso avuto a Cuba. Ha raccontato l'intervento chirurgico d'urgenza a cui è stato sottoposto.",
+  "tema": "altro",
+  "immagine_query": "Alessandro Di Battista",
+  "sez": "it",
+  "links": [
+   "https://www.ilfattoquotidiano.it/2026/12/11/di-battista-malattia-cuba-operazione-notizie/8599473/",
+   "https://www.lastampa.it/cronaca/2026/12/11/video/di_battista_racconta_malattia_intervento-15824895/"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Alessandro_Di_Battista_2019.jpg/960px-Alessandro_Di_Battista_2019.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": false
+  }
+ },
+ "dd4d356d0588": {
+  "titolo": "Nuovi scontri verbali in Aula al Senato tra il governo e il Movimento 5 Stelle",
+  "riassunto": "Le repliche della premier hanno innescato proteste e tensioni tra i banchi dell'opposizione. Il dibattito si è concentrato su vicende giudiziarie e istituzionali.",
+  "tema": "partiti",
+  "immagine_query": "Palazzo Madama",
+  "sez": "it",
+  "links": [
+   "https://www.agi.it/politica/news/2026-12-10/meloni-senato-scarpinato-40378489/",
+   "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Palazzo_Madama%2C_Torino_crop.jpg/960px-Palazzo_Madama%2C_Torino_crop.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credito": "Wikimedia",
+   "ritratto": false
+  }
+ },
+ "fae05480f61e": {
+  "titolo": "Variazioni nei consensi dei partiti secondo i recenti sondaggi politici",
+  "riassunto": "Le rilevazioni demoscopiche registrano fluttuazioni per le principali forze politiche italiane. Si evidenziano i rapporti di forza tra gli schieramenti.",
+  "tema": "sondaggi",
+  "immagine_query": "",
+  "sez": "it",
+  "links": [
+   "https://www.fanpage.it/politica/sondaggi-politici-fratelli-ditalia-in-calo-campo-largo-cresce-e-aumenta-lo-stacco-con-il-centrodestra/",
+   "https://www.repubblica.it/politica/2026/12/10/news/sondaggi_politici_fdi_pd_m5s_campo_largo_vantaggio-425785344/"
+  ]
+ },
+ "5b0828be19dc": {
+  "titolo": "Nuova bozza sulle sanzioni ai dirigenti per i ritardi nei pareri",
+  "riassunto": "Il governo introduce sanzioni disciplinari e valutazioni negative per i dirigenti in ritardo sui pareri. Contestualmente arrivano novità sulle pratiche e sui vincoli paesaggistici.",
+  "tema": "manovra",
+  "immagine_query": "",
+  "sez": "it",
+  "links": [
+   "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-sanzioni-per-i-dirigenti-che-non-rispettano-tempi_c7868f21-69af-4130-8d10-6d98977bc0a0.html",
+   "https://www.lastampa.it/economia/2026/12/11/news/condono_piu_tempo_per_le_pratiche_e_sanzioni_ai_dirigenti_in_ritardo-15824369/"
+  ]
+ },
+ "6c5891610c94": {
+  "titolo": "Dibattito politico sugli aiuti internazionali e posizioni dei partiti",
+  "riassunto": "La maggioranza discute sulle tempistiche e sulle condizioni relative agli aiuti internazionali. Si registrano posizioni differenti tra le forze politiche in merito alla stabilità dei conti.",
+  "tema": "partiti",
+  "immagine_query": "Giorgia Meloni",
+  "sez": "it",
+  "links": [
+   "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
+   "https://www.repubblica.it/politica/2026/12/11/news/ultimatum_vicepremier_aiuti_kiev_urne-425786871/"
+  ],
+  "media": {
+   "tipo": "foto",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Giorgia_Meloni_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credito": "Wikimedia",
+   "ritratto": true
+  }
+ },
+ "5a748c9e31ec": {
+  "titolo": "Gadi Eisenkot assume la guida del governo israeliano",
+  "riassunto": "Gadi Eisenkot è il nuovo primo ministro e ha avviato i contatti internazionali dopo il giuramento. Il nuovo esecutivo affronta una fase complessa sul piano politico e sociale.",
   "tema": "israele",
   "immagine_query": "Gadi Eisenkot",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
+   "https://www.agi.it/estero/news/2026-12-11/israele-eisenkot-trump-40380394/",
+   "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/eisenkot-riunisce-il-primo-cdm-momento-molto-difficile-per-israele_255ed86e-373f-4a23-a019-542f0587374a.html",
+   "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
+   "https://www.ilpost.it/2026/12/10/partito-ultraortodosso-eisenkot/",
+   "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
+   "https://www.repubblica.it/esteri/2026/12/11/news/hannah_chi_e_la_moglie_hawaiana_di_eisenkot_incontro_scuola_vela-425787939/",
+   "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml"
+  ],
   "media": {
    "tipo": "foto",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -442,91 +604,112 @@
    "ritratto": true
   }
  },
- "3059068518d33d8a431f380c071657cecbfe8820": {
-  "titolo": "Verso il Consiglio europeo del 17 e 18 dicembre, rimandati bilancio e fondi a Kiev",
-  "riassunto": "Il presidente Antonio Costa ha annunciato che il Consiglio europeo del 17 e 18 dicembre sarà una riunione breve, rinviando le discussioni su bilancio e prestito all'Ucraina. In Italia Giorgia Meloni ha tenuto le comunicazioni alla Camera in vista del vertice.",
-  "tema": "europa",
-  "immagine_query": "Antonio Costa",
+ "a43a511e5462": {
+  "titolo": "Esplosione di un'automobile nel centro di Kiev",
+  "riassunto": "Un'auto è esplosa nel centro della capitale ucraina causando diverse vittime. Le autorità locali indagano sull'accaduto mentre proseguono gli attacchi nel Paese.",
+  "tema": "ucraina",
+  "immagine_query": "Vitali Klitschko",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/11/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/sindaco-kiev-auto-esplode-nel-centro-della-citta-ci-sono-vittime_1e26ae20-375b-4f3f-a76e-1ff287965c4c.html",
+   "https://www.ilfattoquotidiano.it/2026/12/11/esplosione-auto-kiev-vittime-notizie/8599459/",
+   "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml"
+  ],
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg/960px-Antonio_Costa_Portrait_2024_%283x4_cropped1%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/EPP_Congress_2025_Valencia_Day_1_%2854483888272%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
    "credito": "Wikimedia",
    "ritratto": true
   }
  },
- "47f3552222e7916b02ff34fa331074f74765a6a0": {
-  "titolo": "Meloni: sì ai fondi per l'Ucraina, ma non come voce strutturale del bilancio Ue",
-  "riassunto": "Durante le comunicazioni in Parlamento, Giorgia Meloni ha espresso sostegno ai fondi per l'Ucraina opponendosi però al loro inserimento strutturale nel bilancio europeo. La premier ha inoltre ribadito che non accetterà un bilancio Ue ritenuto iniquo per l'Italia.",
-  "tema": "europa",
-  "immagine_query": "Giorgia Meloni",
-  "sez": "it",
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Giorgia_Meloni_Official_2023_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
- },
- "96e108cc1b5afad6fafb1cc7511a4f01d5e8c453": {
-  "titolo": "Israele, reazioni dall'Iran dopo la sconfitta di Netanyahu e l'elezione di Eisenkot",
-  "riassunto": "Dopo il voto della Knesset che ha portato l'ex generale Gadi Eisenkot alla guida del governo israeliano, l'Iran ha commentato positivamente l'uscita di scena di Benjamin Netanyahu. Eisenkot aveva guidato l'opposizione alle elezioni del 27 ottobre.",
+ "d8dcf54f682c": {
+  "titolo": "Il nuovo governo israeliano ottiene la fiducia alla Knesset",
+  "riassunto": "L'esecutivo guidato da Gadi Eisenkot ha ottenuto la fiducia in parlamento con cinquantotto voti a favore. L'alleanza raccoglie il sostegno di diversi gruppi politici.",
   "tema": "israele",
-  "immagine_query": "Gadi Eisenkot",
+  "immagine_query": "Knesset",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/11/israele-governo-eisenkot-fiducia-1146755",
+   "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+   "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+   "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/un_nuovo_paese_alla_prova_della_pace-15824457/",
+   "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/"
+  ],
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/960px-Gadi_Eisenkot_%28R_H_3639%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/960px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credito": "Wikimedia",
-   "ritratto": true
+   "ritratto": false
   }
  },
- "5b1b4d6271058bb0fc03e121929c03dddf3a33ab": {
-  "titolo": "Mattarella incontra al Quirinale i superstiti e i familiari di Crans-Montana",
-  "riassunto": "Il Presidente della Repubblica Sergio Mattarella ha ricevuto al Quirinale i giovani sopravvissuti al rogo di Crans-Montana e i familiari delle vittime. Nel corso dell'incontro ha espresso la vicinanza delle istituzioni a quasi un anno dalla tragedia.",
-  "tema": "altro",
-  "immagine_query": "Sergio Mattarella",
+ "188d6e027b0c": {
+  "titolo": "Confronto nel centrosinistra su alleanze e programma",
+  "riassunto": "I rappresentanti delle forze di opposizione discutono sulle condizioni necessarie per lo svolgimento delle primarie. Si lavora alla ricerca di posizioni condivise sui temi principali.",
+  "tema": "partiti",
+  "immagine_query": "",
   "sez": "it",
-  "media": {
-   "tipo": "foto",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Sergio_Mattarella_Presidente_della_Repubblica_Italiana.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credito": "Wikimedia",
-   "ritratto": true
-  }
+  "links": [
+   "https://tg24.sky.it/politica/video/2026/12/11/campo-largo-bonelli-senza-accordo-di-programma-no-a-primarie-1146772",
+   "https://www.ansa.it/sito/notizie/politica/2026/12/11/bonelli-imperdonabile-presentarci-divisi-alle-elezioni.-sullucraina-no-al-riarmo_5cb3bf29-d653-476d-b8a7-3658d7e00ce3.html",
+   "https://www.repubblica.it/politica/2026/12/11/news/bonelli_primarie_renzi_conte_campo_largo-425787704/"
+  ]
  },
- "8db245a56e9eec507b507e982d37d4381a050672": {
-  "titolo": "Le dichiarazioni di Marine Le Pen su Europa e lingua francese",
-  "riassunto": "Marine Le Pen ha espresso la volontà che un presidente francese parli la propria lingua, rifiutando di imparare l'inglese. Le sue proposte per un cambiamento politico a Bruxelles hanno inoltre suscitato reazioni e dibattiti nel centrodestra italiano.",
-  "tema": "europa",
-  "immagine_query": "Marine Le Pen",
+ "e59ff780f16f": {
+  "titolo": "Proteste dei sostenitori di Hezbollah a Beirut",
+  "riassunto": "Proseguono le manifestazioni antigovernative organizzate da Hezbollah nelle strade della capitale libanese. L'esercito è intervenuto per monitorare la situazione e mantenere l'ordine.",
+  "tema": "esteri",
+  "immagine_query": "",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/11/protesta-sostenitori-hezbollah-libano-beirut-1146766",
+   "https://www.lastampa.it/esteri/2026/12/11/news/libano_hezbollah_beirut_protesta-15824658/"
+  ]
+ },
+ "582cc7f9d896": {
+  "titolo": "Un ciclone tropicale colpisce l'arcipelago delle Maldive",
+  "riassunto": "Il ciclone Kaani ha investito le Maldive provocando danni materiali e l'evacuazione di migliaia di persone. Si tratta di un evento meteorologico estremamente raro per la regione.",
+  "tema": "esteri",
+  "immagine_query": "",
+  "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/11/ciclone-kaani-maldive",
+   "https://www.agi.it/estero/news/2026-12-11/maldive-ciclone-kaani-evacuazioni-turismo-40380968/",
+   "https://www.ilsole24ore.com/art/ciclone-maldive-non-accadeva-150-anni-oltre-5000-evacuati-AJNQLpiC",
+   "https://www.repubblica.it/esteri/2026/12/11/news/maldive_ciclone_kaani_e_tempesta_gemella_si_abbattono_su_atolli_perche_e_evento_rarissimo-425787469/"
+  ]
+ },
+ "c0dbb297b2c0": {
+  "titolo": "Gadi Eisenkot è il nuovo primo ministro di Israele",
+  "riassunto": "La Knesset ha votato la fiducia al nuovo governo di minoranza guidato da Gadi Eisenkot. La squadra di governo è composta da ventiquattro ministri.",
+  "tema": "israele",
+  "immagine_query": "Knesset",
+  "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/11/israele-ministri-governo-eisenkot",
+   "https://www.ilpost.it/2026/12/10/eisenkot-primo-ministro-israele/",
+   "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml"
+  ],
   "media": {
    "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marine_Le_Pen_2025_%283x4_cropped%29.jpg/960px-Marine_Le_Pen_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/First_winter_session_of_the_Knesset_%28FL45829782%29.jpg/960px-First_winter_session_of_the_Knesset_%28FL45829782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "credito": "Wikimedia",
-   "ritratto": true
+   "ritratto": false
   }
  },
- "017059ae06027ff760c52da4c2f898a471caa760": {
-  "titolo": "Omicidio di un sedicenne, un ventunenne confessa l'aggressione",
-  "riassunto": "Un ragazzo di 21 anni ha confessato di aver ucciso un sedicenne di nome Riccardo al termine di una lite legata alla droga. Le indagini hanno portato all'iscrizione di un altro coetaneo nel registro degli indagati con l'accusa di omicidio aggravato.",
-  "tema": "giustizia",
-  "immagine_query": "",
-  "sez": "it"
- },
- "d6e46fadee035370cddfa913610292f03863a505": {
-  "titolo": "Nuova bozza sul condono, previste sanzioni per i ritardi sui pareri",
-  "riassunto": "La nuova bozza sul condono introduce sanzioni disciplinari e valutazioni negative per i dirigenti che non rispettano i tempi sui pareri. Il testo mantiene il silenzio assenso sui vincoli paesaggistici e include un emendamento sullo spalmabonus.",
-  "tema": "manovra",
-  "immagine_query": "",
-  "sez": "it"
- },
- "f4633674869c9e9df3460c1160b8b6dc526b0af6": {
-  "titolo": "Putin rivendica la superiorità nucleare russa rispetto alla Nato",
-  "riassunto": "Il presidente russo Vladimir Putin ha dichiarato che l'arsenale nucleare della Russia, considerando le armi tattiche, è superiore a quello della Nato. Il presidente ucraino Volodymyr Zelensky ha invece segnalato possibili movimenti di truppe russe verso Kaliningrad.",
+ "345f6b77e2b1": {
+  "titolo": "Dichiarazioni di Vladimir Putin sull'arsenale nucleare russo",
+  "riassunto": "Il presidente russo Vladimir Putin ha dichiarato che l'arsenale nucleare del Paese è superiore a quello della Nato. Volodymyr Zelensky ha segnalato movimenti di truppe a Kaliningrad.",
   "tema": "russia",
   "immagine_query": "Vladimir Putin",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+   "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-10-dicembre_119965073-202602k.shtml"
+  ],
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Vladimir_Putin_2_September_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -534,25 +717,40 @@
    "ritratto": true
   }
  },
- "d39b634123bae6243098a6ca0f8e195e11d0952d": {
-  "titolo": "Rinviata a metà gennaio la discussione sul bilancio dell'Unione europea",
-  "riassunto": "Il Consiglio europeo ha deciso di rinviare a metà gennaio il vertice sul bilancio comunitario 2028-2034. La decisione è stata presa dal presidente Costa in seguito alla richiesta del premier spagnolo Sanchez.",
-  "tema": "europa",
-  "immagine_query": "European Council",
+ "4fcb4d390627": {
+  "titolo": "Attacchi missilistici e raid nella regione di Zaporizhzhia",
+  "riassunto": "Un raid russo ha colpito un minibus nella regione ucraina di Zaporizhzhia causando vittime e feriti. Un altro attacco con drone ha provocato un incendio in un edificio residenziale.",
+  "tema": "ucraina",
+  "immagine_query": "",
   "sez": "es",
-  "media": {
-   "tipo": "foto",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/European_Council_%2838185339475%29.jpg/960px-European_Council_%2838185339475%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "credito": "Wikimedia",
-   "ritratto": false
-  }
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/guerra-ucraina-raid-russo-zaporizhzhia-feriti-1146625",
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-5-morti-in-raid-russo-contro-un-minibus-a-zaporizhzhia_89a65068-8c78-4f11-8d7f-e52be760851b.html"
+  ]
  },
- "e7b6e955be52fc30152feff5ce592c41a0b0e315": {
-  "titolo": "Conferenza di fine anno di Putin: l'obiettivo resta la conquista del Donetsk",
-  "riassunto": "Durante la sua tradizionale conferenza stampa di fine anno a Mosca, il presidente Vladimir Putin ha ribadito che la conquista della regione di Donetsk è l'obiettivo principale in Ucraina. L'incontro si è concentrato in larga parte sull'andamento del conflitto.",
+ "80267e532304": {
+  "titolo": "Il ciclone Kaani colpisce lo Sri Lanka e le Maldive",
+  "riassunto": "Il ciclone Kaani ha investito lo Sri Lanka coinvolgendo decine di migliaia di persone. La tempesta si è poi diretta verso le Maldive, dove è stato dichiarato lo stato di emergenza.",
+  "tema": "esteri",
+  "immagine_query": "",
+  "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/maldive-ciclone-kaani-1146563",
+   "https://www.repubblica.it/esteri/2026/12/11/news/maldive_colpite_da_un_ciclone_per_la_prima_volta_in_150_anni-425787096/",
+   "https://www.tgcom24.mediaset.it/mondo/sri-lanka-maldive-ciclone_119977345-202602k.shtml"
+  ]
+ },
+ "241c481e74bd": {
+  "titolo": "Conferenza stampa di fine anno del presidente russo Vladimir Putin",
+  "riassunto": "Durante la conferenza di fine anno, Vladimir Putin ha dichiarato che l'obiettivo principale in Ucraina resta la conquista del Donetsk. L'evento ha affrontato vari temi legati al conflitto.",
   "tema": "ucraina",
   "immagine_query": "Vladimir Putin",
   "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
+   "https://www.editorialedomani.it/politica/mondo/ucraina-raid-russi-energia-negoziati-pace-usa-putin-conferenza-stampa-xx1u8kca",
+   "https://www.tgcom24.mediaset.it/2026/video/russia-putin-in-ucraina-la-conquista-del-donetsk-e-l-obiettivo-principale-_119987598-02k.shtml"
+  ],
   "media": {
    "tipo": "foto",
    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",

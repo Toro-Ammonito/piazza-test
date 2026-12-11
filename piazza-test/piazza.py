@@ -58,7 +58,7 @@ CONFIG_PREDEFINITA = {
         "modello_svg": "gemini-3.5-flash-lite",
         "api_key": "",
         "thinking_level": "LOW",
-        "batch_size": 15,
+        "batch_size": 8,
         "pausa_secondi": 13,
         "max_chiamate_per_giro": 30,
         "max_svg_per_giro": 0,
@@ -689,6 +689,34 @@ class AI:
     def _chiave_cache(self, gruppo_id, voci):
         return hashlib.sha1((gruppo_id + "|" + "|".join(sorted(v["link"] for v in voci))).encode()).hexdigest()
 
+    def _links_voci(self, voci):
+        return sorted({v["link"].split("?")[0] for v in voci if v.get("link")})
+
+    def _trova_cache(self, gruppo_id, voci):
+        chiave = self._chiave_cache(gruppo_id, voci)
+        if chiave in self.cache:
+            return chiave, self.cache[chiave]
+        if gruppo_id in self.cache:
+            return gruppo_id, self.cache[gruppo_id]
+        links_set = set(self._links_voci(voci))
+        if links_set:
+            for k, v in self.cache.items():
+                if isinstance(v, dict) and links_set.intersection(v.get("links") or ()):
+                    return k, v
+        return None, None
+
+    def _unisci_links(self, entry, voci):
+        if not isinstance(entry, dict):
+            return
+        esistenti = list(entry.get("links") or ())
+        visti = set(esistenti)
+        for lnk in self._links_voci(voci):
+            if lnk not in visti:
+                esistenti.append(lnk)
+                visti.add(lnk)
+        if esistenti:
+            entry["links"] = esistenti[:20]
+
     def _chiama_gemini(self, prompt, schema):
         pausa = float(self.cfg.get("pausa_secondi", 13) or 0)
         if pausa > 0 and self.ultima_chiamata > 0:
@@ -696,62 +724,87 @@ class AI:
             if attesa > 0:
                 time.sleep(attesa)
 
-        def costruisci_corpo():
+        modello_corrente = self.modello
+        fallback = str(self.cfg.get("modello_fallback", "")).strip()
+
+        def costruisci_corpo(mod):
             gen_cfg = {
                 "temperature": 0.2,
                 "responseMimeType": "application/json",
                 "responseSchema": schema,
             }
             tl = str(self.cfg.get("thinking_level", "")).strip().upper()
-            if "gemini-4" in self.modello and tl in ("LOW", "MEDIUM", "HIGH", "XHIGH"):
+            if "gemini-4" in mod and tl in ("LOW", "MEDIUM", "HIGH", "XHIGH"):
                 gen_cfg["thinkingConfig"] = {"thinkingLevel": tl}
             return {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen_cfg}
 
-        r = None
-        ha_ritentato = False
-        ha_fatto_fallback = False
+        ritentato_429 = False
+        ritentato_err = False
+        usato_fallback_call = False
         while True:
-            endpoint = f"{self.url}/models/{self.modello}:generateContent"
-            corpo = costruisci_corpo()
+            endpoint = f"{self.url}/models/{modello_corrente}:generateContent"
+            corpo = costruisci_corpo(modello_corrente)
             try:
                 r = self._post(endpoint, corpo, timeout=120, headers={"x-goog-api-key": self.api_key})
                 self.ultima_chiamata = ora()
-                break
+                parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
+                m = re.search(r"\{.*\}", testo, re.S)
+                dati = json.loads(m.group(0)) if m else {}
+                if not isinstance(dati, dict) or not dati:
+                    raise ValueError("risposta JSON vuota")
+                return dati
             except urllib.error.HTTPError as e:
                 self.ultima_chiamata = ora()
                 if e.code == 429:
-                    if not ha_ritentato:
-                        ha_ritentato = True
-                        log(f"AI: limite 429 su {self.modello}, attendo 15s e riprovo")
+                    if not ritentato_429:
+                        ritentato_429 = True
+                        log(f"AI: limite 429 su {modello_corrente}, attendo 15s e riprovo")
                         time.sleep(15)
                         continue
-                    fallback = str(self.cfg.get("modello_fallback", "")).strip()
-                    if not ha_fatto_fallback and fallback and fallback != self.modello:
-                        ha_fatto_fallback = True
-                        log(f"AI: quota 429 su {self.modello}, passo al fallback {fallback}")
+                    if fallback and modello_corrente != fallback:
+                        log(f"AI: quota 429 su {modello_corrente}, passo al fallback {fallback}")
                         self.modello = fallback
+                        modello_corrente = fallback
+                        ritentato_err = False
                         continue
                     dettaglio = e.read().decode("utf-8", "replace")[:240]
                     log("AI: quota esaurita (HTTP 429)", dettaglio)
                     self.bloccata_quota = True
                     return None
+                if e.code in (401, 403):
+                    dettaglio = e.read().decode("utf-8", "replace")[:240]
+                    log("AI: errore HTTP", e.code, dettaglio)
+                    self.bloccata_quota = True
+                    return None
+                if e.code in (500, 502, 503, 504):
+                    if not ritentato_err:
+                        ritentato_err = True
+                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, attendo 8s e riprovo")
+                        time.sleep(8)
+                        continue
+                    if not usato_fallback_call and fallback and modello_corrente != fallback:
+                        usato_fallback_call = True
+                        log(f"AI: errore HTTP {e.code} su {modello_corrente}, uso fallback {fallback} per questo blocco")
+                        modello_corrente = fallback
+                        continue
                 dettaglio = e.read().decode("utf-8", "replace")[:240]
                 log("AI: errore HTTP", e.code, dettaglio)
-                if e.code in (401, 403):
-                    self.bloccata_quota = True
                 return None
             except Exception as e:  # noqa: BLE001
+                self.ultima_chiamata = ora()
+                if not ritentato_err:
+                    ritentato_err = True
+                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, attendo 8s e riprovo")
+                    time.sleep(8)
+                    continue
+                if not usato_fallback_call and fallback and modello_corrente != fallback:
+                    usato_fallback_call = True
+                    log(f"AI: {e.__class__.__name__} su {modello_corrente}, uso fallback {fallback} per questo blocco")
+                    modello_corrente = fallback
+                    continue
                 log("AI: errore", e.__class__.__name__, str(e)[:120])
                 return None
-
-        parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
-        testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
-        m = re.search(r"\{.*\}", testo, re.S)
-        try:
-            return json.loads(m.group(0)) if m else {}
-        except ValueError as e:
-            log("AI: JSON non valido", str(e)[:120])
-            return None
 
     def _valida_uscita(self, dati):
         titolo = pulisci(str(dati.get("titolo", "")))
@@ -875,7 +928,7 @@ class AI:
         except Exception as e:  # noqa: BLE001
             log("AI query immagini: errore", e.__class__.__name__, str(e)[:100])
 
-    def scrivi_batch(self, elementi):
+    def scrivi_batch(self, elementi, _riprova=True):
         if not self.tipo or self.bloccata_quota or not elementi:
             return {}
         blocchi = []
@@ -919,7 +972,7 @@ class AI:
         dati = self._chiama_gemini(prompt, schema)
         if not isinstance(dati, dict):
             return {}
-        salvati = {}
+        salvati, salvati_idx = {}, set()
         for item in dati.get("risultati", []):
             if not isinstance(item, dict):
                 continue
@@ -933,17 +986,22 @@ class AI:
             if not uscita:
                 continue
             gid, voci = elementi[idx]
-            chiave = self._chiave_cache(gid, voci)
-            self.cache[chiave] = uscita
-            salvati[chiave] = uscita
+            uscita["links"] = self._links_voci(voci)
+            self.cache[gid] = uscita
+            salvati[gid] = uscita
+            salvati_idx.add(idx)
+        mancanti = [elementi[i] for i in range(len(elementi)) if i not in salvati_idx]
+        if _riprova and mancanti and len(mancanti) < len(elementi) and not self.bloccata_quota:
+            salvati.update(self.scrivi_batch(mancanti, _riprova=False))
         return salvati
 
     def scrivi(self, gruppo_id, voci):
         if not self.tipo:
             return None
-        chiave = self._chiave_cache(gruppo_id, voci)
-        if chiave in self.cache:
-            return self.cache[chiave]
+        _, cached = self._trova_cache(gruppo_id, voci)
+        if cached is not None:
+            self._unisci_links(cached, voci)
+            return cached
         if self.bloccata_quota:
             return None
         righe = "\n".join(f"- [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 280)}" for v in voci[:8])
@@ -977,7 +1035,8 @@ class AI:
             uscita = self._valida_uscita(dati)
             if not uscita:
                 return None
-            self.cache[chiave] = uscita
+            uscita["links"] = self._links_voci(voci)
+            self.cache[gruppo_id] = uscita
             return uscita
         try:
             if self.tipo == "ollama":
@@ -993,7 +1052,8 @@ class AI:
             uscita = self._valida_uscita(dati)
             if not uscita:
                 return None
-            self.cache[chiave] = uscita
+            uscita["links"] = self._links_voci(voci)
+            self.cache[gruppo_id] = uscita
             return uscita
         except urllib.error.HTTPError as e:
             dettaglio = e.read().decode("utf-8", "replace")[:240]
@@ -1094,12 +1154,14 @@ def aggiorna(cfg, scrivi_stato=True):
     ai.prepara()
     if ai.tipo == "gemini":
         max_notizie = int(cfg["ai"].get("max_chiamate_per_giro", 30))
-        batch_size = max(1, int(cfg["ai"].get("batch_size", 15)))
+        batch_size = max(1, int(cfg["ai"].get("batch_size", 8)))
         da_fare = []
         for x in scelte:
-            chiave = ai._chiave_cache(x["id"], x["fonti"])
-            if chiave not in ai.cache:
-                da_fare.append((x["id"], x["fonti"]))
+            _, cached = ai._trova_cache(x["id"], x["fonti"])
+            if cached is not None:
+                ai._unisci_links(cached, x["fonti"])
+                continue
+            da_fare.append((x["id"], x["fonti"]))
             if len(da_fare) >= max_notizie:
                 break
         for i in range(0, len(da_fare), batch_size):
@@ -1111,10 +1173,10 @@ def aggiorna(cfg, scrivi_stato=True):
     if ai.tipo == "gemini" and media_attivi:
         mancanti_q, visti_q = [], set()
         for x in scelte:
-            chiave = ai._chiave_cache(x["id"], x["fonti"])
-            if chiave in ai.cache and chiave not in visti_q and "immagine_query" not in ai.cache[chiave]:
-                visti_q.add(chiave)
-                mancanti_q.append((chiave, ai.cache[chiave].get("titolo", ""), ai.cache[chiave].get("riassunto", "")))
+            chiave_q, cached = ai._trova_cache(x["id"], x["fonti"])
+            if cached is not None and chiave_q not in visti_q and "immagine_query" not in cached:
+                visti_q.add(chiave_q)
+                mancanti_q.append((chiave_q, cached.get("titolo", ""), cached.get("riassunto", "")))
         if mancanti_q:
             ai.completa_query_immagini(mancanti_q)
 
@@ -1126,9 +1188,8 @@ def aggiorna(cfg, scrivi_stato=True):
     for x in scelte:
         testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
         scritto = None
-        chiave = ai._chiave_cache(x["id"], x["fonti"]) if ai.tipo else None
         if ai.tipo == "gemini":
-            scritto = ai.cache.get(chiave)
+            _, scritto = ai._trova_cache(x["id"], x["fonti"])
         elif ai.tipo and chiamate < cfg["ai"].get("max_chiamate_per_giro", 20):
             prima_in_cache = len(ai.cache)
             scritto = ai.scrivi(x["id"], x["fonti"])
@@ -1140,12 +1201,17 @@ def aggiorna(cfg, scrivi_stato=True):
             x["sez"] = classifica_sez(x["titolo"], x["riassunto"], x["tema"], x["sez"], scritto.get("sez"))
         else:
             agenzia = next((v for v in x["fonti"] if v["nome"] in ("ANSA", "AGI", "Adnkronos", "LaPresse")), x["fonti"][0])
-            x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], "", agenzia["nome"]
+            descr_fb = next(
+                (v["descr"] for v in [agenzia, *x["fonti"]]
+                 if v.get("descr") and len(v["descr"]) > 25 and v["descr"].lower()[:40] != agenzia["titolo"].lower()[:40]),
+                "",
+            )
+            x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], taglia(descr_fb, 260), agenzia["nome"]
             x["tema"] = tema_da_parole(testo_tutto, x["sez"])
             x["sez"] = classifica_sez(x["titolo"], testo_tutto, x["tema"], x["sez"])
         x["art"] = scegli_cover(x["titolo"], x["riassunto"], x["tema"], x["sez"], ultima_cover)
 
-        entry = ai.cache.get(chiave) if (ai.tipo and chiave) else None
+        entry = scritto
         media = entry.get("media") if entry else None
         if media and media.get("tipo") == "svg":
             media = None
