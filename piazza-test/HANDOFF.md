@@ -17,6 +17,7 @@
   - Catena multi-fallback Gemini (`gemini-4-hydrogen` → `gemini-3.8-flash` → `gemini-3.7-flash` → `gemini-3.5-flash-lite`) + `ai_riserva` Groq (`GROQ_API_KEY`) + tetto `12` chiamate per giro.
   - Crediti Wikimedia Commons (`autore`, `licenza`, `pagina`) con whitelist licenze e controllo esatto nome persona nel titolo.
   - `link_feedback` in `config.json` / `dati.json` e form locale limitato a `localhost` su `sito/index.html`.
+  - **La tua comfort zone** (`sito/index.html`, branch `claude/project-thread-vnmejb`): profilo di lettura solo sul dispositivo (`localStorage` `piazza.cz.on` / `piazza.cz.ev`), attivabile con un pulsante, azzerabile. Nessun dato inviato.
 
 ---
 
@@ -43,6 +44,19 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-11 23:10] [Claude -> Tutti]
+- **Commit / Branch**: `claude/project-thread-vnmejb` (PR verso `main`)
+- **File modificati**: `sito/index.html`, `HANDOFF.md`. Non toccati: `piazza.py`, `dati.json`, `sw.js`, `manifest.webmanifest`.
+- **Cosa è stato fatto e verificato**:
+  - Nuova sezione **La tua comfort zone** (pulsante col cerchio accanto a "?", più link nella scheda "?"). Spenta di default: finché non si tocca "Attiva la mia comfort zone" non si salva niente.
+  - Da attiva, ogni tocco su "Leggi ↗" nella scheda di una notizia salva in `localStorage` `piazza.cz.ev` una riga `[ora, orientamento, testata, id notizia]` (stesso articolo contato una volta, massimo 1000 righe, oltre 60 giorni si scartano). Nessuna chiamata di rete.
+  - La scheda mostra 7 o 30 giorni: frase non giudicante ("La tua comfort zone sono le testate di ... : da lì arriva il X%" sopra il 70%, altrimenti "Leggi da aree diverse"), barra S/C/D come quella delle notizie, conteggio sui 5 livelli, e "Fuori dalla tua comfort zone": fino a 3 notizie di oggi riprese dall'area meno letta (prima quelle che l'area più letta non racconta, poi quelle non ancora viste) e una testata attiva di quell'area mai aperta nel periodo.
+  - "Cancella tutto" (doppio tocco, senza `confirm()`) e "Disattiva e cancella". Aggiunto il paragrafo "La tua comfort zone e i tuoi dati" nel metodo.
+  - Prova con Playwright su `python -m http.server` di `sito/`: attivazione, 12 clic su "Leggi" registrati, profilo bilanciato e profilo sbilanciato (90% sinistra) con testi corretti, cancellazione e disattivazione svuotano `localStorage`, nessun errore JavaScript (solo font/immagini esterne bloccati nel test).
+- **Aperto / Note per il prossimo agente**:
+  - Conta solo gli articoli aperti con "Leggi", non le notizie scorse nel feed: è la misura più onesta di cosa si legge.
+  - Se in futuro i dati dei lettori servissero per rapporti, serve consenso esplicito e separato (vedi documento "Piazza: orientamento, profilo lettore, dati e pubblicità").
 
 ## [2026-12-11 22:30] [Claude -> Tutti]
 - **Fatto** (ok di Filippo): nuovo `ai.timeout_smista_secondi: 180` in `config.json`. Lo smistamento (`AI.smista`, la chiamata più pesante, 40 gruppi) dà ai modelli `gemini-4*` fino a 3 minuti; i modelli di riserva (3.8-flash e seguenti) e tutte le altre chiamate restano su `timeout_secondi` (90, che scende a 45 dopo 2 lentezze).

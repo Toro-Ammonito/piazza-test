@@ -100,13 +100,29 @@ button:active{transform:scale(.97);opacity:.86}
 .fb button,.fb-btn{margin-top:8px;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--dx);color:#fff;font-weight:700;display:inline-grid;place-items:center;text-decoration:none}
 .fb .ok{color:#62d18a;font-weight:600}
 .how{padding-left:18px;margin:0;color:var(--soft)}.how li{margin-bottom:8px}.how b{color:var(--ink)}
+.tbtn{display:flex;gap:8px}
+.cz-seg{display:flex;gap:4px;background:var(--sheet2);border-radius:999px;padding:3px;margin:4px 0 12px;border:1px solid var(--line)}
+.cz-seg button{flex:1;min-height:36px;border:0;border-radius:999px;background:transparent;color:var(--soft);font-weight:600;font-size:14px}
+.cz-seg button[aria-pressed=true]{background:var(--stone);color:var(--night)}
+.cz-big{font:600 19px/1.3 Newsreader,serif;color:var(--ink);margin:0 0 10px}
+.cz-lv{list-style:none;margin:10px 0 0;padding:0}
+.cz-lv li{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;padding:6px 0;font-size:14px;color:var(--soft)}
+.cz-lv b{color:var(--ink)}
+.cz-sug{list-style:none;margin:0;padding:0}
+.cz-sug li{padding:10px 0;border-top:1px solid var(--line)}
+.cz-sug .t{display:block;color:var(--ink);font-weight:600;line-height:1.3;text-align:left;text-decoration:none}
+.cz-sug .s{display:block;margin-top:3px;font-size:12.5px;line-height:1.35;color:var(--soft)}
+.cz-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.cz-act button{min-height:42px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--sheet2);color:var(--ink);font-weight:600}
+.cz-act button.warn{border-color:#7a3a35;color:#f0a39b}
+.cz-on{width:100%;min-height:48px;border-radius:14px;border:0;background:var(--it-g);color:#fff;font-weight:700;margin-top:6px}
 @media (max-height:680px){.card{padding-top:calc(68px + env(safe-area-inset-top));padding-bottom:calc(74px + env(safe-area-inset-bottom));gap:8px}.sum{font-size:14.5px}.pic{flex-basis:19dvh;min-height:80px;max-height:21dvh}}
 </style>
 </head>
 <body>
 <div class="app">
 <header class="top">
-  <div class="row"><div class="logo" aria-label="Piazza"><span class="g">pi</span>az<span class="r">za</span>.</div><button class="info" id="infoBtn" aria-label="Come funziona e feedback">?</button></div>
+  <div class="row"><div class="logo" aria-label="Piazza"><span class="g">pi</span>az<span class="r">za</span>.</div><div class="tbtn"><button class="info" id="czBtn" aria-label="La tua comfort zone" title="La tua comfort zone"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></button><button class="info" id="infoBtn" aria-label="Come funziona e feedback">?</button></div></div>
   <div class="prog" id="prog" aria-hidden="true"></div>
 </header>
 <main id="feed" aria-live="polite"><section class="card end"><h2>Un attimo…</h2><p>Sto caricando le notizie.</p></section></main>
@@ -213,7 +229,7 @@ function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d
   openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}
    <h4>Chi ne parla, per orientamento</h4>${bar(d)}<div class="legend"><span>${d.L} a sinistra</span><span>${d.C} al centro</span><span>${d.R} a destra</span></div>
    ${b?blindNota(b):''}
-   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span>${proprieta(f)?`<br><span class="pr">Proprietà: ${esc(proprieta(f))}</span>`:''}</span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
+   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span>${proprieta(f)?`<br><span class="pr">Proprietà: ${esc(proprieta(f))}</span>`:''}</span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer" data-czo="${esc(f.orientamento)}" data-czn="${esc(f.nome)}" data-czs="${esc(st.id)}">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
    ${st.titolo_di?`<p class="note">Il titolo in alto è quello di ${esc(st.titolo_di)}.</p>`:`<p class="note">Titolo e riassunto in alto li ha scritti l'AI di Piazza leggendo le fonti: possono contenere errori.</p>`}
    ${feedbackBox(st.id)}`)}
 function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul class="how">
@@ -222,8 +238,9 @@ function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul cla
   <li><b>La barra colorata:</b> conta i giornali che hanno scritto la notizia: rosso sinistra (S), grigio centro (C), blu destra (D).</li>
   <li><b>Punto cieco:</b> una notizia ripresa da almeno 5 giornali di cui nessuna testata di sinistra (o di destra) parla. Non lo segnaliamo se quel giorno leggiamo meno di 3 testate di quell'area.</li>
   <li><b>Come la titolano:</b> apri una notizia per vedere il titolo di ogni giornale e leggere l'articolo originale.</li>
-  <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li></ul>
-  <p class="note"><button class="lnk" data-metodo>Il metodo: orientamento, AI, proprietà dei giornali →</button></p>
+  <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li>
+  <li><b>La tua comfort zone</b> (il cerchio in alto): se la attivi, ti mostra da quali aree arrivano gli articoli che apri. Resta solo sul tuo telefono.</li></ul>
+  <p class="note"><button class="lnk" data-comfort>La tua comfort zone →</button><br><button class="lnk" data-metodo>Il metodo: orientamento, AI, proprietà dei giornali →</button></p>
   ${D?`<p class="note">Ultimo aggiornamento alle ${hhmm(D.aggiornato)}. Testate lette: ${D.fonti_attive} su ${D.fonti_totali}.</p>`:''}${feedbackBox('')}`)}
 
 function metodo(){
@@ -240,11 +257,81 @@ function metodo(){
   <p>Un modello AI (Gemini di Google) raggruppa gli articoli che parlano dello stesso fatto, scarta quello che non è politica e scrive titolo e riassunto in modo neutro, attribuendo le opinioni a chi le esprime. Non decide l'orientamento delle testate. Può sbagliare: per questo ogni notizia mostra i titoli originali. Quando l'AI non è disponibile mostriamo il titolo di un'agenzia, con il suo nome.</p>
   <h4>La barra e il punto cieco</h4>
   <p>La barra conta i giornali che hanno ripreso la notizia, non gli articoli: un giornale conta una volta sola. Il punto cieco segnala una notizia ripresa da almeno 5 giornali di cui nessuna testata di un'area parla.</p>
+  <h4>La tua comfort zone e i tuoi dati</h4>
+  <p>Piazza non ha account e non raccoglie dati sui lettori. Se attivi «La tua comfort zone», il telefono annota solo l'orientamento della testata e l'ora di ogni articolo che apri con «Leggi». Questi dati restano nella memoria del browser, non vengono mai inviati e si cancellano dalla stessa schermata.</p>
   <h4>I limiti</h4>
   <p>Non leggiamo tutti i giornali, e alcuni feed a volte non funzionano: se un'area è poco rappresentata la barra può pendere, e in fondo al feed lo segnaliamo. I raggruppamenti automatici possono unire o dividere notizie per errore.</p>
   <h4>Le testate e chi le possiede</h4>
   <ul class="src">${ts.map(t=>`<li><span class="dot" style="background:var(--${esc(t.orientamento)})"></span><span><span class="nm">${esc(t.nome)}</span><br><span class="or">${esc(LAB[t.orientamento]||'')} · ${esc(t.base||'')}${t.attiva===false?' · oggi non disponibile':''}</span><br><span class="pr">Proprietà: ${esc(t.proprieta||'da verificare')}</span></span></li>`).join('')}</ul>
   <p class="note">Proprietà verificata a dicembre 2026 su fonti giornalistiche pubbliche. Se trovi un errore, segnalacelo.</p>${feedbackBox('')}`)}
+
+
+// La tua comfort zone: profilo di lettura calcolato SOLO su questo dispositivo (localStorage).
+// Si attiva con un pulsante; registra l'orientamento della testata quando si tocca "Leggi". Nessun invio, nessun account.
+const CZ_ON='piazza.cz.on',CZ_EV='piazza.cz.ev',CZ_MAX=1000,CZ_GIORNI=60;
+const AREA={L:'sinistra e centro-sinistra',C:'centro',R:'centro-destra e destra'};
+let czPer=7,czConf=false;
+const czAttivo=()=>{try{return localStorage.getItem(CZ_ON)==='1'}catch(e){return false}};
+function czEventi(){try{const a=JSON.parse(localStorage.getItem(CZ_EV)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}}
+function czSalva(a){try{localStorage.setItem(CZ_EV,JSON.stringify(a))}catch(e){}}
+function czNota(o,nome,id){if(!czAttivo()||!LAB[o])return;const ora=Date.now()/1000,lim=ora-CZ_GIORNI*86400;
+  let a=czEventi().filter(e=>Array.isArray(e)&&e[0]>lim);
+  if(a.some(e=>e[2]===nome&&e[3]===id))return; // lo stesso articolo conta una volta sola
+  a.push([Math.round(ora),o,String(nome).slice(0,60),String(id||'').slice(0,20)]);if(a.length>CZ_MAX)a=a.slice(-CZ_MAX);czSalva(a)}
+function czCalcola(giorni){const lim=Date.now()/1000-giorni*86400,ev=czEventi().filter(e=>Array.isArray(e)&&e[0]>lim&&LAB[e[1]]);
+  const lv={sx:0,csx:0,c:0,cdx:0,dx:0},ar={L:0,C:0,R:0};for(const e of ev){lv[e[1]]++;ar[SIDE[e[1]]]++}
+  const t=ev.length,pl=t?Math.round(ar.L/t*100):0,pr=t?Math.round(ar.R/t*100):0;
+  return{ev,lv,ar,t,d:{L:ar.L,C:ar.C,R:ar.R,t:t||1,pl,pr,pc:t?100-pl-pr:0},nomi:new Set(ev.map(e=>e[2]))}}
+function czSuggerimenti(p){if(!D||p.t<3)return null;
+  const att={L:0,C:0,R:0};for(const t of (D.testate||[]))if(t.attiva!==false&&SIDE[t.orientamento])att[SIDE[t.orientamento]]++;
+  const aree=['L','C','R'].filter(a=>att[a]>0||!D.testate);if(!aree.length)return null;
+  const poca=aree.reduce((m,a)=>p.ar[a]<p.ar[m]?a:m,aree[0]);
+  const tua=['L','C','R'].reduce((m,a)=>p.ar[a]>p.ar[m]?a:m,'L');
+  const netta=p.ar[tua]/p.t>=.5; // "la tua area non ne parla" solo se un'area prevale davvero
+  const conta=(st,a)=>st.fonti.filter(f=>SIDE[f.orientamento]===a).length;
+  const storie=D.notizie.filter(st=>conta(st,poca)>0)
+    .map(st=>({st,tuaNo:netta&&conta(st,tua)===0&&tua!==poca,letta:!!read[st.id]}))
+    .sort((x,y)=>(y.tuaNo-x.tuaNo)||(x.letta-y.letta)||(y.st.n-x.st.n)).slice(0,3);
+  const cand=(D.testate||[]).filter(t=>t.attiva!==false&&SIDE[t.orientamento]===poca&&!p.nomi.has(t.nome)).sort((a,c)=>a.nome.localeCompare(c.nome,'it'));
+  const testata=cand.length?cand[Math.floor(Date.now()/864e5)%cand.length]:null;
+  return{poca,tua,storie,testata,conta}}
+function czFrase(p){if(p.t===0)return'Non hai ancora aperto articoli in questo periodo. Tocca «Leggi» su un giornale e lo vedrai comparire qui.';
+  if(p.t<3)return`Hai aperto ${p.t} ${p.t===1?'articolo':'articoli'}: ancora troppo pochi per dire qualcosa. Continua a leggere come fai sempre.`;
+  const top=['L','C','R'].reduce((m,a)=>p.ar[a]>p.ar[m]?a:m,'L'),q=Math.round(p.ar[top]/p.t*100);
+  if(q>=70)return`La tua comfort zone sono le testate di ${AREA[top]}: da lì arriva il ${q}% degli articoli che apri.`;
+  return`Leggi da aree diverse: nessuna supera il 70% degli articoli che apri.`}
+function comfort(){
+  const on=czAttivo();
+  if(!on){openSheet(`<h3 id="shT">La tua comfort zone</h3>
+   <p>Scopri da quali aree politiche arrivano gli articoli che apri: sinistra, centro o destra. Misura <b>cosa leggi</b>, non chi sei.</p>
+   <ul class="how"><li><b>Resta sul tuo telefono.</b> Nessun account, niente viene inviato a noi o ad altri.</li>
+   <li><b>Conta solo quando tocchi «Leggi»</b> su un giornale: annota l'orientamento della testata e l'ora.</li>
+   <li><b>Puoi cancellare tutto</b> quando vuoi, con un tocco.</li></ul>
+   <button class="cz-on" data-cz="on">Attiva la mia comfort zone</button>
+   <p class="note">Finché non la attivi, Piazza non annota niente.</p>`);return}
+  const p=czCalcola(czPer),sg=czSuggerimenti(p);
+  const seg=`<div class="cz-seg" role="group" aria-label="Periodo"><button data-czp="7" aria-pressed="${czPer===7}">Ultimi 7 giorni</button><button data-czp="30" aria-pressed="${czPer===30}">Ultimi 30 giorni</button></div>`;
+  const livelli=p.t?`${bar(p.d)}<div class="legend"><span>${p.ar.L} a sinistra</span><span>${p.ar.C} al centro</span><span>${p.ar.R} a destra</span></div>
+   <ul class="cz-lv">${Object.keys(LAB).map(k=>`<li><span class="dot" style="background:var(--${k});margin-top:0"></span><span>${LAB[k]}</span><b>${p.lv[k]}</b></li>`).join('')}</ul>`:'';
+  let sug='';
+  if(sg&&(sg.storie.length||sg.testata)){
+    sug=`<h4>Fuori dalla tua comfort zone</h4><p>Se ti va, oggi puoi guardare qualcosa dalle testate di ${AREA[sg.poca]}, l'area che leggi meno.</p>`+
+    (sg.storie.length?`<ul class="cz-sug">${sg.storie.map(x=>{const nm=x.st.fonti.filter(f=>SIDE[f.orientamento]===sg.poca).map(f=>f.nome);
+      return `<li><button class="lnk t" data-open="${esc(x.st.id)}" style="text-decoration:none">${esc(x.st.titolo)}</button><span class="s">${x.tuaNo?`Le testate che leggi di più non ne parlano · `:''}${x.letta?'già vista · ':''}Ne parla ${esc(nm.slice(0,3).join(', '))}${nm.length>3?' e altre':''}</span></li>`}).join('')}</ul>`:'')+
+    (sg.testata?`<p class="note">Una testata da provare: <b>${esc(sg.testata.nome)}</b> (${esc(LAB[sg.testata.orientamento]||'')}). Non l'hai ancora aperta in questo periodo.</p>`:'');
+  }
+  openSheet(`<h3 id="shT">La tua comfort zone</h3>${seg}
+   <p class="cz-big">${esc(czFrase(p))}</p>
+   ${p.t?`<p>In questo periodo hai aperto <b>${p.t} ${p.t===1?'articolo':'articoli'}</b>: ${p.ar.L} da sinistra, ${p.ar.C} dal centro, ${p.ar.R} da destra.</p>`:''}
+   ${livelli}${sug}
+   <p class="note">Non è un giudizio su di te: avere giornali preferiti è normale. L'orientamento è quello stimato delle testate, spiegato nel <button class="lnk" data-metodo>metodo</button>. Questi dati restano solo su questo dispositivo e non vengono inviati a nessuno.</p>
+   <div class="cz-act"><button class="warn" data-cz="del">${czConf?'Tocca di nuovo per cancellare':'Cancella tutto'}</button><button data-cz="off">Disattiva e cancella</button></div>`);
+}
+function czAzione(a,btn){
+  if(a==='on'){try{localStorage.setItem(CZ_ON,'1')}catch(e){}czConf=false;return comfort()}
+  if(a==='del'){if(!czConf){czConf=true;btn.textContent='Tocca di nuovo per cancellare';setTimeout(()=>{czConf=false;if(btn.isConnected)btn.textContent='Cancella tutto'},4000);return}
+    czConf=false;try{localStorage.removeItem(CZ_EV)}catch(e){}return comfort()}
+  if(a==='off'){try{localStorage.removeItem(CZ_EV);localStorage.removeItem(CZ_ON)}catch(e){}czConf=false;return comfort()}}
 
 async function shareStory(id,btn){const st=D&&D.notizie.find(s=>s.id===id);if(!st)return;
   const url=location.href.split('#')[0],title=st.titolo,text=(st.riassunto?st.titolo+' — '+st.riassunto:st.titolo);
@@ -280,7 +367,14 @@ feed.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)r
   const sh=e.target.closest('[data-share]');if(sh)return shareStory(sh.dataset.share,sh);
   const g=e.target.closest('[data-go]');if(g){tab=g.dataset.go;save();render();return}
   if(e.target.closest('[data-top]'))feed.scrollTo({top:0,behavior:'smooth'})});
-sheet.addEventListener('click',e=>{if(e.target.closest('[data-metodo]'))return metodo();const b=e.target.closest('[data-send]');if(b)send(b)});
+sheet.addEventListener('click',e=>{if(e.target.closest('[data-metodo]'))return metodo();
+  const l=e.target.closest('a[data-czo]');if(l){czNota(l.dataset.czo,l.dataset.czn,l.dataset.czs);return}
+  const z=e.target.closest('[data-cz]');if(z)return czAzione(z.dataset.cz,z);
+  const zp=e.target.closest('[data-czp]');if(zp){czPer=+zp.dataset.czp;return comfort()}
+  if(e.target.closest('[data-comfort]'))return comfort();
+  const o=e.target.closest('[data-open]');if(o)return sources(o.dataset.open);
+  const b=e.target.closest('[data-send]');if(b)send(b)});
+$('#czBtn').addEventListener('click',comfort);
 $('#infoBtn').addEventListener('click',about);veil.addEventListener('click',closeSheet);$('#shClose').addEventListener('click',closeSheet);$('#shX').addEventListener('click',closeSheet);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')return closeSheet();if(sheet.classList.contains('on'))return;
   if(e.key==='ArrowDown'){e.preventDefault();feed.scrollBy({top:feed.clientHeight,behavior:'smooth'})}
