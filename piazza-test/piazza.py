@@ -643,8 +643,11 @@ def _persona_coincide(page_title, query, titolo_notizia):
     if pt != qn:
         return False
     if titolo_notizia:
+        # i titoli citano quasi sempre solo il cognome ("Meloni al Senato"): basta quello
         tn = senza_accenti(titolo_notizia.lower())
-        return bool(re.search(rf"\b{re.escape(pt)}\b", tn))
+        cognome = pt.split()[-1]
+        return bool(re.search(rf"\b{re.escape(pt)}\b", tn) or
+                    (len(cognome) >= 4 and re.search(rf"\b{re.escape(cognome)}\b", tn)))
     return True
 
 
