@@ -1,4 +1,4 @@
-Controllo del 11/12/2026 00:53
+Controllo del 11/12/2026 00:55
 
 OK   ANSA                     it   19 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   44 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml

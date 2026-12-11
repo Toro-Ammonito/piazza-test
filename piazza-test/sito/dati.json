@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796950357.9643369,
+ "aggiornato": 1796950524.7849722,
  "fonti_attive": 13,
  "fonti_totali": 20,
  "ai": "gemini-4-hydrogen (Gemini API)",
@@ -9,7 +9,7 @@
    "sez": "it",
    "n": 4,
    "prima": 1796890546.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -41,7 +41,7 @@
      "base": "Stima interna",
      "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
      "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -63,7 +63,7 @@
    "sez": "it",
    "n": 4,
    "prima": 1796820960.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -95,7 +95,7 @@
      "base": "Stima interna",
      "titolo": "Crans-Montana, Mattarella riceve superstiti e familiari",
      "link": "https://tg24.sky.it/politica/video/2026/12/09/crans-montana-mattarella-1146380",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -117,7 +117,7 @@
    "sez": "it",
    "n": 4,
    "prima": 1796856131.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -149,7 +149,7 @@
      "base": "Stima interna",
      "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
      "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -165,7 +165,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796883600.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -181,7 +181,7 @@
      "base": "Stima interna",
      "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -196,7 +196,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796909187.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Domani",
@@ -220,7 +220,7 @@
      "base": "Stima interna",
      "titolo": "Consiglio europeo, Le comunicazioni di Meloni alla Camera",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/consiglio-europeo-le-comunicazioni-di-meloni-alla-camera-1146531",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -241,7 +241,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796891119.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Domani",
@@ -265,7 +265,7 @@
      "base": "Stima interna",
      "titolo": "Meloni: no sostegno a Kiev come voce strutturale bilancio Ue",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-no-sostegno-a-kiev-come-voce-strutturale-bilancio-ue-1146491",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -286,7 +286,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796841508.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Open",
@@ -302,7 +302,7 @@
      "base": "Stima interna",
      "titolo": "Condono edilizio, fuori le aree a rischio idrogeologico",
      "link": "https://tg24.sky.it/politica/video/2026/12/09/condono-edilizio-fuori-le-aree-a-rischio-idrogeologico-1146427",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -323,7 +323,7 @@
    "sez": "it",
    "n": 3,
    "prima": 1796840160.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Il Sole 24 Ore",
@@ -347,7 +347,7 @@
      "base": "Stima interna",
      "titolo": "Mattarella ha firmato due provvedimenti di grazia",
      "link": "https://tg24.sky.it/politica/2026/12/09/quirinale-mattarella-provvedimenti-grazia",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -368,7 +368,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796938543.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Il Fatto Quotidiano",
@@ -384,7 +384,7 @@
      "base": "Stima interna",
      "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
      "link": "https://tg24.sky.it/politica/2026/12/05/meloni-atreju-2026",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -405,7 +405,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796928235.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -421,7 +421,7 @@
      "base": "Stima interna",
      "titolo": "Condono, da silenzio assenso a scadenze: come funzionerebbe",
      "link": "https://tg24.sky.it/politica/video/2026/12/03/condono-come-funzionerebbe-1145012",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -436,7 +436,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796928120.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -452,7 +452,7 @@
      "base": "Stima interna",
      "titolo": "Crans-Montana, nuovo mandato di arresto per Jacques Moretti",
      "link": "https://tg24.sky.it/mondo/2026/12/10/crans-montana-jacques-moretti-mandato-arresto",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -467,7 +467,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796921820.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -483,7 +483,7 @@
      "base": "Stima interna",
      "titolo": "Maldive, allerta per l'arrivo del ciclone Kaani: cosa succede",
      "link": "https://tg24.sky.it/mondo/2026/12/09/ciclone-maldive",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -498,7 +498,7 @@
    "sez": "it",
    "n": 2,
    "prima": 1796857260.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -514,7 +514,7 @@
      "base": "Stima interna",
      "titolo": "Uk, divieto social per i minori under 16 da maggio 2027: cosa cambia",
      "link": "https://tg24.sky.it/mondo/2026/12/09/uk-divieto-social-minori-under-16-2027",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -605,7 +605,7 @@
    "sez": "es",
    "n": 9,
    "prima": 1796826148.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -677,7 +677,7 @@
      "base": "Stima interna",
      "titolo": "Israele, il governo Eisenkot ottiene la fiducia alla Knesset con 58 voti a favore",
      "link": "https://tg24.sky.it/mondo/2026/12/10/israele-governo-eisenkot-voto-fiducia-netanyahu",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -699,7 +699,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796900496.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Il Fatto Quotidiano",
@@ -731,7 +731,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -753,7 +753,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796907164.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -785,7 +785,7 @@
      "base": "Stima interna",
      "titolo": "Dario Amodei è l'uomo dell'anno 2026 per Time",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/dario-amodei-e-luomo-dellanno-2026-per-time-1146626",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "giorno",
@@ -807,7 +807,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796884367.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "AGI",
@@ -823,7 +823,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Iran, Trump: \"Teheran vuole accordo, ma noi ne faremo solo uno che funziona\"",
      "link": "https://tg24.sky.it/mondo/2026/12/10/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -844,7 +844,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796940949.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -860,7 +860,7 @@
      "base": "Stima interna",
      "titolo": "Terremoto in Venezuela di magnitudo 4,3 al largo di Naiguatá",
      "link": "https://tg24.sky.it/mondo/2026/12/10/terremoto-venezuela-oggi",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -875,7 +875,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796907663.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Tgcom24",
@@ -891,7 +891,7 @@
      "base": "Stima interna",
      "titolo": "Sri Lanka il ciclone “gemello” Kaani si intensifica",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/maldive-ciclone-kaani-1146563",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -906,7 +906,7 @@
    "sez": "es",
    "n": 4,
    "prima": 1796887245.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Domani",
@@ -938,7 +938,7 @@
      "base": "Stima interna",
      "titolo": "Putin: Russia sta avanzando, obiettivo conquista Donetsk",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/putin-russia-sta-avanzando-obiettivo-conquista-donetsk-1146596",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -959,7 +959,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796863143.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -983,7 +983,7 @@
      "base": "Stima interna",
      "titolo": "Colombia, attacco con drone all'elicottero del presidente De la Espriella: morta una donna",
      "link": "https://tg24.sky.it/mondo/2026/12/10/colombia-attacco-drone-presidente-morta",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1004,7 +1004,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796931818.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "ANSA",
@@ -1020,7 +1020,7 @@
      "base": "Stima interna",
      "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1035,7 +1035,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796861667.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -1051,7 +1051,7 @@
      "base": "Stima interna",
      "titolo": "Nvidia riduce stipendio di Huang a un dollaro e lo priva di incentivi",
      "link": "https://tg24.sky.it/mondo/2026/12/10/nvidia-taglia-stipendio-huang",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1072,7 +1072,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796894100.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -1088,7 +1088,7 @@
      "base": "Stima interna",
      "titolo": "La Fed alza i tassi, Trump: distruggono l'economia",
      "link": "https://tg24.sky.it/mondo/video/2026/12/10/la-fed-alza-i-tassi-trump-distruggono-leconomia-1146472",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1103,7 +1103,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796946781.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -1119,7 +1119,7 @@
      "base": "Stima interna",
      "titolo": "Israele, al via governo di Eisenkot: oggi voto di fiducia. Netanyahu all'opposizione",
      "link": "https://tg24.sky.it/mondo/2026/12/09/israele-nuovo-governo-eisenkot-knesset-fiducia-news",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1140,7 +1140,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796839742.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "la Repubblica",
@@ -1164,7 +1164,7 @@
      "base": "Stima interna",
      "titolo": "Guerra Ucraina, Axios: direttore Fbi Patel in visita riservata a Mosca",
      "link": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1185,7 +1185,7 @@
    "sez": "es",
    "n": 2,
    "prima": 1796866740.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "AGI",
@@ -1201,7 +1201,7 @@
      "base": "Stima interna",
      "titolo": "Lady D, il Revenge Dress diventato leggenda venduto a prezzo record",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/lady-d-il-revenge-dress-diventato-leggenda-venduto-a-prezzo-record-1146435",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
@@ -1222,7 +1222,7 @@
    "sez": "es",
    "n": 3,
    "prima": 1796843603.0,
-   "ultima": 1796950357.9643369,
+   "ultima": 1796950524.7849722,
    "fonti": [
     {
      "nome": "Domani",
@@ -1246,7 +1246,7 @@
      "base": "Stima interna",
      "titolo": "Weidel (Afd): \"Olocausto strumentalizzato contro di noi\"",
      "link": "https://tg24.sky.it/mondo/video/2026/12/09/weidel-afd-olocausto-1146322",
-     "quando": 1796950357.9643369
+     "quando": 1796950524.7849722
     }
    ],
    "blocco": "ultimora",
