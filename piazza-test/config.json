@@ -3,7 +3,8 @@
  "porta": 8000,
  "minuti_tra_aggiornamenti": 180,
  "ore_finestra": 36,
- "min_fonti_ultimora": 2,
+ "max_articoli_per_fonte": 30,
+ "min_fonti_ultimora": 3,
  "max_ultimora": 12,
  "link_feedback": "",
  "ai": {
