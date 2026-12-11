@@ -1865,7 +1865,8 @@ def aggiorna(cfg, scrivi_stato=True):
             if q < limite:
                 continue
             articoli.append({**a, "quando": q, "sez": r["sez"], "fonte": f["id"], "nome": f["nome"],
-                             "orientamento": f.get("orientamento", "c"), "base": f.get("base", "Stima interna")})
+                             "orientamento": f.get("orientamento", "c"), "base": f.get("base", "Stima interna"),
+                             "proprieta": f.get("proprieta", "")})
 
     fonti_miste = {fid for fid, m in url_per_fonte.items() if m.get("it") and m.get("it") == m.get("es")}
 
@@ -1909,6 +1910,7 @@ def aggiorna(cfg, scrivi_stato=True):
         notizie.append({
             "id": gid, "sez": sez, "n": len(voci), "prima": prima, "ultima": max(a["quando"] for a in g),
             "fonti": [{"nome": v["nome"], "orientamento": v["orientamento"], "base": v["base"],
+                       "proprieta": v.get("proprieta", ""),
                        "titolo": taglia(v["titolo"], 160), "link": v["link"], "quando": v["quando"],
                        "descr": v["descr"]} for v in voci],
         })
@@ -2083,6 +2085,8 @@ def aggiorna(cfg, scrivi_stato=True):
         "fonti_totali": len(fonti),
         "copertura": copertura,
         "link_feedback": str(cfg.get("link_feedback", "") or "").strip(),
+        "testate": [{"nome": f["nome"], "orientamento": f.get("orientamento", "c"), "base": f.get("base", ""),
+                     "proprieta": f.get("proprieta", ""), "attiva": f["id"] in attive} for f in fonti],
         "ai": ai.nome(),
         "notizie": scelte,
     }
