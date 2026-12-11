@@ -1,0 +1,42 @@
+Controllo del 11/12/2026 00:57
+
+OK   ANSA                     it   19 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     es   45 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
+OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
+NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
+OK   Corriere della Sera      es    4 articoli  https://xml2.corriereobjects.it/rss/esteri.xml
+OK   Open                     it   12 articoli  https://www.open.online/c/politica/feed/
+NO   Open                     es  https://www.open.online/c/esteri/feed/: HTTPError HTTP Error 404: Not Found; https://www.open.online/c/esteri/: HTTPError HTTP Error 404: Not Found
+OK   Sky TG24                 it  100 articoli  https://tg24.sky.it/rss/tg24_politica.xml
+OK   Sky TG24                 es  100 articoli  https://tg24.sky.it/rss/tg24_mondo.xml
+NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/attualita: nessun feed trovato nella pagina
+NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
+OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
+OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
+OK   La Stampa                it   59 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                es   59 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   Il Fatto Quotidiano      it   25 articoli  https://www.ilfattoquotidiano.it/feed/
+OK   Il Fatto Quotidiano      es   25 articoli  https://www.ilfattoquotidiano.it/feed/
+OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
+OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
+OK   Fanpage                  it   40 articoli  https://www.fanpage.it/politica/feed/
+OK   Fanpage                  es   40 articoli  https://www.fanpage.it/esteri/feed/
+OK   Domani                   it  100 articoli  https://www.editorialedomani.it/rss
+OK   Domani                   es  100 articoli  https://www.editorialedomani.it/rss
+NO   il manifesto             it  https://ilmanifesto.it/sezioni/politica/feed: HTTPError HTTP Error 404: Not Found; https://ilmanifesto.it/sezioni/politica: nessun feed trovato nella pagina
+NO   il manifesto             es  https://ilmanifesto.it/sezioni/internazionale/feed: HTTPError HTTP Error 404: Not Found; https://ilmanifesto.it/sezioni/internazionale: nessun feed trovato nella pagina
+OK   Il Sole 24 Ore           it   37 articoli  https://www.ilsole24ore.com/rss/italia--politica.xml
+OK   Il Sole 24 Ore           es   10 articoli  https://www.ilsole24ore.com/rss/mondo.xml
+NO   il Giornale              it  https://www.ilgiornale.it/feed/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/sezioni/politica.html: HTTPError HTTP Error 404: Not Found
+NO   il Giornale              es  https://www.ilgiornale.it/feed/esteri.xml: HTTPError HTTP Error 404: Not Found; https://www.ilgiornale.it/sezioni/esteri.html: nessun feed trovato nella pagina
+OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/rss/politica.xml
+OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
+NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
+NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
+NO   Il Tempo                 it  https://www.iltempo.it/rss/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.iltempo.it/politica/: nessun feed trovato nella pagina
+NO   Il Tempo                 es  https://www.iltempo.it/rss/esteri.xml: HTTPError HTTP Error 404: Not Found; https://www.iltempo.it/esteri/: nessun feed trovato nella pagina
+NO   Libero                   it  https://www.liberoquotidiano.it/rss/politica.xml: HTTPError HTTP Error 404: Not Found; https://www.liberoquotidiano.it/news/politica/: HTTPError HTTP Error 404: Not Found
+NO   Libero                   es  https://www.liberoquotidiano.it/rss/esteri.xml: HTTPError HTTP Error 404: Not Found; https://www.liberoquotidiano.it/news/esteri/: HTTPError HTTP Error 404: Not Found
+OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
+OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss

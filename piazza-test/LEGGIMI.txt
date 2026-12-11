@@ -1,0 +1,88 @@
+PIAZZA - VERSIONE DI PROVA
+==========================
+
+Gira sul vostro computer, gratis. Ogni 15 minuti legge le notizie di politica
+da 20 testate, le raggruppa per notizia e le mette nella pagina.
+
+
+1. COSA SERVE
+-------------
+- Python 3.9 o più recente (gratis da python.org).
+  Su Windows, durante l'installazione spuntate "Add Python to PATH".
+- Il computer acceso e collegato a internet, con la sospensione automatica disattivata.
+- Niente altro: non serve installare librerie.
+
+
+2. AVVIO
+--------
+1. Scompattate la cartella dove volete (es. Documenti/piazza-test).
+2. Prima di tutto controllate quali giornali si leggono davvero:
+      Windows:      aprite il Prompt dei comandi nella cartella e scrivete   python piazza.py --test-fonti
+      Mac/Linux:    nel Terminale, nella cartella:                          python3 piazza.py --test-fonti
+   Le righe "OK" funzionano, le righe "NO" no (vedi punto 5).
+3. Avviate Piazza:
+      Windows:      doppio clic su avvia-windows.bat
+      Mac/Linux:    ./avvia-mac-linux.sh
+4. Aprite nel browser:  http://localhost:8000
+   Al primo avvio servono un paio di minuti per raccogliere le notizie.
+5. Lasciate aperta la finestra nera: se la chiudete, Piazza si ferma.
+
+
+3. AI LOCALE (FACOLTATIVA)
+--------------------------
+Se sul computer gira Ollama (porta 11434) o LM Studio con il server acceso (porta 1234),
+Piazza li trova da sola e fa scrivere all'AI un titolo e un riassunto neutrali per ogni notizia.
+Senza AI funziona lo stesso: usa il titolo di un'agenzia (ANSA, AGI...).
+Per scegliere il modello o un altro indirizzo: modificate "ai" in config.json.
+Un modello da 7-8 miliardi di parametri basta. Le risposte vengono salvate, quindi
+ogni notizia viene riassunta una volta sola.
+
+
+4. FARLA VEDERE AGLI AMICI
+--------------------------
+Modo più semplice, gratis e senza account: Cloudflare Tunnel.
+1. Installate cloudflared:
+      Windows:  winget install --id Cloudflare.cloudflared
+      Mac:      brew install cloudflared
+      (oppure scaricatelo dal sito di Cloudflare)
+2. Con Piazza accesa, in un'altra finestra:
+      cloudflared tunnel --url http://localhost:8000
+3. Dopo qualche secondo compare un indirizzo tipo https://parole-a-caso.trycloudflare.com
+   Mandatelo agli amici: si apre dal telefono.
+
+Da sapere:
+- Chiunque abbia il link vede la pagina: mandatelo solo alle persone della prova.
+- Il link cambia ogni volta che riavviate cloudflared.
+- Il computer non apre porte verso internet e la pagina mostra solo la cartella "sito".
+  Gli altri file (codice, feedback) non sono raggiungibili.
+- Se vi basta usarla in casa, sulla stessa Wi-Fi: avviate con  python piazza.py --rete
+  e dal telefono aprite  http://IP-DEL-COMPUTER:8000
+
+
+5. SE UN GIORNALE NON SI LEGGE
+------------------------------
+Gli indirizzi dei feed in fonti.json sono da verificare: i giornali li cambiano spesso.
+- stato_fonti.txt dice, a ogni giro, quali testate vanno e quali no.
+- Per sistemarne una: cercate sul sito del giornale "RSS" e copiate l'indirizzo
+  del feed della sezione politica (o esteri) in fonti.json, al posto di quello vecchio.
+- L'orientamento di ogni testata in fonti.json viene dal foglio "Piazza - Orientamento delle testate".
+
+
+6. FEEDBACK
+-----------
+Nella pagina c'è un riquadro "Qualcosa non va? Scrivici" (tasto ? in alto o dentro ogni notizia).
+I messaggi finiscono nel file feedback.jsonl, uno per riga.
+
+
+7. FILE
+-------
+piazza.py          il programma
+fonti.json         le testate, i loro feed e l'orientamento
+config.json        ogni quanto aggiornare, quante notizie, AI locale
+sito/index.html    la pagina
+sito/dati.json     le notizie del momento (si crea da solo)
+stato_fonti.txt    quali feed funzionano (si crea da solo)
+feedback.jsonl     i feedback degli amici (si crea da solo)
+cache_ai.json      i riassunti già fatti dall'AI (si crea da solo)
+
+Per fermare tutto: Ctrl+C nella finestra nera.

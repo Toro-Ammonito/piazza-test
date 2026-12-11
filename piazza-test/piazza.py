@@ -1,0 +1,889 @@
+#!/usr/bin/env python3
+"""
+Piazza - versione di prova.
+
+Cosa fa:
+  1. ogni tot minuti legge i feed RSS delle testate elencate in fonti.json
+  2. raggruppa gli articoli che parlano della stessa notizia
+  3. (facoltativo) chiede a un'AI locale (Ollama o LM Studio) un titolo e un riassunto neutrali
+  4. scrive sito/dati.json e serve la pagina su http://localhost:8000
+
+Usa solo la libreria standard di Python (3.9 o più recente): non serve installare niente.
+
+Comandi:
+  python piazza.py                avvia tutto (aggiornamento + pagina)
+  python piazza.py --test-fonti   controlla quali feed funzionano e esce
+  python piazza.py --una-volta    aggiorna una volta i dati e esce
+  python piazza.py --rete         rende la pagina visibile anche agli altri dispositivi di casa
+"""
+import argparse
+import hashlib
+import html
+import json
+import math
+import os
+import re
+import sys
+import threading
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import urljoin
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+SITO = os.path.join(BASE, "sito")
+DATI = os.path.join(SITO, "dati.json")
+CACHE_AI = os.path.join(BASE, "cache_ai.json")
+FEEDBACK = os.path.join(BASE, "feedback.jsonl")
+STATO = os.path.join(BASE, "stato_fonti.txt")
+UA = "Mozilla/5.0 (compatible; PiazzaTest/0.1; lettore RSS per uso privato)"
+
+CONFIG_PREDEFINITA = {
+    "porta": 8000,
+    "minuti_tra_aggiornamenti": 15,
+    "ore_finestra": 36,
+    "min_fonti_ultimora": 2,
+    "max_ultimora": 12,
+    "ai": {
+        "tipo": "auto",
+        "url": "",
+        "modello": "",
+        "modello_fallback": "gemini-3.5-flash-lite",
+        "api_key": "",
+        "thinking_level": "LOW",
+        "batch_size": 15,
+        "pausa_secondi": 13,
+        "max_chiamate_per_giro": 30,
+    },
+}
+
+TEMI = ["europa", "parlamento", "ucraina", "manovra", "partiti", "sondaggi",
+        "russia", "israele", "digitale", "giustizia", "esteri", "altro"]
+
+PAROLE_TEMA = {
+    "sondaggi": ["sondagg", "intenzioni di voto", "swg", "ipsos", "youtrend"],
+    "manovra": ["manovra", "legge di bilancio", "tasse", "irpef", "pension", "condono", "emendament", "bollett"],
+    "ucraina": ["ucrain", "kiev", "kyiv", "zelensk"],
+    "russia": ["putin", "mosca", "cremlino", "russ"],
+    "israele": ["israel", "gaza", "netanyahu", "hamas", "cisgiordania", "eisenkot"],
+    "europa": [" ue ", "ue,", "bruxelles", "europe", "von der leyen", "consiglio europeo", "commissione europea"],
+    "giustizia": ["magistrat", "procura", "giustizia", "nordio", "tribunale", "indagat", "csm"],
+    "partiti": ["pd ", "fdi", "lega ", "m5s", "forza italia", "schlein", "conte", "salvini", "tajani",
+                "congresso", "primarie", "atreju", "campo largo", "partito"],
+    "parlamento": ["senato", "camera", "aula", "parlament", "decreto", "fiducia", "legge"],
+    "digitale": ["digitale", "intelligenza artificiale", " ai ", "tech", "social"],
+}
+
+STOP = set("""
+a ad agli ai al alla alle allo anche ancora avere aveva ben che chi ci come con contro cosa così cui da dal dalla
+dalle dallo degli dei del della delle dello dentro dopo dove e ecco ed era essere fa fra gli ha hanno ho i il in
+infatti io la le lei lo loro lui ma mai me mentre mi molto ne nei nel nella nelle nello noi non nostro o oggi ieri
+domani ora per perché però più poi può quale quando quanto quello questa queste questi questo qui se sei senza
+si sia siamo sono sta stato su sua sue sui sul sulla sulle suo tra tre tu tutti tutto un una uno vi voi già solo
+sempre ultime ultima ultimo notizie news live diretta video foto ore anni anno dice detto dopo prima nuovo nuova
+cosa fare fatto fino verso altro altri altra italia italiano italiana italiani governo politica premier presidente
+ministro aggiornamenti oggi bene male due quattro cinque sei mila milioni miliardi euro
+""".split())
+
+
+# ------------------------------------------------------------------ utilità
+
+def ora():
+    return time.time()
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+def carica_json(percorso, predefinito):
+    try:
+        with open(percorso, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return predefinito
+
+
+def salva_json(percorso, dati):
+    tmp = percorso + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(dati, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, percorso)
+
+
+def carica_config():
+    cfg = json.loads(json.dumps(CONFIG_PREDEFINITA))
+    utente = carica_json(os.path.join(BASE, "config.json"), {})
+    for k, v in utente.items():
+        if isinstance(v, dict) and isinstance(cfg.get(k), dict):
+            cfg[k].update(v)
+        elif not k.startswith("_"):
+            cfg[k] = v
+    return cfg
+
+
+def scarica(url, timeout=20, max_byte=4_000_000):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, text/html;q=0.7, */*;q=0.5",
+        "Accept-Language": "it-IT,it;q=0.9",
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(max_byte), r.headers.get_content_charset()
+
+
+def pulisci(testo):
+    testo = re.sub(r"<[^>]+>", " ", testo or "")
+    testo = html.unescape(testo)
+    return re.sub(r"\s+", " ", testo).strip()
+
+
+def taglia(testo, n):
+    testo = testo or ""
+    return testo if len(testo) <= n else testo[: n - 1].rsplit(" ", 1)[0] + "…"
+
+
+# ------------------------------------------------------------------ lettura feed
+
+def _nome(tag):
+    return tag.rsplit("}", 1)[-1].lower() if isinstance(tag, str) else ""
+
+
+def _data(s):
+    s = (s or "").strip()
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        return d.timestamp()
+    except (TypeError, ValueError, IndexError):
+        pass
+    try:
+        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.astimezone()
+        return d.timestamp()
+    except ValueError:
+        return None
+
+
+def leggi_feed(byte):
+    try:
+        radice = ET.fromstring(byte)
+    except ET.ParseError:
+        m = re.search(rb'encoding=["\']([\w.-]+)', byte[:300])
+        enc = m.group(1).decode("ascii", "ignore") if m else "utf-8"
+        try:
+            t = byte.decode(enc, "replace")
+        except LookupError:
+            t = byte.decode("utf-8", "replace")
+        t = re.sub(r"^\s*<\?xml[^>]*\?>", "", t)
+        t = re.sub(r"<!DOCTYPE[^>]*>", "", t, flags=re.I)
+        t = re.sub(r"&(?!(amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", t)
+        radice = ET.fromstring(t.encode("utf-8"))
+
+    articoli = []
+    for el in radice.iter():
+        tipo = _nome(el.tag)
+        if tipo not in ("item", "entry"):
+            continue
+        titolo = link = descr = ""
+        quando = None
+        for f in el:
+            n = _nome(f.tag)
+            if n == "title":
+                titolo = pulisci("".join(f.itertext()))
+            elif n == "link":
+                href = f.get("href")
+                rel = f.get("rel", "alternate")
+                if href and rel == "alternate":
+                    link = href.strip()
+                elif not href and (f.text or "").strip():
+                    link = f.text.strip()
+            elif n in ("description", "summary") and not descr:
+                descr = pulisci("".join(f.itertext()))
+            elif n == "encoded" and not descr:
+                descr = pulisci("".join(f.itertext()))
+            elif n in ("pubdate", "published", "updated", "date") and quando is None:
+                quando = _data(f.text)
+            elif n == "guid" and not link and (f.text or "").startswith("http"):
+                link = f.text.strip()
+        if titolo and link.startswith("http"):
+            articoli.append({"titolo": titolo, "link": link, "descr": taglia(descr, 400), "quando": quando})
+    return articoli
+
+
+def scopri_feed(pagina):
+    byte, cs = scarica(pagina)
+    t = byte.decode(cs or "utf-8", "replace")
+    for m in re.finditer(r"<link\b[^>]*>", t, re.I):
+        tag = m.group(0)
+        if re.search(r"application/(rss|atom)\+xml", tag, re.I):
+            h = re.search(r'href=["\']([^"\']+)', tag, re.I)
+            if h:
+                return urljoin(pagina, html.unescape(h.group(1)))
+    return None
+
+
+def leggi_fonte(fonte, sez):
+    """Prova gli indirizzi in ordine; se nessuno va, cerca il feed nella pagina della sezione."""
+    errori = []
+    candidati = list(fonte.get("feed", {}).get(sez, []))
+    pagina = fonte.get("pagine", {}).get(sez)
+    provati = set()
+
+    def prova(url):
+        provati.add(url)
+        byte, _ = scarica(url)
+        art = leggi_feed(byte)
+        if not art:
+            raise ValueError("feed vuoto o non riconosciuto")
+        return art
+
+    for url in candidati:
+        try:
+            return url, prova(url), None
+        except Exception as e:  # noqa: BLE001 - qualsiasi errore di rete o di formato
+            errori.append(f"{url}: {e.__class__.__name__} {str(e)[:80]}")
+    if pagina:
+        try:
+            trovato = scopri_feed(pagina)
+            if trovato and trovato not in provati:
+                return trovato, prova(trovato), None
+            errori.append(f"{pagina}: nessun feed trovato nella pagina")
+        except Exception as e:  # noqa: BLE001
+            errori.append(f"{pagina}: {e.__class__.__name__} {str(e)[:80]}")
+    return None, [], "; ".join(errori) or "nessun indirizzo indicato"
+
+
+def leggi_tutto(fonti):
+    lavori = [(f, s) for f in fonti for s in ("it", "es") if f.get("feed", {}).get(s) or f.get("pagine", {}).get(s)]
+    risultati = []
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for (f, s), (url, art, err) in zip(lavori, pool.map(lambda fs: leggi_fonte(*fs), lavori)):
+            risultati.append({"fonte": f, "sez": s, "url": url, "articoli": art, "errore": err})
+    return risultati
+
+
+# ------------------------------------------------------------------ raggruppamento
+
+def senza_accenti(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
+
+
+def parole(testo):
+    t = senza_accenti(testo.lower())
+    t = re.sub(r"[^a-z0-9 ]+", " ", t)
+    out = set()
+    for w in t.split():
+        if len(w) < 3 or w in STOP or w.isdigit() and len(w) < 4:
+            continue
+        out.add(w[:7])
+    return out
+
+
+def raggruppa(articoli):
+    """Unisce gli articoli che condividono abbastanza parole importanti nel titolo."""
+    if not articoli:
+        return []
+    for a in articoli:
+        a["_p"] = parole(a["titolo"])
+    df = {}
+    for a in articoli:
+        for w in a["_p"]:
+            df[w] = df.get(w, 0) + 1
+    n = len(articoli)
+    peso = {w: math.log((n + 1) / c) + 0.2 for w, c in df.items()}
+
+    tetto = max(8, 0.1 * n)  # parole troppo frequenti non bastano per unire due articoli
+
+    def somiglianza(a, b):
+        comuni = a["_p"] & b["_p"]
+        if sum(1 for w in comuni if df[w] <= tetto) < 2:
+            return 0.0
+        pc = sum(peso[w] for w in comuni)
+        pa = sum(peso[w] for w in a["_p"]) or 1
+        pb = sum(peso[w] for w in b["_p"]) or 1
+        return pc / min(pa, pb)
+
+    gruppi = []
+    for a in sorted(articoli, key=lambda x: -x["quando"]):
+        migliore, valore = None, 0.0
+        for g in gruppi:
+            v = max(somiglianza(a, b) for b in g[:3])  # confronta con i primi articoli del gruppo, evita catene
+            if v > valore:
+                migliore, valore = g, v
+        if migliore is not None and valore >= 0.42:
+            migliore.append(a)
+        else:
+            gruppi.append([a])
+    return gruppi
+
+
+def tema_da_parole(testo, sez):
+    t = " " + senza_accenti(testo.lower()) + " "
+    for tema, chiavi in PAROLE_TEMA.items():
+        if any(senza_accenti(k) in t for k in chiavi):
+            return tema
+    return "esteri" if sez == "es" else "altro"
+
+
+ART = {"europa": "europa", "parlamento": "parlamento", "ucraina": "ucraina", "manovra": "manovra",
+       "partiti": "partiti", "sondaggi": "sondaggi", "russia": "russia", "israele": "israele",
+       "digitale": "digitale", "giustizia": "parlamento", "esteri": "globo"}
+
+
+# ------------------------------------------------------------------ AI (Gemini API o locale)
+
+def _leggi_chiave_gemini(cfg):
+    chiave = os.environ.get("GEMINI_API_KEY", "").strip()
+    if chiave:
+        return chiave
+    chiave = str(cfg.get("api_key", "")).strip()
+    if chiave:
+        return chiave
+    env_path = os.path.join(BASE, ".env")
+    if os.path.isfile(env_path):
+        try:
+            with open(env_path, "r", encoding="utf-8") as f:
+                for riga in f:
+                    s = riga.strip()
+                    if not s or s.startswith("#"):
+                        continue
+                    if s.startswith("GEMINI_API_KEY="):
+                        val = s.split("=", 1)[1].strip()
+                        if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
+                            val = val[1:-1].strip()
+                        if val:
+                            return val
+        except OSError:
+            pass
+    txt_path = os.path.join(BASE, "chiave_gemini.txt")
+    if os.path.isfile(txt_path):
+        try:
+            with open(txt_path, "r", encoding="utf-8") as f:
+                for riga in f:
+                    s = riga.strip()
+                    if s and not s.startswith("#"):
+                        return s
+        except OSError:
+            pass
+    return ""
+
+
+class AI:
+    def __init__(self, cfg):
+        self.cfg = cfg
+        self.tipo = None
+        self.url = None
+        self.modello = None
+        self.api_key = None
+        self.ultima_chiamata = 0.0
+        self.bloccata_quota = False
+        self.cache = carica_json(CACHE_AI, {})
+
+    def _get(self, url):
+        byte, _ = scarica(url, timeout=4)
+        return json.loads(byte.decode("utf-8"))
+
+    def _post(self, url, corpo, timeout=120, headers=None):
+        hdrs = {"Content-Type": "application/json"}
+        if headers:
+            hdrs.update(headers)
+        req = urllib.request.Request(url, data=json.dumps(corpo).encode("utf-8"), headers=hdrs)
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode("utf-8"))
+
+    def prepara(self):
+        tipo = self.cfg.get("tipo", "auto")
+        modello = self.cfg.get("modello", "")
+        self.tipo = None
+        self.api_key = None
+        self.bloccata_quota = False
+        if tipo == "nessuna":
+            return
+        if tipo in ("auto", "gemini"):
+            chiave = _leggi_chiave_gemini(self.cfg)
+            if chiave:
+                self.tipo = "gemini"
+                self.api_key = chiave
+                self.url = (self.cfg.get("url") or "https://generativelanguage.googleapis.com/v1beta").rstrip("/")
+                self.modello = modello or "gemini-4-hydrogen"
+                return
+            if tipo == "gemini":
+                log("AI: chiave Gemini mancante (imposta GEMINI_API_KEY o crea .env)")
+                return
+        if tipo in ("auto", "ollama"):
+            url = self.cfg.get("url") or "http://localhost:11434"
+            try:
+                nomi = [m["name"] for m in self._get(url + "/api/tags").get("models", [])]
+                nomi = [m for m in nomi if "embed" not in m.lower()]
+                if nomi:
+                    self.tipo, self.url = "ollama", url
+                    self.modello = modello if modello in nomi or modello else nomi[0]
+                    return
+            except Exception:  # noqa: BLE001
+                pass
+        if tipo in ("auto", "openai"):
+            url = self.cfg.get("url") if tipo == "openai" and self.cfg.get("url") else "http://localhost:1234"
+            try:
+                nomi = [m["id"] for m in self._get(url + "/v1/models").get("data", [])]
+                nomi = [m for m in nomi if "embed" not in m.lower()]
+                if nomi:
+                    self.tipo, self.url = "openai", url
+                    self.modello = modello or nomi[0]
+                    return
+            except Exception:  # noqa: BLE001
+                pass
+
+    def nome(self):
+        if self.tipo == "gemini":
+            etichetta = "Vertex AI" if "aiplatform.googleapis.com" in (self.url or "") else "Gemini API"
+            return f"{self.modello} ({etichetta})"
+        if self.tipo == "ollama":
+            return f"{self.modello} (Ollama)"
+        if self.tipo == "openai":
+            return f"{self.modello} (server locale)"
+        return None
+
+    def _chiave_cache(self, gruppo_id, voci):
+        return hashlib.sha1((gruppo_id + "|" + "|".join(sorted(v["link"] for v in voci))).encode()).hexdigest()
+
+    def _chiama_gemini(self, prompt, schema):
+        pausa = float(self.cfg.get("pausa_secondi", 13) or 0)
+        if pausa > 0 and self.ultima_chiamata > 0:
+            attesa = pausa - (ora() - self.ultima_chiamata)
+            if attesa > 0:
+                time.sleep(attesa)
+
+        def costruisci_corpo():
+            gen_cfg = {
+                "temperature": 0.2,
+                "responseMimeType": "application/json",
+                "responseSchema": schema,
+            }
+            tl = str(self.cfg.get("thinking_level", "")).strip().upper()
+            if "gemini-4" in self.modello and tl in ("LOW", "MEDIUM", "HIGH", "XHIGH"):
+                gen_cfg["thinkingConfig"] = {"thinkingLevel": tl}
+            return {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen_cfg}
+
+        r = None
+        ha_ritentato = False
+        ha_fatto_fallback = False
+        while True:
+            endpoint = f"{self.url}/models/{self.modello}:generateContent"
+            corpo = costruisci_corpo()
+            try:
+                r = self._post(endpoint, corpo, timeout=120, headers={"x-goog-api-key": self.api_key})
+                self.ultima_chiamata = ora()
+                break
+            except urllib.error.HTTPError as e:
+                self.ultima_chiamata = ora()
+                if e.code == 429:
+                    if not ha_ritentato:
+                        ha_ritentato = True
+                        log(f"AI: limite 429 su {self.modello}, attendo 15s e riprovo")
+                        time.sleep(15)
+                        continue
+                    fallback = str(self.cfg.get("modello_fallback", "")).strip()
+                    if not ha_fatto_fallback and fallback and fallback != self.modello:
+                        ha_fatto_fallback = True
+                        log(f"AI: quota 429 su {self.modello}, passo al fallback {fallback}")
+                        self.modello = fallback
+                        continue
+                    dettaglio = e.read().decode("utf-8", "replace")[:240]
+                    log("AI: quota esaurita (HTTP 429)", dettaglio)
+                    self.bloccata_quota = True
+                    return None
+                dettaglio = e.read().decode("utf-8", "replace")[:240]
+                log("AI: errore HTTP", e.code, dettaglio)
+                if e.code in (401, 403):
+                    self.bloccata_quota = True
+                return None
+            except Exception as e:  # noqa: BLE001
+                log("AI: errore", e.__class__.__name__, str(e)[:120])
+                return None
+
+        parti = (r or {}).get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        testo = "".join(p.get("text", "") for p in parti if not p.get("thought"))
+        m = re.search(r"\{.*\}", testo, re.S)
+        try:
+            return json.loads(m.group(0)) if m else {}
+        except ValueError as e:
+            log("AI: JSON non valido", str(e)[:120])
+            return None
+
+    def _valida_uscita(self, dati):
+        titolo = pulisci(str(dati.get("titolo", "")))
+        riassunto = pulisci(str(dati.get("riassunto", "")))
+        tema = str(dati.get("tema", "")).strip().lower()
+        if not (8 <= len(titolo) <= 140):
+            return None
+        return {"titolo": taglia(titolo, 120), "riassunto": taglia(riassunto, 420),
+                "tema": tema if tema in TEMI else None}
+
+    def scrivi_batch(self, elementi):
+        if not self.tipo or self.bloccata_quota or not elementi:
+            return {}
+        blocchi = []
+        for idx, (_, voci) in enumerate(elementi):
+            righe = "\n".join(f"  - [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 220)}" for v in voci[:6])
+            blocchi.append(f"[{idx}]\n{righe}")
+        prompt = (
+            "Sei la redazione di Piazza, un'app che raccoglie notizie di politica da giornali di ogni orientamento.\n"
+            "Qui sotto ci sono vari blocchi numerati [0], [1], ... ciascuno con titoli e sommari di testate diverse sulla stessa notizia.\n"
+            "Per OGNI blocco scrivi in italiano:\n"
+            "- indice: il numero intero del blocco\n"
+            "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di giudizio, non copiare il titolo di nessuna testata\n"
+            "- riassunto: due frasi brevi e neutrali, con parole tue\n"
+            "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
+            'Rispondi solo con JSON nel formato: {"risultati": [{"indice": 0, "titolo": "...", "riassunto": "...", "tema": "..."}]}\n\n'
+            "Notizie:\n" + "\n\n".join(blocchi)
+        )
+        schema = {
+            "type": "OBJECT",
+            "properties": {
+                "risultati": {
+                    "type": "ARRAY",
+                    "items": {
+                        "type": "OBJECT",
+                        "properties": {
+                            "indice": {"type": "INTEGER"},
+                            "titolo": {"type": "STRING"},
+                            "riassunto": {"type": "STRING"},
+                            "tema": {"type": "STRING", "enum": TEMI},
+                        },
+                        "required": ["indice", "titolo", "riassunto", "tema"],
+                    },
+                }
+            },
+            "required": ["risultati"],
+        }
+        dati = self._chiama_gemini(prompt, schema)
+        if not isinstance(dati, dict):
+            return {}
+        salvati = {}
+        for item in dati.get("risultati", []):
+            if not isinstance(item, dict):
+                continue
+            try:
+                idx = int(item.get("indice"))
+            except (TypeError, ValueError):
+                continue
+            if not (0 <= idx < len(elementi)):
+                continue
+            uscita = self._valida_uscita(item)
+            if not uscita:
+                continue
+            gid, voci = elementi[idx]
+            chiave = self._chiave_cache(gid, voci)
+            self.cache[chiave] = uscita
+            salvati[chiave] = uscita
+        return salvati
+
+    def scrivi(self, gruppo_id, voci):
+        if not self.tipo:
+            return None
+        chiave = self._chiave_cache(gruppo_id, voci)
+        if chiave in self.cache:
+            return self.cache[chiave]
+        if self.bloccata_quota:
+            return None
+        righe = "\n".join(f"- [{v['nome']}] {v['titolo']} — {taglia(v['descr'], 280)}" for v in voci[:8])
+        prompt = (
+            "Sei la redazione di Piazza, un'app che raccoglie notizie di politica da giornali di ogni orientamento.\n"
+            "Qui sotto ci sono titoli e sommari di articoli di testate diverse sulla stessa notizia.\n"
+            "Scrivi in italiano:\n"
+            "- titolo: massimo 90 caratteri, neutrale, solo fatti su cui le fonti concordano, niente aggettivi di "
+            "giudizio, non copiare il titolo di nessuna testata\n"
+            "- riassunto: due frasi brevi e neutrali, con parole tue\n"
+            "- tema: una sola parola fra " + ", ".join(TEMI) + "\n"
+            'Rispondi solo con JSON: {"titolo": "...", "riassunto": "...", "tema": "..."}\n\nArticoli:\n' + righe
+        )
+        if self.tipo == "gemini":
+            schema = {
+                "type": "OBJECT",
+                "properties": {
+                    "titolo": {"type": "STRING"},
+                    "riassunto": {"type": "STRING"},
+                    "tema": {"type": "STRING", "enum": TEMI},
+                },
+                "required": ["titolo", "riassunto", "tema"],
+            }
+            dati = self._chiama_gemini(prompt, schema)
+            if not isinstance(dati, dict):
+                return None
+            uscita = self._valida_uscita(dati)
+            if not uscita:
+                return None
+            self.cache[chiave] = uscita
+            return uscita
+        try:
+            if self.tipo == "ollama":
+                r = self._post(self.url + "/api/generate", {"model": self.modello, "prompt": prompt, "stream": False,
+                                                           "format": "json", "options": {"temperature": 0.2}})
+                testo = r.get("response", "")
+            else:
+                r = self._post(self.url + "/v1/chat/completions", {"model": self.modello, "temperature": 0.2,
+                                                                  "messages": [{"role": "user", "content": prompt}]})
+                testo = r["choices"][0]["message"]["content"]
+            m = re.search(r"\{.*\}", testo, re.S)
+            dati = json.loads(m.group(0)) if m else {}
+            uscita = self._valida_uscita(dati)
+            if not uscita:
+                return None
+            self.cache[chiave] = uscita
+            return uscita
+        except urllib.error.HTTPError as e:
+            dettaglio = e.read().decode("utf-8", "replace")[:240]
+            log("AI: errore HTTP", e.code, dettaglio)
+            if e.code in (401, 403):
+                self.bloccata_quota = True
+            return None
+        except Exception as e:  # noqa: BLE001
+            log("AI: errore", e.__class__.__name__, str(e)[:120])
+            return None
+
+    def salva(self):
+        if len(self.cache) > 3000:
+            self.cache = dict(list(self.cache.items())[-2000:])
+        salva_json(CACHE_AI, self.cache)
+
+
+# ------------------------------------------------------------------ un giro di aggiornamento
+
+def aggiorna(cfg, scrivi_stato=True):
+    fonti = carica_json(os.path.join(BASE, "fonti.json"), {}).get("fonti", [])
+    if not fonti:
+        log("fonti.json mancante o vuoto")
+        return
+    t0 = ora()
+    risultati = leggi_tutto(fonti)
+    adesso = ora()
+    limite = adesso - cfg["ore_finestra"] * 3600
+
+    articoli, righe_stato, attive = [], [], set()
+    for r in risultati:
+        f = r["fonte"]
+        if r["url"]:
+            attive.add(f["id"])
+            righe_stato.append(f"OK   {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}")
+        else:
+            righe_stato.append(f"NO   {f['nome']:<24} {r['sez']}  {r['errore']}")
+        for a in r["articoli"]:
+            q = a["quando"] or adesso
+            if q > adesso + 3600:
+                q = adesso
+            if q < limite:
+                continue
+            articoli.append({**a, "quando": q, "sez": r["sez"], "fonte": f["id"], "nome": f["nome"],
+                             "orientamento": f.get("orientamento", "c"), "base": f.get("base", "Stima interna")})
+
+    # stessa testata, stesso link: tienine uno
+    visti, unici = set(), []
+    for a in sorted(articoli, key=lambda x: -x["quando"]):
+        k = a["link"].split("?")[0]
+        if k not in visti:
+            visti.add(k)
+            unici.append(a)
+
+    notizie = []
+    for g in raggruppa(unici):
+        per_fonte = {}
+        for a in sorted(g, key=lambda x: -x["quando"]):
+            per_fonte.setdefault(a["fonte"], a)
+        voci = sorted(per_fonte.values(), key=lambda x: x["quando"])
+        sez_it = sum(1 for a in g if a["sez"] == "it")
+        sez = "it" if sez_it * 2 >= len(g) else "es"
+        prima = min(a["quando"] for a in g)
+        gid = hashlib.sha1(voci[0]["link"].encode()).hexdigest()[:12]
+        notizie.append({
+            "id": gid, "sez": sez, "n": len(voci), "prima": prima, "ultima": max(a["quando"] for a in g),
+            "fonti": [{"nome": v["nome"], "orientamento": v["orientamento"], "base": v["base"],
+                       "titolo": taglia(v["titolo"], 160), "link": v["link"], "quando": v["quando"],
+                       "descr": v["descr"]} for v in voci],
+        })
+
+    # scelta: le 3 del giorno + ultim'ora, per sezione
+    scelte = []
+    for sez in ("it", "es"):
+        cand = [x for x in notizie if x["sez"] == sez and x["ultima"] >= adesso - 24 * 3600]
+        cand.sort(key=lambda x: (-x["n"], -x["ultima"]))
+        giorno = cand[:3]
+        ids = {x["id"] for x in giorno}
+        resto = [x for x in notizie if x["sez"] == sez and x["id"] not in ids
+                 and x["ultima"] >= adesso - 12 * 3600 and x["n"] >= cfg["min_fonti_ultimora"]]
+        resto.sort(key=lambda x: -x["ultima"])
+        for i, x in enumerate(giorno):
+            scelte.append({**x, "blocco": "giorno", "pos": i + 1})
+        for x in resto[: cfg["max_ultimora"]]:
+            scelte.append({**x, "blocco": "ultimora"})
+
+    ai = AI(cfg["ai"])
+    ai.prepara()
+    if ai.tipo == "gemini":
+        max_notizie = int(cfg["ai"].get("max_chiamate_per_giro", 30))
+        batch_size = max(1, int(cfg["ai"].get("batch_size", 15)))
+        da_fare = []
+        for x in scelte:
+            chiave = ai._chiave_cache(x["id"], x["fonti"])
+            if chiave not in ai.cache:
+                da_fare.append((x["id"], x["fonti"]))
+            if len(da_fare) >= max_notizie:
+                break
+        for i in range(0, len(da_fare), batch_size):
+            if ai.bloccata_quota:
+                break
+            ai.scrivi_batch(da_fare[i:i + batch_size])
+
+    chiamate = 0
+    for x in scelte:
+        testo_tutto = " ".join(v["titolo"] + " " + v["descr"] for v in x["fonti"])
+        scritto = None
+        if ai.tipo == "gemini":
+            scritto = ai.cache.get(ai._chiave_cache(x["id"], x["fonti"]))
+        elif ai.tipo and chiamate < cfg["ai"].get("max_chiamate_per_giro", 20):
+            prima_in_cache = len(ai.cache)
+            scritto = ai.scrivi(x["id"], x["fonti"])
+            if len(ai.cache) != prima_in_cache or scritto is None:
+                chiamate += 1
+        if scritto:
+            x["titolo"], x["riassunto"], x["titolo_di"] = scritto["titolo"], scritto["riassunto"], None
+            x["tema"] = scritto["tema"] or tema_da_parole(testo_tutto, x["sez"])
+        else:
+            agenzia = next((v for v in x["fonti"] if v["nome"] in ("ANSA", "AGI", "Adnkronos", "LaPresse")), x["fonti"][0])
+            x["titolo"], x["riassunto"], x["titolo_di"] = agenzia["titolo"], "", agenzia["nome"]
+            x["tema"] = tema_da_parole(testo_tutto, x["sez"])
+        x["art"] = ART.get(x["tema"], "globo" if x["sez"] == "es" else "parlamento")
+        for v in x["fonti"]:
+            v.pop("descr", None)
+    if ai.tipo:
+        ai.salva()
+
+    dati = {
+        "aggiornato": adesso,
+        "fonti_attive": len(attive),
+        "fonti_totali": len(fonti),
+        "ai": ai.nome(),
+        "notizie": scelte,
+    }
+    salva_json(DATI, dati)
+    if scrivi_stato:
+        with open(STATO, "w", encoding="utf-8") as f:
+            f.write(f"Controllo del {time.strftime('%d/%m/%Y %H:%M')}\n\n" + "\n".join(righe_stato) + "\n")
+    log(f"aggiornato: {len(unici)} articoli, {len(scelte)} notizie in pagina, "
+        f"{len(attive)}/{len(fonti)} testate attive, AI: {ai.nome() or 'nessuna'} ({ora() - t0:.0f}s)")
+
+
+def ciclo(cfg):
+    while True:
+        try:
+            aggiorna(cfg)
+        except Exception as e:  # noqa: BLE001 - il ciclo non deve mai fermarsi
+            log("errore durante l'aggiornamento:", e.__class__.__name__, e)
+        time.sleep(max(5, cfg["minuti_tra_aggiornamenti"]) * 60)
+
+
+# ------------------------------------------------------------------ pagina e feedback
+
+class Gestore(SimpleHTTPRequestHandler):
+    invii = {}
+    blocco = threading.Lock()
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, directory=SITO, **k)
+
+    def log_message(self, *a):
+        pass
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Referrer-Policy", "no-referrer")
+        super().end_headers()
+
+    def list_directory(self, path):
+        self.send_error(404)
+        return None
+
+    def do_POST(self):
+        if self.path != "/feedback":
+            return self.send_error(404)
+        try:
+            n = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            n = 0
+        if n <= 0 or n > 5000:
+            return self.send_error(413)
+        chi = self.headers.get("CF-Connecting-IP") or self.client_address[0]
+        adesso = ora()
+        with self.blocco:
+            recenti = [t for t in self.invii.get(chi, []) if adesso - t < 600]
+            if len(recenti) >= 10:
+                return self.send_error(429)
+            self.invii[chi] = recenti + [adesso]
+            if os.path.exists(FEEDBACK) and os.path.getsize(FEEDBACK) > 2_000_000:
+                return self.send_error(507)
+        try:
+            corpo = json.loads(self.rfile.read(n).decode("utf-8"))
+        except (ValueError, UnicodeDecodeError):
+            return self.send_error(400)
+        testo = str(corpo.get("testo", "")).strip()[:2000]
+        if not testo:
+            return self.send_error(400)
+        riga = {"quando": time.strftime("%Y-%m-%d %H:%M"), "nome": str(corpo.get("nome", ""))[:60],
+                "notizia": str(corpo.get("notizia", ""))[:200], "testo": testo}
+        with self.blocco, open(FEEDBACK, "a", encoding="utf-8") as f:
+            f.write(json.dumps(riga, ensure_ascii=False) + "\n")
+        log("nuovo feedback ricevuto")
+        self.send_response(204)
+        self.end_headers()
+
+
+def main():
+    p = argparse.ArgumentParser(description="Piazza - versione di prova")
+    p.add_argument("--test-fonti", action="store_true", help="controlla i feed e esce")
+    p.add_argument("--una-volta", action="store_true", help="aggiorna una volta e esce")
+    p.add_argument("--rete", action="store_true", help="visibile anche agli altri dispositivi di casa")
+    arg = p.parse_args()
+    cfg = carica_config()
+    os.makedirs(SITO, exist_ok=True)
+
+    if arg.test_fonti:
+        fonti = carica_json(os.path.join(BASE, "fonti.json"), {}).get("fonti", [])
+        for r in leggi_tutto(fonti):
+            f = r["fonte"]
+            if r["url"]:
+                print(f"OK  {f['nome']:<24} {r['sez']}  {len(r['articoli']):>3} articoli  {r['url']}")
+            else:
+                print(f"NO  {f['nome']:<24} {r['sez']}  {r['errore']}")
+        ai = AI(cfg["ai"])
+        ai.prepara()
+        print("\nAI:", ai.nome() or "nessuna trovata (Piazza funziona lo stesso, con i titoli delle agenzie)")
+        return
+    if arg.una_volta:
+        aggiorna(cfg)
+        return
+
+    threading.Thread(target=ciclo, args=(cfg,), daemon=True).start()
+    host = "0.0.0.0" if arg.rete else "127.0.0.1"
+    porta = int(os.environ.get("PORT") or cfg["porta"])
+    server = ThreadingHTTPServer((host, porta), Gestore)
+    log(f"Piazza è su http://localhost:{porta}  (Ctrl+C per fermarla)")
+    log(f"Per gli amici: cloudflared tunnel --url http://localhost:{porta}")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        log("Piazza fermata.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

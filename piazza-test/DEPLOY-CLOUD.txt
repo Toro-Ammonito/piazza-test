@@ -1,0 +1,65 @@
+PIAZZA IN CLOUD GRATIS (0 €) — GUIDA IN 10 MINUTI
+==================================================
+
+Con questo setup Piazza gira gratis su GitHub (GitHub Pages + GitHub Actions),
+senza carta di credito e senza tenere il PC acceso.
+Ogni 3 ore scarica i giornali, fa i riassunti in batch con Gemini e pubblica la pagina.
+
+
+1. CREA IL REPOSITORY SU GITHUB
+-------------------------------
+1. Vai su https://github.com e accedi (o crea un account gratis).
+2. Clicca "+" in alto a destra -> "New repository".
+3. Nome: piazza-test
+4. Lascia selezionato "Public" (serve per avere GitHub Pages e Actions gratis;
+   la pagina ha già noindex/nofollow quindi non finisce su Google).
+5. Clicca "Create repository".
+
+
+2. CARICA I FILE (SENZA .env!)
+------------------------------
+ATTENZIONE: NON caricare MAI il file ".env" (contiene la tua chiave API privata!).
+Il file .gitignore lo esclude già in automatico se usi GitHub Desktop / git.
+
+Modo più semplice da browser:
+1. Nella pagina del repository vuoto clicca "uploading an existing file".
+2. Trascina tutti i file e le cartelle dentro piazza-test TRANNE ".env"
+   (assicurati di includere la cartella ".github" con dentro "workflows/aggiorna.yml";
+   su Windows attiva "Elementi nascosti" in Esplora File se non vedi ".github").
+3. Clicca "Commit changes" sul ramo "main".
+
+
+3. INSERISCI LA CHIAVE GEMINI NEI SEGRETI
+-----------------------------------------
+1. Nel tuo repository su GitHub vai su:
+   Settings -> Secrets and variables -> Actions
+2. Clicca "New repository secret".
+3. Name:  GEMINI_API_KEY
+4. Secret: incolla la tua chiave API di Google AI Studio (dal tuo file .env).
+5. Clicca "Add secret".
+
+
+4. ATTIVA IL SITO (GITHUB PAGES)
+--------------------------------
+1. Vai su: Settings -> Pages
+2. Sotto "Build and deployment" -> "Source", scegli: "GitHub Actions".
+
+
+5. PRIMO AVVIO E LINK PER GLI AMICI
+-----------------------------------
+1. Vai nella scheda "Actions" in alto nel repository.
+2. Seleziona "Aggiorna e pubblica Piazza" a sinistra -> clicca "Run workflow" -> "Run workflow".
+3. Aspetta ~1 minuto che diventi verde.
+4. Il tuo link fisso da mandare agli amici è:
+   https://<tuo-username-github>.github.io/piazza-test/
+   (lo trovi anche dentro Settings -> Pages).
+
+
+COME DURA LA QUOTA GRATIS
+-------------------------
+- La quota gratuita si azzera OGNI GIORNO alle 09:00 ora italiana (mezzanotte Pacific Time),
+  non una volta al mese: quindi è gratuita per sempre, senza scadenza.
+- Piazza ora raggruppa fino a 15 notizie in UNA sola chiamata Gemini (batching) e le salva
+  in cache_ai.json: aggiornando ogni 3 ore fa circa 8-12 chiamate al giorno in totale.
+- gemini-4-hydrogen ha ~20 richieste gratis al giorno. Se dovesse finire in giornata,
+  Piazza passa in automatico a gemini-3.5-flash-lite (fino a ~500 richieste gratis al giorno).

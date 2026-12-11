@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Piazza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0f1114;--night2:#171a1f;--stone:#f1ece3;--mute:#9a9ea6;--sx:#c8362e;--csx:#e0796a;--c:#cfc8bb;--cdx:#7aa2ea;--dx:#2456c4;--sheet:#fbf9f5;--ink:#16181c;--soft:#5d626b;--line:#e4dfd6}
+@media (prefers-color-scheme:dark){:root{--sheet:#1b1e23;--ink:#eef0f2;--soft:#a7abb2;--line:#2c3036}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#08090b;overflow:hidden}
+body{font:16px/1.5 Figtree,system-ui,sans-serif;color:var(--stone);-webkit-font-smoothing:antialiased}
+button,textarea,input{font:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--stone);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.app{position:relative;max-width:470px;height:100dvh;margin:0 auto;background:var(--night);overflow:hidden}
+.top{position:absolute;inset:0 0 auto;z-index:5;padding:12px 16px 10px;background:linear-gradient(var(--night) 62%,transparent)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font:600 23px/1 Newsreader,serif;color:var(--stone)}.logo span{color:var(--sx)}.logo b{font-weight:600;color:var(--dx)}
+.info{width:44px;height:44px;border-radius:50%;border:1px solid #2c3036;background:transparent;color:var(--stone);font-weight:600}
+.tabs{display:flex;gap:6px;margin-top:10px;background:var(--night2);border-radius:999px;padding:4px}
+.tabs button{flex:1;min-height:40px;border:0;border-radius:999px;background:transparent;color:var(--mute);font-weight:600;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--stone);color:var(--night)}
+.prog{display:flex;gap:3px;margin-top:10px}.prog i{flex:1;height:3px;border-radius:2px;background:#2a2e34}.prog i.on{background:var(--stone)}.prog i.done{background:#6b7078}
+#feed{height:100dvh;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain}
+#feed::-webkit-scrollbar{display:none}
+.card{height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding:132px 20px 22px;gap:11px}
+.card>:not(.pic){flex:none}
+.pic{position:relative;flex:1 1 0;min-height:110px;max-height:34dvh;border-radius:18px;overflow:hidden;background:#1c1f25}
+.pic svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pic small{position:absolute;right:10px;bottom:8px;font-size:11px;color:#ffffffa0;background:#0006;padding:2px 7px;border-radius:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.chip{padding:3px 9px;border-radius:999px;background:var(--night2);color:var(--stone);font-weight:600}
+.chip.day{background:var(--stone);color:var(--night)}
+.blind{padding:3px 9px;border-radius:999px;border:1px solid #e6b44a;color:#f0c867;font-weight:600}
+.card h2{margin:0;font:600 clamp(22px,6.2vw,28px)/1.13 Newsreader,serif;text-wrap:balance}
+.by{font-size:12px;color:var(--mute);margin-top:-6px}
+.sum{margin:0;color:#c9ccd1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.cov{font-size:14px;color:#c9ccd1;margin-bottom:7px}.cov b{color:var(--stone)}
+.bar{display:flex;height:26px;border-radius:7px;overflow:hidden;font-size:12px;font-weight:700}
+.bar i{display:grid;place-items:center;font-style:normal;white-space:nowrap}
+.bar .L{background:var(--sx);color:#fff}.bar .C{background:var(--c);color:#24262a}.bar .R{background:var(--dx);color:#fff}
+.open{min-height:46px;border-radius:12px;border:1px solid #33373e;background:var(--night2);color:var(--stone);font-weight:600}
+.end{justify-content:center;align-items:center;text-align:center;gap:16px}
+.tick{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:var(--stone);color:var(--night);font-size:42px;font-weight:700}
+.end h2{font-size:34px}.end p{margin:0;color:#c9ccd1;max-width:32ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btns button{min-height:46px;padding:0 18px;border-radius:12px;border:0;font-weight:600}
+.pri{background:var(--stone);color:var(--night)}.sec{background:var(--night2);color:var(--stone);border:1px solid #33373e!important}
+.stamp{font-size:12px;color:#6f747c}
+.toast{position:absolute;left:50%;bottom:18px;transform:translate(-50%,160%);z-index:6;background:var(--stone);color:var(--night);border:0;border-radius:999px;padding:12px 18px;font-weight:700;box-shadow:0 8px 24px #0008;transition:transform .3s}
+.toast.on{transform:translate(-50%,0)}
+.veil{position:fixed;inset:0;background:#000a;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9}.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:50%;bottom:0;width:min(470px,100%);max-height:86dvh;overflow-y:auto;transform:translate(-50%,105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);background:var(--sheet);color:var(--ink);border-radius:20px 20px 0 0;padding:10px 20px 28px;z-index:10}
+.sheet.on{transform:translate(-50%,0)}
+.grab{width:42px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 12px}
+.sheet h3{margin:0 0 6px;font:600 23px/1.15 Newsreader,serif;text-wrap:balance}
+.sheet p{margin:0 0 12px;color:var(--soft)}.sheet h4{margin:20px 0 8px;font-size:14px;font-weight:700}
+.legend{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-top:5px}
+.src{list-style:none;margin:0;padding:0}
+.src li{display:grid;grid-template-columns:12px 1fr auto;gap:4px 10px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:5px}
+.src .nm{font-weight:700}.src .or{font-size:13px;color:var(--soft)}.src .hl{grid-column:2/4;font-size:15px}
+.src a{min-height:36px;display:grid;place-items:center;padding:0 12px;border-radius:9px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.close{width:100%;min-height:46px;margin-top:16px;border-radius:12px;border:0;background:var(--ink);color:var(--sheet);font-weight:600}
+.fb textarea,.fb input{width:100%;font-size:16px;border:1px solid var(--line);border-radius:10px;padding:10px;background:transparent;color:var(--ink)}
+.fb textarea{min-height:96px;resize:vertical;margin-top:8px}
+.fb button{margin-top:8px;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--dx);color:#fff;font-weight:700}
+.fb .ok{color:#2f8a4f;font-weight:600}
+.how{padding-left:18px;margin:0;color:var(--soft)}.how li{margin-bottom:8px}.how b{color:var(--ink)}
+@media (max-height:680px){.card{padding-top:124px;gap:8px}.sum{-webkit-line-clamp:3}.pic{min-height:90px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="row"><div class="logo" aria-label="Piazza">pia<span>z</span><b>z</b>a.</div><button class="info" id="infoBtn" aria-label="Come funziona e feedback">?</button></div>
+  <div class="tabs" role="tablist"><button role="tab" data-t="it" aria-selected="true">🇮🇹 Italia</button><button role="tab" data-t="es" aria-selected="false">🌍 Esteri</button></div>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+</header>
+<main id="feed" aria-live="polite"><section class="card end"><h2>Un attimo…</h2><p>Sto caricando le notizie.</p></section></main>
+<button class="toast" id="toast">Nuove notizie · tocca per aggiornare</button>
+</div>
+<div class="veil" id="veil"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="grab"></div><div id="shBody"></div><button class="close" id="shClose">Chiudi</button></section>
+
+<script>
+{
+const LAB={sx:'Sinistra',csx:'Centro-sinistra',c:'Centro',cdx:'Centro-destra',dx:'Destra'};
+const SIDE={sx:'L',csx:'L',c:'C',cdx:'R',dx:'R'};
+const ORD={sx:0,csx:1,c:2,cdx:3,dx:4};
+const TEMA={europa:'Europa',parlamento:'Parlamento',ucraina:'Ucraina',manovra:'Manovra',partiti:'Partiti',sondaggi:'Sondaggi',russia:'Russia',israele:'Medio Oriente',digitale:'Digitale',giustizia:'Giustizia',esteri:'Esteri',altro:'Politica'};
+const $=s=>document.querySelector(s);
+const feed=$('#feed'),prog=$('#prog'),sheet=$('#sheet'),veil=$('#veil'),shBody=$('#shBody'),toast=$('#toast');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'#';
+const hhmm=t=>new Date(t*1000).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+const quando=t=>{const d=new Date(t*1000),o=new Date();return d.toDateString()===o.toDateString()?'oggi '+hhmm(t):d.toLocaleDateString('it-IT',{day:'numeric',month:'short'})+' '+hhmm(t)};
+let tab='it',read={},cur=0,D=null,nuovi=null,uid=0;
+try{tab=localStorage.getItem('piazza.tab')||'it';read=JSON.parse(localStorage.getItem('piazza.read')||'{}')||{}}catch(e){}
+if(tab!=='it'&&tab!=='es')tab='it';
+const save=()=>{try{localStorage.setItem('piazza.tab',tab);localStorage.setItem('piazza.read',JSON.stringify(read))}catch(e){}};
+
+/* Copertine illustrate per argomento (nella versione vera: foto con licenza) */
+const sky=(a,b,id)=>`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="240" fill="url(#${id})"/>`;
+const star=(x,y,r)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;p+=`${x+rr*Math.cos(a)},${y+rr*Math.sin(a)} `}return`<polygon points="${p}" fill="#ffd54a"/>`};
+const ART={
+ europa:i=>{let s='';for(let k=0;k<12;k++){const a=k/12*2*Math.PI;s+=star(200+70*Math.cos(a),104+70*Math.sin(a),11)}
+  return sky('#1b3d8f','#0f2459','e'+i)+`<circle cx="200" cy="104" r="96" fill="#ffffff08"/>${s}<rect x="0" y="196" width="400" height="44" fill="#0b1a40"/><rect x="120" y="184" width="160" height="14" rx="3" fill="#e9e2d3"/><rect x="120" y="196" width="160" height="4" fill="#0006"/>`},
+ parlamento:i=>{let s='';const col=['#c8362e','#e0796a','#cfc8bb','#7aa2ea','#2456c4'];
+  for(let r=0;r<5;r++){const R=60+r*24,n=9+r*3;for(let k=0;k<n;k++){const a=Math.PI+(k+.5)/n*Math.PI,c=col[Math.min(4,Math.floor((k/n)*5))];s+=`<circle cx="${200+R*Math.cos(a)}" cy="${212+R*Math.sin(a)}" r="7" fill="${c}"/>`}}
+  return sky('#4a1c22','#2a0f14','p'+i)+`<ellipse cx="200" cy="214" rx="190" ry="20" fill="#00000040"/>${s}<rect x="176" y="176" width="48" height="36" rx="4" fill="#e9e2d3"/><rect x="176" y="176" width="48" height="6" fill="#ffffff"/><rect x="0" y="212" width="400" height="28" fill="#1d0a0d"/>`},
+ ucraina:i=>{let w='';for(let k=0;k<26;k++)w+=`<path d="M${k*16-4} 240 Q${k*16+4} ${168+(k%3)*6} ${k*16+12} 240" fill="${k%2?'#e0b43a':'#c9992a'}"/>`;
+  return sky('#3f7fd0','#9cc4ee','u'+i)+`<circle cx="300" cy="78" r="30" fill="#fff3c4"/><circle cx="300" cy="78" r="44" fill="#fff3c41f"/><rect x="0" y="170" width="400" height="70" fill="#d9a92f"/>${w}`},
+ manovra:i=>{let c='';for(let k=0;k<7;k++)c+=`<ellipse cx="128" cy="${200-k*13}" rx="46" ry="12" fill="#a8842a"/><ellipse cx="128" cy="${196-k*13}" rx="46" ry="12" fill="#e2b54a"/>`;
+  return sky('#123b3a','#0a2322','m'+i)+`<rect x="214" y="54" width="120" height="152" rx="8" fill="#00000040" transform="translate(6 6)"/><rect x="214" y="54" width="120" height="152" rx="8" fill="#f1ece3"/>${[80,98,116,134,152,170].map((y,k)=>`<rect x="232" y="${y}" width="${k%2?64:84}" height="7" rx="3" fill="#c4bcac"/>`).join('')}<text x="274" y="76" text-anchor="middle" font-family="Newsreader,serif" font-weight="600" font-size="15" fill="#123b3a">2027</text>${c}<text x="128" y="114" text-anchor="middle" font-family="Newsreader,serif" font-weight="600" font-size="30" fill="#f8e7b0">€</text>`},
+ partiti:i=>{let d='';for(let k=0;k<70;k++){const a=k*2.399,r=24+((k*37)%60);d+=`<circle cx="${200+r*1.9*Math.cos(a)}" cy="${170+r*.45*Math.sin(a)}" r="3.4" fill="${['#f1ece3','#ffd54a','#e0796a','#7aa2ea'][k%4]}" opacity=".85"/>`}
+  return sky('#1a1840','#3a2350','a'+i)+`<ellipse cx="200" cy="172" rx="186" ry="48" fill="#6b4a3a"/><ellipse cx="200" cy="168" rx="150" ry="34" fill="#8b6a4f"/>${d}<rect x="166" y="96" width="68" height="40" rx="4" fill="#0e0d22"/><rect x="170" y="100" width="60" height="28" fill="#2d5bd1"/><path d="M150 0 L182 96 L218 96 L250 0Z" fill="#ffffff10"/>`},
+ sondaggi:i=>{const v=[['FdI',27.4,'#1f3f8f'],['Pd',20.1,'#c8362e'],['M5S',13,'#e2b54a'],['FI',7.1,'#4f8fe0']];
+  return sky('#20242b','#15181d','s'+i)+v.map(([n,x,c],k)=>{const h=x*5.6,X=70+k*72;return`<rect x="${X}" y="${206-h}" width="48" height="${h}" rx="5" fill="${c}"/><rect x="${X}" y="${206-h}" width="48" height="5" rx="2" fill="#ffffff40"/><text x="${X+24}" y="${198-h}" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="14" fill="#f1ece3">${x}%</text><text x="${X+24}" y="226" text-anchor="middle" font-family="Figtree,sans-serif" font-size="13" fill="#a7abb2">${n}</text>`}).join('')+`<rect x="56" y="206" width="288" height="2" fill="#ffffff30"/>`},
+ russia:i=>{const t=(x,h,w)=>`<rect x="${x-w/2}" y="${210-h}" width="${w}" height="${h}" fill="#7a1f24"/><path d="M${x-w/2-4} ${210-h} L${x} ${170-h} L${x+w/2+4} ${210-h}Z" fill="#2f6e4a"/>${star(x,164-h,7)}`;
+  let sn='';for(let k=0;k<40;k++)sn+=`<circle cx="${(k*53)%400}" cy="${(k*31)%170}" r="${1+k%2}" fill="#fff" opacity=".7"/>`;
+  return sky('#141a2e','#2c3551','r'+i)+sn+`<rect x="0" y="200" width="400" height="40" fill="#5c171b"/>${t(90,70,30)}${t(200,110,40)}${t(310,80,32)}<rect x="0" y="210" width="400" height="30" fill="#e9e6ef"/>`},
+ israele:i=>{let c='';for(let k=0;k<9;k++)c+=`<rect x="${112+k*20}" y="128" width="10" height="66" fill="#efe6d3"/>`;
+  return sky('#e7a95e','#f6d9a6','i'+i)+`<path d="M0 196 Q90 150 180 186 T400 170 V240 H0Z" fill="#c99b62"/><rect x="100" y="112" width="200" height="16" fill="#efe6d3"/>${c}<rect x="100" y="192" width="200" height="10" fill="#d8ccb3"/><rect x="0" y="202" width="400" height="38" fill="#a87f4e"/>`},
+ globo:i=>{let m='';for(let k=1;k<5;k++)m+=`<ellipse cx="200" cy="120" rx="${k*20}" ry="84" fill="none" stroke="#ffffff30"/>`;for(let k=-2;k<=2;k++)m+=`<line x1="${200-Math.sqrt(84*84-(k*28)**2)}" y1="${120+k*28}" x2="${200+Math.sqrt(84*84-(k*28)**2)}" y2="${120+k*28}" stroke="#ffffff30"/>`;
+  return sky('#203a5a','#132539','g'+i)+`<circle cx="206" cy="128" r="84" fill="#00000040"/><circle cx="200" cy="120" r="84" fill="#2f6aa8"/><path d="M160 70 Q190 60 214 80 Q232 100 212 120 Q196 140 176 128 Q156 110 160 70Z" fill="#5fa86e"/><path d="M226 140 Q250 136 258 156 Q246 178 228 170Z" fill="#5fa86e"/>${m}<path d="M218 62 a14 14 0 1 1 28 0 c0 12 -14 26 -14 26 s-14 -14 -14 -26z" fill="#c8362e"/><circle cx="232" cy="62" r="5" fill="#fff"/>`},
+ digitale:i=>sky('#2a1f4a','#151030','d'+i)+`<rect x="150" y="34" width="100" height="186" rx="16" fill="#00000050" transform="translate(6 6)"/><rect x="150" y="34" width="100" height="186" rx="16" fill="#0d0b1c"/><rect x="158" y="50" width="84" height="150" rx="8" fill="#1b3d8f"/><text x="200" y="138" text-anchor="middle" font-family="Newsreader,serif" font-weight="600" font-size="56" fill="#ffd54a">€</text>${[0,1,2,3,4,5,6,7,8,9,10,11].map(k=>star(200+30*Math.cos(k/6*Math.PI),118+30*Math.sin(k/6*Math.PI),3.4)).join('')}<circle cx="96" cy="180" r="26" fill="#e2b54a"/><circle cx="96" cy="180" r="18" fill="#f3cf6c"/><circle cx="310" cy="96" r="20" fill="#e2b54a"/><circle cx="310" cy="96" r="13" fill="#f3cf6c"/>`
+};
+
+
+function dist(st){let L=0,C=0,R=0;for(const f of st.fonti){const s=SIDE[f.orientamento];if(s==='L')L++;else if(s==='R')R++;else C++}
+  const t=L+C+R||1,pl=Math.round(L/t*100),pr=Math.round(R/t*100);return{L,C,R,t,pl,pr,pc:100-pl-pr}}
+function blind(d){if(d.t<5)return'';if(d.L===0&&d.R>0)return'sinistra';if(d.R===0&&d.L>0)return'destra';return''}
+function bar(d){const seg=(c,p,l)=>p?`<i class="${c}" style="width:${p}%">${p>=9?l+' '+p+'%':''}</i>`:'';
+  return `<div class="bar" role="img" aria-label="Fonti: sinistra ${d.pl}%, centro ${d.pc}%, destra ${d.pr}%">${seg('L',d.pl,'S')}${seg('C',d.pc,'C')}${seg('R',d.pr,'D')}</div>`}
+function cover(st){const i=++uid;return `<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrazione: ${esc(TEMA[st.tema]||'Politica')}">${(ART[st.art]||ART.globo)(i)}</svg><small>Illustrazione</small>`}
+
+function card(st,i,list){const d=dist(st),b=blind(d);
+  const tag=st.blocco==='giorno'?`<span class="chip day">Del giorno · ${st.pos} di 3</span>`:`<span class="chip">Ultim'ora</span>`;
+  return `<article class="card" data-i="${i}" data-id="${esc(st.id)}"><div class="pic">${cover(st)}</div>
+  <div class="meta">${tag}<span>${esc(TEMA[st.tema]||'Politica')}</span><span>${esc(quando(st.ultima))}</span>${read[st.id]?'<span>· già vista</span>':''}${b?`<span class="blind">Punto cieco: poca ${b}</span>`:''}</div>
+  <h2>${esc(st.titolo)}</h2>${st.titolo_di?`<div class="by">Titolo di ${esc(st.titolo_di)}</div>`:''}
+  ${st.riassunto?`<p class="sum">${esc(st.riassunto)}</p>`:''}
+  <div><div class="cov"><b>${st.n} ${st.n===1?'testata ne parla':'testate ne parlano'}</b>: ${d.L} di sinistra, ${d.C} di centro, ${d.R} di destra</div>${bar(d)}</div>
+  <button class="open" data-open="${esc(st.id)}">Come la raccontano ${st.n===1?'':'i '+st.n+' giornali'}</button></article>`}
+
+function render(){
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+  if(!D){return}
+  const list=D.notizie.filter(s=>s.sez===tab),other=tab==='it'?'Esteri':'Italia';
+  const quanti=list.length;
+  feed.innerHTML=(quanti?list.map(card).join(''):'')+`<section class="card end" data-i="${quanti}"><div class="tick" aria-hidden="true">✓</div><h2>${quanti?'Sei in pari':'Ancora niente'}</h2>
+   <p>${quanti?`Hai visto le ${quanti} notizie di ${tab==='it'?'Italia':'Esteri'}. Le nuove arrivano qui durante il giorno.`:'Sto ancora raccogliendo le notizie. Riprova tra qualche minuto.'}</p>
+   <div class="btns"><button class="pri" data-go="${tab==='it'?'es':'it'}">Passa a ${other}</button>${quanti?'<button class="sec" data-top>Ricomincia</button>':''}</div>
+   <p class="stamp">Aggiornato alle ${hhmm(D.aggiornato)} · ${D.fonti_attive} testate su ${D.fonti_totali}${D.ai?' · titoli scritti da AI':''}</p></section>`;
+  prog.innerHTML=list.map(()=>'<i></i>').join('');feed.scrollTop=0;cur=0;paint();watch()}
+function paint(){[...prog.children].forEach((e,i)=>{e.className=i===cur?'on':i<cur?'done':''})}
+let io,timer;
+function watch(){io&&io.disconnect();io=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;cur=+e.target.dataset.i;paint();
+  clearTimeout(timer);const id=e.target.dataset.id;if(id)timer=setTimeout(()=>{read[id]=1;save()},1200)}},{root:feed,threshold:.6});
+  feed.querySelectorAll('.card').forEach(c=>io.observe(c))}
+
+function openSheet(h){shBody.innerHTML=h;sheet.classList.add('on');veil.classList.add('on');sheet.scrollTop=0}
+function closeSheet(){sheet.classList.remove('on');veil.classList.remove('on')}
+function feedbackBox(id){return `<div class="fb"><h4>Qualcosa non va? Scrivici</h4><input id="fbNome" placeholder="Il tuo nome (facoltativo)" maxlength="60"><textarea id="fbTesto" maxlength="2000" placeholder="Un errore, un'idea, una cosa che non ti piace…"></textarea><button data-send="${esc(id||'')}">Invia</button> <span id="fbEsito"></span></div>`}
+function sources(id){const st=D.notizie.find(s=>s.id===id);if(!st)return;const d=dist(st),b=blind(d);
+  const src=[...st.fonti].sort((a,c)=>(ORD[a.orientamento]??2)-(ORD[c.orientamento]??2));
+  openSheet(`<h3 id="shT">${esc(st.titolo)}</h3>${st.riassunto?`<p>${esc(st.riassunto)}</p>`:''}
+   <h4>Chi ne parla, per orientamento</h4>${bar(d)}<div class="legend"><span>${d.L} a sinistra</span><span>${d.C} al centro</span><span>${d.R} a destra</span></div>
+   ${b?`<p class="note"><b>Punto cieco:</b> tra le testate che seguiamo, nessuna di area ${b} l'ha ripresa.</p>`:''}
+   <h4>Come la titolano</h4><ul class="src">${src.map(f=>`<li><span class="dot" style="background:var(--${esc(f.orientamento)})"></span><span><span class="nm">${esc(f.nome)}</span><br><span class="or">${esc(LAB[f.orientamento]||'')} · ${esc(f.base)} · ${esc(hhmm(f.quando))}</span></span><a href="${esc(safeUrl(f.link))}" target="_blank" rel="noopener noreferrer">Leggi ↗</a><span class="hl">${esc(f.titolo)}</span></li>`).join('')}</ul>
+   ${st.titolo_di?`<p class="note">Il titolo in alto è quello di ${esc(st.titolo_di)}.</p>`:`<p class="note">Titolo e riassunto in alto li ha scritti l'AI di Piazza leggendo le fonti: possono contenere errori.</p>`}
+   ${feedbackBox(st.id)}`)}
+function about(){openSheet(`<h3 id="shT">Piazza · versione di prova</h3><ul class="how">
+  <li><b>Del giorno:</b> le 3 notizie riprese da più giornali nelle ultime 24 ore.</li>
+  <li><b>Ultim'ora:</b> le notizie delle ultime 12 ore riprese da almeno 2 giornali. Si aggiorna da sola.</li>
+  <li><b>La barra colorata:</b> conta i giornali che hanno scritto la notizia: rosso sinistra (S), grigio centro (C), blu destra (D).</li>
+  <li><b>Come la titolano:</b> apri una notizia per vedere il titolo di ogni giornale e leggere l'articolo originale.</li>
+  <li><b>Sei in pari:</b> quando arrivi in fondo hai visto tutto. Niente scroll infinito.</li></ul>
+  ${D?`<p class="note">Ultimo aggiornamento alle ${hhmm(D.aggiornato)}. Testate lette: ${D.fonti_attive} su ${D.fonti_totali}.</p>`:''}${feedbackBox('')}`)}
+
+async function send(btn){const t=$('#fbTesto').value.trim(),n=$('#fbNome').value.trim(),out=$('#fbEsito');if(!t){out.textContent='Scrivi qualcosa prima';return}
+  btn.disabled=true;try{const r=await fetch('feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({testo:t,nome:n,notizia:btn.dataset.send})});
+  if(!r.ok)throw r.status;out.className='ok';out.textContent='Grazie, ricevuto!';$('#fbTesto').value=''}catch(e){out.textContent=(e===404||e===405)?'Su questa versione di prova online manda il feedback direttamente in chat agli autori!':'Non è partito, riprova tra poco'}btn.disabled=false}
+
+async function carica(primo){try{const r=await fetch('dati.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();
+  if(primo||!D){D=j;render()}else if(j.aggiornato!==D.aggiornato){nuovi=j;toast.classList.add('on')}}catch(e){if(primo)feed.innerHTML='<section class="card end"><h2>Ancora niente</h2><p>Piazza sta raccogliendo le prime notizie. Ricarica tra un paio di minuti.</p></section>'}}
+toast.addEventListener('click',()=>{if(nuovi){D=nuovi;nuovi=null;render()}toast.classList.remove('on')});
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.t===tab)return;tab=b.dataset.t;save();render()});
+feed.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)return sources(o.dataset.open);
+  const g=e.target.closest('[data-go]');if(g){tab=g.dataset.go;save();render();return}
+  if(e.target.closest('[data-top]'))feed.scrollTo({top:0,behavior:'smooth'})});
+sheet.addEventListener('click',e=>{const b=e.target.closest('[data-send]');if(b)send(b)});
+$('#infoBtn').addEventListener('click',about);veil.addEventListener('click',closeSheet);$('#shClose').addEventListener('click',closeSheet);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')return closeSheet();if(sheet.classList.contains('on'))return;
+  if(e.key==='ArrowDown'){e.preventDefault();feed.scrollBy({top:feed.clientHeight,behavior:'smooth'})}
+  if(e.key==='ArrowUp'){e.preventDefault();feed.scrollBy({top:-feed.clientHeight,behavior:'smooth'})}});
+carica(true);setInterval(()=>carica(false),5*60*1000);
+}
+</script>
+</body>
+</html>
