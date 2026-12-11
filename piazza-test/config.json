@@ -18,6 +18,7 @@
   "modello_svg": "gemini-3.5-flash-lite",
   "thinking_level": "MEDIUM",
   "timeout_secondi": 90,
+  "timeout_smista_secondi": 180,
   "max_gruppi_smista": 40,
   "batch_size": 5,
   "pausa_secondi": 13,
