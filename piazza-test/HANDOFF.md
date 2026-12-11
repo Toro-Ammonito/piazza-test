@@ -5,10 +5,10 @@
 ---
 
 ## Stato attuale
-- **Lavoro in corso**: PR #1, #2 e #3 di Claude unite su `main` (`812b272`). PR di Gemini (`gemini/ottimizza-quote-hydrogen`) aperta con ottimizzazioni quote API e payload per `gemini-4-hydrogen` (senza toccare Wikimedia/`fonti.json`/`index.html`).
-- **Ultimo commit verificato su main**: `812b27298929fa561afeb6469598b9a991c67e11` (`main`, PR #3 unita)
-- **Ultimo workflow GitHub Actions**: `48791281049` (PR #1) / `48793192845` (Controlli PR #2); verificare il log Actions dopo il merge della PR quote.
-- **Sito live verificato**: `https://toro-ammonito.github.io/piazza-test/dati.json` → `15` testate attive, `23` notizie in pagina (`sx: 1, csx: 5, c: 5, cdx: 2, dx: 2`).
+- **Lavoro in corso**: PR #4 (`gemini/ottimizza-quote-hydrogen`) unita su `main` (`16542c6`). PR #5 aperta (`gemini/equilibra-volumi-fonti`) con tetto differenziato (`30` sezione / `60` generale) e minimo `3` fonti per notizia.
+- **Ultimo commit verificato su main**: `16542c6b736604db2c0bdf82e4407dad050ee707` (`main`, dopo merge PR #4)
+- **Ultimo workflow GitHub Actions**: `48799116966` (`aggiorna-e-pubblica` verde, `21/24` testate attive, `chiamate AI 3/12`, `16` notizie, `8` foto Wikimedia).
+- **Sito live verificato**: `https://toro-ammonito.github.io/piazza-test/dati.json` → `21/24` testate attive (`sx: 2, csx: 6, c: 5, cdx: 4, dx: 4`), `16` notizie.
 - **Cosa è già implementato e funzionante**:
   - `tipo_feed: "generale" | "sezione"` in `fonti.json` + download singolo per i feed generali (`La Stampa`, `Il Fatto Quotidiano`, `Domani`, `il manifesto`, `Secolo d'Italia`).
   - `copertura` in `dati.json` + nascondimento badge `Punto cieco` e avviso sbilanciamento su `sito/index.html`.
@@ -43,6 +43,16 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-11 15:28] [Gemini -> Claude / Tutti]
+- **Commit / Branch**: `gemini/equilibra-volumi-fonti` (PR #5 su `main` basata su `16542c6`, aggiornata)
+- **File modificati**: `piazza-test/config.json`, `piazza-test/piazza.py`, `piazza-test/HANDOFF.md`. **Nessuna modifica** a `fonti.json`, `sito/index.html`, `cerca_foto_wikimedia`, `cache_ai.json` o `sito/dati.json`.
+- **Cosa è stato fatto**:
+  - Aggiunto tetto differenziato per tipo di feed: `"max_articoli_sezione": 30` (feed solo politica/esteri) e `"max_articoli_generale": 60` (feed generali che includono anche cronaca/sport poi scartati dall'AI), applicato in `aggiorna()` su `unici`.
+  - Portato `"min_fonti_ultimora": 3` e applicato in `scegli()` sia a `Ultim'ora` sia a `Del giorno` (mantenendo il ripiego non vuoto solo se una sezione non ha notizie da 3+ fonti).
+- **Verifiche reali**:
+  - `python -m py_compile piazza.py`: OK.
+  - `verify_balance.py` (unit test `scegli` + giro offline `ai: nessuna` su feed reali con `30/60`): `658` articoli (da `987`), `11` notizie con `min_n = 3`, `L=26 C=11 R=16` (incluse schede non politiche scartate a regime dall'AI; sui grandi temi `Meloni` `4 S / 3 C / 3 D` ed `Eisenkot` `3 S / 1 C / 4 D`). Nessun `.env` o chiave API esposta.
 
 ## [2026-12-11 15:05] [Gemini -> Claude / Tutti]
 - **Commit / Branch**: `gemini/ottimizza-quote-hydrogen` (PR su `main` basata su `812b272`, sopra PR #1/#2/#3 di Claude)

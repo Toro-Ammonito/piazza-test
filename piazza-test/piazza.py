@@ -51,7 +51,9 @@ CONFIG_PREDEFINITA = {
     "porta": 8000,
     "minuti_tra_aggiornamenti": 15,
     "ore_finestra": 36,
-    "min_fonti_ultimora": 2,
+    "max_articoli_sezione": 30,
+    "max_articoli_generale": 60,
+    "min_fonti_ultimora": 3,
     "max_ultimora": 12,
     "link_feedback": "",
     "ai": {
@@ -1761,14 +1763,16 @@ def _ha_possibili_doppioni(schede):
 
 def scegli(notizie, adesso, cfg, extra=0):
     """Del giorno (3 per sezione, ultime 24 ore) + Ultim'ora (ultime 12 ore, almeno N testate)."""
+    min_f = int(cfg.get("min_fonti_ultimora", 3) or 1)
     scelte = []
     for sez in ("it", "es"):
-        cand = [x for x in notizie if x["sez"] == sez and x["ultima"] >= adesso - 24 * 3600]
+        base_g = [x for x in notizie if x["sez"] == sez and x["ultima"] >= adesso - 24 * 3600]
+        cand = [x for x in base_g if x["n"] >= min_f] or base_g
         cand.sort(key=lambda x: (-x["n"], -x["ultima"]))
         giorno = cand[:3]
         ids = {x["id"] for x in giorno}
         resto = [x for x in notizie if x["sez"] == sez and x["id"] not in ids
-                 and x["ultima"] >= adesso - 12 * 3600 and x["n"] >= cfg["min_fonti_ultimora"]]
+                 and x["ultima"] >= adesso - 12 * 3600 and x["n"] >= min_f]
         resto.sort(key=lambda x: -x["ultima"])
         for i, x in enumerate(giorno):
             scelte.append({**x, "blocco": "giorno", "pos": i + 1})
@@ -1807,13 +1811,25 @@ def aggiorna(cfg, scrivi_stato=True):
 
     fonti_miste = {fid for fid, m in url_per_fonte.items() if m.get("it") and m.get("it") == m.get("es")}
 
-    # stessa testata, stesso link: tienine uno
+    # stessa testata, stesso link: tienine uno, poi limita i feed molto voluminosi
     visti, unici = set(), []
     for a in sorted(articoli, key=lambda x: -x["quando"]):
         k = a["link"].split("?")[0]
         if k not in visti:
             visti.add(k)
             unici.append(a)
+    tipo_per_fonte = {f["id"]: f.get("tipo_feed", "sezione") for f in fonti}
+    tetto_sez = int(cfg.get("max_articoli_sezione", cfg.get("max_articoli_per_fonte", 30)) or 0)
+    tetto_gen = int(cfg.get("max_articoli_generale", 60) or 0)
+    if tetto_sez > 0 or tetto_gen > 0:
+        per_f, limitati = {}, []
+        for a in unici:
+            fid = a["fonte"]
+            tetto = tetto_gen if tipo_per_fonte.get(fid) == "generale" else tetto_sez
+            if tetto <= 0 or per_f.get(fid, 0) < tetto:
+                per_f[fid] = per_f.get(fid, 0) + 1
+                limitati.append(a)
+        unici = limitati
 
     notizie = []
     for g in raggruppa(unici):
