@@ -1,6 +1,6 @@
-Controllo del 11/12/2026 14:57
+Controllo del 11/12/2026 15:25
 
-OK   ANSA                     it   21 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     it   19 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
 OK   ANSA                     es   47 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
@@ -14,7 +14,7 @@ NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPErro
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
 OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  61 articoli  https://www.lastampa.it/rss/copertina.xml
+OK   La Stampa                gen  42 articoli  https://www.lastampa.it/rss/copertina.xml
 OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
 OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
 OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
@@ -27,13 +27,13 @@ OK   Il Sole 24 Ore           es   10 articoli  https://www.ilsole24ore.com/rss/
 OK   il Giornale              gen 100 articoli  https://news.google.com/rss/search?q=site:ilgiornale.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/rss/politica.xml
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
-NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
-NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen  89 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 504: Gateway Timeout; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
+NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 504: Gateway Timeout; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
+OK   Il Tempo                 gen  82 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
 OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss
 OK   Secolo d'Italia          gen 100 articoli  https://www.secoloditalia.it/feed/
 OK   L'Identità               gen  10 articoli  https://www.lidentita.it/feed/
-OK   HuffPost Italia          gen  57 articoli  https://www.huffingtonpost.it/rss
+OK   HuffPost Italia          gen  49 articoli  https://www.huffingtonpost.it/rss
 OK   l'Unità                  gen  10 articoli  https://www.unita.it/feed/
