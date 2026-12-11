@@ -1,7 +1,7 @@
-Controllo del 11/12/2026 13:56
+Controllo del 11/12/2026 14:13
 
 OK   ANSA                     it   21 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   43 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   ANSA                     es   44 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
@@ -29,11 +29,11 @@ OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/
 OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
 NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
 NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen  81 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Il Tempo                 gen  82 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
 OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
 OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss
 OK   Secolo d'Italia          gen 100 articoli  https://www.secoloditalia.it/feed/
 OK   L'Identità               gen  10 articoli  https://www.lidentita.it/feed/
-OK   HuffPost Italia          gen  54 articoli  https://www.huffingtonpost.it/rss
+OK   HuffPost Italia          gen  57 articoli  https://www.huffingtonpost.it/rss
 OK   l'Unità                  gen  10 articoli  https://www.unita.it/feed/

@@ -839,15 +839,17 @@
   ]
  },
  "d1cab53f4e13": {
-  "titolo": "Francia, l'Assemblea nazionale abolisce il dovere coniugale",
-  "riassunto": "L'Assemblea nazionale francese ha approvato all'unanimità, con 420 voti favorevoli, la proposta di legge che elimina il sesso come dovere coniugale dal Codice civile. Il testo, che sancisce la libertà di ciascun coniuge, passa ora all'esame del Senato.",
+  "titolo": "L'Assemblea Nazionale francese approva la legge contro il dovere coniugale",
+  "riassunto": "I deputati francesi hanno votato all'unanimità la proposta che cancella il dovere coniugale nel Codice civile. Il testo passa ora all'esame del Senato per il via libera definitivo.",
   "tema": "esteri",
-  "immagine_query": "",
+  "immagine_query": "Assemblee nationale",
+  "copertina": "diritti",
   "sez": "es",
   "links": [
    "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/",
    "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml"
-  ]
+  ],
+  "v": 2
  },
  "967ed88002a3": {
   "titolo": "Accordo tra Parlamento e Consiglio Ue su euro e portafoglio digitale",
@@ -941,7 +943,9 @@
    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnlXTHVGbGN4eC1USnd6VGktLUhUeEo5eWhrUUd4TUF2bkVJOV9lUjNPRnpDZlhYc0kwSmhxckhmcm1fMGhzQWdKeGMzaEhjaWV5dFk5b0luS21aSXFCSG14TlhsVjVUOFNWRzVCMnNMUDJsckdCcFRha0kwOXdnNUVjam9wZHR4aUlIVU9MRndnd1ROS2JGX0ZGam53dTItRXdDajRYcUdFOXhSaXFZUF9VYjFWdm1tZE5RZTN5TFM2RFZ3NWZaQ3ZfMEdVQlJCRUdDV285OXdKWnVi",
    "https://www.huffingtonpost.it/video/2026/12/10/video/al_senato_accuse_incrociate_tra_meloni_e_m5s_e_scoppia_il_caos-23654047/",
    "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/11/news/l_ucraina_l_europa_e_l_interesse_nazionale_smarrito-15824452/",
-   "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/"
+   "https://www.repubblica.it/politica/2026/12/10/news/meloni_fondi_kiev_bagarre_5s-425786848/",
+   "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
+   "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660"
   ],
   "v": 2,
   "media": {
@@ -1083,5 +1087,60 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
    "ritratto": true
   }
+ },
+ "27e0e333cec5": {
+  "titolo": "Trump celebra Hanukkah alla Casa Bianca e ribadisce il forte sostegno a Israele",
+  "riassunto": "Donald Trump ha confermato il sostegno a Israele durante la festa di Hanukkah alla Casa Bianca. Nel frattempo, Kast ha ribadito dal Cile l'appoggio alla soluzione a due Stati.",
+  "tema": "israele",
+  "immagine_query": "Donald Trump",
+  "copertina": "medio_oriente",
+  "sez": "es",
+  "links": [
+   "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/kast-ribadisce-il-sostegno-del-cile-a-soluzione-a-due-stati-per-israele_987df6d4-ddd9-498a-b5bd-249caa2f2b1f.html"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "autore": "Daniel Torok",
+   "licenza": "Public domain",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "ritratto": true
+  }
+ },
+ "d0abe7b9951c": {
+  "titolo": "L'Unione Europea finanzia con 13 milioni di euro progetti legati all'eco-islam",
+  "riassunto": "La Commissione Europea stanzia 13 milioni per studi e iniziative sull'eco-islam e contro l'islamofobia. Critiche e polemiche emergono per la presunta contraddizione nelle politiche comunitarie.",
+  "tema": "europa",
+  "immagine_query": "European Parliament",
+  "copertina": "europa",
+  "sez": "es",
+  "links": [
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1dMelpxMDJlNjNuRE5PUDNGVFJGUE9aMHgyRzVkN0ZuM3ZZZG5ITjNNU2RRX01xbVltNHAyX0FXcHF6VEJuVFdIajZwaTlXd25TMS16SVJYMEFuWEp4eW40ejdhbGVoMWJFemtTVm5sRjZHbUg4Tkx5cE1KR3dIVHd3",
+   "https://www.secoloditalia.it/2026/12/eurofollie-la-ue-dichiara-guerra-ai-fratelli-musulmani-ma-finanzia-con-13-milioni-leco-islam-e-progetti-contro-lislamofobia/"
+  ],
+  "v": 2,
+  "media": {
+   "tipo": "foto",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/960px-European_Parliament_Hemicycle_-_Brussels_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "autore": "Profpcde",
+   "licenza": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg",
+   "ritratto": false
+  }
+ },
+ "d01f8a41e1e9": {
+  "titolo": "Forze armate della Colombia bombardano un campo ribelle provocando 20 morti",
+  "riassunto": "Un raid militare colombiano ha colpito una base dei dissidenti delle Farc causando almeno venti vittime. Il presidente de la Espriella ha definito l'operazione un attacco devastante.",
+  "tema": "esteri",
+  "immagine_query": "",
+  "copertina": "esteri",
+  "sez": "es",
+  "links": [
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkZONkFqaU03czBaa3Y1X00weWctWm5ibk1aV1F5OGlxb0ZpRGJ6bEctS056SHBKUWFyYW9nTjdkdHBzN1oySFFDRkNQN3ZZWVNrRXFJX3FGeWtMejl3c0U0ZXBGVnRjb3JZRm1IUndpbUlOeGVUSXFwVk5Gc1JMaWdnb05sZDRDV3RwdllSUXZIWFpoRnNRMDR4NklneWEwMk9rYg",
+   "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html"
+  ],
+  "v": 2
  }
 }
