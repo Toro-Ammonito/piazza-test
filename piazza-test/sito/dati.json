@@ -1,5 +1,5 @@
 {
- "aggiornato": 1796998109.4696918,
+ "aggiornato": 1796999443.3893123,
  "fonti_attive": 21,
  "fonti_totali": 24,
  "copertura": {
@@ -13,12 +13,20 @@
  "ai": "gemini-3.5-flash-lite (Gemini API)",
  "notizie": [
   {
-   "id": "9ff1d62f3f25",
+   "id": "11afc92b0d25",
    "sez": "it",
-   "n": 15,
+   "n": 13,
    "prima": 1796890800.0,
-   "ultima": 1796998109.4696918,
+   "ultima": 1796999443.3893123,
    "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Meloni: «Non firmerò un bilancio europeo iniquo». Rendere gli aiuti a Kiev una voce strutturale «è un errore»",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-alla-camera-non-firmero-un-bilancio-europeo-iniquo-eqtsid37",
+     "quando": 1796891119.0
+    },
     {
      "nome": "Secolo d'Italia",
      "orientamento": "dx",
@@ -52,36 +60,12 @@
      "quando": 1796924692.0
     },
     {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bagarre in Aula Senato,scontro con i 5 stelle e Meloni chiude anzitempo la replica",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/bagarre-in-aula-senatoscontro-con-i-5-stelle-e-meloni-chiude-anzitempo-la-replica_a80e07ea-2da8-44df-ac67-eb0c08fa5cee.html",
-     "quando": 1796926378.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "\"Vi dovete vergognare\": Meloni azzera i 5s, interrompe la replica e lascia l'aula. Scoppia il caos",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdnlXTHVGbGN4eC1USnd6VGktLUhUeEo5eWhrUUd4TUF2bkVJOV9lUjNPRnpDZlhYc0kwSmhxckhmcm1fMGhzQWdKeGMzaEhjaWV5dFk5b0luS21aSXFCSG14TlhsVjVUOFNWRzVCMnNMUDJsckdCcFRha0kwOXdnNUVjam9wZHR4aUlIVU9MRndnd1ROS2JGX0ZGam53dTItRXdDajRYcUdFOXhSaXFZUF9VYjFWdm1tZE5RZTN5TFM2RFZ3NWZaQ3ZfMEdVQlJCRUdDV285OXdKWnVi?oc=5",
-     "quando": 1796929169.0
-    },
-    {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
      "titolo": "Alta tensione al Senato, Meloni attacca il M5S sul caso Scarpinato-Natoli: esplode la protesta pentastellata",
      "link": "https://www.tgcom24.mediaset.it/politica/alta-tensione-al-senato-meloni-attacca-il-m5s-sul-caso-scarpinato-natoli-esplode-la-protesta-pentastellata_119988100-202602k.shtml",
      "quando": 1796929481.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Sì agli aiuti, ma condizionati, Meloni si allontana da Kiev",
-     "link": "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
-     "quando": 1796932009.0
     },
     {
      "nome": "il manifesto",
@@ -124,12 +108,12 @@
      "quando": 1796981922.0
     },
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
-     "quando": 1796986800.0
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "titolo": "“Non vi è consentito criticare la Russia”: Giorgia Meloni demolisce il M5S sulla guerra in Ucraina",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWRVY1k4cHhQbFg4cFpCT2tBSU1ITnVyRkhpMDdtNmRkeUp1aElxaTVjYWZSSTBMMFBsNzJXLV92NVQ5elJrX0tuN2FKc1k5UnIzdkM5Wk1UdGFMRkpELWs1SGFBN2FpSFRRR3BtWHhWekFsU1pyYVVhQXpwUlpWVlJoWWNZRHdHODB2eU5JQmlVclVpNnJZazlyVVVEWGtqZmZTRlZhemhmY2FJV0wweXJ1Z05MOVl3alEwdVRIQk5oMENNdU9nLWZBMWFGSTN6dExEZVVwUVRsdw?oc=5",
+     "quando": 1796985391.0
     },
     {
      "nome": "Sky TG24",
@@ -137,7 +121,7 @@
      "base": "Stima interna",
      "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
      "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1796998109.4696918
+     "quando": 1796999443.3893123
     }
    ],
    "blocco": "giorno",
@@ -159,10 +143,18 @@
   {
    "id": "95395bfde037",
    "sez": "it",
-   "n": 9,
-   "prima": 1796947200.0,
-   "ultima": 1796998109.4696918,
+   "n": 10,
+   "prima": 1796932009.0,
+   "ultima": 1796999443.3893123,
    "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "titolo": "Sì agli aiuti, ma condizionati, Meloni si allontana da Kiev",
+     "link": "https://www.editorialedomani.it/politica/italia/meloni-parlamento-ucraina-aiuti-condizionati-kznzmxmp",
+     "quando": 1796932009.0
+    },
     {
      "nome": "La Stampa",
      "orientamento": "csx",
@@ -231,9 +223,9 @@
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Meloni: Kiev non può estendere guerra a Mediterraneo",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-kiev-non-puo-estendere-guerra-a-mediterraneo-1146497",
-     "quando": 1796998109.4696918
+     "titolo": "Angelo Bonelli (AVS) ospite di Start",
+     "link": "https://tg24.sky.it/politica/video/2026/12/11/angelo-bonelli-avs-ospite-di-start-1146792",
+     "quando": 1796999443.3893123
     }
    ],
    "blocco": "giorno",
@@ -253,231 +245,35 @@
    }
   },
   {
-   "id": "560f720bdce9",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796928235.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
-     "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
-     "quando": 1796928278.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-     "quando": 1796930735.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Manovra, alta tensione nella maggioranza su condono e superbollo",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/10/nuova-bozza-condono-tutto-il-2027-per-riattivare-le-vecchie-pratiche_d451cd7c-dabf-440a-86b3-d97594dc863d.html",
-     "quando": 1796937624.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Manovra, nella maggioranza manca ancora l'intesa sul condono",
-     "link": "https://tg24.sky.it/politica/video/2026/12/08/manovra-nella-maggioranza-manca-ancora-lintesa-sul-condono-1146065",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Manovra, alta tensione nella maggioranza sul condono edilizio e sulla proroga al 2027",
-   "riassunto": "La legge di Bilancio registra nuovi rallentamenti a causa delle divisioni nella maggioranza sulla sanatoria edilizia e sulle norme connesse. Secondo le opposizioni e alcune forze di governo, permangono nodi irrisolti legati ai vincoli e alle coperture.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "fisco"
-  },
-  {
-   "id": "19be08165fbc",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796929779.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Salvini inchioda Vannacci: “Vota come Schlein e Conte”. Ecco cosa dicono gli atti parlamentari",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3NULUttcmNzOVZvMElXRFRtRXRzQVoxMDFxLWZVanhCM2FjT095dG9hbVFMMDhKZ3ZEZnI3c25XVkFQU0RjSjZMV3AyTWpkUm5pRWYwUG8zeEU4NDhjaXV2bWV1UHNqRkNfTkY1ZjBkQlRxcmg2Qkhna0RzM2hOSnZpQWlVM09GWHlLR2RIaERud01xZzlxTDR6R0VSR0N5UldoNWxLcEZ0cFJudHdBU3ZVRnI0NnJMRVFoV1U3R1JJdjhhSW9PdWZ3?oc=5",
-     "quando": 1796929779.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Salvini a tutto campo ad Atreju, dal Ponte all’affondo su Vannacci: “Vota come Schlein e Conte”",
-     "link": "https://www.secoloditalia.it/2026/12/salvini-a-tutto-campo-ad-atreju-il-benservito-a-vannacci-vota-come-schlein-e-conte/",
-     "quando": 1796929947.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Vannacci: Non mi hanno invitato ad Atreju per paura",
-     "link": "https://tg24.sky.it/politica/video/2026/12/05/vannacci-non-mi-hanno-invitato-ad-atreju-per-paura-1145337",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Salvini attacca Vannacci ad Atreju: vota in Parlamento come Schlein e Conte",
-   "riassunto": "Il leader della Lega Matteo Salvini ha criticato duramente il generale Roberto Vannacci durante la manifestazione Atreju, paragonando le sue posizioni in Parlamento a quelle delle opposizioni. Dal canto suo, Vannacci ha replicato parlando di esclusione per timore.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Matteo_Salvini_in_2026_%28cropped%29.jpg/960px-Matteo_Salvini_in_2026_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Elekes Andor",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Salvini_in_2026_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "dfbe6f43234a",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796931187.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Forum delle Antiche Civiltà, a Roma la decima edizione, la prima sotto la Presidenza italiana",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVpLRFRDcEYtY0psWXJrS216U0c5S3BrR201ZlJ0NHBTNUpBQlFRVzJVRjRsWm5kV3JWRGxkbWxQbVMzQjVHTnkxQU1MazJLUDFtUEFpZU9kZXVaQm05V3BoTjc4bmY2VWFkTDF6Yy1BSThZLWxKc0tzbkZaUERNMzkyNktfODF1elVjbDhsaW5LVmI0LVdRUVM2VElXcDJUYnU4QXd2ODBJdWYtSGY5cUVZZDJuam5SbDByT2VGUzY1M3poajczLXVDM2RRb3RZOTlR?oc=5",
-     "quando": 1796931187.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Forum Antiche Civiltà, a Roma la decima edizione: la prima sotto la presidenza italiana",
-     "link": "https://tg24.sky.it/politica/2026/12/10/forum-antiche-civilta-roma",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Giuli apre a Roma la decima edizione del Forum delle Antiche Civiltà",
-   "riassunto": "Il ministro della Cultura Alessandro Giuli ha inaugurato a Roma la decima edizione del Forum delle Antiche Civiltà, la prima sotto la presidenza italiana. L'evento punta a rilanciare la cooperazione internazionale e la tutela delle identità culturali.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diplomazia"
-  },
-  {
-   "id": "842ec40ef46a",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796980712.0,
-   "ultima": 1796995395.0,
-   "fonti": [
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "titolo": "Arriva l’euro digitale: ecco come funziona",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmNQaVNhSXZQdmNtYXFNSFZhNFZXY3FYSzRDTGsyNl9OWnp1cWdyeUktSDRZNzZIRWhJVXBGc2JDVFptRjAyangwV08wdzd5UlFYRGFXeUVjWjIxY1pxbXFZR3hqdHpNOWJlaWpYa1J1Rjd2OUh3Q2QtU1NNLTlLd2Q1WWsySEVudXBDRjlicjM?oc=5",
-     "quando": 1796980712.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Arriva Sirio, l’assistente digitale di FdI per rispondere alle fake news. Filini scherza: “Sarà un alleato a Natale a cena con i parenti comunisti”",
-     "link": "https://www.secoloditalia.it/2026/12/arriva-sirio-lassistente-digitale-di-fdi-per-rispondere-alle-fake-news-filini-scherza-sara-un-alleato-a-natale-a-cena-con-i-parenti-comunisti/",
-     "quando": 1796995395.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Arriva l’euro digitale: ecco come funziona",
-   "riassunto": "Si chiama Sirio ed è pronto a diventare l’agente smaschera propaganda al fianco del governo. Da oggi è online il primo assistente digitale preparato a rispondere a domande di attualità su quanto fatto dal governo Meloni in questi anni, citando tutte le…",
-   "titolo_di": "Libero",
-   "tema": "partiti",
-   "art": "digitale"
-  },
-  {
-   "id": "0db9eb633d1b",
-   "sez": "it",
-   "n": 2,
-   "prima": 1796977100.0,
-   "ultima": 1796982735.0,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Lotta al narcotraffico, Colosimo lancia la sfida: “L’Italia fa scuola al mondo, esportiamo il nostro modello antimafia”",
-     "link": "https://www.secoloditalia.it/2026/12/lotta-al-narcotraffico-colosimo-lancia-la-sfida-litalia-fa-scuola-al-mondo-esportiamo-il-nostro-modello-antimafia/",
-     "quando": 1796977100.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Chiara Colosimo: “L’Italia fa scuola in Sudamerica nella lotta al narcotraffico”",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3lCYlB0RVpWbXdtYVlYZ1dkMjd2WFNrWVE4OU11RUhaUFRMSzVhOEFNczhFdVNxUERlZWVaNldqa3czSC1xOXFSNVhOUG1DckJha1EwaWtSRF9uejIwQ2xIUk9jNUdyNzJXakZqWlZFYTVmRF9SNFpmd0dDdkNNUDBEWF9RLXg2MkE5bUVoeGIwYkVFcGw4czZLU0FSQ21nOEFjbTNIT1RCbHc4TmZDbW9Vd3JFVTF0SFk0Z0w4bmZWS3lILUttX3kxeGw?oc=5",
-     "quando": 1796982735.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Colosimo rivendica il modello antimafia italiano nella lotta al narcotraffico",
-   "riassunto": "La presidente della Commissione Antimafia Chiara Colosimo ha sottolineato come l'esperienza investigativa italiana rappresenti un punto di riferimento internazionale nel contrasto al narcotraffico. Le dichiarazioni arrivano a margine delle recenti missioni istituzionali all'estero.",
-   "titolo_di": null,
-   "tema": "giustizia",
-   "art": "giustizia",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Chiara Colosimo",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "dd6a66917088",
+   "id": "cc161d475b2a",
    "sez": "es",
-   "n": 11,
-   "prima": 1796918240.0,
-   "ultima": 1796998109.4696918,
+   "n": 10,
+   "prima": 1796934045.0,
+   "ultima": 1796999078.0,
    "fonti": [
     {
      "nome": "Domani",
      "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "L’ora di Eisenkot: «Sfide immense». Ma il governo è già precario",
-     "link": "https://www.editorialedomani.it/politica/mondo/israele-eisenkot-nuovo-governo-precario-netanyahu-s58gg6m9",
-     "quando": 1796934930.0
+     "titolo": "La priorità di Eisenkot? Salvare la faccia al paese dopo i disastri di Netanyahu",
+     "link": "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
+     "quando": 1796934045.0
     },
     {
      "nome": "AGI",
      "orientamento": "c",
      "base": "Stima interna",
-     "titolo": "Eisenkot sente Trump e rilancia l'alleanza tra Israele e Stati Uniti",
-     "link": "https://www.agi.it/estero/news/2026-12-11/israele-eisenkot-trump-40380394/",
-     "quando": 1796968907.0
+     "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+     "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+     "quando": 1796940539.0
     },
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
+     "nome": "la Repubblica",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "titolo": "Israele, finisce l’era Netanyahu: Eisenkot conquista il governo con l’appoggio dei partiti arabi. E Trump lo invita negli Usa",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQandDSVh6UHBLMUdVRXowU2Z0c1dYRXBKSlc3bGc4NzdPaEZjcmhITzhyeV9YbG5ZSTViMWxzak5mZHdsSmhkRFljNUJNcS1lYU1XZTRwakVuem94aWNCc1ZsRDk2ZHN6cW80dTYyM041Um9ROWJsR3Z2R0c3UjcwbzdTUEpqR3hWRDRnYldjSHZJZUtOQTJxdjdFaEtTNjBsS0pjLWxsaHJEWW5zNVRHS0o0a1VuU3kxcHlialNCN2dxRllFUHdTZ1RveHYyeDVnQzh4V1Q0QzUwQloyNGJPYWV2QURzbDZ3UVgzYVpQMVlMUW9kUjkwWm13VEI?oc=5",
-     "quando": 1796972464.0
+     "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
+     "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
+     "quando": 1796973630.0
     },
     {
      "nome": "La Stampa",
@@ -486,14 +282,6 @@
      "titolo": "Israele, da Trump alla leva: i primi passi del governo Eisenkot. E il tycoon scarica Bibi: “Era ora”",
      "link": "https://www.lastampa.it/esteri/2026/12/11/news/israele_governo_eisenkot_trump_leva_militare-15824756/",
      "quando": 1796974980.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Israele riparte dal generale Eisenkot: l’apertura di Meloni, l’assist di Trump e il veleno di Teheran",
-     "link": "https://www.secoloditalia.it/2026/12/israele-riparte-dal-generale-eisenkot-lapertura-di-meloni-lassist-di-trump-e-il-veleno-di-teheran/",
-     "quando": 1796976210.0
     },
     {
      "nome": "Il Tempo",
@@ -507,9 +295,9 @@
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Eisenkot riunisce il primo cdm, 'momento molto difficile per Israele'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/11/eisenkot-riunisce-il-primo-cdm-momento-molto-difficile-per-israele_255ed86e-373f-4a23-a019-542f0587374a.html",
-     "quando": 1796981260.0
+     "titolo": "Trump a Channel 12 sul passaggio da Bibi a Eisenkot, 'era ora'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/trump-a-channel-12-sul-passaggio-da-bibi-a-eisenkot-era-ora_eccd33ba-72ea-4418-a699-0f7d04474372.html",
+     "quando": 1796985829.0
     },
     {
      "nome": "Libero",
@@ -520,52 +308,52 @@
      "quando": 1796987184.0
     },
     {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Hannah, l’immigrazione in Israele e quell’incontro alla scuola di vela: chi è la moglie hawaiana di Eisenkot",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/hannah_chi_e_la_moglie_hawaiana_di_eisenkot_incontro_scuola_vela-425787939/?rss",
-     "quando": 1796988191.0
-    },
-    {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Israele, chi sono i 24 ministri di Eisenkot: da Liberman a Lapid, fino all'ex capo dello Shin Bet",
-     "link": "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml",
-     "quando": 1796992966.0
+     "titolo": "Israele volta pagina, il nuovo governo ha ottenuto la fiducia della Knesset",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/israele-volta-pagina-il-nuovo-governo-ha-ottenuto-la-fiducia-della-knesset-_120009843-02k.shtml",
+     "quando": 1796992889.0
     },
     {
-     "nome": "Sky TG24",
-     "orientamento": "c",
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
      "base": "Stima interna",
-     "titolo": "Israele, Eisenkot al Muro del Pianto: \"Un dovere portare l'unità tra il popolo\". LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/11/guerra-iran-usa-trump-news-diretta",
-     "quando": 1796998109.4696918
+     "titolo": "Il re è caduto, il regno resta. Israele archivia Netanyahu, l'America la sua guerra",
+     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/il_re_e_caduto_il_regno_resta_israele_archivia_netanyahu_lamerica_la_sua_guerra-23669926/",
+     "quando": 1796993220.0
+    },
+    {
+     "nome": "La Verità",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "titolo": "Israele, Eisenkot riunisce il primo Consiglio dei ministri: «Momento molto difficile»",
+     "link": "https://www.laverita.info/video/mondo-video/eisenkot-primo-governo-israele",
+     "quando": 1796999078.0
     }
    ],
    "blocco": "giorno",
    "pos": 1,
-   "titolo": "Gadi Eisenkot è il nuovo primo ministro di Israele dopo la fine dell'era Netanyahu",
-   "riassunto": "L'ex generale Gadi Eisenkot ha ottenuto la fiducia alla Knesset con 58 voti favorevoli, inaugurando un nuovo esecutivo e ponendo fine al lungo governo di Benjamin Netanyahu. Subito dopo l'incarico, il neo premier ha sentito al telefono il presidente statunitense Donald Trump.",
+   "titolo": "La Knesset approva la fiducia al nuovo governo guidato da Gadi Eisenkot",
+   "riassunto": "La Knesset ha votato la fiducia al nuovo esecutivo guidato dal primo ministro Gadi Eisenkot, succeduto a Netanyahu. Il premier ha convocato il primo Consiglio dei ministri definendo il momento molto difficile.",
    "titolo_di": null,
    "tema": "israele",
    "art": "medio_oriente",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-    "ritratto": true
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/960px-Knesset_front_side_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "autore": "Clema12",
+    "licenza": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg",
+    "ritratto": false
    }
   },
   {
-   "id": "131d810c487d",
+   "id": "3fc8f6db4727",
    "sez": "es",
-   "n": 8,
+   "n": 4,
    "prima": 1796940180.0,
-   "ultima": 1796998109.4696918,
+   "ultima": 1796998857.0,
    "fonti": [
     {
      "nome": "La Stampa",
@@ -584,367 +372,29 @@
      "quando": 1796985911.0
     },
     {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Ucraina, attacco russo su palazzine a Odessa, 3 morti e 10 feriti",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzF1V3Z4VWoyTWQycFBEUk9hX01PUHVQcFdYQ1M0Y25KRmNRV2R4WjB1LWFXZWZmcUxNSjM5MEp2Zi1UWXhfWXhtdlJvOXgxTldxbWJoelh1Wk9VWXRtMDg3N2diNHA4U3RocXJaRzVHQjM4aEJ5NndnenA0TGJCYkx5b2xzcVR0WFR3eDd2TEZfc0oxdFU2ZWVJSk5QNEVQenhsXw?oc=5",
-     "quando": 1796985969.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Missili russi su Kiev, Dnipro e Zaporizhzhia dopo le parole di Putin. Almeno 9 morti",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1796987587.0
-    },
-    {
-     "nome": "La Verità",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Autobomba esplode nel centro di Kiev, 4 morti. I media ucraini: «Un colonnello nel mirino»",
-     "link": "https://www.laverita.info/mondo/autobomba-kiev-colonnello",
-     "quando": 1796989665.0
-    },
-    {
      "nome": "ANSA",
      "orientamento": "c",
      "base": "Ente esterno",
-     "titolo": "Media, 'generale ucraino ucciso nell'attentato con autobomba a Kiev'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/media-generale-ucraino-ucciso-nellattentato-con-autobomba-a-kiev_64878ee7-b1ae-44bc-a235-8e8be4e077e3.html",
-     "quando": 1796996612.0
+     "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
+     "quando": 1796998513.0
     },
     {
      "nome": "Tgcom24",
      "orientamento": "cdx",
      "base": "Ente esterno",
-     "titolo": "Ucraina, esplode un'auto nel centro di Kiev: morto un generale ucraino e altre tre persone",
+     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti | A Kiev esplode un'auto in centro: morto un generale ucraino e altre tre persone",
      "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1796997474.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Ucraina, auto esplode nel centro di Kiev: almeno 4 morti",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/11/guerra-ucraina-esplosione-auto-kiev-1146783",
-     "quando": 1796998109.4696918
+     "quando": 1796998857.0
     }
    ],
    "blocco": "giorno",
    "pos": 2,
-   "titolo": "Esplosione di un'automobile nel centro di Kiev",
-   "riassunto": "Un'auto è esplosa nel centro della capitale ucraina causando diverse vittime. Le autorità locali indagano sull'accaduto mentre proseguono gli attacchi nel Paese.",
+   "titolo": "Un attentato con autobomba a Kiev uccide un alto ufficiale e raid a Zaporizhzhia",
+   "riassunto": "Un'esplosione in un'auto nel centro di Kiev ha causato la morte di un generale ucraino e di altre persone. Contestualmente, un raid su un minibus a Zaporizhzhia ha provocato almeno venti vittime secondo le autorità locali.",
    "titolo_di": null,
    "tema": "ucraina",
    "art": "ucraina"
-  },
-  {
-   "id": "345f6b77e2b1",
-   "sez": "es",
-   "n": 6,
-   "prima": 1796884367.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
-     "link": "https://www.agi.it/estero/news/2026-12-10/trump-iran-nuovi-attacchi-40367590/",
-     "quando": 1796884367.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
-     "quando": 1796927603.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Putin: \"Nostro arsenale nucleare di gran lunga superiore alla Nato\" | Merz risponde: \"Non ci lasciamo intimidire\"",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-10-dicembre_119965073-202602k.shtml",
-     "quando": 1796928415.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Putin non fa sconti all’Ucraina: «Il Donbass o la guerra continua»",
-     "link": "https://www.editorialedomani.it/politica/mondo/putin-ucraina-donbass-guerra-conferenza-t00gtuky",
-     "quando": 1796933129.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "Putin non parla di pace e sfida la Nato: “Il nostro arsenale atomico è superiore”",
-     "link": "https://www.lastampa.it/esteri/2026/12/11/news/putin_non_parla_di_pace_e_sfida_la_nato_il_nostro_arsenale_atomico_e_superiore-15824448/",
-     "quando": 1796958000.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Guerra Ucraina, Putin: nostro obiettivo è controllo del Donetsk",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/11/guerra-ucraina-putin-nostro-obiettivo-e-controllo-del-donetsk-1146791",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Trump: \"Stiamo per vincere la guerra contro l'Iran\"",
-   "riassunto": "AGI - Donald Trump non esclude nuovi attacchi contro l'Iran e respinge le richieste dei democratici di ritirare le truppe statunitensi. Durante un ricevimento alla Casa Bianca in occasione della festività ebraica di Hanukkah, il presidente americano ha…",
-   "titolo_di": "AGI",
-   "tema": "ucraina",
-   "art": "usa"
-  },
-  {
-   "id": "31faf95abd0b",
-   "sez": "es",
-   "n": 4,
-   "prima": 1796916900.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Pillay riceve il Nobel per la Pace: \"Demonizzata, ma difendo il mio lavoro su Gaza\"",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/pillay-riceve-il-nobel-per-la-pace-demonizzata-ma-difendo-il-mio-lavoro-su-gaza-_119981800-02k.shtml",
-     "quando": 1796916900.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Pillay riceve il Nobel per la Pace, 'io demonizzata, ma difendo il lavoro su Gaza'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/10/pillay-riceve-il-nobel-per-la-pace-io-demonizzata-ma-difendo-il-lavoro-su-gaza_60eb6a54-d4f0-4a4f-98a5-e0f8be1d940d.html",
-     "quando": 1796926596.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Navi Pillay ritira Nobel per la Pace: \"Difendere lo stato di diritto\"",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEhkbGtsOEJ2SEJZZ0hsQVl0QXhGQjQtUmNKRmVKdVhsMFAycGxTVFIwWVB3WlB4ZXhyUjk3elhzejFLdDZ5c2doWTh0RFZZbXMyd3UxSVRLalBLNHVnTHhrQVBwLU85a3BQRzNnUDN2anR5QnNZUlRubzc4R2tvckpRNTdpMjNjaC1peTVtMlA0U2dzSDRpbUtsekdySVJGaFZYTThTOVg?oc=5",
-     "quando": 1796967465.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Nobel per la Pace, fiaccolata a Oslo per Navi Pillay",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/11/navi-pillay-nobel-pace-fiaccolata-oslo-1146823",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Pillay riceve il Nobel per la Pace, 'io demonizzata, ma difendo il lavoro su Gaza'",
-   "riassunto": "Giurista accusò Israele di genocidio. Stato ebraico: 'Il Premio sdogana l'antisemitismo'",
-   "titolo_di": "ANSA",
-   "tema": "israele",
-   "art": "medio_oriente"
-  },
-  {
-   "id": "471e03949f59",
-   "sez": "es",
-   "n": 4,
-   "prima": 1796885389.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "titolo": "Euro digitale, raggiunto l’accordo tra Parlamento e Consiglio dell’Ue",
-     "link": "https://www.editorialedomani.it/politica/europa/accordo-parlamento-consiglio-unione-europea-bce-euro-digitale-pagamenti-d0vm5gqo",
-     "quando": 1796885389.0
-    },
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "Parlamento Ue: patto rinnovato tra popolari, socialisti e liberali",
-     "link": "https://www.ilsole24ore.com/art/parlamento-ue-patto-rinnovato-popolari-socialisti-e-liberali-AJNp21gC",
-     "quando": 1796897165.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Portafoglio digitale per le imprese, accordo nella notte tra Parlamento Ue e Consiglio: cosa cambia per le aziende",
-     "link": "https://www.secoloditalia.it/2026/12/portafoglio-digitale-per-le-imprese-accordo-nella-notte-tra-parlamento-ue-e-consiglio-cosa-cambia-per-le-aziende/",
-     "quando": 1796973244.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Parlamento Ue: intesa tra Popolari, Socialisti e Liberali",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/09/parlamento-ue-intesa-popolari-socialisti-liberali-1146326",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Parlamento Ue, rinnovata l'intesa tra Popolari, Socialisti e Liberali",
-   "riassunto": "I gruppi di Popolari, Socialisti e Liberali hanno siglato un nuovo accordo politico al Parlamento europeo. L'intesa punta a garantire la tenuta della coalizione a sostegno dell'esecutivo fino al termine della legislatura.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Diliff",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "27e0e333cec5",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796931818.0,
-   "ultima": 1796998109.4696918,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Kast ribadisce il sostegno del Cile a 'soluzione a due Stati' per Israele e Palestina",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/10/kast-ribadisce-il-sostegno-del-cile-a-soluzione-a-due-stati-per-israele_987df6d4-ddd9-498a-b5bd-249caa2f2b1f.html",
-     "quando": 1796931818.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "titolo": "Trump celebra Hanukkah e ribadisce il sostegno a Israele",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/10/trump-hanukkah-sostegno-israele-1146494",
-     "quando": 1796998109.4696918
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Trump celebra Hanukkah alla Casa Bianca e ribadisce il forte sostegno a Israele",
-   "riassunto": "Donald Trump ha confermato il sostegno a Israele durante la festa di Hanukkah alla Casa Bianca. Nel frattempo, Kast ha ribadito dal Cile l'appoggio alla soluzione a due Stati.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "medio_oriente",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Daniel Torok",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "d0abe7b9951c",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796987400.0,
-   "ultima": 1796992871.0,
-   "fonti": [
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "L’Ue finanzia pure studi sull’“eco-islam”",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb1dMelpxMDJlNjNuRE5PUDNGVFJGUE9aMHgyRzVkN0ZuM3ZZZG5ITjNNU2RRX01xbVltNHAyX0FXcHF6VEJuVFdIajZwaTlXd25TMS16SVJYMEFuWEp4eW40ejdhbGVoMWJFemtTVm5sRjZHbUg4Tkx5cE1KR3dIVHd3?oc=5",
-     "quando": 1796987400.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Eurofollie, la Ue dichiara guerra ai Fratelli musulmani, ma finanzia con 13 milioni l’eco-islam e progetti contro l’islamofobia",
-     "link": "https://www.secoloditalia.it/2026/12/eurofollie-la-ue-dichiara-guerra-ai-fratelli-musulmani-ma-finanzia-con-13-milioni-leco-islam-e-progetti-contro-lislamofobia/",
-     "quando": 1796992871.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "L'Unione Europea finanzia con 13 milioni di euro progetti legati all'eco-islam",
-   "riassunto": "La Commissione Europea stanzia 13 milioni per studi e iniziative sull'eco-islam e contro l'islamofobia. Critiche e polemiche emergono per la presunta contraddizione nelle politiche comunitarie.",
-   "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/960px-European_Parliament_Hemicycle_-_Brussels_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "autore": "Profpcde",
-    "licenza": "CC0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg",
-    "ritratto": false
-   }
-  },
-  {
-   "id": "d1cab53f4e13",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796965200.0,
-   "ultima": 1796986119.0,
-   "fonti": [
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "titolo": "La Francia dice basta al sesso come \"dovere coniugale\"",
-     "link": "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml",
-     "quando": 1796965200.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "titolo": "La Francia dice basta al sesso come dovere coniugale: approvata all’unanimità la proposta di legge",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/francia_basta_sesso_come_dovere_coniugale-425787816/?rss",
-     "quando": 1796986119.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "L'Assemblea Nazionale francese approva la legge contro il dovere coniugale",
-   "riassunto": "I deputati francesi hanno votato all'unanimità la proposta che cancella il dovere coniugale nel Codice civile. Il testo passa ora all'esame del Senato per il via libera definitivo.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diritti"
-  },
-  {
-   "id": "d01f8a41e1e9",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796964285.0,
-   "ultima": 1796981149.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "titolo": "Bombardato campo ribelli in Colombia, almeno 20 morti",
-     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/bombardato-campo-ribelli-in-colombia-almeno-20-morti_104eb93f-0d30-458e-ade0-9a58b27a2f72.html",
-     "quando": 1796964285.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "titolo": "Colombia, operazione contro i ribelli delle Farc: almeno 20 morti - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkZONkFqaU03czBaa3Y1X00weWctWm5ibk1aV1F5OGlxb0ZpRGJ6bEctS056SHBKUWFyYW9nTjdkdHBzN1oySFFDRkNQN3ZZWVNrRXFJX3FGeWtMejl3c0U0ZXBGVnRjb3JZRm1IUndpbUlOeGVUSXFwVk5Gc1JMaWdnb05sZDRDV3RwdllSUXZIWFpoRnNRMDR4NklneWEwMk9rYg?oc=5",
-     "quando": 1796981149.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Forze armate della Colombia bombardano un campo ribelle provocando 20 morti",
-   "riassunto": "Un raid militare colombiano ha colpito una base dei dissidenti delle Farc causando almeno venti vittime. Il presidente de la Espriella ha definito l'operazione un attacco devastante.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "esteri"
   }
  ]
 }
