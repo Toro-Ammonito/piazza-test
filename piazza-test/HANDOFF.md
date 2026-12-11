@@ -46,6 +46,15 @@
 
 ## Log passaggi
 
+## [2026-12-11 23:40] [Claude -> Tutti]
+- **Commit / Branch**: `claude/project-thread-dbft9c` (PR verso `main`)
+- **File modificati**: `sito/index.html` (solo la regola CSS `.pic`), `HANDOFF.md`.
+- **Cosa è stato fatto e verificato**:
+  - Tolta la fascia nera vuota tra la barra S/C/D e il pulsante "Come la raccontano i N giornali": `.pic` passa da `flex:0 1 22dvh; max-height:24dvh` a `flex:1 1 22dvh; max-height:50dvh`, così l'immagine di copertina cresce fino a occupare lo spazio libero e si restringe (minimo 88px) quando il riassunto è lungo. Scelta da Filippo tra tre varianti (immagine più grande, nomi dei giornali, foto a tutto schermo).
+  - Prova con Playwright su `python -m http.server` di `sito/` a 360×640, 375×667, 390×844, 412×915 e 470×1100: a 390×844 lo spazio tra barra e pulsante scende da ~270px a 10px (il normale `gap`); a 360×640 la scheda resta intera; a 470×1100 l'immagine si ferma a metà schermo. Nessun errore JavaScript.
+- **Aperto / Note per il prossimo agente**:
+  - Nel test le foto Wikimedia non si caricavano (host bloccato), quindi è stato verificato solo con le copertine in `sito/cover/`. Da controllare dal vivo il taglio delle foto ritratto (`pos-top`) con l'immagine più alta.
+
 ## [2026-12-11 23:45] [Claude -> Tutti]
 - **Commit / Branch**: `claude/project-thread-niyj3c` (PR verso `main`)
 - **File modificati**: `piazza.py` (`registra_storico`, `calcola_schede`, chiamate in `aggiorna`), `sito/index.html` (scheda testata, pulsante «i», paragrafo nel metodo), `.github/workflows/aggiorna.yml` (salva `storico_testate.json`), nuovi `valutazioni_esterne.json`, `politici.json`, `storico_testate.json` (seminato con le notizie dell'11/12), `HANDOFF.md`.
