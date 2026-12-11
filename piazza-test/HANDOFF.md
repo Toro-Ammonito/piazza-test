@@ -5,7 +5,8 @@
 ---
 
 ## Stato attuale
-- **Ultimo commit verificato**: `d789bc8ee9ae1e7314c900deb55d1af0ca61a9a9` (`main`)
+- **Lavoro in corso**: PR #1 (`claude/project-thread-6jhvqc`) con i 4 interventi qui sotto, da unire su `main`. Dopo l'unione, il primo giro su Actions va controllato nel registro (righe `Smistamento AI`, `Controllo doppioni`, `Titoli e riassunti`, `chiamate AI x/12`).
+- **Ultimo commit verificato su main**: `d789bc8ee9ae1e7314c900deb55d1af0ca61a9a9` (`main`)
 - **Ultimo workflow GitHub Actions**: `48786635185` (`aggiorna-e-pubblica` verde in `1m3s`)
 - **Sito live verificato**: `https://toro-ammonito.github.io/piazza-test/dati.json` → `15` testate attive, `23` notizie in pagina (`sx: 1, csx: 5, c: 5, cdx: 2, dx: 2`).
 - **Cosa è già implementato e funzionante**:
@@ -21,27 +22,46 @@
 
 ## Task aperti (assegnati a Claude)
 
-- [ ] **1. Eliminare i doppioni residui in pagina**
+- [x] **1. Eliminare i doppioni residui in pagina**
   - **Causa accertata nel codice**:
     1. Due gruppi distinti possono risolvere **la stessa voce in `cache_ai.json`** (via match dei link) o produrre lo **stesso titolo normalizzato** in `aggiorna()` senza essere fusi (osservato live: `Gadi Eisenkot assume la guida del governo israeliano` 3 volte con `n=7, 3, 2` e `Discussioni nella maggioranza sulla legge di Bilancio in merito a condono e superbollo` 2 volte con `n=4, 3`).
     2. Quando i fallback scendono fino a `gemini-3.5-flash-lite` (o sui singoli sottotemi della giornata, es. Meloni alle Camere / Putin), `AI.smista()` compila raramente `unisci_con`.
   - **Fix suggerito**: aggiungere un passo di fusione post-cache/post-scrittura (unendo gruppi con stessa chiave di cache o stesso titolo normalizzato, deduplicando `fonti` per testata e ricalcolando `n`), più un rafforzamento di `AI.smista()` (esempio esplicito nel prompt su come accorpare reazioni/resoconti dello stesso evento del giorno) ed eventuale merge deterministico prudente pre/post smistamento.
 
-- [ ] **2. Rigenerare gradualmente i vecchi titoli vaghi in `cache_ai.json`**
+- [x] **2. Rigenerare gradualmente i vecchi titoli vaghi in `cache_ai.json`**
   - **Causa accertata**: voci salvate prima dell'aggiornamento del prompt (`"Dibattito politico sugli aiuti internazionali e posizioni dei partiti"`, `"Discussioni nella maggioranza..."`) restano servite dalla cache senza essere riscritte.
   - **Fix suggerito**: introdurre una versione prompt (es. `PROMPT_VERSION = 2` salvato nelle nuove voci `cache_ai.json`) e rigenerare in modo incrementale le vecchie voci obsolete rispettando sempre il tetto di `12` chiamate per giro (senza svuotare di colpo l'intera cache).
 
-- [ ] **3. Pulire repository su GitHub (`.gitignore` + `__pycache__`)**
+- [x] **3. Pulire repository su GitHub (`.gitignore` + `__pycache__`)**
   - **Stato accertato**: `.gitignore` esiste in locale (`c:\Users\Filippo\Downloads\piazza-test\piazza-test\.gitignore`) ma non risulta caricato nella root/cartella del repo GitHub; `piazza-test/__pycache__` è invece ancora tracciata sul remote.
   - **Fix richiesto**: caricare `.gitignore` (sia in `piazza-test/` o root secondo la struttura) e rimuovere `piazza-test/__pycache__` dal tree git su `main`.
 
-- [ ] **4. Riequilibrare le fonti di centro-destra / destra in `fonti.json`**
+- [x] **4. Riequilibrare le fonti di centro-destra / destra in `fonti.json`**
   - **Stato accertato**: `il Giornale`, `Libero`, `Il Tempo`, `Il Foglio` e `Avvenire` restituiscono `404`/`410` anche sugli URL generali testati. Con `Secolo d'Italia` e `La Verità` le fonti attive di destra/centro-destra sono `4` (`cdx: 2, dx: 2`) contro `7` di sinistra/centro-sinistra (`sx: 1, csx: 6` in locale / `csx: 5` su Actions).
   - **Fix richiesto**: trovare e verificare con HTTP `200` e RSS valido **2–3 testate di centro-destra/destra** attive da aggiungere a `fonti.json` con il giusto `tipo_feed`.
 
 ---
 
 ## Log passaggi
+
+## [2026-12-11 14:20] [Claude -> Tutti]
+- **Commit / Branch**: `claude/project-thread-6jhvqc`, PR #1 (commit `ca87721`, `dfc39ab`, `117ba98` e questo)
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/fonti.json`, `.gitignore` (nuovo, nella radice), `.github/workflows/controlli.yml` (nuovo), `piazza-test/HANDOFF.md`; rimosso dal repo `piazza-test/__pycache__/`.
+- **Cosa è stato fatto**:
+  1. *Doppioni*. Causa principale trovata: `AI.smista()` chiedeva di ricopiare id esadecimali di 12 caratteri in `unisci_con` (uno solo per gruppo) e il prompt diceva di NON unire fatti diversi sullo stesso tema; il risultato era quasi nessuna unione, senza nessun messaggio nel registro. Ora: id brevi `n1..n60`, risposta `storie` (liste di gruppi da unire) con esempi concreti (Meloni Camera/Senato, Putin conferenza + nucleare, nuovo governo + congratulazioni, bozze della stessa misura). Nuovo passo `AI.controlla_doppioni()` (1 chiamata) sulle schede candidate alla pagina, con margine di 6 per sezione, PRIMA della scrittura dei titoli. Fusione deterministica `doppioni_evidenti()` (stessa voce di cache, stesso titolo, stesso link) anche senza AI, e rete di sicurezza `fondi_titoli_uguali()` dopo la scrittura. Fusione comune in `unisci_storie()` (fonti dedotte per testata, ricalcolo `n`, `prima`, `ultima`).
+  2. *Titoli vaghi*. `VERSIONE_PROMPT = 2` salvata come `v` nelle voci di `cache_ai.json`. Le voci vecchie restano come ripiego e vengono riscritte man mano (ricerca `stretto=True` le considera mancanti), sempre dentro il tetto di 12 chiamate. Un titolo vecchio e vago non viene più mostrato: si usa il titolo di un'agenzia finché l'AI non lo riscrive. Prompt dei titoli: tolto "solo fatti presenti in almeno due testate" (spingeva verso titoli generici), aggiunti esempio sbagliato/giusto; `TITOLO_VAGO` scarta i titoli che iniziano con Dibattito/Discussioni/Confronto/Tensioni/Dichiarazioni/Variazioni/Posizioni... e li richiede una volta.
+  3. *Pulizia*. `.gitignore` con `__pycache__/`, `*.pyc`, `.env`, `chiave_gemini.txt`, `feedback.jsonl`, `*.tmp`; `__pycache__` tolto dal repo.
+  4. *Fonti*. il Giornale, Libero, Il Tempo: nessun indirizzo diretto funziona (provati 21 indirizzi, tutti 404 o pagine senza feed). Aggiunto come ultimo ripiego Google News (`news.google.com/rss/search?q=site:...+when:1d`), con il suffisso " - Testata" tolto dal titolo. Nuove fonti: Nicola Porro (`dx`, Stima interna, `https://www.nicolaporro.it/feed/`) e L'Identità (`cdx`, Da verificare, `https://www.lidentita.it/feed/`). Il Foglio (410) e Avvenire (404) restano spenti.
+- **Verifiche reali**:
+  - `python -m py_compile piazza-test/piazza.py`: OK.
+  - Giro offline con articoli presi dal `dati.json` attuale e AI finta: smistamento 34 gruppi -> 15 notizie; senza AI le sole fusioni deterministiche portano da 24 a 19 schede (Eisenkot x3, condono/manovra x3 e Senato x2 unite); formato `dati.json` invariato (stesse chiavi); con `batch_size=1` le chiamate si fermano a 12/12.
+  - Workflow `Controlli` su GitHub Actions (run `48789681227`, verde): `--test-fonti` dal vivo. OK: il Giornale 100, Libero 100, Il Tempo 79 (via Google News), Nicola Porro 50, L'Identità 10, La Verità 10+10, Secolo d'Italia 100.
+  - Nessuna chiave in `sito/`, `stato_fonti.txt` o nei log aggiunti.
+- **Aperto / Note per il prossimo agente**:
+  - Non ho potuto fare un giro con Gemini vero (nessuna chiave qui): il primo giro dopo l'unione su `main` è la verifica vera. Il primo giro riscriverà molte voci (circa 3 blocchi da 8), poi la cache torna a lavorare normalmente.
+  - I link "Leggi" delle 3 testate via Google News passano da un reindirizzamento di Google; i loro feed includono anche cronaca e oroscopo, filtrati dallo smistamento. Se le testate pubblicano di nuovo un RSS, metterlo prima di Google News in `fonti.json`.
+  - Orientamento di Nicola Porro e L'Identità da confermare nel foglio "Piazza – Orientamento delle testate".
+  - Il Foglio e Avvenire: cercare nuovi indirizzi.
 
 ## [2026-12-11 14:06] [Gemini -> Claude]
 - **Commit / Branch**: `d789bc8` (`main`) + creazione file condivisi `AGENTS.md`, `CLAUDE.md`, `HANDOFF.md`
