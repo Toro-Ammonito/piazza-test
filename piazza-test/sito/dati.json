@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797069048.8653905,
+ "aggiornato": 1797075859.2276237,
  "fonti_attive": 27,
  "fonti_totali": 29,
  "copertura": {
@@ -218,71 +218,77 @@
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "11e65ac37fc2",
+   "id": "47b7f5496615",
    "sez": "it",
-   "n": 4,
-   "prima": 1796943849.0,
-   "ultima": 1797069048.8653905,
+   "n": 2,
+   "prima": 1796988758.0,
+   "ultima": 1797074244.0,
    "fonti": [
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Meloni boccia il bilancio europeo e gli aiuti a Kiev",
-     "link": "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
-     "quando": 1796943849.0
-    },
     {
      "nome": "Fanpage",
      "orientamento": "csx",
      "base": "Stima interna",
      "proprieta": "Ciaopeople",
-     "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
-     "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
-     "quando": 1796972477.0
+     "titolo": "Bonus colonnine domestiche, al via da oggi le domande per le auto elettriche: i requisiti e come ottenerlo",
+     "link": "https://www.fanpage.it/politica/bonus-colonnine-domestiche-al-via-da-oggi-le-domande-per-le-auto-elettriche-i-requisiti-e-come-ottenerlo/",
+     "quando": 1796988758.0
     },
     {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Il bilancio Ue inquieta Meloni. Per l’Italia 35 miliardi a rischio",
-     "link": "https://www.editorialedomani.it/economia/il-bilancio-ue-inquieta-meloni-per-litalia-35-miliardi-a-rischio-ll9r90v1",
-     "quando": 1797017091.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-     "quando": 1797069048.8653905
+     "nome": "La Verità",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "La Verità srl (Maurizio Belpietro)",
+     "titolo": "Bonus colonnine, riaperte le domande: fino a 8.000 euro di rimborso, ecco come ottenerli",
+     "link": "https://www.laverita.info/i-nostri-soldi/bonus-colonnine-domestiche-2027-rimborsi-domande",
+     "quando": 1797074244.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "Meloni alle Camere boccia la proposta di bilancio Ue prima del Consiglio europeo",
-   "riassunto": "Nelle comunicazioni in Parlamento prima del Consiglio europeo, Giorgia Meloni definisce irricevibile la proposta di bilancio pluriennale dell'Ue. Secondo alcune testate l'Italia rischierebbe fino a 20 miliardi in sette anni, mentre in Aula scoppia la bagarre con il Movimento 5 Stelle.",
+   "blocco": "ultimora",
+   "titolo": "Bonus colonnine domestiche, riaperte le domande per il rimborso dell'80%",
+   "riassunto": "Lo sportello per privati e condomini è aperto dall'11 dicembre al 31 gennaio 2027, fino a esaurimento delle risorse, con un contributo fino a 1.500 euro per i privati e 8.000 per i condomini.",
    "titolo_di": null,
-   "tema": "europa",
-   "art": "europa",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "Governo Italiano",
-    "licenza": "CC BY 3.0 it",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
-    "ritratto": true
-   }
+   "tema": "altro",
+   "art": "energia"
   },
   {
-   "id": "81384b2c90ac",
+   "id": "f0ceb1d3d930",
+   "sez": "it",
+   "n": 2,
+   "prima": 1797044130.0,
+   "ultima": 1797070041.0,
+   "fonti": [
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+     "quando": 1797044131.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Mattarella: 'Ostinati nel difendere il diritto contro l'uso della forza'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/mattarella-visita-la-mostra-dedicata-a-fanfani-allestita-alliila_1b464fb0-7c5c-4e72-a9bd-97d58ffccc7e.html",
+     "quando": 1797070041.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Mattarella: difendere il diritto contro il crescente uso della forza",
+   "riassunto": "Durante la visita alla mostra dedicata a Fanfani allestita all'IILA, il capo dello Stato ha avvertito che il ricorso crescente all'uso della forza rievoca tragedie passate.",
+   "titolo_di": null,
+   "tema": "altro",
+   "art": "diplomazia"
+  },
+  {
+   "id": "57e2b6628baa",
    "sez": "it",
    "n": 4,
    "prima": 1796994662.0,
-   "ultima": 1797019031.0,
+   "ultima": 1797069596.0,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -318,13 +324,12 @@
      "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
      "titolo": "Renzi sul ring di Atreju contro Bignami: “Voi come Dracula”. E al pubblico: “Siete una delusione”",
      "link": "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/?rss",
-     "quando": 1797019031.0
+     "quando": 1797069596.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Renzi e Bignami si scontrano sul palco di Atreju tra accuse su Arabia e fisco",
-   "riassunto": "Ospite alla festa di Fratelli d'Italia Atreju, il leader di Italia Viva Matteo Renzi ha avuto un acceso botta e risposta con il capogruppo Galeazzo Bignami. Renzi ha attaccato il governo sulle tasse e sul passato di Bignami, che ha replicato criticando i rapporti di Renzi con l'Arabia Saudita.",
+   "blocco": "ultimora",
+   "titolo": "Atreju, scontro verbale sul palco tra Matteo Renzi e Galeazzo Bignami",
+   "riassunto": "Il capogruppo di FdI alla Camera ha contrapposto il Piano Mattei ai viaggi in Arabia di Renzi parlando di \"piano Matteo\". Renzi ha replicato accusando il governo sulla pressione fiscale e ricordando il travestimento da nazista di Bignami.",
    "titolo_di": null,
    "tema": "partiti",
    "art": "partiti",
@@ -372,10 +377,9 @@
      "quando": 1797068642.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Il tribunale condanna l'ex deputato Bolognesi a risarcire Colosimo con 40mila euro",
-   "riassunto": "Il Tribunale civile di Roma ha condannato l'ex parlamentare Pd Paolo Bolognesi per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Secondo Fratelli d'Italia, la sentenza da 40mila euro smentisce le accuse mosse dal M5S contro Colosimo.",
+   "blocco": "ultimora",
+   "titolo": "Diffamazione, Bolognesi condannato a risarcire Colosimo con 40mila euro",
+   "riassunto": "Il Tribunale civile di Roma ha condannato l'ex deputato del Pd Paolo Bolognesi per aver diffamato Chiara Colosimo. La sentenza riaccende lo scontro sulla Commissione antimafia, con FdI che parla di insinuazioni del M5S smentite.",
    "titolo_di": null,
    "tema": "giustizia",
    "art": "giustizia",
@@ -389,95 +393,12 @@
    }
   },
   {
-   "id": "f0ceb1d3d930",
+   "id": "0b919cde9cac",
    "sez": "it",
    "n": 2,
-   "prima": 1797044130.0,
-   "ultima": 1797069048.8653905,
-   "fonti": [
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-     "quando": 1797044131.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
-     "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797069048.8653905
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
-   "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diplomazia"
-  },
-  {
-   "id": "a5159cc1e30a",
-   "sez": "it",
-   "n": 2,
-   "prima": 1797058140.0,
-   "ultima": 1797063729.0,
-   "fonti": [
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "La storia secondo Tajani: \"Il nazismo è stato un fenomeno di sinistra. AfD ha una vocazione di sinistra\"",
-     "link": "https://www.huffingtonpost.it/politica/2026/12/12/news/la_storia_secondo_tajani_il_nazismo_e_stato_un_fenomeno_di_sinistra_afd_ha_una_vocazione_di_sinistra-23681273/",
-     "quando": 1797058140.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
-     "link": "https://www.fanpage.it/politica/tajani-dice-che-il-nazismo-e-stato-di-sinistra-afd-prende-i-voti-dei-nostalgici-della-germania-est/",
-     "quando": 1797063729.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Tajani definisce il nazismo e AfD fenomeni di sinistra per aver negato Dio",
-   "riassunto": "Il ministro degli Esteri Antonio Tajani sostiene che il nazionalsocialismo nella storia sia stato un fenomeno di sinistra e attribuisce la stessa collocazione a Alternative fur Deutschland. Secondo il vicepremier, tale natura deriverebbe dalla negazione dell'esistenza di Dio.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "More pictures and videos: connect@epp.eu",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "2026dcd5b943",
-   "sez": "it",
-   "n": 3,
-   "prima": 1797022238.0,
+   "prima": 1797044400.0,
    "ultima": 1797061500.0,
    "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
-     "quando": 1797022238.0
-    },
     {
      "nome": "La Stampa",
      "orientamento": "csx",
@@ -498,17 +419,17 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Tajani incontra Marina Berlusconi a Roma, alleanza tra Forza Italia e Radicali",
-   "riassunto": "Il leader di Forza Italia Antonio Tajani ha incontrato Marina Berlusconi a Roma, definendo il colloquio costruttivo secondo Adnkronos. ANSA e La Stampa riferiscono di un'intesa tra FI e Partito radicale, mentre oggi si tiene il Consiglio nazionale azzurro.",
+   "titolo": "Tajani incontra Marina Berlusconi e annuncia l'intesa con i Radicali",
+   "riassunto": "Il faccia a faccia ha ribadito l'importanza dell'unità di Forza Italia. L'accordo riguarda il movimento guidato da Maurizio Turco, mentre al Consiglio nazionale del partito sono attesi in platea Feijoo, Metsola e Weber.",
    "titolo_di": null,
    "tema": "partiti",
    "art": "partiti",
    "media": {
     "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Minister_Antonio_Tajani_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "U.S. Department of State",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Minister_Antonio_Tajani_2025.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "More pictures and videos: connect@epp.eu",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
     "ritratto": true
    }
   },
@@ -539,17 +460,25 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Iacchetti propone Francesca Albanese e Nicola Gratteri per il Quirinale",
-   "riassunto": "Enzo Iacchetti indica la relatrice Onu Francesca Albanese e il procuratore Nicola Gratteri come gli unici due nomi adatti alla presidenza della Repubblica. Le sue parole sui possibili candidati al Quirinale suscitano le critiche della stampa di centrodestra.",
+   "titolo": "Iacchetti propone due candidati per il Quirinale",
+   "riassunto": "Il conduttore ha indicato i nomi di Albanese e Gratteri definendoli gli unici due papabili, una scelta giudicata sconcertante da Libero.",
    "titolo_di": null,
    "tema": "altro",
-   "art": "parlamento"
+   "art": "elezioni",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg/960px-Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "This Photo was taken by Wolfgang Moroder . Feel free to…",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg",
+    "ritratto": false
+   }
   },
   {
    "id": "a8430d4ede36",
    "sez": "it",
    "n": 2,
-   "prima": 1797010920.0,
+   "prima": 1797010980.0,
    "ultima": 1797060685.0,
    "fonti": [
     {
@@ -572,45 +501,216 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Giuli concede il Colosseo a MrBeast per due milioni e scoppia la polemica",
-   "riassunto": "Il ministero della Cultura autorizza le riprese notturne dello youtuber MrBeast al Colosseo, per due milioni di euro secondo Open. La decisione provoca le critiche di Roma Capitale e di Mazzi, che giudica la cifra troppo bassa, mentre fonti del Parco respingono le accuse.",
+   "titolo": "MrBeast al Colosseo, polemiche su gestione e affitto del monumento",
+   "riassunto": "Il finale dei Beast Games è stato girato d'estate a monumento chiuso. L'assessore Smeriglio lamenta che il Comune non è stato consultato, mentre fonti del Parco chiamano in causa gli uffici comunali. Mazzi contesta a Giuli l'affitto da 2 milioni di euro, sostenendo che doveva pagarne 50.",
    "titolo_di": null,
    "tema": "altro",
-   "art": "governo"
+   "art": "governo",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "FeaturedPics",
+    "licenza": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "ritratto": false
+   }
   },
   {
-   "id": "62e654493ba4",
-   "sez": "es",
-   "n": 13,
-   "prima": 1796995482.0,
-   "ultima": 1797066582.0,
+   "id": "97559a58deff",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796997610.0,
+   "ultima": 1797075706.0,
    "fonti": [
     {
-     "nome": "Euronews",
-     "orientamento": "c",
+     "nome": "Domani",
+     "orientamento": "csx",
      "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-     "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-     "quando": 1796995482.0
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non prendiamo la presidenza»",
+     "link": "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
+     "quando": 1796997610.0
     },
     {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
+     "nome": "la Repubblica",
+     "orientamento": "csx",
      "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-     "titolo": "Putin sente Trump: “Quattro giorni di tregua per le feste”. Autobomba nel cuore di Kiev: ucciso il generale ucraino Sirchenko",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRl9QRU1WVG02RlUwUXdpUDQyd3VZV3VmX05WYkYwaWV2SzR5YkJnaVhvcWU0QUtVSlZmeG1wcjJLMUtzQkVRX2hwenRzMDBjc1NhdmNLWm5Hb0FkM2tzcFl4a1lKUGVteWpHNnpIZ29UQWZLYVRfMm5QWGxHQzVrTWpiMHdwZEpJQjh2TXBjeHd0c2pjdmItT2FQblFDUHVFM3N1R2Jn?oc=5",
-     "quando": 1797000504.0
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
+     "quando": 1797006006.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Svolta alla Vigilanza Rai, i presidenti delle Camere nominano i membri d'opposizione",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/i-presidenti-delle-camere-inviano-le-lettere-per-le-nomine-dufficio-dei-componenti_9e2375b3-a51d-4f7a-bd77-f1a4ef7faf39.html",
+     "quando": 1797066728.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Vigilanza Rai, La Russa e Fontana impongono i membri alle opposizioni dopo le dimissioni in massa",
+     "link": "https://www.fanpage.it/politica/vigilanza-rai-la-russa-e-fontana-impongono-i-membri-alle-opposizioni-dopo-le-dimissioni-in-massa/",
+     "quando": 1797075706.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Vigilanza Rai, La Russa e Fontana nominano d'ufficio i membri d'opposizione",
+   "riassunto": "Dopo il blocco iniziato a luglio per le dimissioni di massa, i presidenti delle Camere hanno indicato i capigruppo di minoranza per sbloccare la commissione. Pd, M5s, Avs e Iv annunciano nuove dimissioni, mentre Azione non si dimette ma rinuncia alla presidenza e Futuro nazionale protesta.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "LucaFazPhoto",
+    "licenza": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_(3x4_cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "564707c226c4",
+   "sez": "it",
+   "n": 4,
+   "prima": 1797063729.0,
+   "ultima": 1797072931.0,
+   "fonti": [
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
+     "link": "https://www.fanpage.it/politica/tajani-dice-che-il-nazismo-e-stato-di-sinistra-afd-prende-i-voti-dei-nostalgici-della-germania-est/",
+     "quando": 1797063729.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Antonio Tajani ad Atreju: \"Il nazismo fu un fenomeno di sinistra, non di destra\"",
+     "link": "https://www.lastampa.it/politica/2026/12/12/video/tajani-atreju-nazismo-fenomeno-sinistra-afd-marx-hitler-15825821/",
+     "quando": 1797067620.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Tajani e il senso della storia: \"Nazismo è un fenomeno di sinistra come Afd, che piace ai nostalgici Ddr\"",
+     "link": "https://www.huffingtonpost.it/video/2026/12/12/video/la_provocazione_di_tajani_nazismo_e_un_fenomeno_di_sinistra_come_afd_che_piace_ai_nostalgici_ddr-23683575/",
+     "quando": 1797068160.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
+     "titolo": "La teoria di Tajani: “L’AfD in Germania è un partito di sinistra. D’altra parte lo era anche il nazismo”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/tajani-afd-nazismo-sinistra-notizie/8600629/",
+     "quando": 1797072931.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Tajani ad Atreju: il nazismo è stato un fenomeno di sinistra",
+   "riassunto": "Dal palco della festa di Fratelli d'Italia a Roma, il vicepremier ha sostenuto che il nazionalsocialismo ha negato l'esistenza di Dio, accostando il materialismo storico di Marx a quello biologico di Hitler. Il leader di Forza Italia ha inoltre definito di sinistra il partito tedesco AfD.",
+   "titolo_di": null,
+   "tema": "partiti",
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Minister_Antonio_Tajani_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "U.S. Department of State",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Minister_Antonio_Tajani_2025.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "2036ffb0303c",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796979918.0,
+   "ultima": 1797069600.0,
+   "fonti": [
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+     "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
+     "quando": 1797005100.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
+     "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+     "quando": 1797006245.0
     },
     {
      "nome": "Libero",
      "orientamento": "dx",
      "base": "Stima interna",
      "proprieta": "Antonio Angelucci",
-     "titolo": "Kiev, esplode un’autobomba, ucciso il generale ucraino Sirchenko: “Atto terroristico”",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnMyMi1XbEZ4QlQ3Y05jSXQ0c1E3WFBySUFtM2pKcnRERWJ0eGllMzlMTHNqRW0wT05OWFV3N2ZwaUlkOFFmRHgxWmdLVmhsSmtHRkYySTNtN2FBZklDaWV6VkpmWTdoaHVCeVFZZ25FclJMbVFFRjhoRTJqYmNyUkVsOTBhVUtvYTQ5MXRFa3M1WXlHdlpjVVBEakNLTWpJU0JEZVdMYXdvNERYU2NaWmdfWnVjWTJIamJPYXB3eUFyUQ?oc=5",
-     "quando": 1797005095.0
+     "titolo": "Superbollo, arriva l’esenzione per i Suv: ecco i modelli che otterranno lo sconto, l’elenco completo",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ?oc=5",
+     "quando": 1797006643.0
+    },
+    {
+     "nome": "La Verità",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "La Verità srl (Maurizio Belpietro)",
+     "titolo": "Meloni mette fretta sulla manovra. Superbollo, c’è l’esenzione per i suv",
+     "link": "https://www.laverita.info/i-nostri-soldi/meloni-manovra-superbollo",
+     "quando": 1797069600.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Manovra, verso l'esenzione dal superbollo per i Suv",
+   "riassunto": "Un emendamento dei relatori, frutto dell'accordo nel centrodestra, prevede nel 2027 lo stop all'imposta per i veicoli fino a 200 kW, con risparmi fino a 300 euro. Sul ddl bilancio la premier Meloni mette fretta sui tempi per evitare il rischio di esercizio provvisorio.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco"
+  },
+  {
+   "id": "eb6c41d840cd",
+   "sez": "es",
+   "n": 7,
+   "prima": 1797000480.0,
+   "ultima": 1797075614.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
+     "quando": 1797000480.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+     "quando": 1797005458.0
     },
     {
      "nome": "HuffPost Italia",
@@ -622,76 +722,13 @@
      "quando": 1797006840.0
     },
     {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
-     "link": "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
-     "quando": 1797014803.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Ucraina-Russia, tregua per il Natale ortodosso? Trump: “Ho parlato con Putin”. Poi chiama Zelensky",
-     "link": "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
-     "quando": 1797017896.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Ucraina, Trump annuncia una tregua di Natale dopo la telefonata con Putin: “Ha accettato due pause”",
-     "link": "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
-     "quando": 1797022835.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1797025918.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo SAE (Alberto Leonardis)",
-     "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno. Segui la diretta",
-     "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
-     "quando": 1797029100.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Autobomba a Kiev: un generale e 3 ufficiali morti. Strage nel sud",
-     "link": "https://ilmanifesto.it/autobomba-a-kiev-un-generale-e-3-ufficiali-morti-strage-nel-sud",
-     "quando": 1797030126.0
-    },
-    {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
      "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+     "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
      "quando": 1797033600.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
-     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
-     "quando": 1797066339.0
     },
     {
      "nome": "ANSA",
@@ -701,30 +738,282 @@
      "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
      "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
      "quando": 1797066582.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
+     "quando": 1797069150.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Ucraina, raid russi contro due bus a Zaporizhzhia: 27 morti",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965",
+     "quando": 1797075614.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
-   "riassunto": "Dopo aver sentito Putin e Zelensky, Trump annuncia una tregua per Capodanno e Natale ortodosso e uno scambio di oltre 3mila prigionieri. Intanto in Ucraina un'autobomba uccide il generale Sirchenko a Kiev e i raid russi provocano almeno 25 morti.",
+   "blocco": "ultimora",
+   "titolo": "Ucraina, attacco russo contro bus a Zaporizhzhia: almeno 20 morti",
+   "riassunto": "Il bilancio sui bus colpiti a Zaporizhzhia sale da almeno 20 a 27 morti e 50 feriti negli aggiornamenti; Zelensky denuncia un attacco mirato. A Kiev l'esplosione di un'auto uccide il generale Serhij Sirchenko, mentre Trump annuncia una tregua di Putin per le feste.",
    "titolo_di": null,
    "tema": "ucraina",
-   "art": "ucraina",
+   "art": "ucraina"
+  },
+  {
+   "id": "84fa5d3148b9",
+   "sez": "es",
+   "n": 7,
+   "prima": 1797067144.0,
+   "ultima": 1797075203.0,
+   "fonti": [
+    {
+     "nome": "Il Post",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Il Post srl, società indipendente",
+     "titolo": "Carles Puigdemont è tornato in Spagna",
+     "link": "https://www.ilpost.it/2026/12/12/rientro-puigdemont-spagna-barcellona/",
+     "quando": 1797067144.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+     "titolo": "Puigdemont, da Waterloo a Barcellona: il leader indipendentista catalano torna dopo nove anni di esilio",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORTJMd2ppNjNLcjdSZ0d5MEFBRDE1Y3dvOUJOdDVCTTBFb0xwdk1pazFJeXF1VE1GX0tLaTRadVRMdHRpMVFVeTJfUVJ1NkJfM3Q3R1RneUdKRHBrRUp6MW54Q2FVWllwWVhoM2t6d09Tcl9TN0ppM2d4X0lOdGpLemlHeVZfWGRuNmU1SjJlQTlmZGZVMmdsZ3pFd3oyV0hRZGVGWHFQUGYwZ1UzU3NPR0wtMEp6SmVoLVJmSWxmd0gwcUR5TG9oRC1XWGw2aFFtWnFIc3VwRVFQY1ZFajFLTndBbzJmZDRsam5SVA?oc=5",
+     "quando": 1797067809.0
+    },
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Puigdemont torna a Barcellona da uomo libero, indipendentismo catalano in calo",
+     "link": "https://it.euronews.com/2026/12/12/puigdemont-torna-a-barcellona-da-uomo-libero-indipendentismo-catalano-in-calo",
+     "quando": 1797069422.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Spagna, Puigdemont torna a Barcellona dopo 9 anni: fine dell’esilio",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOVR4Z1A1MlNjdkdQdlZVOExnSk9NbXdqc014Q1NZQkhWd0NyVmNiV2pMaTVJak5BaFhmRjY0SGNtWHpKcl9tMnNCRWJrVjhuRzIwM0l2Q3JObTFUQTQwUHBVRjl4Z1hmVlJDM2JKdG5JTDhwRUgyQjV2NDhKRy1FVDgwTTlvdk95RVRCbnQ0SjRkSWZvMFVneDVBejVEOEdEX2c?oc=5",
+     "quando": 1797069935.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Il leader separatista catalano Puigdemont torna in Spagna dopo 9 anni",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/il-leader-separatista-catalano-puigdemont-torna-in-spagna-dopo-9-anni_120035109-02k.shtml",
+     "quando": 1797070200.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Spagna, il leader separatista catalano Puigdemont ritorna in patria dopo 9 anni",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/puigdemont-spagna-ritorno",
+     "quando": 1797074040.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Dopo nove anni Carles Puigdemont torna in Spagna: finisce “l’esilio” dell’indipendentista catalano",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss",
+     "quando": 1797075203.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Spagna, Carles Puigdemont torna a Barcellona dopo nove anni",
+   "riassunto": "Il leader indipendentista catalano, fuggito in Belgio nel 2017 dopo il tentativo di secessione, è atterrato con un volo da Bruxelles grazie all'amnistia concessa dalla Corte Suprema spagnola a fine novembre. \"Torno con le mie convinzioni intatte\", ha dichiarato.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "esteri"
+  },
+  {
+   "id": "4ba3132a731e",
+   "sez": "es",
+   "n": 3,
+   "prima": 1797055541.0,
+   "ultima": 1797073672.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Il premier di Gibilterra si dimette e balla come Hugh Grant in \"Love Actually\"",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/il-premier-di-gibilterra-si-dimette-e-balla-come-hugh-grant-in-love-actually-_120023264-02k.shtml",
+     "quando": 1797055541.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Il primo ministro di Gibilterra come Hugh Grant, il video per le dimissioni ricrea il ballo di 'Love Actually'",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2RzekgtNHEtYmU5VUVmbEtfN05WWkJieGZGc2xydDlrSndzaXJDN2Y3WHliUDViWVl3M1NEMmtPcXpjaXBzQVNoU05WVEVUYk5LaGNLdEFuLWpKSXdudUlwQ0s4Y0tVYm1iUFhnT2JpeHMxRG12QlgxYjNPa1h3M3J3SFVOdV9Sc3EtN25XRVFtQW9tRWFmU2tPeWNHS2gwMklTcWJOS2NjY3ViWUpkMUVR?oc=5",
+     "quando": 1797060480.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Gibilterra, premier si dimette e ricrea il ballo di Hugh Grant",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/gibilterra-premier-ballo",
+     "quando": 1797073672.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Il premier di Gibilterra Fabian Picardo si dimette imitando Love Actually",
+   "riassunto": "Nel video intitolato \"Bye Actually\", diffuso sui social per sostenere un'iniziativa benefica, il primo ministro balla nei corridoi del palazzo del governo addobbati per Natale sulle note delle Pointer Sisters, ricreando la celebre scena di Hugh Grant.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "esteri",
    "media": {
     "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Daniel Torok",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fabian_Picardo_-_2017.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "InfoGibraltar",
+    "licenza": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Fabian_Picardo_-_2017.jpg",
     "ritratto": true
    }
   },
   {
+   "id": "8e680cd299c5",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796992638.0,
+   "ultima": 1797071901.0,
+   "fonti": [
+    {
+     "nome": "Internazionale",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
+     "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
+     "quando": 1796992638.0
+    },
+    {
+     "nome": "Formiche",
+     "orientamento": "cdx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Medio Oriente 2027, nuovi equilibri senza un nuovo ordine. L’analisi di Dentice",
+     "link": "https://formiche.net/2026/12/medio-oriente-2027-nuovi-equilibri-senza-un-nuovo-ordine-lanalisi-di-dentice/",
+     "quando": 1797071901.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Medio Oriente, le analisi sugli equilibri regionali e sul governo Eisenkot",
+   "riassunto": "Secondo Internazionale, il nuovo premier israeliano Eisenkot potrebbe adottare una linea più prudente verso Iran, Territori palestinesi, Siria e Libano. Per l'analisi di Dentice su Formiche, l'area entra nel 2027 mutata dal 7 ottobre 2023 ma non più stabile.",
+   "titolo_di": null,
+   "tema": "israele",
+   "art": "medio_oriente",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "fc7c8e7daf81",
+   "sez": "es",
+   "n": 2,
+   "prima": 1797067800.0,
+   "ultima": 1797069133.0,
+   "fonti": [
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Riforma Ets, niente accordo in Europa: decisiva la posizione dell'Italia",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHRPbGwwTktxaTUxSGtqNEkwalZ6ZWRCRVc4clJxbzV5WUp0Z1BreWxSdVM4MG5CRXpWLWJsV2Z4bnVnRXVSZGRldjVLUEtiV0hIR1M2RnBobU12SWxUMnRZNWpISVQzamk5UFBFZXQzeExxTVJETlliaW5lUHpCRzF6UW1ISG82dzF2ajAtTkgyY2RVSVE?oc=5",
+     "quando": 1797067800.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ambiente, il ministro Pichetto Fratin ferma il dossier della riforma Ets: \"Decisivo lavoro dell'Italia\"",
+     "link": "https://www.tgcom24.mediaset.it/politica/italia-blocco-riforma-ets-clima-negoziato-ue_120032941-202602k.shtml",
+     "quando": 1797069133.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Riforma Ets, niente accordo in Ue; Pichetto Fratin rivendica il ruolo italiano",
+   "riassunto": "Il dossier sulla riforma Ets si è fermato in sede europea. Il ministro dell'Ambiente ha definito decisivo il lavoro dell'Italia, affermando che il percorso richiede maggior tempo.",
+   "titolo_di": null,
+   "tema": "europa",
+   "art": "europa",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Gilberto_Pichetto_Fratin.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "Ministero della Transizione ecologica",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gilberto_Pichetto_Fratin.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "00bf11c6c390",
+   "sez": "es",
+   "n": 2,
+   "prima": 1797066443.0,
+   "ultima": 1797066574.0,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+     "quando": 1797066443.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+     "quando": 1797066574.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Raid a Khan Younis su tende di sfollati: uccisa donna incinta, salvo il bimbo",
+   "riassunto": "Secondo fonti mediche e media, nell'attacco a Gaza è morto anche il marito della donna. I medici sono riusciti a far nascere il bambino con un parto d'urgenza e lo hanno trasferito in terapia intensiva in un'incubatrice al Nasser Medical Complex.",
+   "titolo_di": null,
+   "tema": "israele",
+   "art": "medio_oriente"
+  },
+  {
    "id": "0d33e0fa759d",
    "sez": "es",
-   "n": 4,
+   "n": 5,
    "prima": 1797041855.0,
-   "ultima": 1797056890.0,
+   "ultima": 1797059880.0,
    "fonti": [
     {
      "nome": "ANSA",
@@ -761,141 +1050,23 @@
      "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
      "link": "https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml",
      "quando": 1797056890.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/congresso-approvati-finanziamenti-contro-shutdown-usa",
+     "quando": 1797059880.0
     }
    ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
-   "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
+   "blocco": "ultimora",
+   "titolo": "Il Congresso Usa approva la legge di finanziamento per evitare lo shutdown",
+   "riassunto": "Dopo il via libera della Camera (344 voti a 74), il Senato ha approvato il testo con 82 voti a favore e 14 contrari. Il provvedimento passa ora al presidente Donald Trump, che ha già espresso il suo sostegno, per la firma definitiva.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "usa"
-  },
-  {
-   "id": "3d80c33ffa30",
-   "sez": "es",
-   "n": 4,
-   "prima": 1796972595.0,
-   "ultima": 1797033600.0,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
-     "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
-     "quando": 1796972595.0
-    },
-    {
-     "nome": "Internazionale",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "",
-     "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
-     "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
-     "quando": 1796992638.0
-    },
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
-     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
-     "quando": 1797008580.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
-     "quando": 1797033600.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
-   "riassunto": "Gadi Eisenkot ha giurato come quindicesimo primo ministro di Israele, ponendo fine al mandato di Benjamin Netanyahu che passa all'opposizione. La nuova maggioranza punta a una svolta politica e militare, mentre la comunità internazionale esprime cauto ottimismo.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "medio_oriente",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-    "licenza": "CC BY-SA 3.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "84fa5d3148b9",
-   "sez": "es",
-   "n": 2,
-   "prima": 1797067144.0,
-   "ultima": 1797067891.0,
-   "fonti": [
-    {
-     "nome": "Il Post",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Il Post srl, società indipendente",
-     "titolo": "Carles Puigdemont è tornato in Spagna",
-     "link": "https://www.ilpost.it/2026/12/12/rientro-puigdemont-spagna-barcellona/",
-     "quando": 1797067144.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Dopo nove anni Carles Puigdemont torna in Spagna: finisce “l’esilio” dell’indipendentista catalano",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss",
-     "quando": 1797067891.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Carles Puigdemont rientra in Spagna da Bruxelles dopo nove anni all'estero",
-   "riassunto": "L'ex presidente della Generalitat catalana è atterrato a Barcellona con un volo privato proveniente da Bruxelles. Puigdemont viveva all'estero dal referendum indipendentista del 2017 per evitare le cause legali in Spagna e ha dichiarato di tornare con le sue convinzioni intatte.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "esteri"
-  },
-  {
-   "id": "00bf11c6c390",
-   "sez": "es",
-   "n": 2,
-   "prima": 1797066443.0,
-   "ultima": 1797066574.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-     "quando": 1797066443.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
-     "quando": 1797066574.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Forze israeliane colpiscono Khan Younis: uccisa donna incinta, salvo il bimbo",
-   "riassunto": "Un attacco dell'Idf ha colpito le tende degli sfollati nella città di Gaza uccidendo una donna incinta e il marito. Secondo fonti mediche, i dottori del Nasser Medical Complex hanno eseguito un parto d'urgenza salvando il neonato, ora in terapia intensiva.",
-   "titolo_di": null,
-   "tema": "israele",
-   "art": "medio_oriente"
   },
   {
    "id": "68ca0a5d2258",
@@ -924,11 +1095,11 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "L'Ucraina colpisce impianti chimici, elettrici e di semiconduttori in Russia",
-   "riassunto": "L'Ucraina ha lanciato un raid in varie regioni russe colpendo impianti chimici, elettrici e di semiconduttori, riportano ANSA e Tgcom24. Secondo Tgcom24 sarebbe la risposta all'attacco a Zaporizhzhia, mentre Putin, Trump e Zelensky concordano quattro giorni di tregua.",
-   "titolo_di": null,
+   "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+   "riassunto": "Colpityi stabilimenti in varie regioni",
+   "titolo_di": "ANSA",
    "tema": "ucraina",
-   "art": "ucraina"
+   "art": "energia"
   },
   {
    "id": "2622699b5c48",
@@ -957,8 +1128,8 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
-   "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
+   "titolo": "Oslo, fiaccolata di centinaia di persone per la Nobel per la Pace Navi Pillay",
+   "riassunto": "La tradizionale marcia si è svolta giovedì 10 dicembre 2026 in onore della giurista sudafricana, poche ore dopo il suo appello a difendere giustizia internazionale e diritti umani.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "diritti",
@@ -972,46 +1143,497 @@
    }
   },
   {
-   "id": "24e67dcd7dd3",
+   "id": "3d80c33ffa30",
    "sez": "es",
-   "n": 3,
-   "prima": 1797007005.0,
-   "ultima": 1797030061.0,
+   "n": 2,
+   "prima": 1796972595.0,
+   "ultima": 1797033600.0,
    "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
+     "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
+     "quando": 1796972595.0
+    },
     {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
      "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "\"Esilio in Turchia per Raúl Castro e Miguel Díaz-Canel”, l’offerta di Trump ai leader di Cuba",
-     "link": "https://www.repubblica.it/esteri/2026/12/11/news/cuba_leader_esilio_turchia_trump_raul_castro_miguel_diaz-canel-425788774/?rss",
-     "quando": 1797007005.0
-    },
+     "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
+     "quando": 1797033600.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "La Casa Bianca invita il nuovo premier israeliano Eisenkot",
+   "riassunto": "Donald Trump ha invitato Eisenkot, che ha invocato unità e promesso più soldati, mentre l'ambasciatore israeliano negli Usa si è dimesso e Netanyahu ha chiamato i suoi sostenitori in piazza. A Gaza almeno cinque morti per il maltempo, ripresi i negoziati Israele-Libano.",
+   "titolo_di": null,
+   "tema": "israele",
+   "art": "medio_oriente",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/960px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "licenza": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "734448051aff",
+   "sez": "es",
+   "n": 20,
+   "prima": 1797056160.0,
+   "ultima": 1797075743.0,
+   "fonti": [
     {
      "nome": "Il Sole 24 Ore",
      "orientamento": "cdx",
      "base": "Ente esterno",
      "proprieta": "Confindustria",
-     "titolo": "Cuba sotto pressione, Trump: «Leader in esilio in Turchia o rischio di invasione»",
-     "link": "https://www.ilsole24ore.com/art/cuba-sotto-pressione-trump-leader-esilio-turchia-o-rischio-invasione-AJSudIjC",
-     "quando": 1797010231.0
+     "titolo": "Serbia: esplosione in fabbrica, un morto oltre mille feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa",
+     "link": "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
+     "quando": 1797058440.0
     },
     {
-     "nome": "il manifesto",
-     "orientamento": "sx",
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+     "titolo": "Esplode fabbrica di esplosivi nell’area di Belgrado: un morto e 700 feriti. “Non escludiamo possibilità di sabotaggio”",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkFvS3NtZjZnbEdMUUFVSDQwaFpIeHBSclJwVEstYUJWTDlIMFA3aEJKUjRESHJSOW50VkxyMW5rRVF3V0VLYzB0WC1QdnBfeUprajhtVU01RF8tQXdfaW9ZSGJTMnh0bl9jTzRJRkdDQVp5Zi1LUklUSmYzQU55Z1pVdGt4RGM0X3RRTjc4RURMSzFzVlRyZ2Q2dVUyRmxwakpHYWZBclFianhUakNiZmtKNkxHQzJyYXpwZ2FESUxISW9EcUE?oc=5",
+     "quando": 1797061925.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
      "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Rubio, il fine partita per Cuba: «Esilio in Turchia» o invasione",
-     "link": "https://ilmanifesto.it/rubio-il-fine-partita-per-cuba-esilio-in-turchia-o-invasione",
-     "quando": 1797030061.0
+     "proprieta": "Ciaopeople",
+     "titolo": "Esplosione in una fabbrica vicino Belgrado: almeno un morto e 700 feriti, danni alle case",
+     "link": "https://www.fanpage.it/esteri/esplosione-in-una-fabbrica-vicino-belgrado-300-feriti-e-danni-alle-case/",
+     "quando": 1797062083.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Serbia, scoppio in una fabbrica di ordigni: ci sono vittime, almeno 700 i feriti. “Rischio di nuove esplosioni”",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1hKLTIwOWptaUM2OUhTcU50eFkzSXZLeGtOTGpiWlk3MHRpa3pHV2l2SmRpUVZoRUhRQ1BpcmJTV2NwREZrTVo0OXZCWWRQTXpIQU1BNFN0Umdfc3dSNmtGbHI5cWFCRnJZRzgzZTlNYUk2TV9YZ2NrYWZnaFVRaGJPTEZYZ1NPM3BuZ2c5LU5ZcUZLcWRZNU4wT3R3NDM5UGpncWVWLWJ6aTlhUVloTnJoX2tRYl8wTzlFMnJaWHNTbk9rdzZ5NVMxX2Fsc3RjRHNKeE0zWS1DQXFjWnp3V1ZhSUM?oc=5",
+     "quando": 1797063361.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Serbia, un'enorme palla di fuoco illumina la notte: il momento dell'esplosione a Baric",
+     "link": "https://www.lastampa.it/esteri/2026/12/12/video/serbia-momento-esplosione-fabbrica-esplosivi-belgrado-baric-15825788/",
+     "quando": 1797064320.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Serbia, maxi esplosione in una fabbrica vicino a Belgrado. L’ipotesi del sabotaggio: «Forniva armi all’Ucraina» – Il video",
+     "link": "https://www.open.online/2026/12/12/serbia-esplosione-fabbrica-esplosivi-belgrado-feriti-video/",
+     "quando": 1797064647.0
+    },
+    {
+     "nome": "Il Post",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Il Post srl, società indipendente",
+     "titolo": "C’è stata una grossa esplosione vicino a Belgrado",
+     "link": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
+     "quando": 1797064669.0
+    },
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Esplosione alla fabbrica di esplosivi Prva Iskra: fumo e case danneggiate",
+     "link": "https://it.euronews.com/video/2026/12/12/esplosione-alla-fabbrica-di-esplosivi-prva-iskra-fumo-e-case-danneggiate",
+     "quando": 1797065487.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHNEa0h6aE04TzlibHRYTzh4c0pfam80bVQxZHpCQnpwQ3hIUEFEcW16WE9PNk9jWGIyZDI3aGZndE8wa0hhQklHWFVtRjZtcDlNclhTa05SdVhOZk5MUnBJc0JHZ1FXX0hXenV3bUVxSjlzNmUyUTR3XzUzZTN2aUxTd1NQRHZDdW9RWVV6ekthVGc1TEZHd3dIRGI1NkN2NDNHQnlidUgtM1JI?oc=5",
+     "quando": 1797067981.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Serbia, maxi esplosione in una fabbrica di ordigni vicino Belgrado. Circa 700 feriti, morto un vigile del fuoco",
+     "link": "https://www.secoloditalia.it/2026/12/serbia-maxi-esplosione-in-una-fabbrica-di-ordigni-vicino-belgrado-circa-700-feriti-morto-un-vigile-del-fuoco/",
+     "quando": 1797068332.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Esplosioni in una fabbrica a Belgrado: almeno 700 feriti",
+     "link": "https://www.huffingtonpost.it/video/2026/12/12/video/esplosioni_in_una_fabbrica_a_belgrado_almeno_700_feriti-23683796/",
+     "quando": 1797069060.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Serbia, lotta alle fiamme dopo esplosioni in fabbrica di esplosivi - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckllUGFZUDlTSW44T2t2U3JlbGZCLXVNWGZuTnN1UXRDc0xyeFlPcmNxQ2FMUDlHalVmcnk2d1FPdTRkempmN0xfd2ZqY013TXlTWUxZbE45ajlaTGZQUmtDdlpMbThNbElzTkptUEdSaW9GUlZVUDJ5NVIzdmdWX2gzVG5jQVk0OGFSVHJPeGRzSVhRXzV2MkRkOVl5X3VhcFd0Smp0RQ?oc=5",
+     "quando": 1797070233.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "proprieta": "",
+     "titolo": "Esplosione nella fabbrica Prva Iskra vicino a Belgrado, un morto, 700 feriti e 6000 evacuati",
+     "link": "https://www.lidentita.it/belgrado-esplosione-serbia-prva-iskra/",
+     "quando": 1797071656.0
+    },
+    {
+     "nome": "Il Fatto Quotidiano",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
+     "titolo": "Il momento dell’esplosione nella fabbrica di ordigni in Serbia: la nuvola di fuoco illumina la notte",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-fabbrica-serbia-ordigni-video-notizie/8600637/",
+     "quando": 1797072098.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Esplosione Belgrado, Prva Iskra: la fabbrica pilastro della Difesa serba",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/prva-iskra-fabbrica-esplosione-serbia",
+     "quando": 1797072494.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Serbia, esplosioni e incendi in due fabbriche della Difesa. Almeno 1000 feriti. “Ipotesi sabotaggio”",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
+     "quando": 1797074218.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "Serbia, esplosione in una fabbrica di ordigni a Baric: 1000 feriti. Incendio in una seconda azienda",
+     "link": "https://www.rainews.it/maratona/2026/12/serbia-esplosione-in-una-fabbrica-di-ordigni-esplosivi-a-baric-700-i-feriti-morti-incendio-in-una-seconda-azienda-28ab94c1-4630-4efc-8866-f9249762e4ff.html",
+     "quando": 1797074400.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Serbia, esplosioni in una fabbrica di ordigni: morti e 1000 feriti. Non escluso il sabotaggio",
+     "link": "https://www.agi.it/estero/news/2026-12-12/serbia-esplosione-fabbrica-baric-40392102/",
+     "quando": 1797075001.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Esplosioni in una fabbrica di Belgrado: almeno un morto e oltre 1.000 feriti | Serbia: \"Ipotesi sabotaggio\" | Media: \"In fiamme anche un'altra azienda di difesa\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/deflagrazione-fabbrica-belgrado-esplosivi-feriti_120030347-202602k.shtml",
+     "quando": 1797075211.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Oltre mille i feriti, tra cui 90 bambini nell'esplosione della fabbrica serba",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_dcf0d972-7d46-490f-b5aa-d086349e101d.html",
+     "quando": 1797075743.0
     }
    ],
-   "blocco": "ultimora",
-   "titolo": "Trump offre l'esilio in Turchia ai leader di Cuba Castro e Díaz-Canel",
-   "riassunto": "L'amministrazione Trump starebbe spingendo Raúl Castro e Miguel Díaz-Canel verso un esilio in Turchia per ottenere un cambio di governo a Cuba. Secondo il New York Times, Washington punta così a evitare un'azione militare diretta delle forze speciali americane sull'isola.",
+   "blocco": "giorno",
+   "pos": 1,
+   "titolo": "Esplosione alla fabbrica Prva Iskra a Baric: almeno un morto e oltre mille feriti",
+   "riassunto": "Le dieci deflagrazioni nello stabilimento militare, avvenute alle 3.30, hanno provocato una scossa sismica di magnitudo 2.8 e ferito 90 bambini. Evacuata la cittadina, dove si segnalano case danneggiate. Le autorità serbe non escludono l'ipotesi di sabotaggio.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "esteri"
+  },
+  {
+   "id": "1fb496bac7fc",
+   "sez": "es",
+   "n": 15,
+   "prima": 1797020580.0,
+   "ultima": 1797070002.0,
+   "fonti": [
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Confindustria",
+     "titolo": "Milwaukee, sparatoria al centro islamico: due morti. Grave l’aggressore: 19 anni, suprematista bianco",
+     "link": "https://www.ilsole24ore.com/art/milwaukee-sparatoria-centro-islamico-ci-sono-piu-vittime-AJ01UijC",
+     "quando": 1797021480.0
+    },
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Stati Uniti, sparatoria in centro islamico a Milwaukee: due morti tra cui assalitore, s'indaga per terrorismo",
+     "link": "https://it.euronews.com/2026/12/11/stati-uniti-sparatoria-in-centro-islamico-a-milwaukee-si-temono-piu-vittime",
+     "quando": 1797021553.0
+    },
+    {
+     "nome": "Libero",
+     "orientamento": "dx",
+     "base": "Stima interna",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "Milwaukee, scende dall’auto e spara contro il centro islamico: morti e feriti, il video choc",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOejBiSmIwVEFpcllmYWVLWGZEVG5WYm9YUDZRY3VRWC1XaDZvMHl4VHdSVF95S2xJei1vb0Y2eGk3RUg3dG0wN1pJby0xMVhfYUtGQUVzczlhQjJtYXh4M3hoMDVySzZjUkR6LXY0ckV1NUFPcmdtX1VUR1puZ1hBLXNtSG5MNUpmaEEzbFZmNnVzN25uRnNWVDk2RnhxekR4ME85X0FsNHNmaFBtYXFkUllwc3BfSXZuUlJ1Y1RwNTFYM1RsSUpEWlVLRGs5Zw?oc=5",
+     "quando": 1797023453.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Sparatoria in un centro islamico a Milwaukee, due morti e un ferito: ucciso il presunto attentatore",
+     "link": "https://www.fanpage.it/esteri/sparatoria-in-un-centro-islamico-a-milwaukee-due-morti-e-un-ferito-ucciso-il-presunto-attentatore/",
+     "quando": 1797024232.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/11/polizia-lautore-della-sparatoria-a-milwaukee-aveva-un-giubbotto-con-una-svastica_e88f5875-cc5d-4456-b949-7331977c0dd4.html",
+     "quando": 1797029262.0
+    },
+    {
+     "nome": "Il Post",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Il Post srl, società indipendente",
+     "titolo": "Il tentato attacco a un centro islamico a Milwaukee",
+     "link": "https://www.ilpost.it/2026/12/12/sparatoria-milwaukee-stati-uniti-centro-islamico/",
+     "quando": 1797030494.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Sparatoria nella moschea di Milwaukee. Due morti, tra cui l’attentatore: un 19enne suprematista bianco",
+     "link": "https://www.repubblica.it/esteri/2026/12/11/news/sparatoria_moschea_milwaukee_sindaco_vittime-425789463/?rss",
+     "quando": 1797030791.0
+    },
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Usa, attacco in un centro islamico di Milwaukee: 2 morti incluso l'attentatore",
+     "link": "https://www.agi.it/estero/news/2026-12-12/usa-sparatoria-milwaukee-morti-40390385/",
+     "quando": 1797038057.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Sparatoria nella moschea di Milwaukee, identificato l’attentatore: è un 19enne. «Ho sangue europeo al 100%»",
+     "link": "https://www.open.online/2026/12/12/sparatoria-moschea-milwaukee-identificato-attentatore-kaiden-fitterer-manifesto/",
+     "quando": 1797053443.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Sparatoria in un centro islamico a Milwaukee: due vittime | Identificato l'attentatore, \"Online manifesto da suprematista bianco\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/usa-sparatoria-centro-islamico-vittime_120024791-202602k.shtml",
+     "quando": 1797053655.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "Sparatoria contro centro islamico: 2 vittime e 1 ferito. Il killer, 19 anni, suprematista bianco",
+     "link": "https://www.rainews.it/articoli/2026/12/la-polizia-di-milwaukee-sta-intervenendo-in-seguito-a-una-sparatoria-con-diverse-vittime-in-un-centro-islamico-af48cd49-7b4e-4fc1-8b8f-a669ae450313.html",
+     "quando": 1797054120.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+     "titolo": "Sparatoria in un centro islamico a Milwaukee, due morti. L’attentatore ha 19 anni: “Trovato un manifesto e scritti suprematisti”",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUVJfOExFLUMxc182T2J2NF82SmxpdW0xZE9uZDRfemh0Uno5S1NNRXl5dEhIa3lpeVVaeVFhYWZHdHhhREh2SGh2WVRjd25VTGtGNzAweW5BTEdmbGJzSTFwWHI5ZlBISVV6SjJNVE1vN0lQUHhRNzZfdG1TUzBlb01oN3lzMEw3THB0SXBLWWhKa28tTHh0UnZMWUF4cU4wUmhVbjFGZ0JOY0ZQc2JkSTVObEJrWjRaU1lITTRzQ3V4MkY0TlJneW43MEc2dzZYMjRhS0NB?oc=5",
+     "quando": 1797056194.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Sparatoria in moschea a Milwaukee, identificato il killer 19enne: è autore di un manifesto neonazista",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZGFGdzNFM0JQN3NLeVpsZkd1WVMyVVNXeVltU050cE55TW5ya1NpZTZkMzFmdnJhdVlaZC1CMnBlVlFQU185LVBoOC1xTi1OWk83X2s3Z2VoZS1zRWw2VU1oenk0cjY5NkI4Xy1QZTlINDFiQW9yTnlacHpaQW9xbVVfT1dkTkZFbFhTRXFoWWNjbkZiSUU0X1JGYXFHSVJyZVVWME1mQnh4OXB2dWtKZHZOdTJLUQ?oc=5",
+     "quando": 1797061616.0
+    },
+    {
+     "nome": "HuffPost Italia",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Usa, spari al centro islamico di Milwaukee: il luogo dell'attacco ripreso dall'alto",
+     "link": "https://www.huffingtonpost.it/video/2026/12/12/video/usa_spari_al_centro_islamico_di_milwaukee_il_luogo_dellattacco_ripreso_dallalto-23683600/",
+     "quando": 1797068340.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Sparatoria in un centro islamico a Milwaukee, due morti",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/12/sparatoria-centro-islamico-milwaukee-morti-1146955",
+     "quando": 1797070002.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Sparatoria in un centro islamico di Milwaukee: due morti, incluso il killer 19enne",
+   "riassunto": "L'attacco all'Islamic Dawah Center ha causato anche un ferito. Il responsabile, il 19enne Kaiden Fitterer, è stato fermato da un passante ed è deceduto in ospedale. Indossava una svastica e ha trasmesso l'assalto in diretta streaming, lasciando online un manifesto suprematista.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "usa"
+  },
+  {
+   "id": "34c1732bee77",
+   "sez": "es",
+   "n": 9,
+   "prima": 1797014803.0,
+   "ultima": 1797066339.0,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+     "link": "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+     "quando": 1797014803.0
+    },
+    {
+     "nome": "Secolo d'Italia",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Fondazione Alleanza Nazionale",
+     "titolo": "Ucraina-Russia, tregua per il Natale ortodosso? Trump: “Ho parlato con Putin”. Poi chiama Zelensky",
+     "link": "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
+     "quando": 1797017896.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Stragi a raffica in Ucraina. Poi la mossa Trump-Putin: «Sì alla tregua natalizia»",
+     "link": "https://www.editorialedomani.it/politica/mondo/stragi-a-raffica-in-ucraina-poi-la-mossa-trump-putin-si-alla-tregua-natalizia-t2g905j8",
+     "quando": 1797020158.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Ucraina, Trump annuncia una tregua di Natale dopo la telefonata con Putin: “Ha accettato due pause”",
+     "link": "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
+     "quando": 1797022835.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
+     "quando": 1797025918.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno. Segui la diretta",
+     "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
+     "quando": 1797029100.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+     "quando": 1797033600.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Trump parla con Putin e Zelensky, tregua per le feste",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/12/trump-putin-zelensky-tregua-feste-1146935",
+     "quando": 1797034613.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
+     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
+     "quando": 1797066339.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "Ucraina, Trump annuncia intesa con Putin su tregue festive e sente Zelensky",
+   "riassunto": "Le pause annunciate vanno dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, con uno scambio di 3.400 prigionieri, anche se i dettagli restano da chiarire. L'accordo arriva dopo un raid su un minibus a Zaporizhzhia con almeno 26 morti, un'autobomba a Kiev e attacchi ucraini in Russia.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "Daniel Torok",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+    "ritratto": true
+   }
   }
  ],
  "schede": {
@@ -1035,14 +1657,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 13,
-     "totali": 49,
-     "sim_sx": 18,
-     "sim_dx": 15,
+     "coperte": 17,
+     "totali": 64,
+     "sim_sx": 20,
+     "sim_dx": 17,
      "vicine": [
-      "La Stampa",
-      "Tgcom24",
-      "Il Tempo"
+      "HuffPost Italia",
+      "la Repubblica",
+      "Tgcom24"
      ],
      "ignorate": [
       {
@@ -1070,8 +1692,8 @@
     "trattamento": {
      "voto": null,
      "magg": 3,
-     "opp": 0,
-     "media_magg": 58
+     "opp": 1,
+     "media_magg": 57
     }
    }
   },
@@ -1088,14 +1710,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 11,
-     "totali": 49,
-     "sim_sx": 28,
-     "sim_dx": 23,
+     "coperte": 15,
+     "totali": 64,
+     "sim_sx": 29,
+     "sim_dx": 22,
      "vicine": [
       "Fanpage",
-      "Il Fatto Quotidiano",
-      "HuffPost Italia"
+      "HuffPost Italia",
+      "Tgcom24"
      ],
      "ignorate": [
       {
@@ -1106,10 +1728,10 @@
        "R": 2
       },
       {
-       "t": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
-       "n": 5,
-       "L": 1,
-       "C": 1,
+       "t": "Carles Puigdemont è tornato in Spagna",
+       "n": 7,
+       "L": 2,
+       "C": 2,
        "R": 3
       }
      ]
@@ -1124,7 +1746,7 @@
      "voto": null,
      "magg": 4,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1149,7 +1771,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 49,
+     "totali": 64,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1165,7 +1787,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1189,14 +1811,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 11,
-     "totali": 49,
-     "sim_sx": 23,
-     "sim_dx": 21,
+     "coperte": 15,
+     "totali": 64,
+     "sim_sx": 24,
+     "sim_dx": 20,
      "vicine": [
-      "Tgcom24",
       "Fanpage",
-      "il Giornale"
+      "Tgcom24",
+      "la Repubblica"
      ],
      "ignorate": [
       {
@@ -1225,7 +1847,7 @@
      "voto": null,
      "magg": 2,
      "opp": 2,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1242,14 +1864,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 8,
-     "totali": 49,
-     "sim_sx": 7,
-     "sim_dx": 5,
+     "coperte": 17,
+     "totali": 64,
+     "sim_sx": 12,
+     "sim_dx": 12,
      "vicine": [
-      "Secolo d'Italia",
-      "Fanpage",
-      "Domani"
+      "Tgcom24",
+      "la Repubblica",
+      "Secolo d'Italia"
      ],
      "ignorate": [
       {
@@ -1277,8 +1899,8 @@
     "trattamento": {
      "voto": null,
      "magg": 4,
-     "opp": 3,
-     "media_magg": 58
+     "opp": 4,
+     "media_magg": 57
     }
    }
   },
@@ -1296,7 +1918,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 49,
+     "totali": 64,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1312,7 +1934,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1336,13 +1958,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 20,
-     "totali": 49,
-     "sim_sx": 18,
-     "sim_dx": 22,
+     "coperte": 25,
+     "totali": 64,
+     "sim_sx": 20,
+     "sim_dx": 23,
      "vicine": [
       "Tgcom24",
-      "Secolo d'Italia",
+      "il Giornale",
       "Fanpage"
      ],
      "ignorate": [
@@ -1370,9 +1992,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 5,
-     "opp": 5,
-     "media_magg": 58
+     "magg": 6,
+     "opp": 6,
+     "media_magg": 57
     }
    }
   },
@@ -1396,29 +2018,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 8,
-     "totali": 49,
+     "coperte": 13,
+     "totali": 64,
      "sim_sx": 21,
-     "sim_dx": 23,
+     "sim_dx": 19,
      "vicine": [
-      "il manifesto",
       "Fanpage",
-      "il Giornale"
+      "HuffPost Italia",
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
+      {
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
+       "L": 4,
+       "C": 7,
+       "R": 4
+      },
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
        "n": 14,
        "L": 6,
        "C": 5,
        "R": 3
-      },
-      {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 11,
-       "L": 6,
-       "C": 3,
-       "R": 2
       }
      ]
     },
@@ -1430,9 +2052,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
+     "magg": 3,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1456,29 +2078,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 49,
+     "coperte": 9,
+     "totali": 64,
      "sim_sx": 16,
-     "sim_dx": 20,
+     "sim_dx": 18,
      "vicine": [
       "L'Identità",
       "La Stampa",
-      "il manifesto"
+      "Fanpage"
      ],
      "ignorate": [
+      {
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
+       "L": 4,
+       "C": 7,
+       "R": 4
+      },
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
        "n": 14,
        "L": 6,
        "C": 5,
        "R": 3
-      },
-      {
-       "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
-       "n": 13,
-       "L": 5,
-       "C": 4,
-       "R": 4
       }
      ]
     },
@@ -1490,9 +2112,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 1,
+     "magg": 2,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1516,12 +2138,12 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 49,
-     "sim_sx": 12,
-     "sim_dx": 4,
+     "coperte": 9,
+     "totali": 64,
+     "sim_sx": 13,
+     "sim_dx": 11,
      "vicine": [
-      "Internazionale",
+      "Il Tempo",
       "HuffPost Italia",
       "la Repubblica"
      ],
@@ -1552,7 +2174,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1569,29 +2191,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 14,
-     "totali": 49,
-     "sim_sx": 29,
-     "sim_dx": 22,
+     "coperte": 21,
+     "totali": 64,
+     "sim_sx": 28,
+     "sim_dx": 21,
      "vicine": [
-      "il Giornale",
+      "La Stampa",
       "HuffPost Italia",
-      "La Stampa"
+      "la Repubblica"
      ],
      "ignorate": [
       {
-       "t": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
-       "n": 5,
-       "L": 1,
-       "C": 1,
+       "t": "Carles Puigdemont è tornato in Spagna",
+       "n": 7,
+       "L": 2,
+       "C": 2,
        "R": 3
       },
       {
-       "t": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
-       "n": 5,
-       "L": 1,
-       "C": 1,
-       "R": 3
+       "t": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+       "n": 7,
+       "L": 3,
+       "C": 3,
+       "R": 1
       }
      ]
     },
@@ -1603,9 +2225,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 4,
-     "opp": 3,
-     "media_magg": 58
+     "magg": 6,
+     "opp": 4,
+     "media_magg": 57
     }
    }
   },
@@ -1622,29 +2244,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 9,
-     "totali": 49,
-     "sim_sx": 18,
-     "sim_dx": 9,
+     "coperte": 11,
+     "totali": 64,
+     "sim_sx": 17,
+     "sim_dx": 7,
      "vicine": [
       "Fanpage",
-      "Internazionale",
-      "la Repubblica"
+      "la Repubblica",
+      "Internazionale"
      ],
      "ignorate": [
+      {
+       "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+       "n": 20,
+       "L": 6,
+       "C": 7,
+       "R": 7
+      },
       {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 17,
        "L": 6,
        "C": 5,
        "R": 6
-      },
-      {
-       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
-       "n": 16,
-       "L": 6,
-       "C": 3,
-       "R": 7
       }
      ]
     },
@@ -1658,7 +2280,7 @@
      "voto": null,
      "magg": 2,
      "opp": 1,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1675,29 +2297,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 49,
-     "sim_sx": 20,
-     "sim_dx": 19,
+     "coperte": 7,
+     "totali": 64,
+     "sim_sx": 14,
+     "sim_dx": 13,
      "vicine": [
       "La Stampa",
-      "Fanpage",
-      "Il Fatto Quotidiano"
+      "Il Fatto Quotidiano",
+      "Fanpage"
      ],
      "ignorate": [
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 14,
+       "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+       "n": 20,
        "L": 6,
-       "C": 5,
-       "R": 3
+       "C": 7,
+       "R": 7
       },
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
        "L": 4,
-       "C": 2,
-       "R": 6
+       "C": 7,
+       "R": 4
       }
      ]
     },
@@ -1711,7 +2333,7 @@
      "voto": null,
      "magg": 2,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1735,13 +2357,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 2,
-     "totali": 49,
-     "sim_sx": 4,
-     "sim_dx": 3,
+     "coperte": 4,
+     "totali": 64,
+     "sim_sx": 10,
+     "sim_dx": 9,
      "vicine": [
       "L'Identità",
-      "il manifesto",
+      "Il Post",
       "la Repubblica"
      ],
      "ignorate": [
@@ -1771,7 +2393,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1795,14 +2417,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 14,
-     "totali": 49,
+     "coperte": 18,
+     "totali": 64,
      "sim_sx": 21,
-     "sim_dx": 22,
+     "sim_dx": 21,
      "vicine": [
       "Libero",
       "Secolo d'Italia",
-      "Fanpage"
+      "la Repubblica"
      ],
      "ignorate": [
       {
@@ -1829,9 +2451,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 4,
-     "opp": 3,
-     "media_magg": 58
+     "magg": 5,
+     "opp": 4,
+     "media_magg": 57
     }
    }
   },
@@ -1848,10 +2470,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 13,
-     "totali": 49,
+     "coperte": 21,
+     "totali": 64,
      "sim_sx": 22,
-     "sim_dx": 20,
+     "sim_dx": 18,
      "vicine": [
       "la Repubblica",
       "Libero",
@@ -1883,8 +2505,8 @@
     "trattamento": {
      "voto": null,
      "magg": 0,
-     "opp": 2,
-     "media_magg": 58
+     "opp": 3,
+     "media_magg": 57
     }
    }
   },
@@ -1902,7 +2524,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 49,
+     "totali": 64,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1918,7 +2540,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1942,29 +2564,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 9,
-     "totali": 49,
+     "coperte": 11,
+     "totali": 64,
      "sim_sx": 20,
-     "sim_dx": 19,
+     "sim_dx": 18,
      "vicine": [
-      "HuffPost Italia",
       "L'Identità",
+      "HuffPost Italia",
       "Tgcom24"
      ],
      "ignorate": [
+      {
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
+       "L": 4,
+       "C": 7,
+       "R": 4
+      },
       {
        "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
        "n": 13,
        "L": 5,
        "C": 4,
        "R": 4
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 9,
-       "L": 5,
-       "C": 2,
-       "R": 2
       }
      ]
     },
@@ -1978,7 +2600,7 @@
      "voto": null,
      "magg": 1,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -1995,14 +2617,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 14,
-     "totali": 49,
+     "coperte": 19,
+     "totali": 64,
      "sim_sx": 20,
-     "sim_dx": 27,
+     "sim_dx": 25,
      "vicine": [
       "Secolo d'Italia",
       "il Giornale",
-      "Tgcom24"
+      "la Repubblica"
      ],
      "ignorate": [
       {
@@ -2013,9 +2635,9 @@
        "R": 2
       },
       {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 8,
-       "L": 3,
+       "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+       "n": 9,
+       "L": 4,
        "C": 3,
        "R": 2
       }
@@ -2029,9 +2651,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 5,
-     "opp": 7,
-     "media_magg": 58
+     "magg": 6,
+     "opp": 9,
+     "media_magg": 57
     }
    }
   },
@@ -2055,12 +2677,31 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 0,
-     "totali": 49,
-     "sim_sx": 0,
-     "sim_dx": 0,
-     "vicine": [],
-     "ignorate": []
+     "coperte": 2,
+     "totali": 64,
+     "sim_sx": 2,
+     "sim_dx": 1,
+     "vicine": [
+      "Fanpage",
+      "La Stampa",
+      "Libero"
+     ],
+     "ignorate": [
+      {
+       "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+       "n": 20,
+       "L": 6,
+       "C": 7,
+       "R": 7
+      },
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 17,
+       "L": 6,
+       "C": 5,
+       "R": 6
+      }
+     ]
     },
     "linguaggio": {
      "voto": null
@@ -2070,9 +2711,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 0,
+     "magg": 1,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2089,10 +2730,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 17,
-     "totali": 49,
-     "sim_sx": 16,
-     "sim_dx": 23,
+     "coperte": 21,
+     "totali": 64,
+     "sim_sx": 17,
+     "sim_dx": 21,
      "vicine": [
       "Libero",
       "il Giornale",
@@ -2100,18 +2741,18 @@
      ],
      "ignorate": [
       {
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
+       "L": 4,
+       "C": 7,
+       "R": 4
+      },
+      {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
        "n": 14,
        "L": 6,
        "C": 5,
        "R": 3
-      },
-      {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 11,
-       "L": 6,
-       "C": 3,
-       "R": 2
       }
      ]
     },
@@ -2123,9 +2764,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 8,
-     "opp": 9,
-     "media_magg": 58
+     "magg": 9,
+     "opp": 11,
+     "media_magg": 57
     }
    }
   },
@@ -2142,29 +2783,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 49,
+     "coperte": 5,
+     "totali": 64,
      "sim_sx": 18,
-     "sim_dx": 22,
+     "sim_dx": 19,
      "vicine": [
       "Il Fatto Quotidiano",
-      "La Stampa",
-      "Il Tempo"
+      "Il Tempo",
+      "La Stampa"
      ],
      "ignorate": [
+      {
+       "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+       "n": 15,
+       "L": 4,
+       "C": 7,
+       "R": 4
+      },
       {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
        "n": 14,
        "L": 6,
        "C": 5,
        "R": 3
-      },
-      {
-       "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
-       "n": 13,
-       "L": 5,
-       "C": 4,
-       "R": 4
       }
      ]
     },
@@ -2178,7 +2819,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2195,13 +2836,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 11,
-     "totali": 49,
-     "sim_sx": 26,
-     "sim_dx": 20,
+     "coperte": 16,
+     "totali": 64,
+     "sim_sx": 25,
+     "sim_dx": 18,
      "vicine": [
-      "Fanpage",
       "La Stampa",
+      "Fanpage",
       "Tgcom24"
      ],
      "ignorate": [
@@ -2213,9 +2854,9 @@
        "R": 2
       },
       {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 8,
-       "L": 3,
+       "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+       "n": 9,
+       "L": 4,
        "C": 3,
        "R": 2
       }
@@ -2229,9 +2870,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 2,
+     "magg": 4,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2249,7 +2890,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 49,
+     "totali": 64,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2265,7 +2906,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2282,13 +2923,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 5,
-     "totali": 49,
-     "sim_sx": 12,
-     "sim_dx": 6,
+     "coperte": 7,
+     "totali": 64,
+     "sim_sx": 15,
+     "sim_dx": 12,
      "vicine": [
-      "Domani",
-      "Tgcom24",
+      "Il Post",
+      "Il Sole 24 Ore",
       "Fanpage"
      ],
      "ignorate": [
@@ -2318,7 +2959,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2335,14 +2976,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 11,
-     "totali": 49,
-     "sim_sx": 11,
-     "sim_dx": 16,
+     "coperte": 15,
+     "totali": 64,
+     "sim_sx": 13,
+     "sim_dx": 17,
      "vicine": [
-      "Secolo d'Italia",
       "Tgcom24",
-      "Libero"
+      "Libero",
+      "Secolo d'Italia"
      ],
      "ignorate": [
       {
@@ -2371,7 +3012,7 @@
      "voto": null,
      "magg": 4,
      "opp": 1,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2388,14 +3029,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 6,
-     "totali": 49,
-     "sim_sx": 20,
-     "sim_dx": 15,
+     "coperte": 9,
+     "totali": 64,
+     "sim_sx": 21,
+     "sim_dx": 19,
      "vicine": [
       "Il Tempo",
-      "Tgcom24",
-      "HuffPost Italia"
+      "Il Post",
+      "Tgcom24"
      ],
      "ignorate": [
       {
@@ -2424,7 +3065,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2441,9 +3082,9 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 49,
-     "sim_sx": 13,
+     "coperte": 5,
+     "totali": 64,
+     "sim_sx": 9,
      "sim_dx": 5,
      "vicine": [
       "Domani",
@@ -2452,18 +3093,18 @@
      ],
      "ignorate": [
       {
+       "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+       "n": 20,
+       "L": 6,
+       "C": 7,
+       "R": 7
+      },
+      {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 17,
        "L": 6,
        "C": 5,
        "R": 6
-      },
-      {
-       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
-       "n": 16,
-       "L": 6,
-       "C": 3,
-       "R": 7
       }
      ]
     },
@@ -2477,7 +3118,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   },
@@ -2494,29 +3135,29 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 1,
-     "totali": 49,
+     "coperte": 2,
+     "totali": 64,
      "sim_sx": 7,
-     "sim_dx": 9,
+     "sim_dx": 6,
      "vicine": [
       "L'Identità",
-      "il manifesto",
-      "Il Fatto Quotidiano"
+      "Internazionale",
+      "il manifesto"
      ],
      "ignorate": [
+      {
+       "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+       "n": 20,
+       "L": 6,
+       "C": 7,
+       "R": 7
+      },
       {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 17,
        "L": 6,
        "C": 5,
        "R": 6
-      },
-      {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 14,
-       "L": 6,
-       "C": 5,
-       "R": 3
       }
      ]
     },
@@ -2530,7 +3171,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 58
+     "media_magg": 57
     }
    }
   }

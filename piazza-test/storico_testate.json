@@ -364,7 +364,9 @@
      "Domani": "mo",
      "Il Sole 24 Ore": "o",
      "la Repubblica": "mo",
-     "L'Identità": ""
+     "L'Identità": "",
+     "ANSA": "o",
+     "Fanpage": "mo"
     }
    },
    "d1cab53f4e13": {
@@ -418,7 +420,8 @@
     "sez": "it",
     "f": {
      "Il Tempo": "",
-     "Sky TG24": ""
+     "Sky TG24": "",
+     "ANSA": ""
     }
    },
    "c566ac5950f3": {
@@ -534,7 +537,8 @@
      "ANSA": "",
      "Rai News": "",
      "la Repubblica": "",
-     "Tgcom24": ""
+     "Tgcom24": "",
+     "Sky TG24": ""
     }
    },
    "2026dcd5b943": {
@@ -643,7 +647,12 @@
     "sez": "es",
     "f": {
      "Il Post": "",
-     "la Repubblica": ""
+     "la Repubblica": "",
+     "il Giornale": "",
+     "Euronews": "",
+     "Il Tempo": "",
+     "Tgcom24": "",
+     "Sky TG24": ""
     }
    },
    "00bf11c6c390": {
@@ -718,6 +727,178 @@
     "f": {
      "HuffPost Italia": "",
      "Il Post": ""
+    }
+   },
+   "734448051aff": {
+    "t": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
+    "sez": "es",
+    "f": {
+     "Il Sole 24 Ore": "",
+     "il Giornale": "",
+     "Fanpage": "",
+     "Libero": "",
+     "La Stampa": "",
+     "Open": "",
+     "Il Post": "",
+     "Euronews": "",
+     "Adnkronos": "",
+     "Secolo d'Italia": "",
+     "HuffPost Italia": "",
+     "Il Tempo": "",
+     "L'Identità": "",
+     "Il Fatto Quotidiano": "",
+     "Sky TG24": "",
+     "la Repubblica": "",
+     "Rai News": "",
+     "AGI": "",
+     "Tgcom24": "",
+     "ANSA": ""
+    }
+   },
+   "1fb496bac7fc": {
+    "t": "Polizia, 'l'autore della sparatoria a Milwaukee aveva un giubbotto con una svastica'",
+    "sez": "es",
+    "f": {
+     "Il Sole 24 Ore": "",
+     "Euronews": "",
+     "Libero": "",
+     "Fanpage": "",
+     "ANSA": "",
+     "Il Post": "",
+     "la Repubblica": "",
+     "AGI": "",
+     "Open": "",
+     "Tgcom24": "",
+     "Rai News": "",
+     "il Giornale": "",
+     "Adnkronos": "",
+     "HuffPost Italia": "",
+     "Sky TG24": ""
+    }
+   },
+   "34c1732bee77": {
+    "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+    "sez": "es",
+    "f": {
+     "AGI": "",
+     "Secolo d'Italia": "",
+     "Domani": "",
+     "Fanpage": "",
+     "Tgcom24": "",
+     "La Stampa": "",
+     "la Repubblica": "",
+     "Sky TG24": "",
+     "Open": ""
+    }
+   },
+   "eb6c41d840cd": {
+    "t": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+    "sez": "es",
+    "f": {
+     "Tgcom24": "",
+     "AGI": "",
+     "HuffPost Italia": "",
+     "la Repubblica": "",
+     "ANSA": "",
+     "Domani": "",
+     "Sky TG24": ""
+    }
+   },
+   "564707c226c4": {
+    "t": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
+    "sez": "it",
+    "f": {
+     "Fanpage": "m",
+     "La Stampa": "m",
+     "HuffPost Italia": "m",
+     "Il Fatto Quotidiano": "m"
+    }
+   },
+   "2036ffb0303c": {
+    "t": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+    "sez": "it",
+    "f": {
+     "La Stampa": "",
+     "Fanpage": "",
+     "Libero": "",
+     "La Verità": "m"
+    }
+   },
+   "57e2b6628baa": {
+    "t": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con…",
+    "sez": "it",
+    "f": {
+     "Secolo d'Italia": "mo",
+     "Libero": "mo",
+     "il Giornale": "mo",
+     "la Repubblica": "mo"
+    }
+   },
+   "21557b6f583e": {
+    "t": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
+    "sez": "it",
+    "f": {
+     "Tgcom24": "o",
+     "Libero": "o",
+     "Secolo d'Italia": "o",
+     "Sky TG24": "o"
+    }
+   },
+   "4ba3132a731e": {
+    "t": "Il primo ministro di Gibilterra come Hugh Grant, il video per le dimissioni ricrea il ballo di 'Love Actually'",
+    "sez": "es",
+    "f": {
+     "Tgcom24": "",
+     "Adnkronos": "",
+     "Sky TG24": ""
+    }
+   },
+   "47b7f5496615": {
+    "t": "Bonus colonnine domestiche, al via da oggi le domande per le auto elettriche: i requisiti e come ottenerlo",
+    "sez": "it",
+    "f": {
+     "Fanpage": "",
+     "La Verità": ""
+    }
+   },
+   "8e680cd299c5": {
+    "t": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
+    "sez": "es",
+    "f": {
+     "Internazionale": "",
+     "Formiche": ""
+    }
+   },
+   "fc7c8e7daf81": {
+    "t": "Riforma Ets, niente accordo in Europa: decisiva la posizione dell'Italia",
+    "sez": "es",
+    "f": {
+     "Adnkronos": "",
+     "Tgcom24": ""
+    }
+   },
+   "0b919cde9cac": {
+    "t": "Tajani vede Marina Berlusconi. Cambia il simbolo, intesa coi Radicali",
+    "sez": "it",
+    "f": {
+     "La Stampa": "m",
+     "HuffPost Italia": "m"
+    }
+   },
+   "94ddccae0573": {
+    "t": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20…",
+    "sez": "es",
+    "f": {
+     "Open": "",
+     "il manifesto": ""
+    }
+   },
+   "72ec9dbce200": {
+    "t": "Kaliningrad è sempre nei pensieri di Vladimir Putin",
+    "sez": "es",
+    "f": {
+     "Il Post": "",
+     "Sky TG24": ""
     }
    }
   }

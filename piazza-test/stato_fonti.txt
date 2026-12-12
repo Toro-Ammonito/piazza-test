@@ -1,45 +1,45 @@
-Controllo del 12/12/2026 09:52
+Controllo del 12/12/2026 11:49
 
-OK   ANSA                     it   20 articoli  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   56 articoli  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
-OK   AGI                      it   20 articoli  https://www.agi.it/politica/rss
-OK   AGI                      es   20 articoli  https://www.agi.it/estero/rss
+OK   ANSA                     it   19 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     es   55 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   AGI                      it   20 articoli, 0 esclusi per data/link  https://www.agi.it/politica/rss
+OK   AGI                      es   20 articoli, 0 esclusi per data/link  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
-OK   Corriere della Sera      es    4 articoli  https://xml2.corriereobjects.it/rss/esteri.xml
-OK   Open                     it   12 articoli  https://www.open.online/c/politica/feed/
-OK   Open                     es   12 articoli  https://www.open.online/c/mondo/feed/
-OK   Sky TG24                 it  100 articoli  https://tg24.sky.it/rss/tg24_politica.xml
-OK   Sky TG24                 es  100 articoli  https://tg24.sky.it/rss/tg24_mondo.xml
+OK   Corriere della Sera      es    4 articoli, 0 esclusi per data/link  https://xml2.corriereobjects.it/rss/esteri.xml
+OK   Open                     it   12 articoli, 0 esclusi per data/link  https://www.open.online/c/politica/feed/
+OK   Open                     es   12 articoli, 0 esclusi per data/link  https://www.open.online/c/mondo/feed/
+OK   Sky TG24                 it   99 articoli, 1 esclusi per data/link  https://tg24.sky.it/rss/tg24_politica.xml
+OK   Sky TG24                 es   99 articoli, 1 esclusi per data/link  https://tg24.sky.it/rss/tg24_mondo.xml
 NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/attualita: nessun feed trovato nella pagina
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
-OK   la Repubblica            it   25 articoli  https://www.repubblica.it/rss/politica/rss2.0.xml
-OK   la Repubblica            es   25 articoli  https://www.repubblica.it/rss/esteri/rss2.0.xml
-OK   La Stampa                gen  60 articoli  https://www.lastampa.it/rss/copertina.xml
-OK   Il Fatto Quotidiano      gen  25 articoli  https://www.ilfattoquotidiano.it/feed/
-OK   Il Post                  it   10 articoli  https://www.ilpost.it/politica/feed/
-OK   Il Post                  es   10 articoli  https://www.ilpost.it/mondo/feed/
-OK   Fanpage                  it   39 articoli  https://www.fanpage.it/politica/feed/
-OK   Fanpage                  es   40 articoli  https://www.fanpage.it/esteri/feed/
-OK   Domani                   gen 100 articoli  https://www.editorialedomani.it/rss
-OK   il manifesto             gen  50 articoli  https://ilmanifesto.it/feed
-OK   Il Sole 24 Ore           it   37 articoli  https://www.ilsole24ore.com/rss/italia--politica.xml
-OK   Il Sole 24 Ore           es    9 articoli  https://www.ilsole24ore.com/rss/mondo.xml
-OK   il Giornale              gen 100 articoli  https://news.google.com/rss/search?q=site:ilgiornale.it+when:1d&hl=it&gl=IT&ceid=IT:it
-OK   Tgcom24                  it   30 articoli  https://www.tgcom24.mediaset.it/rss/politica.xml
-OK   Tgcom24                  es   30 articoli  https://www.tgcom24.mediaset.it/rss/mondo.xml
+OK   la Repubblica            it   25 articoli, 0 esclusi per data/link  https://www.repubblica.it/rss/politica/rss2.0.xml
+OK   la Repubblica            es   25 articoli, 0 esclusi per data/link  https://www.repubblica.it/rss/esteri/rss2.0.xml
+OK   La Stampa                gen  60 articoli, 0 esclusi per data/link  https://www.lastampa.it/rss/copertina.xml
+OK   Il Fatto Quotidiano      gen  25 articoli, 0 esclusi per data/link  https://www.ilfattoquotidiano.it/feed/
+OK   Il Post                  it   10 articoli, 0 esclusi per data/link  https://www.ilpost.it/politica/feed/
+OK   Il Post                  es   10 articoli, 0 esclusi per data/link  https://www.ilpost.it/mondo/feed/
+OK   Fanpage                  it   39 articoli, 0 esclusi per data/link  https://www.fanpage.it/politica/feed/
+OK   Fanpage                  es   40 articoli, 0 esclusi per data/link  https://www.fanpage.it/esteri/feed/
+OK   Domani                   gen 100 articoli, 0 esclusi per data/link  https://www.editorialedomani.it/rss
+OK   il manifesto             gen  50 articoli, 0 esclusi per data/link  https://ilmanifesto.it/feed
+OK   Il Sole 24 Ore           it   37 articoli, 0 esclusi per data/link  https://www.ilsole24ore.com/rss/italia--politica.xml
+OK   Il Sole 24 Ore           es    9 articoli, 0 esclusi per data/link  https://www.ilsole24ore.com/rss/mondo.xml
+OK   il Giornale              gen 100 articoli, 0 esclusi per data/link  https://news.google.com/rss/search?q=site:ilgiornale.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Tgcom24                  it   30 articoli, 0 esclusi per data/link  https://www.tgcom24.mediaset.it/rss/politica.xml
+OK   Tgcom24                  es   30 articoli, 0 esclusi per data/link  https://www.tgcom24.mediaset.it/rss/mondo.xml
 NO   Il Foglio                it  https://www.ilfoglio.it/politica/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/politica/: nessun feed trovato nella pagina
 NO   Il Foglio                es  https://www.ilfoglio.it/esteri/rss: HTTPError HTTP Error 404: Not Found; https://www.ilfoglio.it/esteri/: nessun feed trovato nella pagina
-OK   Il Tempo                 gen 100 articoli  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
-OK   Libero                   gen 100 articoli  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
-OK   La Verità                it   10 articoli  https://www.laverita.info/feeds/politica.rss
-OK   La Verità                es   10 articoli  https://www.laverita.info/feeds/esteri.rss
-OK   Secolo d'Italia          gen 100 articoli  https://www.secoloditalia.it/feed/
-OK   L'Identità               gen  10 articoli  https://www.lidentita.it/feed/
-OK   HuffPost Italia          gen  62 articoli  https://www.huffingtonpost.it/rss
-OK   l'Unità                  gen  10 articoli  https://www.unita.it/feed/
-OK   Rai News                 it   41 articoli  https://www.rainews.it/rss/politica
-OK   Rai News                 es   41 articoli  https://www.rainews.it/rss/esteri
-OK   Adnkronos                gen 100 articoli  https://news.google.com/rss/search?q=site:adnkronos.com+when:1d&hl=it&gl=IT&ceid=IT:it
-OK   Euronews                 es   50 articoli  https://it.euronews.com/rss?level=theme&name=news
-OK   Internazionale           es   94 articoli  https://www.internazionale.it/sitemaps/rss.xml
-OK   Formiche                 gen  10 articoli  https://formiche.net/feed/
+OK   Il Tempo                 gen 100 articoli, 0 esclusi per data/link  https://news.google.com/rss/search?q=site:iltempo.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Libero                   gen 100 articoli, 0 esclusi per data/link  https://news.google.com/rss/search?q=site:liberoquotidiano.it+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   La Verità                it   10 articoli, 0 esclusi per data/link  https://www.laverita.info/feeds/politica.rss
+OK   La Verità                es   10 articoli, 0 esclusi per data/link  https://www.laverita.info/feeds/esteri.rss
+OK   Secolo d'Italia          gen 100 articoli, 0 esclusi per data/link  https://www.secoloditalia.it/feed/
+OK   L'Identità               gen  10 articoli, 0 esclusi per data/link  https://www.lidentita.it/feed/
+OK   HuffPost Italia          gen  60 articoli, 9 esclusi per data/link  https://www.huffingtonpost.it/rss
+OK   l'Unità                  gen  10 articoli, 0 esclusi per data/link  https://www.unita.it/feed/
+OK   Rai News                 it   41 articoli, 0 esclusi per data/link  https://www.rainews.it/rss/politica
+OK   Rai News                 es   41 articoli, 0 esclusi per data/link  https://www.rainews.it/rss/esteri
+OK   Adnkronos                gen 100 articoli, 0 esclusi per data/link  https://news.google.com/rss/search?q=site:adnkronos.com+when:1d&hl=it&gl=IT&ceid=IT:it
+OK   Euronews                 es   50 articoli, 0 esclusi per data/link  https://it.euronews.com/rss?level=theme&name=news
+OK   Internazionale           es    9 articoli, 0 esclusi per data/link  https://www.internazionale.it/sitemaps/rss.xml
+OK   Formiche                 gen  10 articoli, 0 esclusi per data/link  https://formiche.net/feed/
