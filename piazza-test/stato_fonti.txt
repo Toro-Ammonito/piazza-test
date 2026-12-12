@@ -1,7 +1,7 @@
-Controllo del 12/12/2026 12:10
+Controllo del 12/12/2026 12:21
 
-OK   ANSA                     it   19 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
-OK   ANSA                     es   55 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
+OK   ANSA                     it   16 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/politica/politica_rss.xml
+OK   ANSA                     es   56 articoli, 0 esclusi per data/link  https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml
 OK   AGI                      it   20 articoli, 0 esclusi per data/link  https://www.agi.it/politica/rss
 OK   AGI                      es   20 articoli, 0 esclusi per data/link  https://www.agi.it/estero/rss
 NO   Corriere della Sera      it  https://xml2.corriereobjects.it/rss/politica.xml: ValueError feed vuoto o non riconosciuto; https://www.corriere.it/politica/: nessun feed trovato nella pagina
@@ -9,7 +9,7 @@ OK   Corriere della Sera      es    4 articoli, 0 esclusi per data/link  https:/
 OK   Open                     it   12 articoli, 0 esclusi per data/link  https://www.open.online/c/politica/feed/
 OK   Open                     es   12 articoli, 0 esclusi per data/link  https://www.open.online/c/mondo/feed/
 OK   Sky TG24                 it   99 articoli, 1 esclusi per data/link  https://tg24.sky.it/rss/tg24_politica.xml
-OK   Sky TG24                 es  100 articoli, 0 esclusi per data/link  https://tg24.sky.it/rss/tg24_mondo.xml
+OK   Sky TG24                 es   99 articoli, 1 esclusi per data/link  https://tg24.sky.it/rss/tg24_mondo.xml
 NO   Avvenire                 it  https://www.avvenire.it/rss/politica: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/attualita: nessun feed trovato nella pagina
 NO   Avvenire                 es  https://www.avvenire.it/rss/mondo: HTTPError HTTP Error 404: Resource not found; https://www.avvenire.it/mondo: nessun feed trovato nella pagina
 OK   la Repubblica            it   25 articoli, 0 esclusi per data/link  https://www.repubblica.it/rss/politica/rss2.0.xml

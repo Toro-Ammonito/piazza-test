@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797077037.7908714,
+ "aggiornato": 1797077939.7935736,
  "fonti_attive": 27,
  "fonti_totali": 29,
  "copertura": {
@@ -244,8 +244,8 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Riaprono le domande per il bonus colonnine domestiche per auto elettriche",
-   "riassunto": "La misura prevede un rimborso pari all'80% delle spese sostenute per l'installazione, fino a 1.500 euro per i privati e fino a 8.000 euro per i condomìni, con contributi erogati fino a esaurimento delle risorse entro il 31 gennaio 2027.",
+   "titolo": "Bonus colonnine domestiche: riaprono le domande per il rimborso dell'80%",
+   "riassunto": "Lo sportello per il bonus 2026 resta aperto dall'11 dicembre al 31 gennaio 2027 fino a esaurimento risorse, per installazioni completate entro il 31 dicembre. Il contributo copre l'80% della spesa fino a 1.500 euro per i privati e 8.000 euro per i condomìni.",
    "titolo_di": null,
    "tema": "altro",
    "art": "energia"
@@ -500,9 +500,9 @@
     }
    ],
    "blocco": "ultimora",
-   "titolo": "La pazza storia di MrBeast al Colosseo",
-   "riassunto": "Il finale dei Beast Games della star degli youtuber è stato girato durante l’estate, di notte, a monumento chiuso. Dopo le critiche di Roma Capitale, fonti del Parco a HuffPost scaricano tutto sugli uffici comunali. L'assessore capitolino alla Cultura…",
-   "titolo_di": "HuffPost Italia",
+   "titolo": "Alessandro Giuli affitta il Colosseo a MrBeast per 2 milioni di euro. L’attacco del collega Mazzi: «Doveva pagarne 50»",
+   "riassunto": "L'ultima stoccata al titolare della Cultura che ha concesso l'anfiteatro Flavio per trasformarlo in un set arriva dal ministro del Turismo.",
+   "titolo_di": "Open",
    "tema": "partiti",
    "art": "partiti"
   },
@@ -662,6 +662,197 @@
    "art": "fisco"
   },
   {
+   "id": "00bf11c6c390",
+   "sez": "es",
+   "n": 3,
+   "prima": 1797066443.0,
+   "ultima": 1797076755.0,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+     "quando": 1797066443.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+     "quando": 1797066574.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Gaza, nuovi raid israeliani: uccisa una donna incinta, salvo il neonato. Almeno 6 morti",
+     "link": "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei",
+     "quando": 1797076755.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Raid israeliano su tende di sfollati a Gaza: uccisa donna incinta, salvo il bimbo",
+   "riassunto": "Nell'attacco nell'area di Khan Younis è morto anche il marito; secondo Domani i raid a Gaza hanno causato almeno sei morti. Fonti mediche riferiscono che il piccolo è nato con un parto d'urgenza ed è ora in incubatrice in terapia intensiva al Nasser Medical Complex.",
+   "titolo_di": null,
+   "tema": "israele",
+   "art": "guerra_orizzonte"
+  },
+  {
+   "id": "4ba3132a731e",
+   "sez": "es",
+   "n": 3,
+   "prima": 1797055541.0,
+   "ultima": 1797073672.0,
+   "fonti": [
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Il premier di Gibilterra si dimette e balla come Hugh Grant in \"Love Actually\"",
+     "link": "https://www.tgcom24.mediaset.it/2026/video/il-premier-di-gibilterra-si-dimette-e-balla-come-hugh-grant-in-love-actually-_120023264-02k.shtml",
+     "quando": 1797055541.0
+    },
+    {
+     "nome": "Adnkronos",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Il primo ministro di Gibilterra come Hugh Grant, il video per le dimissioni ricrea il ballo di 'Love Actually'",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2RzekgtNHEtYmU5VUVmbEtfN05WWkJieGZGc2xydDlrSndzaXJDN2Y3WHliUDViWVl3M1NEMmtPcXpjaXBzQVNoU05WVEVUYk5LaGNLdEFuLWpKSXdudUlwQ0s4Y0tVYm1iUFhnT2JpeHMxRG12QlgxYjNPa1h3M3J3SFVOdV9Sc3EtN25XRVFtQW9tRWFmU2tPeWNHS2gwMklTcWJOS2NjY3ViWUpkMUVR?oc=5",
+     "quando": 1797060480.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Gibilterra, premier si dimette e ricrea il ballo di Hugh Grant",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/gibilterra-premier-ballo",
+     "quando": 1797073672.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Il premier di Gibilterra si dimette ricreando il ballo di Love Actually",
+   "riassunto": "Fabian Picardo ha salutato la fine del suo incarico con il video benefico 'Bye Actually', imitando la celebre scena di Hugh Grant nel palazzo del governo.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "esteri"
+  },
+  {
+   "id": "8e680cd299c5",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796992638.0,
+   "ultima": 1797071901.0,
+   "fonti": [
+    {
+     "nome": "Internazionale",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
+     "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
+     "quando": 1796992638.0
+    },
+    {
+     "nome": "Formiche",
+     "orientamento": "cdx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Medio Oriente 2027, nuovi equilibri senza un nuovo ordine. L’analisi di Dentice",
+     "link": "https://formiche.net/2026/12/medio-oriente-2027-nuovi-equilibri-senza-un-nuovo-ordine-lanalisi-di-dentice/",
+     "quando": 1797071901.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Analisi sui nuovi equilibri in Medio Oriente tra Israele e Iran",
+   "riassunto": "Secondo Internazionale il premier israeliano Eisenkot potrebbe seguire una linea più prudente, mentre Formiche sottolinea che il confronto diretto con l'Iran non garantisce stabilità.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "medio_oriente"
+  },
+  {
+   "id": "68ca0a5d2258",
+   "sez": "es",
+   "n": 2,
+   "prima": 1797039392.0,
+   "ultima": 1797052231.0,
+   "fonti": [
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
+     "quando": 1797039392.0
+    },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Raid ucraino nella notte: colpiti impianti chimici, elettrici e di semiconduttori in Russia",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml",
+     "quando": 1797052231.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "L'Ucraina attacca impianti chimici, elettrici e di semiconduttori in Russia",
+   "riassunto": "L'offensiva di Kiev ha colpito diversi stabilimenti industriali situati in varie regioni russe.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
+   "id": "2622699b5c48",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796976066.0,
+   "ultima": 1797047147.0,
+   "fonti": [
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
+     "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
+     "quando": 1796976066.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "La Nobel Pillay - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
+     "quando": 1797047147.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Oslo, fiaccolata per il Nobel per la Pace Navi Pillay",
+   "riassunto": "Giovedì 10 dicembre 2026 centinaia di persone hanno sfilato nella capitale norvegese per la tradizionale fiaccolata in onore della giurista sudafricana, poche ore dopo il suo appello a difendere la giustizia internazionale e i diritti umani.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "diritti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "US Mission Geneva",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
+    "ritratto": true
+   }
+  },
+  {
    "id": "84fa5d3148b9",
    "sez": "es",
    "n": 8,
@@ -741,7 +932,8 @@
      "quando": 1797075720.0
     }
    ],
-   "blocco": "ultimora",
+   "blocco": "giorno",
+   "pos": 1,
    "titolo": "Carles Puigdemont è tornato a Barcellona dopo nove anni",
    "riassunto": "Il leader indipendentista catalano ha ricevuto l'amnistia dalla Corte Suprema spagnola a fine novembre per il referendum del 2017.",
    "titolo_di": null,
@@ -749,111 +941,73 @@
    "art": "esteri"
   },
   {
-   "id": "4ba3132a731e",
+   "id": "eb6c41d840cd",
    "sez": "es",
-   "n": 3,
-   "prima": 1797055541.0,
-   "ultima": 1797073672.0,
+   "n": 6,
+   "prima": 1797006840.0,
+   "ultima": 1797076800.0,
    "fonti": [
     {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Il premier di Gibilterra si dimette e balla come Hugh Grant in \"Love Actually\"",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/il-premier-di-gibilterra-si-dimette-e-balla-come-hugh-grant-in-love-actually-_120023264-02k.shtml",
-     "quando": 1797055541.0
-    },
-    {
-     "nome": "Adnkronos",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Il primo ministro di Gibilterra come Hugh Grant, il video per le dimissioni ricrea il ballo di 'Love Actually'",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2RzekgtNHEtYmU5VUVmbEtfN05WWkJieGZGc2xydDlrSndzaXJDN2Y3WHliUDViWVl3M1NEMmtPcXpjaXBzQVNoU05WVEVUYk5LaGNLdEFuLWpKSXdudUlwQ0s4Y0tVYm1iUFhnT2JpeHMxRG12QlgxYjNPa1h3M3J3SFVOdV9Sc3EtN25XRVFtQW9tRWFmU2tPeWNHS2gwMklTcWJOS2NjY3ViWUpkMUVR?oc=5",
-     "quando": 1797060480.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Gibilterra, premier si dimette e ricrea il ballo di Hugh Grant",
-     "link": "https://tg24.sky.it/mondo/2026/12/12/gibilterra-premier-ballo",
-     "quando": 1797073672.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Il premier di Gibilterra si dimette ricreando il ballo di Love Actually",
-   "riassunto": "Fabian Picardo ha salutato la fine del suo incarico con il video benefico 'Bye Actually', imitando la celebre scena di Hugh Grant nel palazzo del governo.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "esteri"
-  },
-  {
-   "id": "8e680cd299c5",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796992638.0,
-   "ultima": 1797071901.0,
-   "fonti": [
-    {
-     "nome": "Internazionale",
+     "nome": "HuffPost Italia",
      "orientamento": "csx",
      "base": "Stima interna",
-     "proprieta": "",
-     "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
-     "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
-     "quando": 1796992638.0
-    },
-    {
-     "nome": "Formiche",
-     "orientamento": "cdx",
-     "base": "Stima interna",
-     "proprieta": "",
-     "titolo": "Medio Oriente 2027, nuovi equilibri senza un nuovo ordine. L’analisi di Dentice",
-     "link": "https://formiche.net/2026/12/medio-oriente-2027-nuovi-equilibri-senza-un-nuovo-ordine-lanalisi-di-dentice/",
-     "quando": 1797071901.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Analisi sui nuovi equilibri in Medio Oriente tra Israele e Iran",
-   "riassunto": "Secondo Internazionale il premier israeliano Eisenkot potrebbe seguire una linea più prudente, mentre Formiche sottolinea che il confronto diretto con l'Iran non garantisce stabilità.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "medio_oriente"
-  },
-  {
-   "id": "00bf11c6c390",
-   "sez": "es",
-   "n": 2,
-   "prima": 1797066443.0,
-   "ultima": 1797066574.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-     "quando": 1797066443.0
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
+     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+     "quando": 1797006840.0
     },
     {
      "nome": "la Repubblica",
      "orientamento": "csx",
      "base": "Ente esterno",
      "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
-     "quando": 1797066574.0
+     "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
+     "quando": 1797033600.0
+    },
+    {
+     "nome": "Open",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Open srl, fondata da Enrico Mentana",
+     "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
+     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
+     "quando": 1797066339.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
+     "quando": 1797066582.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
+     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
+     "quando": 1797069150.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Guerra Ucraina, Putin e Zelensky accettano tregua. Raid su autobus a Zaporizhzhia. LIVE",
+     "link": "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
+     "quando": 1797076800.0
     }
    ],
-   "blocco": "ultimora",
-   "titolo": "Raid israeliano sugli sfollati a Gaza, uccisa donna incinta ma salvo il bimbo",
-   "riassunto": "Secondo fonti mediche riprese dai media, nell'attacco a Khan Younis è morto anche il marito, mentre i dottori hanno fatto nascere il piccolo ora in incubatrice al Nasser Medical Complex.",
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "Raid russi colpiscono autobus a Zaporizhzhia provocando numerose vittime",
+   "riassunto": "Il presidente ucraino Volodymyr Zelensky ha definito l'attacco contro un autobus e un minibus un'azione mirata.",
    "titolo_di": null,
-   "tema": "israele",
+   "tema": "ucraina",
    "art": "guerra_orizzonte"
   },
   {
@@ -909,494 +1063,13 @@
      "quando": 1797059880.0
     }
    ],
-   "blocco": "ultimora",
+   "blocco": "giorno",
+   "pos": 3,
    "titolo": "Il Congresso Usa approva i finanziamenti per evitare lo shutdown",
    "riassunto": "Dopo il via libera della Camera (344 a 74), il Senato ha approvato il testo con 82 voti a favore e 14 contrari grazie a un sostegno bipartisan. Il provvedimento passa ora al presidente Donald Trump, che ha già espresso il suo sostegno, per la firma definitiva.",
    "titolo_di": null,
    "tema": "esteri",
    "art": "usa"
-  },
-  {
-   "id": "68ca0a5d2258",
-   "sez": "es",
-   "n": 2,
-   "prima": 1797039392.0,
-   "ultima": 1797052231.0,
-   "fonti": [
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
-     "quando": 1797039392.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Raid ucraino nella notte: colpiti impianti chimici, elettrici e di semiconduttori in Russia",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml",
-     "quando": 1797052231.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
-   "riassunto": "Colpityi stabilimenti in varie regioni",
-   "titolo_di": "ANSA",
-   "tema": "ucraina",
-   "art": "guerra_orizzonte"
-  },
-  {
-   "id": "2622699b5c48",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796976066.0,
-   "ultima": 1797047147.0,
-   "fonti": [
-    {
-     "nome": "Euronews",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
-     "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
-     "quando": 1796976066.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "La Nobel Pillay - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
-     "quando": 1797047147.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Oslo, fiaccolata per il Nobel per la Pace Navi Pillay",
-   "riassunto": "Giovedì 10 dicembre 2026 centinaia di persone hanno sfilato nella capitale norvegese per la tradizionale fiaccolata in onore della giurista sudafricana, poche ore dopo il suo appello a difendere la giustizia internazionale e i diritti umani.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diritti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "US Mission Geneva",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "734448051aff",
-   "sez": "es",
-   "n": 20,
-   "prima": 1797056160.0,
-   "ultima": 1797076347.0,
-   "fonti": [
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Confindustria",
-     "titolo": "Serbia: esplosione in fabbrica, un morto oltre mille feriti. Non esclusa ipotesi del sabotaggio. Incendio in un’altra azienda della difesa",
-     "link": "https://www.ilsole24ore.com/art/serbia-esplosione-fabbrica-300-feriti-ricoverati-ospedali-belgrado-AJAITzjC",
-     "quando": 1797058440.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-     "titolo": "Esplode fabbrica di esplosivi nell’area di Belgrado: un morto e 700 feriti. “Non escludiamo possibilità di sabotaggio”",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkFvS3NtZjZnbEdMUUFVSDQwaFpIeHBSclJwVEstYUJWTDlIMFA3aEJKUjRESHJSOW50VkxyMW5rRVF3V0VLYzB0WC1QdnBfeUprajhtVU01RF8tQXdfaW9ZSGJTMnh0bl9jTzRJRkdDQVp5Zi1LUklUSmYzQU55Z1pVdGt4RGM0X3RRTjc4RURMSzFzVlRyZ2Q2dVUyRmxwakpHYWZBclFianhUakNiZmtKNkxHQzJyYXpwZ2FESUxISW9EcUE?oc=5",
-     "quando": 1797061925.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Esplosione in una fabbrica vicino Belgrado: almeno un morto e 700 feriti, danni alle case",
-     "link": "https://www.fanpage.it/esteri/esplosione-in-una-fabbrica-vicino-belgrado-300-feriti-e-danni-alle-case/",
-     "quando": 1797062083.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Serbia, scoppio in una fabbrica di ordigni: ci sono vittime, almeno 700 i feriti. “Rischio di nuove esplosioni”",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPb1hKLTIwOWptaUM2OUhTcU50eFkzSXZLeGtOTGpiWlk3MHRpa3pHV2l2SmRpUVZoRUhRQ1BpcmJTV2NwREZrTVo0OXZCWWRQTXpIQU1BNFN0Umdfc3dSNmtGbHI5cWFCRnJZRzgzZTlNYUk2TV9YZ2NrYWZnaFVRaGJPTEZYZ1NPM3BuZ2c5LU5ZcUZLcWRZNU4wT3R3NDM5UGpncWVWLWJ6aTlhUVloTnJoX2tRYl8wTzlFMnJaWHNTbk9rdzZ5NVMxX2Fsc3RjRHNKeE0zWS1DQXFjWnp3V1ZhSUM?oc=5",
-     "quando": 1797063361.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo SAE (Alberto Leonardis)",
-     "titolo": "Serbia, un'enorme palla di fuoco illumina la notte: il momento dell'esplosione a Baric",
-     "link": "https://www.lastampa.it/esteri/2026/12/12/video/serbia-momento-esplosione-fabbrica-esplosivi-belgrado-baric-15825788/",
-     "quando": 1797064320.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Serbia, maxi esplosione in una fabbrica vicino a Belgrado. L’ipotesi del sabotaggio: «Forniva armi all’Ucraina» – Il video",
-     "link": "https://www.open.online/2026/12/12/serbia-esplosione-fabbrica-esplosivi-belgrado-feriti-video/",
-     "quando": 1797064647.0
-    },
-    {
-     "nome": "Il Post",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Il Post srl, società indipendente",
-     "titolo": "C’è stata una grossa esplosione vicino a Belgrado",
-     "link": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/",
-     "quando": 1797064669.0
-    },
-    {
-     "nome": "Euronews",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Esplosione alla fabbrica di esplosivi Prva Iskra: fumo e case danneggiate",
-     "link": "https://it.euronews.com/video/2026/12/12/esplosione-alla-fabbrica-di-esplosivi-prva-iskra-fumo-e-case-danneggiate",
-     "quando": 1797065487.0
-    },
-    {
-     "nome": "Adnkronos",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Serbia, i video del momento dell'esplosione in una fabbrica di Baric",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZHNEa0h6aE04TzlibHRYTzh4c0pfam80bVQxZHpCQnpwQ3hIUEFEcW16WE9PNk9jWGIyZDI3aGZndE8wa0hhQklHWFVtRjZtcDlNclhTa05SdVhOZk5MUnBJc0JHZ1FXX0hXenV3bUVxSjlzNmUyUTR3XzUzZTN2aUxTd1NQRHZDdW9RWVV6ekthVGc1TEZHd3dIRGI1NkN2NDNHQnlidUgtM1JI?oc=5",
-     "quando": 1797067981.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Serbia, maxi esplosione in una fabbrica di ordigni vicino Belgrado. Circa 700 feriti, morto un vigile del fuoco",
-     "link": "https://www.secoloditalia.it/2026/12/serbia-maxi-esplosione-in-una-fabbrica-di-ordigni-vicino-belgrado-circa-700-feriti-morto-un-vigile-del-fuoco/",
-     "quando": 1797068332.0
-    },
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Esplosioni in una fabbrica a Belgrado: almeno 700 feriti",
-     "link": "https://www.huffingtonpost.it/video/2026/12/12/video/esplosioni_in_una_fabbrica_a_belgrado_almeno_700_feriti-23683796/",
-     "quando": 1797069060.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Serbia, lotta alle fiamme dopo esplosioni in fabbrica di esplosivi - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNckllUGFZUDlTSW44T2t2U3JlbGZCLXVNWGZuTnN1UXRDc0xyeFlPcmNxQ2FMUDlHalVmcnk2d1FPdTRkempmN0xfd2ZqY013TXlTWUxZbE45ajlaTGZQUmtDdlpMbThNbElzTkptUEdSaW9GUlZVUDJ5NVIzdmdWX2gzVG5jQVk0OGFSVHJPeGRzSVhRXzV2MkRkOVl5X3VhcFd0Smp0RQ?oc=5",
-     "quando": 1797070233.0
-    },
-    {
-     "nome": "L'Identità",
-     "orientamento": "cdx",
-     "base": "Da verificare",
-     "proprieta": "",
-     "titolo": "Esplosione nella fabbrica Prva Iskra vicino a Belgrado, un morto, 700 feriti e 6000 evacuati",
-     "link": "https://www.lidentita.it/belgrado-esplosione-serbia-prva-iskra/",
-     "quando": 1797071656.0
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-     "titolo": "Il momento dell’esplosione nella fabbrica di ordigni in Serbia: la nuvola di fuoco illumina la notte",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/12/esplosione-fabbrica-serbia-ordigni-video-notizie/8600637/",
-     "quando": 1797072098.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Esplosione Belgrado, Prva Iskra: la fabbrica pilastro della Difesa serba",
-     "link": "https://tg24.sky.it/mondo/2026/12/12/prva-iskra-fabbrica-esplosione-serbia",
-     "quando": 1797072494.0
-    },
-    {
-     "nome": "Rai News",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
-     "titolo": "Serbia, esplosione in una fabbrica di ordigni a Baric: 1000 feriti. Incendio in una seconda azienda",
-     "link": "https://www.rainews.it/maratona/2026/12/serbia-esplosione-in-una-fabbrica-di-ordigni-esplosivi-a-baric-700-i-feriti-morti-incendio-in-una-seconda-azienda-28ab94c1-4630-4efc-8866-f9249762e4ff.html",
-     "quando": 1797074400.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Esplosioni in una fabbrica di Belgrado: almeno un morto e oltre 1.000 feriti | Serbia: \"Ipotesi sabotaggio\" | Media: \"In fiamme anche un'altra azienda di difesa\"",
-     "link": "https://www.tgcom24.mediaset.it/mondo/deflagrazione-fabbrica-belgrado-esplosivi-feriti_120030347-202602k.shtml",
-     "quando": 1797075211.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Serbia, esplosioni e incendi in due fabbriche della Difesa. Almeno 1000 feriti. “Ipotesi sabotaggio”",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
-     "quando": 1797075489.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Oltre mille i feriti, tra cui 90 bambini nell'esplosione della fabbrica serba",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_dcf0d972-7d46-490f-b5aa-d086349e101d.html",
-     "quando": 1797075743.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Baric devastata dall'esplosione: il video del villaggio sventrato dall'onda d'urto",
-     "link": "https://www.agi.it/estero/video/2026-12-12/serbia-baric-devastata-esplosione-40395932/",
-     "quando": 1797076347.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "Serbia, esplosioni nella fabbrica di ordigni Prva Iskra vicino Belgrado",
-   "riassunto": "La serie di deflagrazioni nella notte a Baric ha causato almeno un morto e oltre mille feriti, tra cui 90 bambini secondo il ministero della Salute. Le autorità non escludono l'ipotesi del sabotaggio, mentre si segnala un incendio in un'altra azienda della difesa.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "esteri"
-  },
-  {
-   "id": "eb6c41d840cd",
-   "sez": "es",
-   "n": 10,
-   "prima": 1796995482.0,
-   "ultima": 1797073200.0,
-   "fonti": [
-    {
-     "nome": "Euronews",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-     "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-     "quando": 1796995482.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20 morti in un raid su Zaporizhzhia",
-     "link": "https://www.open.online/2026/12/11/ucraina-autobomba-kiev-ucciso-generale-serhiy-sirchenko-morti-ufficiali/",
-     "quando": 1796999262.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-     "quando": 1797000480.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-     "quando": 1797005458.0
-    },
-    {
-     "nome": "HuffPost Italia",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
-     "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
-     "quando": 1797006840.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Autobomba a Kiev: un generale e 3 ufficiali morti. Strage nel sud",
-     "link": "https://ilmanifesto.it/autobomba-a-kiev-un-generale-e-3-ufficiali-morti-strage-nel-sud",
-     "quando": 1797030126.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
-     "quando": 1797033600.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
-     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
-     "quando": 1797066582.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
-     "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
-     "quando": 1797069150.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Guerra Ucraina, raid russi contro due autobus a Zaporizhzhia: 27 morti e 50 feriti. LIVE",
-     "link": "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
-     "quando": 1797073200.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-   "riassunto": "AGI - La Russia ha colpito Kiev, Dnipro e Zaporizhzhia con diversi missili e attaccato altre città ucraine, provocando la morte di 24 persone, secondo le autorità locali. Il nuovo attacco è avvenuto a poche ore dalla tradizionale conferenza stampa di fine…",
-   "titolo_di": "AGI",
-   "tema": "ucraina",
-   "art": "ucraina"
-  },
-  {
-   "id": "ac49d1ed330b",
-   "sez": "es",
-   "n": 10,
-   "prima": 1797009900.0,
-   "ultima": 1797066339.0,
-   "fonti": [
-    {
-     "nome": "Adnkronos",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE9wOTFxY0VTbFkyUU5LWVN2UnRGVkZvWWVqSnd6RGxqT29QLWs1ZTVibldQME80TmNqanNKdnRNMXRPNmwwT2NFNkRrd2J3Y0lrMWQyRFBwRXpTSm9Fc3dnZGlneVQ5S0xQQzYyYUdXcG5XMS1RTGc2YXBUWHBJUFJvS3pmUHBTdmVuVHkwWDVQZHVINldEOFBDcmcxNjFBc1Q5aFpMODJvaGhGRHZqMTBKcGVJX0FXbURHRjlpSmI?oc=5",
-     "quando": 1797009900.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
-     "link": "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
-     "quando": 1797014803.0
-    },
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Ucraina-Russia, tregua per il Natale ortodosso? Trump: “Ho parlato con Putin”. Poi chiama Zelensky",
-     "link": "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
-     "quando": 1797017896.0
-    },
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Stragi a raffica in Ucraina. Poi la mossa Trump-Putin: «Sì alla tregua natalizia»",
-     "link": "https://www.editorialedomani.it/politica/mondo/stragi-a-raffica-in-ucraina-poi-la-mossa-trump-putin-si-alla-tregua-natalizia-t2g905j8",
-     "quando": 1797020158.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Ucraina, Trump annuncia una tregua di Natale dopo la telefonata con Putin: “Ha accettato due pause”",
-     "link": "https://www.fanpage.it/esteri/ucraina-trump-annuncia-una-tregua-di-natale-dopo-la-telefonata-con-putin-ha-accettato-due-pause/",
-     "quando": 1797022835.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
-     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-     "quando": 1797025918.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo SAE (Alberto Leonardis)",
-     "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno. Segui la diretta",
-     "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
-     "quando": 1797029100.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
-     "quando": 1797033600.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Trump parla con Putin e Zelensky, tregua per le feste",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/12/trump-putin-zelensky-tregua-feste-1146935",
-     "quando": 1797034613.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
-     "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
-     "quando": 1797066339.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 3,
-   "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
-   "riassunto": "",
-   "titolo_di": "Adnkronos",
-   "tema": "ucraina",
-   "art": "guerra_confine"
   }
  ],
  "schede": {
@@ -1421,7 +1094,7 @@
     "selezione": {
      "voto": null,
      "coperte": 17,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 20,
      "sim_dx": 17,
      "vicine": [
@@ -1456,7 +1129,7 @@
      "voto": null,
      "magg": 3,
      "opp": 1,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1474,8 +1147,8 @@
     "selezione": {
      "voto": null,
      "coperte": 16,
-     "totali": 66,
-     "sim_sx": 30,
+     "totali": 67,
+     "sim_sx": 29,
      "sim_dx": 22,
      "vicine": [
       "Fanpage",
@@ -1509,7 +1182,7 @@
      "voto": null,
      "magg": 4,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1534,7 +1207,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1550,7 +1223,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1575,13 +1248,13 @@
     "selezione": {
      "voto": null,
      "coperte": 17,
-     "totali": 66,
-     "sim_sx": 26,
+     "totali": 67,
+     "sim_sx": 25,
      "sim_dx": 20,
      "vicine": [
       "Tgcom24",
       "la Repubblica",
-      "Fanpage"
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
@@ -1610,7 +1283,7 @@
      "voto": null,
      "magg": 2,
      "opp": 2,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1628,8 +1301,8 @@
     "selezione": {
      "voto": null,
      "coperte": 18,
-     "totali": 66,
-     "sim_sx": 14,
+     "totali": 67,
+     "sim_sx": 13,
      "sim_dx": 12,
      "vicine": [
       "Tgcom24",
@@ -1663,7 +1336,7 @@
      "voto": null,
      "magg": 4,
      "opp": 4,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1681,7 +1354,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1697,7 +1370,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1721,14 +1394,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 26,
-     "totali": 66,
+     "coperte": 27,
+     "totali": 67,
      "sim_sx": 21,
-     "sim_dx": 23,
+     "sim_dx": 22,
      "vicine": [
       "Tgcom24",
-      "il Giornale",
-      "Secolo d'Italia"
+      "Fanpage",
+      "il Giornale"
      ],
      "ignorate": [
       {
@@ -1757,7 +1430,7 @@
      "voto": null,
      "magg": 6,
      "opp": 6,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1781,9 +1454,9 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 15,
-     "totali": 66,
-     "sim_sx": 22,
+     "coperte": 16,
+     "totali": 67,
+     "sim_sx": 21,
      "sim_dx": 19,
      "vicine": [
       "Fanpage",
@@ -1817,7 +1490,7 @@
      "voto": null,
      "magg": 4,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1842,7 +1515,7 @@
     "selezione": {
      "voto": null,
      "coperte": 9,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 15,
      "sim_dx": 18,
      "vicine": [
@@ -1877,7 +1550,7 @@
      "voto": null,
      "magg": 2,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1902,8 +1575,8 @@
     "selezione": {
      "voto": null,
      "coperte": 9,
-     "totali": 66,
-     "sim_sx": 13,
+     "totali": 67,
+     "sim_sx": 12,
      "sim_dx": 11,
      "vicine": [
       "Il Tempo",
@@ -1937,7 +1610,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -1954,14 +1627,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 23,
-     "totali": 66,
-     "sim_sx": 28,
+     "coperte": 25,
+     "totali": 67,
+     "sim_sx": 27,
      "sim_dx": 21,
      "vicine": [
       "La Stampa",
-      "HuffPost Italia",
-      "la Repubblica"
+      "la Repubblica",
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
@@ -1988,9 +1661,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 7,
-     "opp": 4,
-     "media_magg": 59
+     "magg": 8,
+     "opp": 5,
+     "media_magg": 58
     }
    }
   },
@@ -2007,9 +1680,9 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 12,
-     "totali": 66,
-     "sim_sx": 18,
+     "coperte": 13,
+     "totali": 67,
+     "sim_sx": 17,
      "sim_dx": 7,
      "vicine": [
       "Fanpage",
@@ -2043,7 +1716,7 @@
      "voto": null,
      "magg": 2,
      "opp": 1,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2061,13 +1734,13 @@
     "selezione": {
      "voto": null,
      "coperte": 8,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 14,
      "sim_dx": 12,
      "vicine": [
       "Il Fatto Quotidiano",
       "La Stampa",
-      "Fanpage"
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
@@ -2096,7 +1769,7 @@
      "voto": null,
      "magg": 2,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2121,8 +1794,8 @@
     "selezione": {
      "voto": null,
      "coperte": 4,
-     "totali": 66,
-     "sim_sx": 10,
+     "totali": 67,
+     "sim_sx": 9,
      "sim_dx": 8,
      "vicine": [
       "L'Identità",
@@ -2156,7 +1829,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2181,7 +1854,7 @@
     "selezione": {
      "voto": null,
      "coperte": 18,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 20,
      "sim_dx": 21,
      "vicine": [
@@ -2216,7 +1889,7 @@
      "voto": null,
      "magg": 5,
      "opp": 4,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2233,14 +1906,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 22,
-     "totali": 66,
-     "sim_sx": 22,
-     "sim_dx": 18,
+     "coperte": 23,
+     "totali": 67,
+     "sim_sx": 23,
+     "sim_dx": 17,
      "vicine": [
       "la Repubblica",
       "Libero",
-      "HuffPost Italia"
+      "Fanpage"
      ],
      "ignorate": [
       {
@@ -2269,7 +1942,7 @@
      "voto": null,
      "magg": 0,
      "opp": 3,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2287,7 +1960,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2303,7 +1976,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2328,7 +2001,7 @@
     "selezione": {
      "voto": null,
      "coperte": 11,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 19,
      "sim_dx": 17,
      "vicine": [
@@ -2363,7 +2036,7 @@
      "voto": null,
      "magg": 1,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2381,9 +2054,9 @@
     "selezione": {
      "voto": null,
      "coperte": 19,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 19,
-     "sim_dx": 25,
+     "sim_dx": 24,
      "vicine": [
       "Secolo d'Italia",
       "il Giornale",
@@ -2416,7 +2089,7 @@
      "voto": null,
      "magg": 6,
      "opp": 9,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2441,7 +2114,7 @@
     "selezione": {
      "voto": null,
      "coperte": 3,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 3,
      "sim_dx": 1,
      "vicine": [
@@ -2476,7 +2149,7 @@
      "voto": null,
      "magg": 2,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2494,7 +2167,7 @@
     "selezione": {
      "voto": null,
      "coperte": 22,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 17,
      "sim_dx": 20,
      "vicine": [
@@ -2529,7 +2202,7 @@
      "voto": null,
      "magg": 9,
      "opp": 11,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2547,7 +2220,7 @@
     "selezione": {
      "voto": null,
      "coperte": 5,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 17,
      "sim_dx": 19,
      "vicine": [
@@ -2582,7 +2255,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2600,7 +2273,7 @@
     "selezione": {
      "voto": null,
      "coperte": 17,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 25,
      "sim_dx": 18,
      "vicine": [
@@ -2635,7 +2308,7 @@
      "voto": null,
      "magg": 5,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2653,7 +2326,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2669,7 +2342,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2687,7 +2360,7 @@
     "selezione": {
      "voto": null,
      "coperte": 8,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 15,
      "sim_dx": 13,
      "vicine": [
@@ -2722,7 +2395,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2739,10 +2412,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 16,
-     "totali": 66,
+     "coperte": 17,
+     "totali": 67,
      "sim_sx": 13,
-     "sim_dx": 17,
+     "sim_dx": 16,
      "vicine": [
       "Tgcom24",
       "Secolo d'Italia",
@@ -2775,7 +2448,7 @@
      "voto": null,
      "magg": 4,
      "opp": 1,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2793,7 +2466,7 @@
     "selezione": {
      "voto": null,
      "coperte": 10,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 22,
      "sim_dx": 18,
      "vicine": [
@@ -2828,7 +2501,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2846,7 +2519,7 @@
     "selezione": {
      "voto": null,
      "coperte": 5,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 9,
      "sim_dx": 5,
      "vicine": [
@@ -2881,7 +2554,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   },
@@ -2899,7 +2572,7 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 66,
+     "totali": 67,
      "sim_sx": 6,
      "sim_dx": 5,
      "vicine": [
@@ -2934,7 +2607,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 59
+     "media_magg": 58
     }
    }
   }

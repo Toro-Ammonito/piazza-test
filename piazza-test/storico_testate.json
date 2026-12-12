@@ -661,7 +661,8 @@
     "sez": "es",
     "f": {
      "ANSA": "",
-     "la Repubblica": ""
+     "la Repubblica": "",
+     "Domani": ""
     }
    },
    "a5159cc1e30a": {
@@ -835,7 +836,8 @@
      "Secolo d'Italia": "mo",
      "Libero": "mo",
      "il Giornale": "mo",
-     "la Repubblica": "mo"
+     "la Repubblica": "mo",
+     "Fanpage": "mo"
     }
    },
    "21557b6f583e": {
@@ -894,7 +896,8 @@
     "sez": "es",
     "f": {
      "Open": "",
-     "il manifesto": ""
+     "il manifesto": "",
+     "Adnkronos": ""
     }
    },
    "72ec9dbce200": {
@@ -929,6 +932,16 @@
      "La Stampa": "m",
      "HuffPost Italia": "m",
      "La Verità": "m"
+    }
+   },
+   "5a1bbda87aee": {
+    "t": "Ucraina, Trump annuncia una tregua di Natale dopo la telefonata con Putin: “Ha accettato due pause”",
+    "sez": "es",
+    "f": {
+     "Fanpage": "",
+     "Tgcom24": "",
+     "La Stampa": "",
+     "la Repubblica": ""
     }
    }
   }

@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797077037.7908714,
+ "aggiornato": 1797077939.7935736,
  "giorni": [
   {
    "data": "2026-12-12",
@@ -403,8 +403,8 @@
        "quando": 1797074244.0
       }
      ],
-     "titolo": "Riaprono le domande per il bonus colonnine domestiche per auto elettriche",
-     "riassunto": "La misura prevede un rimborso pari all'80% delle spese sostenute per l'installazione, fino a 1.500 euro per i privati e fino a 8.000 euro per i condomìni, con contributi erogati fino a esaurimento delle risorse entro il 31 gennaio 2027.",
+     "titolo": "Bonus colonnine domestiche: riaprono le domande per il rimborso dell'80%",
+     "riassunto": "Lo sportello per il bonus 2026 resta aperto dall'11 dicembre al 31 gennaio 2027 fino a esaurimento risorse, per installazioni completate entro il 31 dicembre. Il contributo copre l'80% della spesa fino a 1.500 euro per i privati e 8.000 euro per i condomìni.",
      "titolo_di": null,
      "tema": "altro",
      "art": "energia"
@@ -603,9 +603,9 @@
        "quando": 1797060685.0
       }
      ],
-     "titolo": "La pazza storia di MrBeast al Colosseo",
-     "riassunto": "Il finale dei Beast Games della star degli youtuber è stato girato durante l’estate, di notte, a monumento chiuso. Dopo le critiche di Roma Capitale, fonti del Parco a HuffPost scaricano tutto sugli uffici comunali. L'assessore capitolino alla Cultura…",
-     "titolo_di": "HuffPost Italia",
+     "titolo": "Alessandro Giuli affitta il Colosseo a MrBeast per 2 milioni di euro. L’attacco del collega Mazzi: «Doveva pagarne 50»",
+     "riassunto": "L'ultima stoccata al titolare della Cultura che ha concesso l'anfiteatro Flavio per trasformarlo in un set arriva dal ministro del Turismo.",
+     "titolo_di": "Open",
      "tema": "partiti",
      "art": "partiti"
     },
@@ -993,110 +993,6 @@
      "art": "usa"
     },
     {
-     "id": "eb6c41d840cd",
-     "sez": "es",
-     "n": 10,
-     "prima": 1796995482.0,
-     "ultima": 1797073200.0,
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-       "quando": 1796995482.0
-      },
-      {
-       "nome": "Open",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20 morti in un raid su Zaporizhzhia",
-       "link": "https://www.open.online/2026/12/11/ucraina-autobomba-kiev-ucciso-generale-serhiy-sirchenko-morti-ufficiali/",
-       "quando": 1796999262.0
-      },
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
-       "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-       "quando": 1797000480.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-       "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-       "quando": 1797005458.0
-      },
-      {
-       "nome": "HuffPost Italia",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
-       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
-       "quando": 1797006840.0
-      },
-      {
-       "nome": "il manifesto",
-       "orientamento": "sx",
-       "base": "Stima interna",
-       "proprieta": "Cooperativa dei giornalisti",
-       "titolo": "Autobomba a Kiev: un generale e 3 ufficiali morti. Strage nel sud",
-       "link": "https://ilmanifesto.it/autobomba-a-kiev-un-generale-e-3-ufficiali-morti-strage-nel-sud",
-       "quando": 1797030126.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
-       "quando": 1797033600.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
-       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
-       "quando": 1797066582.0
-      },
-      {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
-       "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
-       "quando": 1797069150.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Guerra Ucraina, raid russi contro due autobus a Zaporizhzhia: 27 morti e 50 feriti. LIVE",
-       "link": "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
-       "quando": 1797073200.0
-      }
-     ],
-     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-     "riassunto": "AGI - La Russia ha colpito Kiev, Dnipro e Zaporizhzhia con diversi missili e attaccato altre città ucraine, provocando la morte di 24 persone, secondo le autorità locali. Il nuovo attacco è avvenuto a poche ore dalla tradizionale conferenza stampa di fine…",
-     "titolo_di": "AGI",
-     "tema": "ucraina",
-     "art": "ucraina"
-    },
-    {
      "id": "ac49d1ed330b",
      "sez": "es",
      "n": 10,
@@ -1287,6 +1183,74 @@
      "art": "esteri"
     },
     {
+     "id": "eb6c41d840cd",
+     "sez": "es",
+     "n": 6,
+     "prima": 1797006840.0,
+     "ultima": 1797076800.0,
+     "fonti": [
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
+       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+       "quando": 1797006840.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
+       "quando": 1797033600.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
+       "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
+       "quando": 1797066339.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
+       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
+       "quando": 1797066582.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
+       "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
+       "quando": 1797069150.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Guerra Ucraina, Putin e Zelensky accettano tregua. Raid su autobus a Zaporizhzhia. LIVE",
+       "link": "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
+       "quando": 1797076800.0
+      }
+     ],
+     "titolo": "Raid russi colpiscono autobus a Zaporizhzhia provocando numerose vittime",
+     "riassunto": "Il presidente ucraino Volodymyr Zelensky ha definito l'attacco contro un autobus e un minibus un'azione mirata.",
+     "titolo_di": null,
+     "tema": "ucraina",
+     "art": "guerra_orizzonte"
+    },
+    {
      "id": "0d33e0fa759d",
      "sez": "es",
      "n": 5,
@@ -1394,6 +1358,47 @@
      "titolo_di": null,
      "tema": "esteri",
      "art": "diritti"
+    },
+    {
+     "id": "00bf11c6c390",
+     "sez": "es",
+     "n": 3,
+     "prima": 1797066443.0,
+     "ultima": 1797076755.0,
+     "fonti": [
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
+       "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+       "quando": 1797066443.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+       "quando": 1797066574.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Gaza, nuovi raid israeliani: uccisa una donna incinta, salvo il neonato. Almeno 6 morti",
+       "link": "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei",
+       "quando": 1797076755.0
+      }
+     ],
+     "titolo": "Raid israeliano su tende di sfollati a Gaza: uccisa donna incinta, salvo il bimbo",
+     "riassunto": "Nell'attacco nell'area di Khan Younis è morto anche il marito; secondo Domani i raid a Gaza hanno causato almeno sei morti. Fonti mediche riferiscono che il piccolo è nato con un parto d'urgenza ed è ora in incubatrice in terapia intensiva al Nasser Medical Complex.",
+     "titolo_di": null,
+     "tema": "israele",
+     "art": "guerra_orizzonte"
     },
     {
      "id": "4ba3132a731e",
@@ -1510,38 +1515,6 @@
      "art": "medio_oriente"
     },
     {
-     "id": "00bf11c6c390",
-     "sez": "es",
-     "n": 2,
-     "prima": 1797066443.0,
-     "ultima": 1797066574.0,
-     "fonti": [
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
-       "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-       "quando": 1797066443.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
-       "quando": 1797066574.0
-      }
-     ],
-     "titolo": "Raid israeliano sugli sfollati a Gaza, uccisa donna incinta ma salvo il bimbo",
-     "riassunto": "Secondo fonti mediche riprese dai media, nell'attacco a Khan Younis è morto anche il marito, mentre i dottori hanno fatto nascere il piccolo ora in incubatrice al Nasser Medical Complex.",
-     "titolo_di": null,
-     "tema": "israele",
-     "art": "guerra_orizzonte"
-    },
-    {
      "id": "68ca0a5d2258",
      "sez": "es",
      "n": 2,
@@ -1567,11 +1540,11 @@
        "quando": 1797052231.0
       }
      ],
-     "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
-     "riassunto": "Colpityi stabilimenti in varie regioni",
-     "titolo_di": "ANSA",
+     "titolo": "L'Ucraina attacca impianti chimici, elettrici e di semiconduttori in Russia",
+     "riassunto": "L'offensiva di Kiev ha colpito diversi stabilimenti industriali situati in varie regioni russe.",
+     "titolo_di": null,
      "tema": "ucraina",
-     "art": "guerra_orizzonte"
+     "art": "ucraina"
     },
     {
      "id": "2622699b5c48",

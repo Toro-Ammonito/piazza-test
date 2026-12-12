@@ -2054,12 +2054,9 @@
   }
  },
  "68ca0a5d2258": {
-  "titolo": "L'Ucraina colpisce impianti chimici, elettrici e di semiconduttori in Russia",
-  "riassunto": "L'Ucraina ha lanciato un raid in varie regioni russe colpendo impianti chimici, elettrici e di semiconduttori, riportano ANSA e Tgcom24. Secondo Tgcom24 sarebbe la risposta all'attacco a Zaporizhzhia, mentre Putin, Trump e Zelensky concordano quattro giorni di tregua.",
-  "tema": "ucraina",
-  "immagine_query": "",
-  "copertina": "ucraina",
-  "sez": "es",
+  "titolo": "L'Ucraina attacca impianti chimici, elettrici e di semiconduttori in Russia",
+  "riassunto": "L'offensiva di Kiev ha colpito diversi stabilimenti industriali situati in varie regioni russe.",
+  "v": 5,
   "links": [
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml"
@@ -2068,7 +2065,19 @@
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
    "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml"
   ],
-  "v": 3
+  "firma": "4300fccdf20a39a3a91e64a4982c158138937ccce3ac73397a045f82bd5bccb5",
+  "fuori_tema": [],
+  "fonti_titolo": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
+   "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml"
+  ],
+  "fonti_riassunto": [
+   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html"
+  ],
+  "tema": "ucraina",
+  "immagine_query": "",
+  "copertina": "ucraina",
+  "sez": "es"
  },
  "11e65ac37fc2": {
   "titolo": "Meloni alle Camere boccia la proposta di bilancio Ue prima del Consiglio europeo",
@@ -2265,26 +2274,30 @@
   "sez": "es"
  },
  "00bf11c6c390": {
-  "titolo": "Raid israeliano sugli sfollati a Gaza, uccisa donna incinta ma salvo il bimbo",
-  "riassunto": "Secondo fonti mediche riprese dai media, nell'attacco a Khan Younis è morto anche il marito, mentre i dottori hanno fatto nascere il piccolo ora in incubatrice al Nasser Medical Complex.",
+  "titolo": "Raid israeliano su tende di sfollati a Gaza: uccisa donna incinta, salvo il bimbo",
+  "riassunto": "Nell'attacco nell'area di Khan Younis è morto anche il marito; secondo Domani i raid a Gaza hanno causato almeno sei morti. Fonti mediche riferiscono che il piccolo è nato con un parto d'urgenza ed è ora in incubatrice in terapia intensiva al Nasser Medical Complex.",
   "v": 5,
   "links": [
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+   "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei",
    "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/"
   ],
   "links_scritti": [
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+   "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei",
    "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/"
   ],
-  "firma": "839fd6af7fb81217ce9d0e1afa1595ac3444e5b1be04f24328ba2eb33e2d1037",
+  "firma": "dc553415ea76a4156771030df75a03ec58abe2d2b506937996f9de5277540bd1",
   "fuori_tema": [],
   "fonti_titolo": [
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-   "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/"
+   "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/",
+   "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei"
   ],
   "fonti_riassunto": [
    "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
-   "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/"
+   "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/",
+   "https://www.editorialedomani.it/politica/mondo/gaza-raid-israeliani-uccisa-donna-incinta-morti-feriti-ultime-notizie-oggi-israele-eisenkot-hamas-kpfkysei"
   ],
   "tema": "israele",
   "immagine_query": "",
@@ -2292,8 +2305,8 @@
   "sez": "es"
  },
  "47b7f5496615": {
-  "titolo": "Riaprono le domande per il bonus colonnine domestiche per auto elettriche",
-  "riassunto": "La misura prevede un rimborso pari all'80% delle spese sostenute per l'installazione, fino a 1.500 euro per i privati e fino a 8.000 euro per i condomìni, con contributi erogati fino a esaurimento delle risorse entro il 31 gennaio 2027.",
+  "titolo": "Bonus colonnine domestiche: riaprono le domande per il rimborso dell'80%",
+  "riassunto": "Lo sportello per il bonus 2026 resta aperto dall'11 dicembre al 31 gennaio 2027 fino a esaurimento risorse, per installazioni completate entro il 31 dicembre. Il contributo copre l'80% della spesa fino a 1.500 euro per i privati e 8.000 euro per i condomìni.",
   "v": 5,
   "links": [
    "https://www.fanpage.it/politica/bonus-colonnine-domestiche-al-via-da-oggi-le-domande-per-le-auto-elettriche-i-requisiti-e-come-ottenerlo/",
@@ -2493,54 +2506,46 @@
   "sez": "it"
  },
  "eb6c41d840cd": {
-  "titolo": "Ucraina, attacco russo contro bus a Zaporizhzhia: almeno 20 morti",
-  "riassunto": "Il bilancio sui bus colpiti a Zaporizhzhia sale da almeno 20 a 27 morti e 50 feriti negli aggiornamenti; Zelensky denuncia un attacco mirato. A Kiev l'esplosione di un'auto uccide il generale Serhij Sirchenko, mentre Trump annuncia una tregua di Putin per le feste.",
-  "v": 4,
+  "titolo": "Raid russi colpiscono autobus a Zaporizhzhia provocando numerose vittime",
+  "riassunto": "Il presidente ucraino Volodymyr Zelensky ha definito l'attacco contro un autobus e un minibus un'azione mirata.",
+  "v": 5,
   "links": [
-   "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-   "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965",
-   "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+   "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
    "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
    "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+   "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
    "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/",
-   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml"
+   "https://www.tgcom24.mediaset.it/2026/video/ucraina-trump-annuncia-una-breve-tregua-con-la-russia-putin-ha-accettato-_120027921-02k.shtml"
   ],
   "links_scritti": [
-   "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-   "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965",
-   "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+   "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
    "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
    "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+   "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
    "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/",
-   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml"
+   "https://www.tgcom24.mediaset.it/2026/video/ucraina-trump-annuncia-una-breve-tregua-con-la-russia-putin-ha-accettato-_120027921-02k.shtml"
   ],
-  "firma": "bbd738cbdc42a963793b6f534d140838e74111ee18a25b3d5a6bf6714a3dd607",
+  "firma": "1caa646c625caac277ca0c68ba67459f892d7a692cd325ce23b757e395cbc794",
   "fuori_tema": [
-   "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti"
+   "https://www.agi.it/estero/news/2026-12-11/trump-putin-tregua-russia-ucraina-40388537/",
+   "https://www.tgcom24.mediaset.it/2026/video/ucraina-trump-annuncia-una-breve-tregua-con-la-russia-putin-ha-accettato-_120027921-02k.shtml"
   ],
   "fonti_titolo": [
-   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-   "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-   "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
    "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/",
    "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
    "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
-   "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965"
+   "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta"
   ],
   "fonti_riassunto": [
-   "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-   "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-   "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
-   "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/",
-   "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
-   "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
-   "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965"
+   "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta"
   ],
   "tema": "ucraina",
-  "immagine_query": "Volodymyr Zelensky",
-  "copertina": "ucraina",
+  "immagine_query": "",
+  "copertina": "guerra_orizzonte",
   "sez": "es"
  },
  "4ba3132a731e": {
