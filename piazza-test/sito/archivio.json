@@ -1,95 +1,9 @@
 {
- "aggiornato": 1797044433.1491504,
+ "aggiornato": 1797056374.0730746,
  "giorni": [
   {
    "data": "2026-12-12",
    "notizie": [
-    {
-     "id": "560f720bdce9",
-     "sez": "it",
-     "n": 8,
-     "prima": 1796930735.0,
-     "ultima": 1797030186.0,
-     "fonti": [
-      {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-       "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-       "quando": 1796930735.0
-      },
-      {
-       "nome": "il Giornale",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-       "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
-       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
-       "quando": 1797004788.0
-      },
-      {
-       "nome": "La Stampa",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
-       "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
-       "quando": 1797005100.0
-      },
-      {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
-       "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
-       "quando": 1797006245.0
-      },
-      {
-       "nome": "Il Fatto Quotidiano",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-       "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
-       "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
-       "quando": 1797009118.0
-      },
-      {
-       "nome": "Rai News",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
-       "titolo": "Depositati i 34 emendamenti dei relatori. C'è lo sconto sul superbollo",
-       "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
-       "quando": 1797025440.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Vertice con Meloni per accelerare sulla manovra, stop al bollo per i Suv",
-       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
-       "quando": 1797027603.0
-      },
-      {
-       "nome": "il manifesto",
-       "orientamento": "sx",
-       "base": "Stima interna",
-       "proprieta": "Cooperativa dei giornalisti",
-       "titolo": "Manovra, Salvini la spunta: torna il favore sul bollo ai suv",
-       "link": "https://ilmanifesto.it/manovra-salvini-la-spunta-torna-il-favore-sul-bollo-ai-suv",
-       "quando": 1797030186.0
-      }
-     ],
-     "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
-     "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
-     "titolo_di": null,
-     "tema": "manovra",
-     "art": "fisco"
-    },
     {
      "id": "4795ef99248d",
      "sez": "it",
@@ -283,52 +197,102 @@
      }
     },
     {
-     "id": "589fe5e2990b",
+     "id": "560f720bdce9",
      "sez": "it",
-     "n": 3,
-     "prima": 1796928278.0,
-     "ultima": 1797044433.1491504,
+     "n": 4,
+     "prima": 1796930735.0,
+     "ultima": 1797006245.0,
      "fonti": [
       {
-       "nome": "Secolo d'Italia",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Fondazione Alleanza Nazionale",
-       "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
-       "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
-       "quando": 1796928278.0
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
+       "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+       "quando": 1796930735.0
       },
       {
-       "nome": "Il Fatto Quotidiano",
+       "nome": "il Giornale",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+       "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
+       "quando": 1797004788.0
+      },
+      {
+       "nome": "La Stampa",
        "orientamento": "csx",
        "base": "Ente esterno",
-       "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-       "titolo": "Condono, il silenzio-assenso anche su immobili sottoposti a vincoli è fuori dai perimetri costituzionali",
-       "link": "https://www.ilfattoquotidiano.it/2026/12/11/condono-edilizio-silenzio-assenso-vincoli-costituzione-commento/8599416/",
-       "quando": 1797009517.0
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+       "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
+       "quando": 1797005100.0
+      },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
+       "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+       "quando": 1797006245.0
+      }
+     ],
+     "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
+     "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
+     "titolo_di": null,
+     "tema": "manovra",
+     "art": "fisco"
+    },
+    {
+     "id": "443f0d7c5488",
+     "sez": "it",
+     "n": 3,
+     "prima": 1796930505.0,
+     "ultima": 1797056374.0730746,
+     "fonti": [
+      {
+       "nome": "AGI",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Eni",
+       "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+       "quando": 1796930505.0
+      },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
+       "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+       "quando": 1796972477.0
       },
       {
        "nome": "Sky TG24",
        "orientamento": "c",
        "base": "Stima interna",
        "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
-       "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
-       "quando": 1797044433.1491504
+       "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+       "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+       "quando": 1797056374.0730746
       }
      ],
-     "titolo": "Manovra, i relatori propongono il silenzio-assenso per sbloccare i vecchi condoni",
-     "riassunto": "Un emendamento dei relatori alla Manovra punta a smaltire 4,2 milioni di pratiche edilizie pendenti entro il 2027 tramite autocertificazione e silenzio-assenso. La misura esclude i condannati per mafia, mentre i critici ne contestano la legittimità costituzionale sugli immobili vincolati.",
+     "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
+     "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
      "titolo_di": null,
-     "tema": "manovra",
-     "art": "fisco",
+     "tema": "parlamento",
+     "art": "parlamento",
      "media": {
       "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "Vlad Lesnov",
-      "licenza": "CC BY 3.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
-      "ritratto": false
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "Governo Italiano",
+      "licenza": "CC BY 3.0 it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+      "ritratto": true
      }
     },
     {
@@ -371,6 +335,55 @@
      "titolo_di": null,
      "tema": "ucraina",
      "art": "ucraina"
+    },
+    {
+     "id": "2026dcd5b943",
+     "sez": "it",
+     "n": 3,
+     "prima": 1797015377.0,
+     "ultima": 1797044400.0,
+     "fonti": [
+      {
+       "nome": "Adnkronos",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+       "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
+       "quando": 1797015377.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
+       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+       "quando": 1797022238.0
+      },
+      {
+       "nome": "La Stampa",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Tajani vede Marina Berlusconi. Cambia il simbolo, intesa coi Radicali",
+       "link": "https://www.lastampa.it/politica/2026/12/12/news/forza_italia_tajani_marina_berlusconi_simbolo_radicali-15825673/",
+       "quando": 1797044400.0
+      }
+     ],
+     "titolo": "Tajani incontra Marina Berlusconi a Roma, alleanza tra Forza Italia e Radicali",
+     "riassunto": "Il leader di Forza Italia Antonio Tajani ha incontrato Marina Berlusconi a Roma, definendo il colloquio costruttivo secondo Adnkronos. ANSA e La Stampa riferiscono di un'intesa tra FI e Partito radicale, mentre oggi si tiene il Consiglio nazionale azzurro.",
+     "titolo_di": null,
+     "tema": "partiti",
+     "art": "partiti",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "More pictures and videos: connect@epp.eu",
+      "licenza": "CC BY 4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
+      "ritratto": true
+     }
     },
     {
      "id": "d2930b1b592b",
@@ -422,11 +435,51 @@
      }
     },
     {
+     "id": "589fe5e2990b",
+     "sez": "it",
+     "n": 2,
+     "prima": 1796928278.0,
+     "ultima": 1797056374.0730746,
+     "fonti": [
+      {
+       "nome": "Secolo d'Italia",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Fondazione Alleanza Nazionale",
+       "titolo": "Condono edilizio, svolta per 4,2 milioni di pratiche: proroga a fine 2027, silenzio-assenso e autocertificazione",
+       "link": "https://www.secoloditalia.it/2026/12/condono-edilizio-2027-silenzio-assenso-autocertificazione/",
+       "quando": 1796928278.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
+       "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
+       "quando": 1797056374.0730746
+      }
+     ],
+     "titolo": "Manovra, i relatori propongono il silenzio-assenso per sbloccare i vecchi condoni",
+     "riassunto": "Un emendamento dei relatori alla Manovra punta a smaltire 4,2 milioni di pratiche edilizie pendenti entro il 2027 tramite autocertificazione e silenzio-assenso. La misura esclude i condannati per mafia, mentre i critici ne contestano la legittimità costituzionale sugli immobili vincolati.",
+     "titolo_di": null,
+     "tema": "manovra",
+     "art": "fisco",
+     "media": {
+      "tipo": "foto",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Montecitorio_-_panoramio.jpg/960px-Montecitorio_-_panoramio.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "autore": "Vlad Lesnov",
+      "licenza": "CC BY 3.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
+      "ritratto": false
+     }
+    },
+    {
      "id": "f0ceb1d3d930",
      "sez": "it",
      "n": 2,
-     "prima": 1797022530.0,
-     "ultima": 1797044433.1491504,
+     "prima": 1797044130.0,
+     "ultima": 1797056374.0730746,
      "fonti": [
       {
        "nome": "Il Tempo",
@@ -435,7 +488,7 @@
        "proprieta": "Antonio Angelucci",
        "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-       "quando": 1797022531.0
+       "quando": 1797044131.0
       },
       {
        "nome": "Sky TG24",
@@ -444,7 +497,7 @@
        "proprieta": "Sky Italia (gruppo Comcast)",
        "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
        "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-       "quando": 1797044433.1491504
+       "quando": 1797056374.0730746
       }
      ],
      "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
@@ -484,46 +537,6 @@
      "titolo_di": null,
      "tema": "partiti",
      "art": "digitale"
-    },
-    {
-     "id": "8fcd99149feb",
-     "sez": "it",
-     "n": 2,
-     "prima": 1797015377.0,
-     "ultima": 1797017569.0,
-     "fonti": [
-      {
-       "nome": "Adnkronos",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
-       "quando": 1797015377.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Incontro tra Marina Berlusconi e Tajani, 'ribadita l'importanza dell'unità di FI'",
-       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_995f33c7-4561-44fe-98ea-327ed3ea6a3e.html",
-       "quando": 1797017569.0
-      }
-     ],
-     "titolo": "Marina Berlusconi incontra Antonio Tajani a Roma per blindare l'unità di FI",
-     "riassunto": "La presidente di Fininvest e il segretario di Forza Italia hanno avuto un colloquio a Roma sul futuro del movimento. Entrambi hanno concordato sulla centralità della compattezza interna del partito e sul sostegno all'azione di governo.",
-     "titolo_di": null,
-     "tema": "partiti",
-     "art": "partiti",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "More pictures and videos: connect@epp.eu",
-      "licenza": "CC BY 4.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
-      "ritratto": true
-     }
     },
     {
      "id": "b157e477e4c9",
@@ -566,21 +579,12 @@
      }
     },
     {
-     "id": "a43a511e5462",
+     "id": "514aa946a1b6",
      "sez": "es",
-     "n": 15,
+     "n": 16,
      "prima": 1796985300.0,
      "ultima": 1797033600.0,
      "fonti": [
-      {
-       "nome": "Euronews",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-       "quando": 1796995482.0
-      },
       {
        "nome": "il Giornale",
        "orientamento": "cdx",
@@ -600,6 +604,15 @@
        "quando": 1797005095.0
       },
       {
+       "nome": "Formiche",
+       "orientamento": "cdx",
+       "base": "Stima interna",
+       "proprieta": "",
+       "titolo": "Il colpo più alto dal 2014. Un’autobomba uccide un generale ucraino a Kyiv",
+       "link": "https://formiche.net/2026/12/il-colpo-piu-alto-dal-2014-unautobomba-uccide-un-generale-ucraino-a-kyiv/",
+       "quando": 1797006429.0
+      },
+      {
        "nome": "HuffPost Italia",
        "orientamento": "csx",
        "base": "Stima interna",
@@ -613,9 +626,9 @@
        "orientamento": "c",
        "base": "Stima interna",
        "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE9wOTFxY0VTbFkyUU5LWVN2UnRGVkZvWWVqSnd6RGxqT29QLWs1ZTVibldQME80TmNqanNKdnRNMXRPNmwwT2NFNkRrd2J3Y0lrMWQyRFBwRXpTSm9Fc3dnZGlneVQ5S0xQQzYyYUdXcG5XMS1RTGc2YXBUWHBJUFJvS3pmUHBTdmVuVHkwWDVQZHVINldEOFBDcmcxNjFBc1Q5aFpMODJvaGhGRHZqMTBKcGVJX0FXbURHRjlpSmI?oc=5",
-       "quando": 1797009900.0
+       "titolo": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0dhVFB0RGZpb042d1htSkpwTDFCOC1hMWwxSEJPYkFoNjU2TXpybV9fQXJGcDFOTnZaTDFja1U2SjhxQ2VlR0dkY1htdmZaRlFzNkNFQXFxN3lBQ201amp1ZXZSVjFXT1p4cXpqcU1Mc25jY1dtR0Y1cDFXdERHQV9URWJ6ZDZObThTRzk3MXJ1TGpmTnRoTF9CRnpzbzUtUjVJbDVSMkc1cGFORnpWTzFyRQ?oc=5",
+       "quando": 1797007399.0
       },
       {
        "nome": "L'Identità",
@@ -690,6 +703,15 @@
        "quando": 1797025918.0
       },
       {
+       "nome": "La Stampa",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno",
+       "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
+       "quando": 1797029100.0
+      },
+      {
        "nome": "il manifesto",
        "orientamento": "sx",
        "base": "Stima interna",
@@ -726,8 +748,8 @@
      "id": "843d90b7b107",
      "sez": "es",
      "n": 11,
-     "prima": 1796923098.0,
-     "ultima": 1797033600.0,
+     "prima": 1796938500.0,
+     "ultima": 1797055200.0,
      "fonti": [
       {
        "nome": "Fanpage",
@@ -757,15 +779,6 @@
        "quando": 1796968992.0
       },
       {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
-       "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
-       "quando": 1796972595.0
-      },
-      {
        "nome": "Euronews",
        "orientamento": "c",
        "base": "Stima interna",
@@ -775,6 +788,15 @@
        "quando": 1796972810.0
       },
       {
+       "nome": "Tgcom24",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Mediaset (famiglia Berlusconi)",
+       "titolo": "Eisenkot al Muro del Pianto: \"Un dovere portare unità tra il popolo\"",
+       "link": "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml",
+       "quando": 1796974654.0
+      },
+      {
        "nome": "Il Post",
        "orientamento": "csx",
        "base": "Ente esterno",
@@ -782,15 +804,6 @@
        "titolo": "Cambierà qualcosa con il governo Eisenkot?",
        "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
        "quando": 1796982012.0
-      },
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Eisenkot nuovo primo ministro israeliano, le reazioni internazionali",
-       "link": "https://www.tgcom24.mediaset.it/2026/video/eisenkot-nuovo-primo-ministro-israeliano-le-reazioni-internazionali_120009839-02k.shtml",
-       "quando": 1796992500.0
       },
       {
        "nome": "Internazionale",
@@ -827,6 +840,15 @@
        "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
        "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
        "quando": 1797033600.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "«Ho pianto di gioia per il nuovo governo». Le famiglie degli ostaggi israeliani sperano in Eisenkot",
+       "link": "https://www.editorialedomani.it/politica/mondo/ho-pianto-di-gioia-per-il-nuovo-governo-le-famiglie-degli-ostaggi-israeliani-sperano-in-eisenkot-wu3i3te8",
+       "quando": 1797055200.0
       }
      ],
      "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
@@ -944,6 +966,47 @@
      "art": "ucraina"
     },
     {
+     "id": "0d33e0fa759d",
+     "sez": "es",
+     "n": 3,
+     "prima": 1797041855.0,
+     "ultima": 1797051741.0,
+     "fonti": [
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+       "quando": 1797041855.0
+      },
+      {
+       "nome": "Rai News",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+       "titolo": "Usa, Congresso approva legge finanziamento ed evita shutdown",
+       "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
+       "quando": 1797045660.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+       "quando": 1797051741.0
+      }
+     ],
+     "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
+     "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "usa"
+    },
+    {
      "id": "24e67dcd7dd3",
      "sez": "es",
      "n": 3,
@@ -985,43 +1048,43 @@
      "art": "usa"
     },
     {
-     "id": "0a09b1d8e101",
+     "id": "68ca0a5d2258",
      "sez": "es",
      "n": 2,
-     "prima": 1797041804.0,
-     "ultima": 1797041855.0,
+     "prima": 1797039392.0,
+     "ultima": 1797052231.0,
      "fonti": [
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-       "quando": 1797041804.0
-      },
       {
        "nome": "ANSA",
        "orientamento": "c",
        "base": "Ente esterno",
        "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-       "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
-       "quando": 1797041855.0
+       "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
+       "quando": 1797039392.0
+      },
+      {
+       "nome": "Tgcom24",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Mediaset (famiglia Berlusconi)",
+       "titolo": "Raid ucraino nella notte: colpiti impianti chimici, elettrici e di semiconduttori in Russia",
+       "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml",
+       "quando": 1797052231.0
       }
      ],
-     "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
-     "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
+     "titolo": "L'Ucraina colpisce impianti chimici, elettrici e di semiconduttori in Russia",
+     "riassunto": "L'Ucraina ha lanciato un raid in varie regioni russe colpendo impianti chimici, elettrici e di semiconduttori, riportano ANSA e Tgcom24. Secondo Tgcom24 sarebbe la risposta all'attacco a Zaporizhzhia, mentre Putin, Trump e Zelensky concordano quattro giorni di tregua.",
      "titolo_di": null,
-     "tema": "esteri",
-     "art": "usa"
+     "tema": "ucraina",
+     "art": "ucraina"
     },
     {
      "id": "2622699b5c48",
      "sez": "es",
      "n": 2,
-     "prima": 1796924224.0,
-     "ultima": 1797025547.0,
+     "prima": 1796976066.0,
+     "ultima": 1797047147.0,
      "fonti": [
       {
        "nome": "Euronews",
@@ -1039,7 +1102,7 @@
        "proprieta": "Antonio Angelucci",
        "titolo": "La Nobel Pillay - Il Tempo",
        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
-       "quando": 1797025547.0
+       "quando": 1797047147.0
       }
      ],
      "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",

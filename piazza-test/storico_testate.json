@@ -475,7 +475,8 @@
     "f": {
      "Tgcom24": "o",
      "la Repubblica": "o",
-     "Adnkronos": ""
+     "Adnkronos": "",
+     "Secolo d'Italia": "o"
     }
    },
    "42a09c67e278": {
@@ -492,6 +493,98 @@
     "f": {
      "Domani": "",
      "Fanpage": ""
+    }
+   },
+   "514aa946a1b6": {
+    "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+    "sez": "es",
+    "f": {
+     "il Giornale": "",
+     "Libero": "",
+     "Formiche": "",
+     "HuffPost Italia": "",
+     "Adnkronos": "",
+     "L'Identità": "",
+     "Il Fatto Quotidiano": "",
+     "Il Tempo": "",
+     "AGI": "",
+     "Secolo d'Italia": "",
+     "Open": "",
+     "Fanpage": "",
+     "Tgcom24": "",
+     "La Stampa": "",
+     "il manifesto": "",
+     "la Repubblica": ""
+    }
+   },
+   "443f0d7c5488": {
+    "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+    "sez": "it",
+    "f": {
+     "AGI": "m",
+     "Fanpage": "mo",
+     "Sky TG24": "mo"
+    }
+   },
+   "0d33e0fa759d": {
+    "t": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+    "sez": "es",
+    "f": {
+     "ANSA": "",
+     "Rai News": "",
+     "la Repubblica": ""
+    }
+   },
+   "2026dcd5b943": {
+    "t": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
+    "sez": "it",
+    "f": {
+     "Adnkronos": "m",
+     "ANSA": "m",
+     "La Stampa": "m"
+    }
+   },
+   "68ca0a5d2258": {
+    "t": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+    "sez": "es",
+    "f": {
+     "ANSA": "",
+     "Tgcom24": ""
+    }
+   },
+   "4e4c9238c60b": {
+    "t": "Ucraina, minibus distrutto da un attacco russo a Zaporizhzhia: 5 vittime - Video",
+    "sez": "es",
+    "f": {
+     "Euronews": "",
+     "Open": "",
+     "Tgcom24": "",
+     "Adnkronos": ""
+    }
+   },
+   "43c6070698c8": {
+    "t": "Sanzioni Russia: in dirittura d'arrivo 22esimo pacchetto, colpiti cripto e flotta ombra",
+    "sez": "es",
+    "f": {
+     "Adnkronos": "",
+     "AGI": "",
+     "Il Fatto Quotidiano": ""
+    }
+   },
+   "205b15a570c9": {
+    "t": "Atreju, Schlein diserta il Circo Massimo? Lollobrigida non si straccia le vesti: un atteggiamento di…",
+    "sez": "it",
+    "f": {
+     "Secolo d'Italia": "mo",
+     "Libero": "mo"
+    }
+   },
+   "39b6bb3df6dc": {
+    "t": "I tabulati delle telefonate di Borsellino nei 2 mesi tra Capaci e via D’Amelio",
+    "sez": "it",
+    "f": {
+     "La Stampa": "",
+     "Secolo d'Italia": ""
     }
    }
   }

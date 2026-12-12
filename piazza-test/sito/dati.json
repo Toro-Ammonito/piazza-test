@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797044433.1491504,
+ "aggiornato": 1797056374.0730746,
  "fonti_attive": 27,
  "fonti_totali": 29,
  "copertura": {
@@ -218,172 +218,6 @@
  "ai": "gemini-4-hydrogen (Gemini API)",
  "notizie": [
   {
-   "id": "560f720bdce9",
-   "sez": "it",
-   "n": 8,
-   "prima": 1796930735.0,
-   "ultima": 1797030186.0,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
-     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
-     "quando": 1796930735.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-     "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
-     "quando": 1797004788.0
-    },
-    {
-     "nome": "La Stampa",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo SAE (Alberto Leonardis)",
-     "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
-     "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
-     "quando": 1797005100.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
-     "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
-     "quando": 1797006245.0
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-     "titolo": "Niente superbollo fino a 200 kw: in Manovra il regalino della maggioranza a chi ha auto potenti",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/superbollo-auto-soglia-200kw-manovra-notizie/8600021/",
-     "quando": 1797009118.0
-    },
-    {
-     "nome": "Rai News",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
-     "titolo": "Depositati i 34 emendamenti dei relatori. C'è lo sconto sul superbollo",
-     "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
-     "quando": 1797025440.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Vertice con Meloni per accelerare sulla manovra, stop al bollo per i Suv",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
-     "quando": 1797027603.0
-    },
-    {
-     "nome": "il manifesto",
-     "orientamento": "sx",
-     "base": "Stima interna",
-     "proprieta": "Cooperativa dei giornalisti",
-     "titolo": "Manovra, Salvini la spunta: torna il favore sul bollo ai suv",
-     "link": "https://ilmanifesto.it/manovra-salvini-la-spunta-torna-il-favore-sul-bollo-ai-suv",
-     "quando": 1797030186.0
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 1,
-   "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
-   "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
-   "titolo_di": null,
-   "tema": "manovra",
-   "art": "fisco"
-  },
-  {
-   "id": "4795ef99248d",
-   "sez": "it",
-   "n": 6,
-   "prima": 1796916129.0,
-   "ultima": 1797044433.1491504,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
-     "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
-     "quando": 1796916129.0
-    },
-    {
-     "nome": "Open",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Open srl, fondata da Enrico Mentana",
-     "titolo": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video",
-     "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
-     "quando": 1796924692.0
-    },
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-     "quando": 1796930505.0
-    },
-    {
-     "nome": "Fanpage",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Ciaopeople",
-     "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
-     "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
-     "quando": 1796972477.0
-    },
-    {
-     "nome": "il Giornale",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-     "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
-     "quando": 1796986800.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-     "quando": 1797044433.1491504
-    }
-   ],
-   "blocco": "giorno",
-   "pos": 2,
-   "titolo": "Meloni in Parlamento boccia il bilancio Ue e attacca il M5s sull'Antimafia",
-   "riassunto": "La presidente del Consiglio Meloni ha definito irricevibile la proposta sul bilancio Ue e ha avuto un duro scontro in aula con il Movimento 5 Stelle. La premier ha accusato i pentastellati sui depistaggi di mafia, mentre le opposizioni hanno protestato vivacemente durante il dibattito.",
-   "titolo_di": null,
-   "tema": "parlamento",
-   "art": "governo",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "Governo Italiano",
-    "licenza": "CC BY 3.0 it",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
    "id": "81384b2c90ac",
    "sez": "it",
    "n": 4,
@@ -428,7 +262,7 @@
     }
    ],
    "blocco": "giorno",
-   "pos": 3,
+   "pos": 1,
    "titolo": "Renzi e Bignami si scontrano sul palco di Atreju tra accuse su Arabia e fisco",
    "riassunto": "Ospite alla festa di Fratelli d'Italia Atreju, il leader di Italia Viva Matteo Renzi ha avuto un acceso botta e risposta con il capogruppo Galeazzo Bignami. Renzi ha attaccato il governo sulle tasse e sul passato di Bignami, che ha replicato criticando i rapporti di Renzi con l'Arabia Saudita.",
    "titolo_di": null,
@@ -444,11 +278,173 @@
    }
   },
   {
-   "id": "589fe5e2990b",
+   "id": "97559a58deff",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796997610.0,
+   "ultima": 1797013067.0,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non prendiamo la presidenza»",
+     "link": "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
+     "quando": 1796997610.0
+    },
+    {
+     "nome": "Il Sole 24 Ore",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Confindustria",
+     "titolo": "Vigilanza Rai, nomine d’ufficio ma le opposizioni fanno muro",
+     "link": "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
+     "quando": 1797004844.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
+     "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
+     "quando": 1797006006.0
+    },
+    {
+     "nome": "L'Identità",
+     "orientamento": "cdx",
+     "base": "Da verificare",
+     "proprieta": "",
+     "titolo": "Commissione vigilanza Rai, arrivano le nomine (d’ufficio)",
+     "link": "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
+     "quando": 1797013067.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 2,
+   "titolo": "La Russa e Fontana inviano le nomine d'ufficio per la Vigilanza Rai",
+   "riassunto": "Fontana e La Russa hanno inviato le nomine d'ufficio dei capigruppo per sbloccare la Vigilanza Rai, ferma da luglio. Le opposizioni contestano la mossa e frenano sul rientro, mentre Azione esclude le dimissioni ma rifiuta la presidenza.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento",
+   "media": {
+    "tipo": "foto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Palazzo_Montecitorio_-_esterno.jpg/960px-Palazzo_Montecitorio_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "autore": "DellaGherardesca",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "560f720bdce9",
+   "sez": "it",
+   "n": 4,
+   "prima": 1796930735.0,
+   "ultima": 1797006245.0,
+   "fonti": [
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "Condono e stop al superbollo: la manovra dei lunghi coltelli",
+     "link": "https://www.editorialedomani.it/politica/italia/legge-bilancio-condono-stop-superbollo-manovra-meloni-salvini-sfida-k81k1v59",
+     "quando": 1796930735.0
+    },
+    {
+     "nome": "il Giornale",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+     "titolo": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOczNFVVpDQW5WVi1MN1F1YVJTb09ZMXk2YmI4Y09iUVdjNzVjSUk3QXZ1dWlZWTFVOEx1OWhRMFE5eHVDa200ZFpDckhTQV9VOEg3LUozR1hTQ1ZqV3BFMkZ1Sm9telhmaklIQmlCN0stcjd3Uk1XbF91TTZub2RSZ0RMdFJEVUN2Rl9zd0lySGtua3MtNkMzT3RhdWdnOFJadXRoOXNRMktZWTdNQkktWGQ2VDliSjBiU3M0ekVlZTlhZlZSbnJjSw?oc=5",
+     "quando": 1797004788.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+     "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
+     "quando": 1797005100.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
+     "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+     "quando": 1797006245.0
+    }
+   ],
+   "blocco": "giorno",
+   "pos": 3,
+   "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
+   "riassunto": "Tra gli emendamenti alla legge di bilancio arriva l'esenzione dal superbollo per Suv e auto fino a 200 kW, con risparmi fino a 300 euro. La premier Meloni ha convocato un vertice per accelerare l'iter ed evitare l'esercizio provvisorio, mentre resta aperto il nodo condono.",
+   "titolo_di": null,
+   "tema": "manovra",
+   "art": "fisco"
+  },
+  {
+   "id": "443f0d7c5488",
    "sez": "it",
    "n": 3,
+   "prima": 1796930505.0,
+   "ultima": 1797056374.0730746,
+   "fonti": [
+    {
+     "nome": "AGI",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Eni",
+     "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+     "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+     "quando": 1796930505.0
+    },
+    {
+     "nome": "Fanpage",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Ciaopeople",
+     "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
+     "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+     "quando": 1796972477.0
+    },
+    {
+     "nome": "Sky TG24",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Sky Italia (gruppo Comcast)",
+     "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+     "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+     "quando": 1797056374.0730746
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
+   "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
+   "titolo_di": null,
+   "tema": "parlamento",
+   "art": "parlamento",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "Governo Italiano",
+    "licenza": "CC BY 3.0 it",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+    "ritratto": true
+   }
+  },
+  {
+   "id": "589fe5e2990b",
+   "sez": "it",
+   "n": 2,
    "prima": 1796928278.0,
-   "ultima": 1797044433.1491504,
+   "ultima": 1797056374.0730746,
    "fonti": [
     {
      "nome": "Secolo d'Italia",
@@ -460,22 +456,13 @@
      "quando": 1796928278.0
     },
     {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-     "titolo": "Condono, il silenzio-assenso anche su immobili sottoposti a vincoli è fuori dai perimetri costituzionali",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/condono-edilizio-silenzio-assenso-vincoli-costituzione-commento/8599416/",
-     "quando": 1797009517.0
-    },
-    {
      "nome": "Sky TG24",
      "orientamento": "c",
      "base": "Stima interna",
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
-     "quando": 1797044433.1491504
+     "quando": 1797056374.0730746
     }
    ],
    "blocco": "ultimora",
@@ -494,53 +481,11 @@
    }
   },
   {
-   "id": "0837fd6df584",
-   "sez": "it",
-   "n": 3,
-   "prima": 1796919529.0,
-   "ultima": 1797044433.1491504,
-   "fonti": [
-    {
-     "nome": "Secolo d'Italia",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Fondazione Alleanza Nazionale",
-     "titolo": "Il laburista Byrne e il modello Italia: “Meloni è la leader di destra di maggior successo. Distinta da Trump e Orban”",
-     "link": "https://www.secoloditalia.it/2026/12/il-laburista-byrne-e-il-modello-italia-meloni-e-la-leader-di-destra-di-maggior-successo-distinta-da-trump-e-orban/",
-     "quando": 1796919529.0
-    },
-    {
-     "nome": "Adnkronos",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Ad Atreju 2026 il confronto su nodi e rischi dell'Ai. Arianna Meloni: \"Vulnerabili come individui e Stati\"",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeENpTGJCWTB1Um9MdFM1cklWNlVjMEVYZ0JOMWtlWVFYSWFDR01hdExfV2RiaDRuZlJoTG1zbENpeVg4d08xVWQ1aVFqelNKa2x1RFNmX0x6Y01HazZjVzZzMG9ENTZwd1lZNlVyNnJCUWczUFVKWUJuT2tUTmtqa29kZnY2RVlTYWs4Y1oxb1RSS0d4WjZNeWFFNHZwdU1LWV9SdS1SV3pZY3NqWm40VjNoMjRKQlFGYzVDYXU4UkdPbWVD?oc=5",
-     "quando": 1796994402.0
-    },
-    {
-     "nome": "Sky TG24",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "Governo Meloni, Nodi di maggioranza e opposizione",
-     "link": "https://tg24.sky.it/politica/video/2026/12/11/governo-meloni-nodi-di-maggioranza-e-opposizione-1146789",
-     "quando": 1797044433.1491504
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Il governo conferma gli aiuti a Kiev fino al 2027 nonostante le tensioni interne",
-   "riassunto": "L'esecutivo guidato da Giorgia Meloni ribadisce il supporto all'Ucraina prolungando i programmi di assistenza. Nella maggioranza la Lega esprime perplessità sui rifornimenti militari, mentre all'estero arrivano elogi anche dall'opposizione laburista britannica.",
-   "titolo_di": null,
-   "tema": "ucraina",
-   "art": "ucraina"
-  },
-  {
    "id": "f0ceb1d3d930",
    "sez": "it",
    "n": 2,
-   "prima": 1797022530.0,
-   "ultima": 1797044433.1491504,
+   "prima": 1797044130.0,
+   "ultima": 1797056374.0730746,
    "fonti": [
     {
      "nome": "Il Tempo",
@@ -549,7 +494,7 @@
      "proprieta": "Antonio Angelucci",
      "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-     "quando": 1797022531.0
+     "quando": 1797044131.0
     },
     {
      "nome": "Sky TG24",
@@ -558,7 +503,7 @@
      "proprieta": "Sky Italia (gruppo Comcast)",
      "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
      "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-     "quando": 1797044433.1491504
+     "quando": 1797056374.0730746
     }
    ],
    "blocco": "ultimora",
@@ -569,37 +514,54 @@
    "art": "diplomazia"
   },
   {
-   "id": "c566ac5950f3",
+   "id": "2026dcd5b943",
    "sez": "it",
-   "n": 2,
-   "prima": 1797004008.0,
-   "ultima": 1797044433.1491504,
+   "n": 3,
+   "prima": 1797015377.0,
+   "ultima": 1797044400.0,
    "fonti": [
     {
-     "nome": "Internazionale",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "",
-     "titolo": "Quanto pesano gli influencer nelle campagne elettorali",
-     "link": "https://www.internazionale.it/video/2026/12/11/influencer-campagne-elettorali",
-     "quando": 1797004008.0
-    },
-    {
-     "nome": "Sky TG24",
+     "nome": "Adnkronos",
      "orientamento": "c",
      "base": "Stima interna",
-     "proprieta": "Sky Italia (gruppo Comcast)",
-     "titolo": "La Guida: La campagna elettorale in aula",
-     "link": "https://tg24.sky.it/politica/video/2026/12/10/la-guida-la-campagna-elettorale-in-aula-1146638",
-     "quando": 1797044433.1491504
+     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+     "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
+     "quando": 1797015377.0
+    },
+    {
+     "nome": "ANSA",
+     "orientamento": "c",
+     "base": "Ente esterno",
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+     "quando": 1797022238.0
+    },
+    {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Tajani vede Marina Berlusconi. Cambia il simbolo, intesa coi Radicali",
+     "link": "https://www.lastampa.it/politica/2026/12/12/news/forza_italia_tajani_marina_berlusconi_simbolo_radicali-15825673/",
+     "quando": 1797044400.0
     }
    ],
    "blocco": "ultimora",
-   "titolo": "Partiti e istituzioni valutano le regole per gli influencer in campagna elettorale",
-   "riassunto": "In vista dei prossimi appuntamenti elettorali europei e nazionali cresce il dibattito sul peso della propaganda e dei creatori di contenuti online. Secondo diversi commentatori, i temi di campagna elettorale tendono a prevalere anche nei dibattiti parlamentari istituzionali.",
+   "titolo": "Tajani incontra Marina Berlusconi a Roma, alleanza tra Forza Italia e Radicali",
+   "riassunto": "Il leader di Forza Italia Antonio Tajani ha incontrato Marina Berlusconi a Roma, definendo il colloquio costruttivo secondo Adnkronos. ANSA e La Stampa riferiscono di un'intesa tra FI e Partito radicale, mentre oggi si tiene il Consiglio nazionale azzurro.",
    "titolo_di": null,
    "tema": "partiti",
-   "art": "digitale"
+   "art": "partiti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "More pictures and videos: connect@epp.eu",
+    "licenza": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
+    "ritratto": true
+   }
   },
   {
    "id": "d2930b1b592b",
@@ -652,162 +614,12 @@
    }
   },
   {
-   "id": "8fcd99149feb",
-   "sez": "it",
-   "n": 2,
-   "prima": 1797015377.0,
-   "ultima": 1797017569.0,
-   "fonti": [
-    {
-     "nome": "Adnkronos",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
-     "quando": 1797015377.0
-    },
-    {
-     "nome": "ANSA",
-     "orientamento": "c",
-     "base": "Ente esterno",
-     "proprieta": "Cooperativa degli editori di quotidiani",
-     "titolo": "Incontro tra Marina Berlusconi e Tajani, 'ribadita l'importanza dell'unità di FI'",
-     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_995f33c7-4561-44fe-98ea-327ed3ea6a3e.html",
-     "quando": 1797017569.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Marina Berlusconi incontra Antonio Tajani a Roma per blindare l'unità di FI",
-   "riassunto": "La presidente di Fininvest e il segretario di Forza Italia hanno avuto un colloquio a Roma sul futuro del movimento. Entrambi hanno concordato sulla centralità della compattezza interna del partito e sul sostegno all'azione di governo.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Antonio_Tajani_2026.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "More pictures and videos: connect@epp.eu",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Antonio_Tajani_2026.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "b157e477e4c9",
-   "sez": "it",
-   "n": 2,
-   "prima": 1797009187.0,
-   "ultima": 1797015822.0,
-   "fonti": [
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Bindi: “Basta balle al nostro popolo. Primarie con programma chiuso su Ucraina e tasse ai ricchi”",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/rosy_bindi_primarie_programma_chiuso_ucraina_tasse_ricchi_intervista-425788907/?rss",
-     "quando": 1797009187.0
-    },
-    {
-     "nome": "Libero",
-     "orientamento": "dx",
-     "base": "Stima interna",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "Rosy Bindi sbrocca, “basta balle al nostro popolo”: Elly Schlein travolta",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXJHQVhSOWpGY0dEelF3c2RBZGZmSUxDZElzQjhaaUN1aTVSek9KMEw0TTlFTzFmN0V1bVltX18yV044SEhsdExoc1Q3em90MW12NVpCR1B3d1B4VnlvT2pEdTVPVGQ0aFJmMnBIak1lMDlSSE1IaVI3S0dBRDFtblV5ZWhxRG02TFRqQkVSWnRFS2FvUjk0SHh1X3NqZk5BZWIzd3ZnczQ5b0JSMEcyaEUtVFlQck0?oc=5",
-     "quando": 1797015822.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Bonelli, Magi e Bindi frenano sulle primarie senza una linea chiara su Kiev",
-   "riassunto": "I leader delle forze alleate del centrosinistra chiedono di definire prima l'intesa su politica estera e aiuti militari. Per gli esponenti dell'opposizione è impossibile consultare gli elettori senza una posizione condivisa sulla guerra in Ucraina e sul fisco.",
-   "titolo_di": null,
-   "tema": "partiti",
-   "art": "partiti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "Canale ufficiale",
-    "licenza": "CC BY-SA 2.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "97559a58deff",
-   "sez": "it",
-   "n": 4,
-   "prima": 1796997610.0,
-   "ultima": 1797013067.0,
-   "fonti": [
-    {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Vigilanza Rai, Fontana e La Russa convocano l’opposizione. Azione: «Non ci dimettiamo con gli altri, ma non prendiamo la presidenza»",
-     "link": "https://www.editorialedomani.it/politica/italia/vigilanza-rai-fontana-la-russa-convocano-opposizione-azione-non-ci-dimettiamo-ph7424hw",
-     "quando": 1796997610.0
-    },
-    {
-     "nome": "Il Sole 24 Ore",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Confindustria",
-     "titolo": "Vigilanza Rai, nomine d’ufficio ma le opposizioni fanno muro",
-     "link": "https://www.ilsole24ore.com/art/vigilanza-rai-nomine-d-ufficio-ma-opposizioni-fanno-muro-AJk1bGjC",
-     "quando": 1797004844.0
-    },
-    {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Vigilanza Rai, La Russa e Fontana alle opposizioni: nominati i vostri capigruppo per la commissione",
-     "link": "https://www.repubblica.it/politica/2026/12/11/news/vigilanza_rai_la_russa_fontana_opposizioni_commissione-425788401/?rss",
-     "quando": 1797006006.0
-    },
-    {
-     "nome": "L'Identità",
-     "orientamento": "cdx",
-     "base": "Da verificare",
-     "proprieta": "",
-     "titolo": "Commissione vigilanza Rai, arrivano le nomine (d’ufficio)",
-     "link": "https://www.lidentita.it/commissione-vigilanza-rai-arrivano-le-nomine-dufficio/",
-     "quando": 1797013067.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "La Russa e Fontana inviano le nomine d'ufficio per la Vigilanza Rai",
-   "riassunto": "Fontana e La Russa hanno inviato le nomine d'ufficio dei capigruppo per sbloccare la Vigilanza Rai, ferma da luglio. Le opposizioni contestano la mossa e frenano sul rientro, mentre Azione esclude le dimissioni ma rifiuta la presidenza.",
-   "titolo_di": null,
-   "tema": "parlamento",
-   "art": "parlamento",
-   "media": {
-    "tipo": "foto",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Palazzo_Montecitorio_-_esterno.jpg/960px-Palazzo_Montecitorio_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "autore": "DellaGherardesca",
-    "licenza": "CC BY 4.0",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Palazzo_Montecitorio_-_esterno.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "a43a511e5462",
+   "id": "514aa946a1b6",
    "sez": "es",
-   "n": 15,
+   "n": 16,
    "prima": 1796985300.0,
    "ultima": 1797033600.0,
    "fonti": [
-    {
-     "nome": "Euronews",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-     "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-     "quando": 1796995482.0
-    },
     {
      "nome": "il Giornale",
      "orientamento": "cdx",
@@ -827,6 +639,15 @@
      "quando": 1797005095.0
     },
     {
+     "nome": "Formiche",
+     "orientamento": "cdx",
+     "base": "Stima interna",
+     "proprieta": "",
+     "titolo": "Il colpo più alto dal 2014. Un’autobomba uccide un generale ucraino a Kyiv",
+     "link": "https://formiche.net/2026/12/il-colpo-piu-alto-dal-2014-unautobomba-uccide-un-generale-ucraino-a-kyiv/",
+     "quando": 1797006429.0
+    },
+    {
      "nome": "HuffPost Italia",
      "orientamento": "csx",
      "base": "Stima interna",
@@ -840,9 +661,9 @@
      "orientamento": "c",
      "base": "Stima interna",
      "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-     "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE9wOTFxY0VTbFkyUU5LWVN2UnRGVkZvWWVqSnd6RGxqT29QLWs1ZTVibldQME80TmNqanNKdnRNMXRPNmwwT2NFNkRrd2J3Y0lrMWQyRFBwRXpTSm9Fc3dnZGlneVQ5S0xQQzYyYUdXcG5XMS1RTGc2YXBUWHBJUFJvS3pmUHBTdmVuVHkwWDVQZHVINldEOFBDcmcxNjFBc1Q5aFpMODJvaGhGRHZqMTBKcGVJX0FXbURHRjlpSmI?oc=5",
-     "quando": 1797009900.0
+     "titolo": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0dhVFB0RGZpb042d1htSkpwTDFCOC1hMWwxSEJPYkFoNjU2TXpybV9fQXJGcDFOTnZaTDFja1U2SjhxQ2VlR0dkY1htdmZaRlFzNkNFQXFxN3lBQ201amp1ZXZSVjFXT1p4cXpqcU1Mc25jY1dtR0Y1cDFXdERHQV9URWJ6ZDZObThTRzk3MXJ1TGpmTnRoTF9CRnpzbzUtUjVJbDVSMkc1cGFORnpWTzFyRQ?oc=5",
+     "quando": 1797007399.0
     },
     {
      "nome": "L'Identità",
@@ -917,6 +738,15 @@
      "quando": 1797025918.0
     },
     {
+     "nome": "La Stampa",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo SAE (Alberto Leonardis)",
+     "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno",
+     "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
+     "quando": 1797029100.0
+    },
+    {
      "nome": "il manifesto",
      "orientamento": "sx",
      "base": "Stima interna",
@@ -955,8 +785,8 @@
    "id": "843d90b7b107",
    "sez": "es",
    "n": 11,
-   "prima": 1796923098.0,
-   "ultima": 1797033600.0,
+   "prima": 1796938500.0,
+   "ultima": 1797055200.0,
    "fonti": [
     {
      "nome": "Fanpage",
@@ -986,15 +816,6 @@
      "quando": 1796968992.0
     },
     {
-     "nome": "Domani",
-     "orientamento": "csx",
-     "base": "Stima interna",
-     "proprieta": "Fondazione Editoriale Domani",
-     "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
-     "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
-     "quando": 1796972595.0
-    },
-    {
      "nome": "Euronews",
      "orientamento": "c",
      "base": "Stima interna",
@@ -1004,6 +825,15 @@
      "quando": 1796972810.0
     },
     {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Eisenkot al Muro del Pianto: \"Un dovere portare unità tra il popolo\"",
+     "link": "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml",
+     "quando": 1796974654.0
+    },
+    {
      "nome": "Il Post",
      "orientamento": "csx",
      "base": "Ente esterno",
@@ -1011,15 +841,6 @@
      "titolo": "Cambierà qualcosa con il governo Eisenkot?",
      "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
      "quando": 1796982012.0
-    },
-    {
-     "nome": "Tgcom24",
-     "orientamento": "cdx",
-     "base": "Ente esterno",
-     "proprieta": "Mediaset (famiglia Berlusconi)",
-     "titolo": "Eisenkot nuovo primo ministro israeliano, le reazioni internazionali",
-     "link": "https://www.tgcom24.mediaset.it/2026/video/eisenkot-nuovo-primo-ministro-israeliano-le-reazioni-internazionali_120009839-02k.shtml",
-     "quando": 1796992500.0
     },
     {
      "nome": "Internazionale",
@@ -1056,6 +877,15 @@
      "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
      "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
      "quando": 1797033600.0
+    },
+    {
+     "nome": "Domani",
+     "orientamento": "csx",
+     "base": "Stima interna",
+     "proprieta": "Fondazione Editoriale Domani",
+     "titolo": "«Ho pianto di gioia per il nuovo governo». Le famiglie degli ostaggi israeliani sperano in Eisenkot",
+     "link": "https://www.editorialedomani.it/politica/mondo/ho-pianto-di-gioia-per-il-nuovo-governo-le-famiglie-degli-ostaggi-israeliani-sperano-in-eisenkot-wu3i3te8",
+     "quando": 1797055200.0
     }
    ],
    "blocco": "giorno",
@@ -1127,21 +957,45 @@
    "art": "diritti"
   },
   {
-   "id": "0a09b1d8e101",
+   "id": "68ca0a5d2258",
    "sez": "es",
    "n": 2,
-   "prima": 1797041804.0,
-   "ultima": 1797041855.0,
+   "prima": 1797039392.0,
+   "ultima": 1797052231.0,
    "fonti": [
     {
-     "nome": "la Repubblica",
-     "orientamento": "csx",
+     "nome": "ANSA",
+     "orientamento": "c",
      "base": "Ente esterno",
-     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-     "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-     "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-     "quando": 1797041804.0
+     "proprieta": "Cooperativa degli editori di quotidiani",
+     "titolo": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori_5d94d925-9718-4dff-a445-895b9d2c6090.html",
+     "quando": 1797039392.0
     },
+    {
+     "nome": "Tgcom24",
+     "orientamento": "cdx",
+     "base": "Ente esterno",
+     "proprieta": "Mediaset (famiglia Berlusconi)",
+     "titolo": "Raid ucraino nella notte: colpiti impianti chimici, elettrici e di semiconduttori in Russia",
+     "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-12-dicembre_120029347-202602k.shtml",
+     "quando": 1797052231.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "L'Ucraina colpisce impianti chimici, elettrici e di semiconduttori in Russia",
+   "riassunto": "L'Ucraina ha lanciato un raid in varie regioni russe colpendo impianti chimici, elettrici e di semiconduttori, riportano ANSA e Tgcom24. Secondo Tgcom24 sarebbe la risposta all'attacco a Zaporizhzhia, mentre Putin, Trump e Zelensky concordano quattro giorni di tregua.",
+   "titolo_di": null,
+   "tema": "ucraina",
+   "art": "ucraina"
+  },
+  {
+   "id": "0d33e0fa759d",
+   "sez": "es",
+   "n": 3,
+   "prima": 1797041855.0,
+   "ultima": 1797051741.0,
+   "fonti": [
     {
      "nome": "ANSA",
      "orientamento": "c",
@@ -1150,6 +1004,24 @@
      "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
      "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
      "quando": 1797041855.0
+    },
+    {
+     "nome": "Rai News",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+     "titolo": "Usa, Congresso approva legge finanziamento ed evita shutdown",
+     "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
+     "quando": 1797045660.0
+    },
+    {
+     "nome": "la Repubblica",
+     "orientamento": "csx",
+     "base": "Ente esterno",
+     "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+     "titolo": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+     "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+     "quando": 1797051741.0
     }
    ],
    "blocco": "ultimora",
@@ -1158,6 +1030,47 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "usa"
+  },
+  {
+   "id": "2622699b5c48",
+   "sez": "es",
+   "n": 2,
+   "prima": 1796976066.0,
+   "ultima": 1797047147.0,
+   "fonti": [
+    {
+     "nome": "Euronews",
+     "orientamento": "c",
+     "base": "Stima interna",
+     "proprieta": "Euronews SA (Alpac Capital)",
+     "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
+     "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
+     "quando": 1796976066.0
+    },
+    {
+     "nome": "Il Tempo",
+     "orientamento": "dx",
+     "base": "Ente esterno",
+     "proprieta": "Antonio Angelucci",
+     "titolo": "La Nobel Pillay - Il Tempo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
+     "quando": 1797047147.0
+    }
+   ],
+   "blocco": "ultimora",
+   "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
+   "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
+   "titolo_di": null,
+   "tema": "esteri",
+   "art": "diritti",
+   "media": {
+    "tipo": "foto",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "autore": "US Mission Geneva",
+    "licenza": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
+    "ritratto": true
+   }
   },
   {
    "id": "24e67dcd7dd3",
@@ -1200,80 +1113,6 @@
    "titolo_di": null,
    "tema": "esteri",
    "art": "usa"
-  },
-  {
-   "id": "2622699b5c48",
-   "sez": "es",
-   "n": 2,
-   "prima": 1796924224.0,
-   "ultima": 1797025547.0,
-   "fonti": [
-    {
-     "nome": "Euronews",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Euronews SA (Alpac Capital)",
-     "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
-     "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
-     "quando": 1796976066.0
-    },
-    {
-     "nome": "Il Tempo",
-     "orientamento": "dx",
-     "base": "Ente esterno",
-     "proprieta": "Antonio Angelucci",
-     "titolo": "La Nobel Pillay - Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
-     "quando": 1797025547.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
-   "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
-   "titolo_di": null,
-   "tema": "esteri",
-   "art": "diritti",
-   "media": {
-    "tipo": "foto",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "autore": "US Mission Geneva",
-    "licenza": "Public domain",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
-    "ritratto": true
-   }
-  },
-  {
-   "id": "31dc863e1adc",
-   "sez": "es",
-   "n": 2,
-   "prima": 1797005917.0,
-   "ultima": 1797010657.0,
-   "fonti": [
-    {
-     "nome": "AGI",
-     "orientamento": "c",
-     "base": "Stima interna",
-     "proprieta": "Eni",
-     "titolo": "Ue, accordo sul 22esimo pacchetto di sanzioni alla Russia",
-     "link": "https://www.agi.it/estero/news/2026-12-11/ue-accordo-pacchetto-sanzioni-russia-40386864/",
-     "quando": 1797005917.0
-    },
-    {
-     "nome": "Il Fatto Quotidiano",
-     "orientamento": "csx",
-     "base": "Ente esterno",
-     "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-     "titolo": "Accordo in Ue sul 22esimo pacchetto di sanzioni a Mosca: da oggi saranno rinnovate ogni 3 anni. “Vietate anche le bandiere russe nello sport”",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/11/sanzioni-russia-22-pacchetto-ue-notizie/8600063/",
-     "quando": 1797010657.0
-    }
-   ],
-   "blocco": "ultimora",
-   "titolo": "Ue, gli ambasciatori approvano il 22esimo pacchetto di sanzioni alla Russia",
-   "riassunto": "Gli ambasciatori dell'Unione europea hanno raggiunto l'accordo sul ventiduesimo pacchetto di sanzioni contro Mosca, come riferito dalla presidenza irlandese. Secondo quanto riportato, le misure colpiscono energia e finanza, estendono i rinnovi a tre anni e vietano le bandiere russe nello sport.",
-   "titolo_di": null,
-   "tema": "russia",
-   "art": "europa"
   }
  ],
  "schede": {
@@ -1297,10 +1136,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 8,
-     "totali": 29,
-     "sim_sx": 23,
-     "sim_dx": 22,
+     "coperte": 11,
+     "totali": 35,
+     "sim_sx": 18,
+     "sim_dx": 15,
      "vicine": [
       "Il Tempo",
       "La Stampa",
@@ -1308,16 +1147,16 @@
      ],
      "ignorate": [
       {
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
+      },
+      {
        "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
        "n": 11,
        "L": 6,
-       "C": 3,
-       "R": 2
-      },
-      {
-       "t": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "n": 8,
-       "L": 3,
        "C": 3,
        "R": 2
       }
@@ -1331,9 +1170,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 2,
+     "magg": 3,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1350,14 +1189,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 8,
-     "totali": 29,
+     "coperte": 10,
+     "totali": 35,
      "sim_sx": 32,
      "sim_dx": 24,
      "vicine": [
       "Fanpage",
       "HuffPost Italia",
-      "Domani"
+      "Il Fatto Quotidiano"
      ],
      "ignorate": [
       {
@@ -1386,7 +1225,7 @@
      "voto": null,
      "magg": 4,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1411,7 +1250,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1427,7 +1266,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1451,14 +1290,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 29,
-     "sim_sx": 27,
-     "sim_dx": 21,
+     "coperte": 8,
+     "totali": 35,
+     "sim_sx": 30,
+     "sim_dx": 24,
      "vicine": [
       "Fanpage",
       "Tgcom24",
-      "la Repubblica"
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
@@ -1487,7 +1326,7 @@
      "voto": null,
      "magg": 2,
      "opp": 2,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1505,9 +1344,9 @@
     "selezione": {
      "voto": null,
      "coperte": 7,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 6,
-     "sim_dx": 8,
+     "sim_dx": 6,
      "vicine": [
       "Secolo d'Italia",
       "Il Tempo",
@@ -1522,11 +1361,11 @@
        "R": 6
       },
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 14,
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
        "L": 6,
-       "C": 5,
-       "R": 3
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -1540,7 +1379,7 @@
      "voto": null,
      "magg": 3,
      "opp": 2,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1558,7 +1397,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -1574,7 +1413,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1598,10 +1437,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 13,
-     "totali": 29,
-     "sim_sx": 17,
-     "sim_dx": 27,
+     "coperte": 15,
+     "totali": 35,
+     "sim_sx": 18,
+     "sim_dx": 25,
      "vicine": [
       "il Giornale",
       "Tgcom24",
@@ -1634,7 +1473,7 @@
      "voto": null,
      "magg": 5,
      "opp": 5,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1658,9 +1497,9 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 29,
-     "sim_sx": 26,
+     "coperte": 6,
+     "totali": 35,
+     "sim_sx": 23,
      "sim_dx": 25,
      "vicine": [
       "Il Fatto Quotidiano",
@@ -1692,9 +1531,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 0,
+     "magg": 1,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1718,10 +1557,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 5,
-     "totali": 29,
+     "coperte": 7,
+     "totali": 35,
      "sim_sx": 21,
-     "sim_dx": 21,
+     "sim_dx": 23,
      "vicine": [
       "La Stampa",
       "il manifesto",
@@ -1754,7 +1593,7 @@
      "voto": null,
      "magg": 1,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1779,9 +1618,9 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 29,
-     "sim_sx": 23,
-     "sim_dx": 9,
+     "totali": 35,
+     "sim_sx": 21,
+     "sim_dx": 7,
      "vicine": [
       "Internazionale",
       "HuffPost Italia",
@@ -1796,11 +1635,11 @@
        "R": 6
       },
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -1814,7 +1653,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1831,14 +1670,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 8,
-     "totali": 29,
-     "sim_sx": 34,
-     "sim_dx": 28,
+     "coperte": 9,
+     "totali": 35,
+     "sim_sx": 35,
+     "sim_dx": 29,
      "vicine": [
-      "Domani",
       "HuffPost Italia",
-      "il Giornale"
+      "il Giornale",
+      "Domani"
      ],
      "ignorate": [
       {
@@ -1867,7 +1706,7 @@
      "voto": null,
      "magg": 2,
      "opp": 2,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1885,13 +1724,13 @@
     "selezione": {
      "voto": null,
      "coperte": 7,
-     "totali": 29,
-     "sim_sx": 23,
-     "sim_dx": 13,
+     "totali": 35,
+     "sim_sx": 21,
+     "sim_dx": 11,
      "vicine": [
       "Fanpage",
       "Il Post",
-      "la Repubblica"
+      "Internazionale"
      ],
      "ignorate": [
       {
@@ -1902,11 +1741,11 @@
        "R": 6
       },
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -1920,7 +1759,7 @@
      "voto": null,
      "magg": 1,
      "opp": 1,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1937,14 +1776,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 29,
-     "sim_sx": 18,
-     "sim_dx": 16,
+     "coperte": 4,
+     "totali": 35,
+     "sim_sx": 21,
+     "sim_dx": 23,
      "vicine": [
       "La Stampa",
       "Il Fatto Quotidiano",
-      "Il Sole 24 Ore"
+      "L'Identità"
      ],
      "ignorate": [
       {
@@ -1973,7 +1812,7 @@
      "voto": null,
      "magg": 1,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -1998,9 +1837,9 @@
     "selezione": {
      "voto": null,
      "coperte": 2,
-     "totali": 29,
-     "sim_sx": 6,
-     "sim_dx": 4,
+     "totali": 35,
+     "sim_sx": 5,
+     "sim_dx": 3,
      "vicine": [
       "il manifesto",
       "L'Identità",
@@ -2015,11 +1854,11 @@
        "R": 6
       },
       {
-       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "n": 14,
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
        "L": 6,
-       "C": 5,
-       "R": 3
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -2033,7 +1872,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2057,10 +1896,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 9,
-     "totali": 29,
-     "sim_sx": 21,
-     "sim_dx": 25,
+     "coperte": 10,
+     "totali": 35,
+     "sim_sx": 24,
+     "sim_dx": 26,
      "vicine": [
       "Libero",
       "Secolo d'Italia",
@@ -2093,7 +1932,7 @@
      "voto": null,
      "magg": 4,
      "opp": 3,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2110,8 +1949,8 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 9,
-     "totali": 29,
+     "coperte": 11,
+     "totali": 35,
      "sim_sx": 24,
      "sim_dx": 21,
      "vicine": [
@@ -2146,7 +1985,7 @@
      "voto": null,
      "magg": 0,
      "opp": 2,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2164,7 +2003,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2180,7 +2019,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2204,10 +2043,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 29,
-     "sim_sx": 26,
-     "sim_dx": 18,
+     "coperte": 8,
+     "totali": 35,
+     "sim_sx": 29,
+     "sim_dx": 21,
      "vicine": [
       "HuffPost Italia",
       "Fanpage",
@@ -2240,7 +2079,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2257,14 +2096,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 9,
-     "totali": 29,
-     "sim_sx": 23,
+     "coperte": 10,
+     "totali": 35,
+     "sim_sx": 25,
      "sim_dx": 28,
      "vicine": [
       "il Giornale",
       "Secolo d'Italia",
-      "La Stampa"
+      "HuffPost Italia"
      ],
      "ignorate": [
       {
@@ -2293,7 +2132,7 @@
      "voto": null,
      "magg": 4,
      "opp": 5,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2318,7 +2157,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2334,7 +2173,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2351,9 +2190,9 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 13,
-     "totali": 29,
-     "sim_sx": 15,
+     "coperte": 15,
+     "totali": 35,
+     "sim_sx": 17,
      "sim_dx": 23,
      "vicine": [
       "il Giornale",
@@ -2387,7 +2226,7 @@
      "voto": null,
      "magg": 7,
      "opp": 8,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2404,13 +2243,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 3,
-     "totali": 29,
-     "sim_sx": 21,
-     "sim_dx": 21,
+     "coperte": 4,
+     "totali": 35,
+     "sim_sx": 25,
+     "sim_dx": 25,
      "vicine": [
-      "La Stampa",
       "HuffPost Italia",
+      "La Stampa",
       "Il Fatto Quotidiano"
      ],
      "ignorate": [
@@ -2440,7 +2279,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2457,14 +2296,14 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 29,
+     "coperte": 5,
+     "totali": 35,
      "sim_sx": 34,
-     "sim_dx": 29,
+     "sim_dx": 32,
      "vicine": [
       "Il Tempo",
-      "Il Post",
-      "Fanpage"
+      "Fanpage",
+      "L'Identità"
      ],
      "ignorate": [
       {
@@ -2493,7 +2332,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2511,7 +2350,7 @@
     "selezione": {
      "voto": null,
      "coperte": 0,
-     "totali": 29,
+     "totali": 35,
      "sim_sx": 0,
      "sim_dx": 0,
      "vicine": [],
@@ -2527,7 +2366,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2544,10 +2383,10 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 4,
-     "totali": 29,
-     "sim_sx": 19,
-     "sim_dx": 9,
+     "coperte": 5,
+     "totali": 35,
+     "sim_sx": 16,
+     "sim_dx": 6,
      "vicine": [
       "Domani",
       "Fanpage",
@@ -2562,11 +2401,11 @@
        "R": 6
       },
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -2580,7 +2419,7 @@
      "voto": null,
      "magg": 0,
      "opp": 1,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2597,13 +2436,13 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 7,
-     "totali": 29,
-     "sim_sx": 8,
+     "coperte": 10,
+     "totali": 35,
+     "sim_sx": 13,
      "sim_dx": 18,
      "vicine": [
-      "Tgcom24",
       "Secolo d'Italia",
+      "Tgcom24",
       "la Repubblica"
      ],
      "ignorate": [
@@ -2631,9 +2470,9 @@
     },
     "trattamento": {
      "voto": null,
-     "magg": 3,
+     "magg": 4,
      "opp": 1,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2651,9 +2490,9 @@
     "selezione": {
      "voto": null,
      "coperte": 5,
-     "totali": 29,
-     "sim_sx": 26,
-     "sim_dx": 19,
+     "totali": 35,
+     "sim_sx": 24,
+     "sim_dx": 15,
      "vicine": [
       "Il Tempo",
       "HuffPost Italia",
@@ -2661,18 +2500,18 @@
      ],
      "ignorate": [
       {
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
+      },
+      {
        "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
        "n": 12,
        "L": 4,
        "C": 2,
        "R": 6
-      },
-      {
-       "t": "Manovra, vertice con Meloni per accelerare. Arriva lo sconto sul superbollo",
-       "n": 9,
-       "L": 5,
-       "C": 2,
-       "R": 2
       }
      ]
     },
@@ -2686,7 +2525,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2704,9 +2543,9 @@
     "selezione": {
      "voto": null,
      "coperte": 3,
-     "totali": 29,
-     "sim_sx": 21,
-     "sim_dx": 8,
+     "totali": 35,
+     "sim_sx": 20,
+     "sim_dx": 6,
      "vicine": [
       "Il Post",
       "HuffPost Italia",
@@ -2721,11 +2560,11 @@
        "R": 6
       },
       {
-       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "n": 12,
-       "L": 4,
-       "C": 2,
-       "R": 6
+       "t": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
+       "n": 16,
+       "L": 6,
+       "C": 3,
+       "R": 7
       }
      ]
     },
@@ -2739,7 +2578,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   },
@@ -2756,12 +2595,31 @@
     },
     "selezione": {
      "voto": null,
-     "coperte": 0,
-     "totali": 29,
-     "sim_sx": 0,
-     "sim_dx": 0,
-     "vicine": [],
-     "ignorate": []
+     "coperte": 1,
+     "totali": 35,
+     "sim_sx": 10,
+     "sim_dx": 10,
+     "vicine": [
+      "il manifesto",
+      "L'Identità",
+      "HuffPost Italia"
+     ],
+     "ignorate": [
+      {
+       "t": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
+       "n": 17,
+       "L": 6,
+       "C": 5,
+       "R": 6
+      },
+      {
+       "t": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "n": 14,
+       "L": 6,
+       "C": 5,
+       "R": 3
+      }
+     ]
     },
     "linguaggio": {
      "voto": null
@@ -2773,7 +2631,7 @@
      "voto": null,
      "magg": 0,
      "opp": 0,
-     "media_magg": 54
+     "media_magg": 56
     }
    }
   }
