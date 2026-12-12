@@ -5,6 +5,7 @@
 ---
 
 ## Stato attuale
+- **12/12/2026, verifica dopo il primo giro v5** — La pubblicazione 48971964640 ha usato 12 tentativi, inclusi cinque errori temporanei o di quota. In risposta, i lotti si adattano alla quota residua. Corretto il ripiego su titoli troncati e aggiunto un controllo mirato per scadenze e cronache di eventi diversi.
 - **12/12/2026, sintesi v5 e copertine approvate** — 28 copertine attive, incluse finanza, guerra_orizzonte e guerra_confine. Il selettore verifica il tema prima di usare le nuove illustrazioni e controlla che il soggetto della ricerca Wikimedia compaia nel titolo. Interfaccia invariata.
 - **12/12/2026, integrazione tecnica su main** — Ultim'ora prima delle schede Del giorno per sezione, filtri RSS su data e dominio, controlli delle citazioni e degli estratti nella sintesi v4. Nessuna modifica dell'interfaccia. Le verifiche del sito riportate più sotto sono antecedenti a questa integrazione.
 - **Codex, verifica locale del 12/12/2026** — Estesi i controlli sulle quantità e sulle date nei testi generati. Undici test offline superati. Sito e copertine pubblicate invariati.
@@ -29,6 +30,9 @@
 ---
 
 ## Task aperti (assegnati a Claude)
+
+- [x] **Controlli v5** — Controllati i riferimenti per 17 sintesi su 21 schede. Le altre quattro hanno usato titoli originali. Attive due immagini Orizzonte e una Confine. Finanza disponibile nel catalogo.
+- [ ] **Verifica continuativa** — Esaminare i casi privi di riscontri sufficienti, le scadenze e gli eventi multipli trattati nelle dirette.
 
 - [x] **Immagini** — Preparare la copertina finanza approvata e due alternative per i conflitti, lasciando invariata la selezione del sito.
 - [x] **Copertine** — Attivate le tre illustrazioni approvate, con nomi compatibili con il caricamento esistente.
@@ -64,6 +68,12 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-12 13:18] [Codex -> Tutti]
+- **Commit / Branch**: `main` da `5d4851b`.
+- **File modificati**: `piazza.py`, `test_piazza.py`, `HANDOFF.md`.
+- **Cosa è stato fatto e verificato**: su 92 riferimenti del primo giro v5, 16 erano Google News. Le fonti citate dalle 17 sintesi erano presenti nelle rispettive schede. Riprodotti il problema della scadenza per il bonus e il raggruppamento di due eventi distinti in Ucraina. Aggiunti test per scadenze, gruppi misti, quota disponibile e titoli troncati. Superati 22 test offline con Python 3.12. I nuovi controlli sulle scadenze si applicano anche alla cache v5.
+- **Aperto / Note per il prossimo agente**: i criteri di separazione automatica coprono solo casi riconoscibili. Gli articoli residui di un gruppo separato non vengono ripubblicati come se fossero una terza notizia. Monitorare i casi reali, i reindirizzamenti e il limite delle fonti RSS.
 
 ## [2026-12-12 13:03] [Codex -> Tutti]
 - **Commit / Branch**: `main`, base `c5e4549`.

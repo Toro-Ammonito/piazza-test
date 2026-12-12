@@ -170,6 +170,38 @@ class Sintesi(unittest.TestCase):
         self.assertIsNone(p._riscontri("Bilancio 2026", [1], voci, p._estratti_prompt(voci)))
 
 
+    def test_quota_ridotta_compatta_lotti(self):
+        gruppi = [(str(i), self.voci) for i in range(6)]
+        self.ai.tentativi_totali = 10
+        with patch.object(self.ai, "scrivi_batch", return_value=dict(gruppi)) as chiamata:
+            self.ai.scrivi_gruppi(gruppi, 5)
+        chiamata.assert_called_once_with(gruppi, _riprova=False)
+
+    def test_scadenza_distinta_dal_pagamento(self):
+        testo = "Bonus auto, contributi erogati fino a esaurimento delle risorse entro il 31 gennaio 2027."
+        self.assertFalse(p._scadenze_valide(testo, ["Bonus auto, domande entro il 31 gennaio 2027"]))
+        self.assertTrue(p._scadenze_valide(testo, ["Bonus auto, contributi erogati entro il 31 gennaio 2027"]))
+
+    def test_ripiego_senza_titoli_troncati(self):
+        testo = "Il Senato si riunisce per discutere la proposta del governo."
+        fonti = [dict(nome="AGI", quando=2, titolo="Il Senato...", descr="Estratto diverso"),
+                 dict(nome="Due", quando=1, titolo="Voto in Senato", descr=testo + " I partiti…")]
+        self.assertEqual(p._fonte_ripiego(fonti), ("Voto in Senato", testo, "Due"))
+
+    def test_eventi_distinti_in_una_diretta(self):
+        titoli = ["Autobomba a nord", "Esplode auto in centro. Bus colpito a sud",
+                  "Raid sul minibus", "Autobus colpito a sud", "Altro evento a ovest"]
+        fonti = [dict(titolo=t, quando=i, link=f"https://example.org/{i}") for i,t in enumerate(titoli)]
+        gruppo = dict(id="uno", fonti=fonti, n=len(fonti))
+        parti = p._separa_eventi(gruppo)
+        self.assertEqual([x["n"] for x in parti], [2, 2, 1])
+        self.assertTrue(parti[-1]["_evento_incerto"])
+        self.assertEqual(len({x["id"] for x in parti}), 3)
+        self.assertEqual([x["ultima"] for x in parti], [1, 3, 4])
+        fonti[0]["titolo"] = "Autobomba contro un autobus"
+        self.assertEqual(p._separa_eventi(gruppo), [gruppo])
+
+
 class Immagini(unittest.TestCase):
     def test_catalogo(self):
         cartella = Path(p.__file__).parent / "sito" / "cover"
