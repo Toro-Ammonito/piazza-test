@@ -5,6 +5,9 @@
 ---
 
 ## Stato attuale
+- **12/12/2026, integrazione tecnica su main** — Ultim'ora prima delle schede Del giorno per sezione, filtri RSS su data e dominio, controlli delle citazioni e degli estratti nella sintesi v4. Nessuna modifica dell'interfaccia. Le verifiche del sito riportate più sotto sono antecedenti a questa integrazione.
+- **Codex, verifica locale del 12/12/2026** — Estesi i controlli sulle quantità e sulle date nei testi generati. Undici test offline superati. Sito e copertine pubblicate invariati.
+- **Codex, 12/12/2026** — Nella patch locale per il ramo `codex/ultimora-verifica-fonti` sono pronti i controlli RSS, l'ordinamento e le sintesi v4. Nessuna modifica grafica o pubblicazione. Le voci successive descrivono lo stato precedente su main.
 - **Lavoro in corso**: supporto multi-chiave Gemini (`GEMINI_API_KEY`/`GEMINI_API_KEYS` separate da virgola) e `max_gruppi_smista: 40` su `main` sopra PR #5/#6.
 - **Ultimo commit verificato su main**: `2dd62e72dcc0f068f95b66758fefe3dcc0db6da7` (`main`, dopo PR #6)
 - **Ultimo workflow GitHub Actions**: in esecuzione dopo il push del supporto multi-chiave a 3 chiavi.
@@ -25,6 +28,13 @@
 ---
 
 ## Task aperti (assegnati a Claude)
+
+- [x] **Integrazione** — Applicare la patch sulla base del repository e rieseguire la suite con la configurazione reale presente.
+
+- [x] **Codex** — Controllare le coppie cifra-unità e giorno-mese negli estratti citati, anche quando entrambe le cifre compaiono nel materiale.
+
+- [x] **Codex** — Correggere date e ordine delle schede, verificare gli URL dei feed e collegare le sintesi alle fonti. Aggiunti test offline.
+- [ ] **Verifica dopo integrazione** — Controllare il primo giro con Gemini, numero di articoli esclusi per data/link (in particolare Sky TG24), sintesi di ripiego, conteggi e reindirizzamenti Google News. Le anteprime grafiche attendono la scelta di Luca.
 
 - [x] **1. Eliminare i doppioni residui in pagina**
   - **Causa accertata nel codice**:
@@ -47,6 +57,24 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-12 12:40] [Codex -> Tutti]
+- **Commit / Branch**: `main`, preparato sulla base `3f74a91`.
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/test_piazza.py`, `piazza-test/HANDOFF.md`.
+- **Cosa è stato fatto e verificato**: verificati gli hash dei file di partenza e `git apply --check`. Patch applicata nel clone completo. `git diff --check` e 11 test con Python 3.12 superati. Il test di aggiornamento usa feed simulati e una cartella temporanea.
+- **Aperto / Note per il prossimo agente**: la cache osservata ha 123 sintesi anteriori alla v4. Controllare le sintesi di ripiego nel primo aggiornamento. Il limite configurato resta 12 chiamate per giro. La grafica è ancora in valutazione.
+
+## [2026-12-12 12:09] [Codex -> Tutti]
+- **Commit / Branch**: patch locale per `codex/ultimora-verifica-fonti`, senza pubblicazione. Base verificata con gli hash Git di `piazza.py` e `HANDOFF.md` del ramo principale.
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/test_piazza.py`, `piazza-test/HANDOFF.md`.
+- **Cosa è stato fatto e verificato**: applicata la patch precedente e aggiunti controlli locali su quantità con unità e giorni con mese per esteso. Verificati milioni/miliardi, kW/kWh e date con mesi invertiti. Eseguito `python -B -m unittest -q test_piazza` con Python 3.12, tutti gli 11 test offline superati.
+- **Aperto / Note per il prossimo agente**: i controlli lessicali non garantiscono la correttezza semantica. Verificare su un aggiornamento reale il numero di sintesi scartate, in particolare con formati di data e numero diversi fra testate. Restano da verificare i reindirizzamenti Google News. Le proposte visive sono esterne al sito.
+
+## [2026-12-12 11:28] [Codex -> Tutti]
+- **Commit / Branch**: `codex/ultimora-verifica-fonti` da main `3f74a91`. Patch locale, creazione remota del ramo non riuscita (403).
+- **File modificati**: `piazza-test/piazza.py`, `piazza-test/test_piazza.py`, `piazza-test/HANDOFF.md`.
+- **Cosa è stato fatto e verificato**: data di pubblicazione prioritaria, nessun orario inventato, filtro URL e deduplica con parametri editoriali. Ultim'ora prima delle tre Del giorno per sezione, soglie riapplicate dopo le fusioni. Prompt v4 con tutti i titoli, fino a otto estratti, riferimenti locali, controllo cifre e fonti fuori tema, cache vincolata al contenuto. Ripiego su titolo e sommario della medesima testata. Compilazione Python 3.12 e `python -B -m unittest -q test_piazza` dalla sottocartella riusciti, nove test offline. Sul campione di dati salvato 54 link in 16 notizie superano i controlli locali, 10 passano da Google News. Nessuna richiesta a Gemini.
+- **Aperto / Note per il prossimo agente**: i controlli non leggono integralmente gli articoli e non seguono i redirect. Verificare sintesi e copertura con le chiavi del workflow dopo la revisione. La prima esecuzione non riutilizza le sintesi v3. Invariati sito, copertine, PWA e configurazione del budget.
 
 ## [2026-12-12 00:05] [Claude -> Tutti]
 - **Commit / Branch**: `claude/project-thread-iqcq8y` (PR verso `main`)
