@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797075859.2276237,
+ "aggiornato": 1797077037.7908714,
  "giorni": [
   {
    "data": "2026-12-12",
@@ -81,6 +81,64 @@
      }
     },
     {
+     "id": "099a9cbae012",
+     "sez": "it",
+     "n": 4,
+     "prima": 1797063729.0,
+     "ultima": 1797076480.0,
+     "fonti": [
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
+       "link": "https://www.fanpage.it/politica/tajani-dice-che-il-nazismo-e-stato-di-sinistra-afd-prende-i-voti-dei-nostalgici-della-germania-est/",
+       "quando": 1797063729.0
+      },
+      {
+       "nome": "La Stampa",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Antonio Tajani ad Atreju: \"Il nazismo fu un fenomeno di sinistra, non di destra\"",
+       "link": "https://www.lastampa.it/politica/2026/12/12/video/tajani-atreju-nazismo-fenomeno-sinistra-afd-marx-hitler-15825821/",
+       "quando": 1797067620.0
+      },
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "La storia secondo Tajani: \"Il nazismo è stato un fenomeno di sinistra. AfD ha una vocazione di sinistra\"",
+       "link": "https://www.huffingtonpost.it/politica/2026/12/12/news/la_storia_secondo_tajani_il_nazismo_e_stato_un_fenomeno_di_sinistra_afd_ha_una_vocazione_di_sinistra-23681273/",
+       "quando": 1797072120.0
+      },
+      {
+       "nome": "La Verità",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "La Verità srl (Maurizio Belpietro)",
+       "titolo": "Tajani ad Atreju: «Il nazionalsocialismo è stato un fenomeno di sinistra»",
+       "link": "https://www.laverita.info/governo/tajani-atreju-nazismo-sinistra",
+       "quando": 1797076480.0
+      }
+     ],
+     "titolo": "Antonio Tajani sostiene ad Atreju che il nazismo fu di sinistra",
+     "riassunto": "Dal palco della festa di Fratelli d'Italia a Roma, il vicepremier e leader di Forza Italia ha motivato la tesi citando la negazione di Dio e accostando il materialismo storico di Marx a quello biologico di Hitler. Secondo Fanpage e HuffPost, ha definito di sinistra anche AfD.",
+     "titolo_di": null,
+     "tema": "partiti",
+     "art": "partiti",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Minister_Antonio_Tajani_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "U.S. Department of State",
+      "licenza": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Minister_Antonio_Tajani_2025.jpg",
+      "ritratto": true
+     }
+    },
+    {
      "id": "97559a58deff",
      "sez": "it",
      "n": 4,
@@ -124,185 +182,11 @@
        "quando": 1797075706.0
       }
      ],
-     "titolo": "Vigilanza Rai, La Russa e Fontana nominano d'ufficio i membri d'opposizione",
-     "riassunto": "Dopo il blocco iniziato a luglio per le dimissioni di massa, i presidenti delle Camere hanno indicato i capigruppo di minoranza per sbloccare la commissione. Pd, M5s, Avs e Iv annunciano nuove dimissioni, mentre Azione non si dimette ma rinuncia alla presidenza e Futuro nazionale protesta.",
+     "titolo": "Vigilanza Rai, La Russa e Fontana nominano i membri d'opposizione",
+     "riassunto": "Dopo lo stallo iniziato a luglio con le dimissioni in massa, Pd, M5s, Avs e Iv annunciano nuovi passi indietro, con la M5s Barbara Floridia che parla di pagina nera per il Parlamento. Azione si sfila ma esclude la presidenza, mentre Futuro nazionale protesta per l'esclusione.",
      "titolo_di": null,
      "tema": "parlamento",
-     "art": "parlamento",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_%283x4_cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "LucaFazPhoto",
-      "licenza": "CC BY-SA 4.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Ignazio_La_Russa_at_Salone_Nautico_Venezia_2025_(3x4_cropped).jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "564707c226c4",
-     "sez": "it",
-     "n": 4,
-     "prima": 1797063729.0,
-     "ultima": 1797072931.0,
-     "fonti": [
-      {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
-       "link": "https://www.fanpage.it/politica/tajani-dice-che-il-nazismo-e-stato-di-sinistra-afd-prende-i-voti-dei-nostalgici-della-germania-est/",
-       "quando": 1797063729.0
-      },
-      {
-       "nome": "La Stampa",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Antonio Tajani ad Atreju: \"Il nazismo fu un fenomeno di sinistra, non di destra\"",
-       "link": "https://www.lastampa.it/politica/2026/12/12/video/tajani-atreju-nazismo-fenomeno-sinistra-afd-marx-hitler-15825821/",
-       "quando": 1797067620.0
-      },
-      {
-       "nome": "HuffPost Italia",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Tajani e il senso della storia: \"Nazismo è un fenomeno di sinistra come Afd, che piace ai nostalgici Ddr\"",
-       "link": "https://www.huffingtonpost.it/video/2026/12/12/video/la_provocazione_di_tajani_nazismo_e_un_fenomeno_di_sinistra_come_afd_che_piace_ai_nostalgici_ddr-23683575/",
-       "quando": 1797068160.0
-      },
-      {
-       "nome": "Il Fatto Quotidiano",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-       "titolo": "La teoria di Tajani: “L’AfD in Germania è un partito di sinistra. D’altra parte lo era anche il nazismo”",
-       "link": "https://www.ilfattoquotidiano.it/2026/12/12/tajani-afd-nazismo-sinistra-notizie/8600629/",
-       "quando": 1797072931.0
-      }
-     ],
-     "titolo": "Tajani ad Atreju: il nazismo è stato un fenomeno di sinistra",
-     "riassunto": "Dal palco della festa di Fratelli d'Italia a Roma, il vicepremier ha sostenuto che il nazionalsocialismo ha negato l'esistenza di Dio, accostando il materialismo storico di Marx a quello biologico di Hitler. Il leader di Forza Italia ha inoltre definito di sinistra il partito tedesco AfD.",
-     "titolo_di": null,
-     "tema": "partiti",
-     "art": "partiti",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Minister_Antonio_Tajani_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "U.S. Department of State",
-      "licenza": "Public domain",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Minister_Antonio_Tajani_2025.jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "2036ffb0303c",
-     "sez": "it",
-     "n": 4,
-     "prima": 1796979918.0,
-     "ultima": 1797069600.0,
-     "fonti": [
-      {
-       "nome": "La Stampa",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
-       "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
-       "quando": 1797005100.0
-      },
-      {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
-       "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
-       "quando": 1797006245.0
-      },
-      {
-       "nome": "Libero",
-       "orientamento": "dx",
-       "base": "Stima interna",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Superbollo, arriva l’esenzione per i Suv: ecco i modelli che otterranno lo sconto, l’elenco completo",
-       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV0x4RHQxeGM5OG5MOU5faElXUDBPT0x2QWhvdEhUS2FjQlFMbmZYY2VVcmkySk10cHdQZjMta0hTRUFOWFdWdFdZdDV5S1U3RkhySVR4SzhKM1RpM2pOT18zZ0tJSFNLYjNYOUd2VXlPczhNYjd1MDY4bldKbVl1YXdUNktSTlNSZExhSDlTZHowOHJpeTJKQlJ3Z0s4YnFESlJwSGY2VG1BazZCa0FFLTVmdjgzUE9RT0VWZHBQZG51Q2xoZ2FjMUhuYWxDMF9ldEFFeWlHRUpzUQ?oc=5",
-       "quando": 1797006643.0
-      },
-      {
-       "nome": "La Verità",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "La Verità srl (Maurizio Belpietro)",
-       "titolo": "Meloni mette fretta sulla manovra. Superbollo, c’è l’esenzione per i suv",
-       "link": "https://www.laverita.info/i-nostri-soldi/meloni-manovra-superbollo",
-       "quando": 1797069600.0
-      }
-     ],
-     "titolo": "Manovra, verso l'esenzione dal superbollo per i Suv",
-     "riassunto": "Un emendamento dei relatori, frutto dell'accordo nel centrodestra, prevede nel 2027 lo stop all'imposta per i veicoli fino a 200 kW, con risparmi fino a 300 euro. Sul ddl bilancio la premier Meloni mette fretta sui tempi per evitare il rischio di esercizio provvisorio.",
-     "titolo_di": null,
-     "tema": "manovra",
-     "art": "fisco"
-    },
-    {
-     "id": "57e2b6628baa",
-     "sez": "it",
-     "n": 4,
-     "prima": 1796994662.0,
-     "ultima": 1797069596.0,
-     "fonti": [
-      {
-       "nome": "Secolo d'Italia",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Fondazione Alleanza Nazionale",
-       "titolo": "“Noi facciamo il Piano Mattei, tu facevi il Piano Matteo”: ad Atreju Renzi discetta, Bignami lo fulmina con una battuta",
-       "link": "https://www.secoloditalia.it/2026/12/noi-facciamo-il-piano-mattei-tu-facevi-il-piano-matteo-ad-atreju-renzi-discetta-bignami-lo-fulmina-con-una-battuta/",
-       "quando": 1796994662.0
-      },
-      {
-       "nome": "Libero",
-       "orientamento": "dx",
-       "base": "Stima interna",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Galeazzo Bignami azzera Renzi sul palco di Atreju: “Piano Mattei e Piano Matteo”, ovazione",
-       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkhhMTdiWkQ5VGhOUzNfX2NrRFI5QWp6VG9vUmt6dUgzTHlrTUUxekN3TzFVeG14UGI5RXRfMVpLMkEwdG91bGpCcTQ5TXhkWjFiUGg5MzBJYlgtYVFvdnBRM2d3a0tNd1BsblJmVnBwZlpZc2wwV1UyeFVEelZsSmJpS1RUZjQ3dnphSHpTN0xaVDRNZ0pUQk9NLVFfLWRNSXVwcUhtdHpPT09RRlBWUERNUUdfVUlrMVVmZHZ0ZWxXUVNZclhLdU5iN0NnQQ?oc=5",
-       "quando": 1797014062.0
-      },
-      {
-       "nome": "il Giornale",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-       "titolo": "“Ti sei vestito da nazista”. “Sei andato in Arabia per il ‘piano Matteo’”. Renzi e Bignami si sfidano sul ring di Atreju",
-       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDBfQ1BQRVdvbm5acW9TMFN4TXU4T3J4Sl9URXkxUS0yT09IcXBjenF3UUdSVEhZR1VCT3pxblNCZlhzaF9EcG5UQ3RUMmwtNXF2bTU3ZUFaZzNGbHZLcmMxUldzdW41MmJQT2U1enA0dGEtVHdUcVE1ZXNXbUN2WlM5bC1kQXd2MnhDZ0I5UzBqczA4VXVKa1dOVEdZQ2U0Nmc4c1lUaWtqZUdfMTRYTDk2Y1FmdTJtQkFDaWhTeXdiSzVuOXlwa2l3dUFITUVwN3kwWS0wUFNpYkhmeHBvUmFtb0w2WU0?oc=5",
-       "quando": 1797016625.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Renzi sul ring di Atreju contro Bignami: “Voi come Dracula”. E al pubblico: “Siete una delusione”",
-       "link": "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/?rss",
-       "quando": 1797069596.0
-      }
-     ],
-     "titolo": "Atreju, scontro verbale sul palco tra Matteo Renzi e Galeazzo Bignami",
-     "riassunto": "Il capogruppo di FdI alla Camera ha contrapposto il Piano Mattei ai viaggi in Arabia di Renzi parlando di \"piano Matteo\". Renzi ha replicato accusando il governo sulla pressione fiscale e ricordando il travestimento da nazista di Bignami.",
-     "titolo_di": null,
-     "tema": "partiti",
-     "art": "partiti",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Matteo_Renzi_2.jpg/960px-Matteo_Renzi_2.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "PSD Romania",
-      "licenza": "CC BY 2.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
-      "ritratto": true
-     }
+     "art": "parlamento"
     },
     {
      "id": "11e65ac37fc2",
@@ -363,6 +247,47 @@
      }
     },
     {
+     "id": "2036ffb0303c",
+     "sez": "it",
+     "n": 3,
+     "prima": 1796979918.0,
+     "ultima": 1797069600.0,
+     "fonti": [
+      {
+       "nome": "La Stampa",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Manovra, arriva lo sconto al superbollo. Risparmi per Suv e auto potenti",
+       "link": "https://www.lastampa.it/economia/2026/12/11/news/dall_imu_precompilata_al_taglio_del_super_bollo_ecco_le_modifiche_alla_manovra-15825337/",
+       "quando": 1797005100.0
+      },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Manovra, arriva l’esenzione al Superbollo per i Suv: nel 2027 stop all’imposta per auto potenti fino a 200 Kw",
+       "link": "https://www.fanpage.it/politica/manovra-arriva-lesenzione-al-superbollo-per-i-suv-nel-2027-stop-allimposta-per-auto-potenti-fino-a-200-kw/",
+       "quando": 1797006245.0
+      },
+      {
+       "nome": "La Verità",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "La Verità srl (Maurizio Belpietro)",
+       "titolo": "Meloni mette fretta sulla manovra. Superbollo, c’è l’esenzione per i suv",
+       "link": "https://www.laverita.info/i-nostri-soldi/meloni-manovra-superbollo",
+       "quando": 1797069600.0
+      }
+     ],
+     "titolo": "Manovra, emendamento sul superbollo per Suv e auto potenti",
+     "riassunto": "Secondo Fanpage, un emendamento dei relatori concordato dal centrodestra propone di cancellare nel 2027 il superbollo per i veicoli fino a 200 kW, con risparmi fino a 300 euro, mentre La Stampa parla di sconto. Meloni sollecita sui tempi del ddl bilancio per evitare l'esercizio provvisorio.",
+     "titolo_di": null,
+     "tema": "manovra",
+     "art": "fisco"
+    },
+    {
      "id": "178271a42adc",
      "sez": "it",
      "n": 3,
@@ -397,8 +322,8 @@
        "quando": 1797068642.0
       }
      ],
-     "titolo": "Diffamazione, Bolognesi condannato a risarcire Colosimo con 40mila euro",
-     "riassunto": "Il Tribunale civile di Roma ha condannato l'ex deputato del Pd Paolo Bolognesi per aver diffamato Chiara Colosimo. La sentenza riaccende lo scontro sulla Commissione antimafia, con FdI che parla di insinuazioni del M5S smentite.",
+     "titolo": "Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione",
+     "riassunto": "La sentenza del Tribunale civile di Roma ha stabilito il risarcimento a favore della presidente della Commissione Antimafia da parte dell'ex parlamentare e presidente onorario dell'Associazione familiari vittime della strage di Bologna.",
      "titolo_di": null,
      "tema": "giustizia",
      "art": "giustizia",
@@ -478,8 +403,8 @@
        "quando": 1797074244.0
       }
      ],
-     "titolo": "Bonus colonnine domestiche, riaperte le domande per il rimborso dell'80%",
-     "riassunto": "Lo sportello per privati e condomini è aperto dall'11 dicembre al 31 gennaio 2027, fino a esaurimento delle risorse, con un contributo fino a 1.500 euro per i privati e 8.000 per i condomini.",
+     "titolo": "Riaprono le domande per il bonus colonnine domestiche per auto elettriche",
+     "riassunto": "La misura prevede un rimborso pari all'80% delle spese sostenute per l'installazione, fino a 1.500 euro per i privati e fino a 8.000 euro per i condomìni, con contributi erogati fino a esaurimento delle risorse entro il 31 gennaio 2027.",
      "titolo_di": null,
      "tema": "altro",
      "art": "energia"
@@ -510,11 +435,75 @@
        "quando": 1797070041.0
       }
      ],
-     "titolo": "Mattarella: difendere il diritto contro il crescente uso della forza",
-     "riassunto": "Durante la visita alla mostra dedicata a Fanfani allestita all'IILA, il capo dello Stato ha avvertito che il ricorso crescente all'uso della forza rievoca tragedie passate.",
+     "titolo": "Mattarella richiama la difesa del diritto contro il crescente uso della forza",
+     "riassunto": "In occasione della visita alla mostra dedicata a Fanfani all'IILA, il capo dello Stato ha affermato che il ricorso all'uso della forza rievoca tragedie passate, invitando a restare ostinati nel difendere il diritto.",
      "titolo_di": null,
      "tema": "altro",
-     "art": "diplomazia"
+     "art": "governo"
+    },
+    {
+     "id": "81384b2c90ac",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797016625.0,
+     "ultima": 1797069596.0,
+     "fonti": [
+      {
+       "nome": "il Giornale",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+       "titolo": "“Ti sei vestito da nazista”. “Sei andato in Arabia per il ‘piano Matteo’”. Renzi e Bignami si sfidano sul ring di Atreju",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDBfQ1BQRVdvbm5acW9TMFN4TXU4T3J4Sl9URXkxUS0yT09IcXBjenF3UUdSVEhZR1VCT3pxblNCZlhzaF9EcG5UQ3RUMmwtNXF2bTU3ZUFaZzNGbHZLcmMxUldzdW41MmJQT2U1enA0dGEtVHdUcVE1ZXNXbUN2WlM5bC1kQXd2MnhDZ0I5UzBqczA4VXVKa1dOVEdZQ2U0Nmc4c1lUaWtqZUdfMTRYTDk2Y1FmdTJtQkFDaWhTeXdiSzVuOXlwa2l3dUFITUVwN3kwWS0wUFNpYkhmeHBvUmFtb0w2WU0?oc=5",
+       "quando": 1797016625.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Renzi sul ring di Atreju contro Bignami: “Voi come Dracula”. E al pubblico: “Siete una delusione”",
+       "link": "https://www.repubblica.it/politica/2026/12/11/news/renzi_atreju_contro_bignami_delusione-425788482/?rss",
+       "quando": 1797069596.0
+      }
+     ],
+     "titolo": "Scontro tra Matteo Renzi e Galeazzo Bignami nel dibattito ad Atreju",
+     "riassunto": "Alla manifestazione della destra il confronto si è acceso con scambi di accuse tra l'esponente di Italia Viva e il capogruppo di Fratelli d'Italia alla Camera, che si sono attaccati su fisco, vicende personali e viaggi all'estero.",
+     "titolo_di": null,
+     "tema": "partiti",
+     "art": "partiti"
+    },
+    {
+     "id": "fc7c8e7daf81",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797067800.0,
+     "ultima": 1797069133.0,
+     "fonti": [
+      {
+       "nome": "Adnkronos",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+       "titolo": "Riforma Ets, niente accordo in Europa: decisiva la posizione dell'Italia",
+       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHRPbGwwTktxaTUxSGtqNEkwalZ6ZWRCRVc4clJxbzV5WUp0Z1BreWxSdVM4MG5CRXpWLWJsV2Z4bnVnRXVSZGRldjVLUEtiV0hIR1M2RnBobU12SWxUMnRZNWpISVQzamk5UFBFZXQzeExxTVJETlliaW5lUHpCRzF6UW1ISG82dzF2ajAtTkgyY2RVSVE?oc=5",
+       "quando": 1797067800.0
+      },
+      {
+       "nome": "Tgcom24",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Mediaset (famiglia Berlusconi)",
+       "titolo": "Ambiente, il ministro Pichetto Fratin ferma il dossier della riforma Ets: \"Decisivo lavoro dell'Italia\"",
+       "link": "https://www.tgcom24.mediaset.it/politica/italia-blocco-riforma-ets-clima-negoziato-ue_120032941-202602k.shtml",
+       "quando": 1797069133.0
+      }
+     ],
+     "titolo": "Niente accordo in Europa sulla riforma Ets, l'Italia frena sul dossier",
+     "riassunto": "Il ministro Pichetto Fratin ha rivendicato il ruolo decisivo dell'Italia durante il Consiglio, affermando che il percorso richiede più tempo.",
+     "titolo_di": null,
+     "tema": "europa",
+     "art": "europa"
     },
     {
      "id": "0b919cde9cac",
@@ -543,7 +532,7 @@
       }
      ],
      "titolo": "Tajani incontra Marina Berlusconi e annuncia l'intesa con i Radicali",
-     "riassunto": "Il faccia a faccia ha ribadito l'importanza dell'unità di Forza Italia. L'accordo riguarda il movimento guidato da Maurizio Turco, mentre al Consiglio nazionale del partito sono attesi in platea Feijoo, Metsola e Weber.",
+     "riassunto": "Il segretario di Forza Italia ha ribadito l'unità del partito dopo il colloquio e annunciato l'accordo in vista del Consiglio nazionale, mentre cambia anche il simbolo della formazione politica.",
      "titolo_di": null,
      "tema": "partiti",
      "art": "partiti",
@@ -582,19 +571,11 @@
        "quando": 1797061293.0
       }
      ],
-     "titolo": "Iacchetti propone due candidati per il Quirinale",
-     "riassunto": "Il conduttore ha indicato i nomi di Albanese e Gratteri definendoli gli unici due papabili, una scelta giudicata sconcertante da Libero.",
+     "titolo": "Iacchetti indica Albanese e Gratteri per il Quirinale",
+     "riassunto": "Secondo il Giornale, Iacchetti li ha definiti gli unici due papabili, mentre Libero ha giudicato sconcertanti i nomi proposti.",
      "titolo_di": null,
      "tema": "altro",
-     "art": "elezioni",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg/960px-Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "This Photo was taken by Wolfgang Moroder . Feel free to…",
-      "licenza": "CC BY-SA 3.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg",
-      "ritratto": false
-     }
+     "art": "parlamento"
     },
     {
      "id": "a8430d4ede36",
@@ -622,19 +603,11 @@
        "quando": 1797060685.0
       }
      ],
-     "titolo": "MrBeast al Colosseo, polemiche su gestione e affitto del monumento",
-     "riassunto": "Il finale dei Beast Games è stato girato d'estate a monumento chiuso. L'assessore Smeriglio lamenta che il Comune non è stato consultato, mentre fonti del Parco chiamano in causa gli uffici comunali. Mazzi contesta a Giuli l'affitto da 2 milioni di euro, sostenendo che doveva pagarne 50.",
-     "titolo_di": null,
-     "tema": "altro",
-     "art": "governo",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "FeaturedPics",
-      "licenza": "CC BY-SA 4.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
-      "ritratto": false
-     }
+     "titolo": "La pazza storia di MrBeast al Colosseo",
+     "riassunto": "Il finale dei Beast Games della star degli youtuber è stato girato durante l’estate, di notte, a monumento chiuso. Dopo le critiche di Roma Capitale, fonti del Parco a HuffPost scaricano tutto sugli uffici comunali. L'assessore capitolino alla Cultura…",
+     "titolo_di": "HuffPost Italia",
+     "tema": "partiti",
+     "art": "partiti"
     },
     {
      "id": "589fe5e2990b",
@@ -677,43 +650,11 @@
      }
     },
     {
-     "id": "c566ac5950f3",
-     "sez": "it",
-     "n": 2,
-     "prima": 1797004008.0,
-     "ultima": 1797044433.1491504,
-     "fonti": [
-      {
-       "nome": "Internazionale",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "",
-       "titolo": "Quanto pesano gli influencer nelle campagne elettorali",
-       "link": "https://www.internazionale.it/video/2026/12/11/influencer-campagne-elettorali",
-       "quando": 1797004008.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "La Guida: La campagna elettorale in aula",
-       "link": "https://tg24.sky.it/politica/video/2026/12/10/la-guida-la-campagna-elettorale-in-aula-1146638",
-       "quando": 1797044433.1491504
-      }
-     ],
-     "titolo": "Partiti e istituzioni valutano le regole per gli influencer in campagna elettorale",
-     "riassunto": "In vista dei prossimi appuntamenti elettorali europei e nazionali cresce il dibattito sul peso della propaganda e dei creatori di contenuti online. Secondo diversi commentatori, i temi di campagna elettorale tendono a prevalere anche nei dibattiti parlamentari istituzionali.",
-     "titolo_di": null,
-     "tema": "partiti",
-     "art": "digitale"
-    },
-    {
      "id": "734448051aff",
      "sez": "es",
      "n": 20,
      "prima": 1797056160.0,
-     "ultima": 1797075743.0,
+     "ultima": 1797076347.0,
      "fonti": [
       {
        "nome": "Il Sole 24 Ore",
@@ -851,15 +792,6 @@
        "quando": 1797072494.0
       },
       {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Serbia, esplosioni e incendi in due fabbriche della Difesa. Almeno 1000 feriti. “Ipotesi sabotaggio”",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
-       "quando": 1797074218.0
-      },
-      {
        "nome": "Rai News",
        "orientamento": "c",
        "base": "Stima interna",
@@ -867,15 +799,6 @@
        "titolo": "Serbia, esplosione in una fabbrica di ordigni a Baric: 1000 feriti. Incendio in una seconda azienda",
        "link": "https://www.rainews.it/maratona/2026/12/serbia-esplosione-in-una-fabbrica-di-ordigni-esplosivi-a-baric-700-i-feriti-morti-incendio-in-una-seconda-azienda-28ab94c1-4630-4efc-8866-f9249762e4ff.html",
        "quando": 1797074400.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Serbia, esplosioni in una fabbrica di ordigni: morti e 1000 feriti. Non escluso il sabotaggio",
-       "link": "https://www.agi.it/estero/news/2026-12-12/serbia-esplosione-fabbrica-baric-40392102/",
-       "quando": 1797075001.0
       },
       {
        "nome": "Tgcom24",
@@ -887,6 +810,15 @@
        "quando": 1797075211.0
       },
       {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Serbia, esplosioni e incendi in due fabbriche della Difesa. Almeno 1000 feriti. “Ipotesi sabotaggio”",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/serbia_esplosione_fabbrica_baric_vittime-425790049/?rss",
+       "quando": 1797075489.0
+      },
+      {
        "nome": "ANSA",
        "orientamento": "c",
        "base": "Ente esterno",
@@ -894,10 +826,19 @@
        "titolo": "Oltre mille i feriti, tra cui 90 bambini nell'esplosione della fabbrica serba",
        "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_dcf0d972-7d46-490f-b5aa-d086349e101d.html",
        "quando": 1797075743.0
+      },
+      {
+       "nome": "AGI",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Eni",
+       "titolo": "Baric devastata dall'esplosione: il video del villaggio sventrato dall'onda d'urto",
+       "link": "https://www.agi.it/estero/video/2026-12-12/serbia-baric-devastata-esplosione-40395932/",
+       "quando": 1797076347.0
       }
      ],
-     "titolo": "Esplosione alla fabbrica Prva Iskra a Baric: almeno un morto e oltre mille feriti",
-     "riassunto": "Le dieci deflagrazioni nello stabilimento militare, avvenute alle 3.30, hanno provocato una scossa sismica di magnitudo 2.8 e ferito 90 bambini. Evacuata la cittadina, dove si segnalano case danneggiate. Le autorità serbe non escludono l'ipotesi di sabotaggio.",
+     "titolo": "Serbia, esplosioni nella fabbrica di ordigni Prva Iskra vicino Belgrado",
+     "riassunto": "La serie di deflagrazioni nella notte a Baric ha causato almeno un morto e oltre mille feriti, tra cui 90 bambini secondo il ministero della Salute. Le autorità non escludono l'ipotesi del sabotaggio, mentre si segnala un incendio in un'altra azienda della difesa.",
      "titolo_di": null,
      "tema": "esteri",
      "art": "esteri"
@@ -1052,12 +993,125 @@
      "art": "usa"
     },
     {
-     "id": "34c1732bee77",
+     "id": "eb6c41d840cd",
      "sez": "es",
-     "n": 9,
-     "prima": 1797014803.0,
+     "n": 10,
+     "prima": 1796995482.0,
+     "ultima": 1797073200.0,
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Euronews SA (Alpac Capital)",
+       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
+       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
+       "quando": 1796995482.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20 morti in un raid su Zaporizhzhia",
+       "link": "https://www.open.online/2026/12/11/ucraina-autobomba-kiev-ucciso-generale-serhiy-sirchenko-morti-ufficiali/",
+       "quando": 1796999262.0
+      },
+      {
+       "nome": "Tgcom24",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Mediaset (famiglia Berlusconi)",
+       "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
+       "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
+       "quando": 1797000480.0
+      },
+      {
+       "nome": "AGI",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Eni",
+       "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+       "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
+       "quando": 1797005458.0
+      },
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
+       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
+       "quando": 1797006840.0
+      },
+      {
+       "nome": "il manifesto",
+       "orientamento": "sx",
+       "base": "Stima interna",
+       "proprieta": "Cooperativa dei giornalisti",
+       "titolo": "Autobomba a Kiev: un generale e 3 ufficiali morti. Strage nel sud",
+       "link": "https://ilmanifesto.it/autobomba-a-kiev-un-generale-e-3-ufficiali-morti-strage-nel-sud",
+       "quando": 1797030126.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
+       "quando": 1797033600.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
+       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
+       "quando": 1797066582.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
+       "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
+       "quando": 1797069150.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Guerra Ucraina, raid russi contro due autobus a Zaporizhzhia: 27 morti e 50 feriti. LIVE",
+       "link": "https://tg24.sky.it/mondo/2026/12/12/guerra-ucraina-russia-ultime-notizie-diretta",
+       "quando": 1797073200.0
+      }
+     ],
+     "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
+     "riassunto": "AGI - La Russia ha colpito Kiev, Dnipro e Zaporizhzhia con diversi missili e attaccato altre città ucraine, provocando la morte di 24 persone, secondo le autorità locali. Il nuovo attacco è avvenuto a poche ore dalla tradizionale conferenza stampa di fine…",
+     "titolo_di": "AGI",
+     "tema": "ucraina",
+     "art": "ucraina"
+    },
+    {
+     "id": "ac49d1ed330b",
+     "sez": "es",
+     "n": 10,
+     "prima": 1797009900.0,
      "ultima": 1797066339.0,
      "fonti": [
+      {
+       "nome": "Adnkronos",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+       "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE9wOTFxY0VTbFkyUU5LWVN2UnRGVkZvWWVqSnd6RGxqT29QLWs1ZTVibldQME80TmNqanNKdnRNMXRPNmwwT2NFNkRrd2J3Y0lrMWQyRFBwRXpTSm9Fc3dnZGlneVQ5S0xQQzYyYUdXcG5XMS1RTGc2YXBUWHBJUFJvS3pmUHBTdmVuVHkwWDVQZHVINldEOFBDcmcxNjFBc1Q5aFpMODJvaGhGRHZqMTBKcGVJX0FXbURHRjlpSmI?oc=5",
+       "quando": 1797009900.0
+      },
       {
        "nome": "AGI",
        "orientamento": "c",
@@ -1117,8 +1171,8 @@
        "orientamento": "csx",
        "base": "Ente esterno",
        "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+       "titolo": "Trump prova ad accelerare: meno armi a Zelensky e la mano tesa dell’Fbi a Putin",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/trump_armi_zelensky_fbi_putin-425789481/?rss",
        "quando": 1797033600.0
       },
       {
@@ -1140,103 +1194,18 @@
        "quando": 1797066339.0
       }
      ],
-     "titolo": "Ucraina, Trump annuncia intesa con Putin su tregue festive e sente Zelensky",
-     "riassunto": "Le pause annunciate vanno dal 31 dicembre al 2 gennaio e dal 6 all'8 gennaio, con uno scambio di 3.400 prigionieri, anche se i dettagli restano da chiarire. L'accordo arriva dopo un raid su un minibus a Zaporizhzhia con almeno 26 morti, un'autobomba a Kiev e attacchi ucraini in Russia.",
-     "titolo_di": null,
+     "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
+     "riassunto": "",
+     "titolo_di": "Adnkronos",
      "tema": "ucraina",
-     "art": "ucraina",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "Daniel Torok",
-      "licenza": "Public domain",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "eb6c41d840cd",
-     "sez": "es",
-     "n": 7,
-     "prima": 1797000480.0,
-     "ultima": 1797075614.0,
-     "fonti": [
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
-       "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-       "quando": 1797000480.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Esplode auto nel centro di Kiev: morti un generale e altri militari. Bus colpito a Zaporiz...",
-       "link": "https://www.agi.it/estero/news/2026-12-11/ucraina-attacco-russo-kiev-dnipro-40380763/",
-       "quando": 1797005458.0
-      },
-      {
-       "nome": "HuffPost Italia",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
-       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
-       "quando": 1797006840.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Assassinato un generale di Kiev. A Zaporizhzhia è strage di civili",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/generale_sirchenko_assassinato_kiev_zaporizhzhia_strage_civili_autobus-425789368/?rss",
-       "quando": 1797033600.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
-       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
-       "quando": 1797066582.0
-      },
-      {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "Ucraina, strage a Zaporizhzhia: 27 morti sui bus. La risposta di Kiev: oltre 600 droni su Mosca",
-       "link": "https://www.editorialedomani.it/politica/mondo/ucraina-strage-zaporizhzhia-morti-feriti-bus-ultime-notizie-oggi-guerra-russia-sosvbhzx",
-       "quando": 1797069150.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Ucraina, raid russi contro due bus a Zaporizhzhia: 27 morti",
-       "link": "https://tg24.sky.it/mondo/video/2026/12/12/ucraina-raid-russi-bus-zaporizhzhia-1146965",
-       "quando": 1797075614.0
-      }
-     ],
-     "titolo": "Ucraina, attacco russo contro bus a Zaporizhzhia: almeno 20 morti",
-     "riassunto": "Il bilancio sui bus colpiti a Zaporizhzhia sale da almeno 20 a 27 morti e 50 feriti negli aggiornamenti; Zelensky denuncia un attacco mirato. A Kiev l'esplosione di un'auto uccide il generale Serhij Sirchenko, mentre Trump annuncia una tregua di Putin per le feste.",
-     "titolo_di": null,
-     "tema": "ucraina",
-     "art": "ucraina"
+     "art": "guerra_confine"
     },
     {
      "id": "84fa5d3148b9",
      "sez": "es",
-     "n": 7,
+     "n": 8,
      "prima": 1797067144.0,
-     "ultima": 1797075203.0,
+     "ultima": 1797075720.0,
      "fonti": [
       {
        "nome": "Il Post",
@@ -1300,10 +1269,19 @@
        "titolo": "Dopo nove anni Carles Puigdemont torna in Spagna: finisce “l’esilio” dell’indipendentista catalano",
        "link": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss",
        "quando": 1797075203.0
+      },
+      {
+       "nome": "Rai News",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+       "titolo": "Il leader separatista catalano Puigdemont è tornato in Spagna dopo nove anni",
+       "link": "https://www.rainews.it/articoli/2026/12/il-leader-separatista-catalano-puigdemont-e-tornato-in-spagna-dopo-nove-anni-13b48260-19be-4620-b3ed-1964a83dbc4c.html",
+       "quando": 1797075720.0
       }
      ],
-     "titolo": "Spagna, Carles Puigdemont torna a Barcellona dopo nove anni",
-     "riassunto": "Il leader indipendentista catalano, fuggito in Belgio nel 2017 dopo il tentativo di secessione, è atterrato con un volo da Bruxelles grazie all'amnistia concessa dalla Corte Suprema spagnola a fine novembre. \"Torno con le mie convinzioni intatte\", ha dichiarato.",
+     "titolo": "Carles Puigdemont è tornato a Barcellona dopo nove anni",
+     "riassunto": "Il leader indipendentista catalano ha ricevuto l'amnistia dalla Corte Suprema spagnola a fine novembre per il referendum del 2017.",
      "titolo_di": null,
      "tema": "esteri",
      "art": "esteri"
@@ -1361,8 +1339,8 @@
        "quando": 1797059880.0
       }
      ],
-     "titolo": "Il Congresso Usa approva la legge di finanziamento per evitare lo shutdown",
-     "riassunto": "Dopo il via libera della Camera (344 voti a 74), il Senato ha approvato il testo con 82 voti a favore e 14 contrari. Il provvedimento passa ora al presidente Donald Trump, che ha già espresso il suo sostegno, per la firma definitiva.",
+     "titolo": "Il Congresso Usa approva i finanziamenti per evitare lo shutdown",
+     "riassunto": "Dopo il via libera della Camera (344 a 74), il Senato ha approvato il testo con 82 voti a favore e 14 contrari grazie a un sostegno bipartisan. Il provvedimento passa ora al presidente Donald Trump, che ha già espresso il suo sostegno, per la firma definitiva.",
      "titolo_di": null,
      "tema": "esteri",
      "art": "usa"
@@ -1418,56 +1396,6 @@
      "art": "diritti"
     },
     {
-     "id": "4e4c9238c60b",
-     "sez": "es",
-     "n": 4,
-     "prima": 1796995482.0,
-     "ultima": 1797005640.0,
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
-       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
-       "quando": 1796995482.0
-      },
-      {
-       "nome": "Open",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Autobomba nel centro di Kiev, ucciso il generale ucraino Serhiy Sirchenko e altri due ufficiali. Almeno 20 morti in un raid su Zaporizhzhia",
-       "link": "https://www.open.online/2026/12/11/ucraina-autobomba-kiev-ucciso-generale-serhiy-sirchenko-morti-ufficiali/",
-       "quando": 1796999262.0
-      },
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Ucraina, raid su un minibus a Zaporizhzhia: almeno 20 morti",
-       "link": "https://www.tgcom24.mediaset.it/2026/video/ucraina-raid-su-un-minibus-a-zaporizhzhia-almeno-20-morti_120014336-02k.shtml",
-       "quando": 1797000480.0
-      },
-      {
-       "nome": "Adnkronos",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Ucraina, minibus distrutto da un attacco russo a Zaporizhzhia: 5 vittime - Video",
-       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW5tSml1RkRZTGoxMWRpWWs4MVYzbnlWcEIxX3lPeUNOYlhsck1fbFFGNmlPYWRmb1NRMUpVczROX3hKVzRHVFNoV3JaelFaYnJZZ0FTVUVCV0JjdmpIenFQSy1qZU83TEZ2MFhkNkdra2F0T0FQTEN6ZERhMFQxRVNib19mWmtRVzN4Ump0Q1V3Rzhoek9ESkQyR3V5Y0NoeF9Ib0VvV1FoTzkzM2Jhc3hEQzRSd2g1QTBKTA?oc=5",
-       "quando": 1797005640.0
-      }
-     ],
-     "titolo": "Raid russi su Zaporizhzhia e Dnipro, autobomba a Kiev uccide generale ucraino",
-     "riassunto": "Una serie di attacchi russi ha colpito varie città ucraine, inclusi un raid su un minibus a Zaporizhzhia con decine di vittime e un'autobomba a Kiev che ha ucciso il generale Sirchenko. Le fonti locali segnalano bilanci contrastanti sul numero dei morti a Zaporizhzhia.",
-     "titolo_di": null,
-     "tema": "ucraina",
-     "art": "ucraina"
-    },
-    {
      "id": "4ba3132a731e",
      "sez": "es",
      "n": 3,
@@ -1502,19 +1430,11 @@
        "quando": 1797073672.0
       }
      ],
-     "titolo": "Il premier di Gibilterra Fabian Picardo si dimette imitando Love Actually",
-     "riassunto": "Nel video intitolato \"Bye Actually\", diffuso sui social per sostenere un'iniziativa benefica, il primo ministro balla nei corridoi del palazzo del governo addobbati per Natale sulle note delle Pointer Sisters, ricreando la celebre scena di Hugh Grant.",
+     "titolo": "Il premier di Gibilterra si dimette ricreando il ballo di Love Actually",
+     "riassunto": "Fabian Picardo ha salutato la fine del suo incarico con il video benefico 'Bye Actually', imitando la celebre scena di Hugh Grant nel palazzo del governo.",
      "titolo_di": null,
      "tema": "esteri",
-     "art": "esteri",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fabian_Picardo_-_2017.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "InfoGibraltar",
-      "licenza": "CC BY 2.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Fabian_Picardo_-_2017.jpg",
-      "ritratto": true
-     }
+     "art": "esteri"
     },
     {
      "id": "24e67dcd7dd3",
@@ -1583,59 +1503,11 @@
        "quando": 1797071901.0
       }
      ],
-     "titolo": "Medio Oriente, le analisi sugli equilibri regionali e sul governo Eisenkot",
-     "riassunto": "Secondo Internazionale, il nuovo premier israeliano Eisenkot potrebbe adottare una linea più prudente verso Iran, Territori palestinesi, Siria e Libano. Per l'analisi di Dentice su Formiche, l'area entra nel 2027 mutata dal 7 ottobre 2023 ma non più stabile.",
+     "titolo": "Analisi sui nuovi equilibri in Medio Oriente tra Israele e Iran",
+     "riassunto": "Secondo Internazionale il premier israeliano Eisenkot potrebbe seguire una linea più prudente, mentre Formiche sottolinea che il confronto diretto con l'Iran non garantisce stabilità.",
      "titolo_di": null,
-     "tema": "israele",
-     "art": "medio_oriente",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-      "licenza": "CC BY-SA 3.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "fc7c8e7daf81",
-     "sez": "es",
-     "n": 2,
-     "prima": 1797067800.0,
-     "ultima": 1797069133.0,
-     "fonti": [
-      {
-       "nome": "Adnkronos",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Riforma Ets, niente accordo in Europa: decisiva la posizione dell'Italia",
-       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHRPbGwwTktxaTUxSGtqNEkwalZ6ZWRCRVc4clJxbzV5WUp0Z1BreWxSdVM4MG5CRXpWLWJsV2Z4bnVnRXVSZGRldjVLUEtiV0hIR1M2RnBobU12SWxUMnRZNWpISVQzamk5UFBFZXQzeExxTVJETlliaW5lUHpCRzF6UW1ISG82dzF2ajAtTkgyY2RVSVE?oc=5",
-       "quando": 1797067800.0
-      },
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Ambiente, il ministro Pichetto Fratin ferma il dossier della riforma Ets: \"Decisivo lavoro dell'Italia\"",
-       "link": "https://www.tgcom24.mediaset.it/politica/italia-blocco-riforma-ets-clima-negoziato-ue_120032941-202602k.shtml",
-       "quando": 1797069133.0
-      }
-     ],
-     "titolo": "Riforma Ets, niente accordo in Ue; Pichetto Fratin rivendica il ruolo italiano",
-     "riassunto": "Il dossier sulla riforma Ets si è fermato in sede europea. Il ministro dell'Ambiente ha definito decisivo il lavoro dell'Italia, affermando che il percorso richiede maggior tempo.",
-     "titolo_di": null,
-     "tema": "europa",
-     "art": "europa",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Gilberto_Pichetto_Fratin.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "Ministero della Transizione ecologica",
-      "licenza": "CC BY 4.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Gilberto_Pichetto_Fratin.jpg",
-      "ritratto": true
-     }
+     "tema": "esteri",
+     "art": "medio_oriente"
     },
     {
      "id": "00bf11c6c390",
@@ -1663,11 +1535,11 @@
        "quando": 1797066574.0
       }
      ],
-     "titolo": "Raid a Khan Younis su tende di sfollati: uccisa donna incinta, salvo il bimbo",
-     "riassunto": "Secondo fonti mediche e media, nell'attacco a Gaza è morto anche il marito della donna. I medici sono riusciti a far nascere il bambino con un parto d'urgenza e lo hanno trasferito in terapia intensiva in un'incubatrice al Nasser Medical Complex.",
+     "titolo": "Raid israeliano sugli sfollati a Gaza, uccisa donna incinta ma salvo il bimbo",
+     "riassunto": "Secondo fonti mediche riprese dai media, nell'attacco a Khan Younis è morto anche il marito, mentre i dottori hanno fatto nascere il piccolo ora in incubatrice al Nasser Medical Complex.",
      "titolo_di": null,
      "tema": "israele",
-     "art": "medio_oriente"
+     "art": "guerra_orizzonte"
     },
     {
      "id": "68ca0a5d2258",
@@ -1699,7 +1571,7 @@
      "riassunto": "Colpityi stabilimenti in varie regioni",
      "titolo_di": "ANSA",
      "tema": "ucraina",
-     "art": "energia"
+     "art": "guerra_orizzonte"
     },
     {
      "id": "2622699b5c48",
@@ -1727,8 +1599,8 @@
        "quando": 1797047147.0
       }
      ],
-     "titolo": "Oslo, fiaccolata di centinaia di persone per la Nobel per la Pace Navi Pillay",
-     "riassunto": "La tradizionale marcia si è svolta giovedì 10 dicembre 2026 in onore della giurista sudafricana, poche ore dopo il suo appello a difendere giustizia internazionale e diritti umani.",
+     "titolo": "Oslo, fiaccolata per il Nobel per la Pace Navi Pillay",
+     "riassunto": "Giovedì 10 dicembre 2026 centinaia di persone hanno sfilato nella capitale norvegese per la tradizionale fiaccolata in onore della giurista sudafricana, poche ore dopo il suo appello a difendere la giustizia internazionale e i diritti umani.",
      "titolo_di": null,
      "tema": "esteri",
      "art": "diritti",

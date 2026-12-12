@@ -652,7 +652,8 @@
      "Euronews": "",
      "Il Tempo": "",
      "Tgcom24": "",
-     "Sky TG24": ""
+     "Sky TG24": "",
+     "Rai News": ""
     }
    },
    "00bf11c6c390": {
@@ -801,7 +802,10 @@
      "la Repubblica": "",
      "ANSA": "",
      "Domani": "",
-     "Sky TG24": ""
+     "Sky TG24": "",
+     "Euronews": "",
+     "Open": "",
+     "il manifesto": ""
     }
    },
    "564707c226c4": {
@@ -899,6 +903,32 @@
     "f": {
      "Il Post": "",
      "Sky TG24": ""
+    }
+   },
+   "ac49d1ed330b": {
+    "t": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
+    "sez": "es",
+    "f": {
+     "Adnkronos": "",
+     "AGI": "",
+     "Secolo d'Italia": "",
+     "Domani": "",
+     "Fanpage": "",
+     "Tgcom24": "",
+     "La Stampa": "",
+     "la Repubblica": "",
+     "Sky TG24": "",
+     "Open": ""
+    }
+   },
+   "099a9cbae012": {
+    "t": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
+    "sez": "it",
+    "f": {
+     "Fanpage": "m",
+     "La Stampa": "m",
+     "HuffPost Italia": "m",
+     "La Verità": "m"
     }
    }
   }
