@@ -476,7 +476,8 @@
      "Tgcom24": "o",
      "la Repubblica": "o",
      "Adnkronos": "",
-     "Secolo d'Italia": "o"
+     "Secolo d'Italia": "o",
+     "Libero": "o"
     }
    },
    "42a09c67e278": {
@@ -532,7 +533,8 @@
     "f": {
      "ANSA": "",
      "Rai News": "",
-     "la Repubblica": ""
+     "la Repubblica": "",
+     "Tgcom24": ""
     }
    },
    "2026dcd5b943": {
@@ -541,7 +543,8 @@
     "f": {
      "Adnkronos": "m",
      "ANSA": "m",
-     "La Stampa": "m"
+     "La Stampa": "m",
+     "HuffPost Italia": "m"
     }
    },
    "68ca0a5d2258": {
@@ -585,6 +588,136 @@
     "f": {
      "La Stampa": "",
      "Secolo d'Italia": ""
+    }
+   },
+   "62e654493ba4": {
+    "t": "Ucraina, Trump annuncia: \"Putin ha accettato una tregua per le festività\"",
+    "sez": "es",
+    "f": {
+     "Euronews": "",
+     "il Giornale": "",
+     "Libero": "",
+     "HuffPost Italia": "",
+     "AGI": "",
+     "Secolo d'Italia": "",
+     "Fanpage": "",
+     "Tgcom24": "",
+     "La Stampa": "",
+     "il manifesto": "",
+     "la Repubblica": "",
+     "Open": "",
+     "ANSA": ""
+    }
+   },
+   "11e65ac37fc2": {
+    "t": "Meloni boccia il bilancio europeo e gli aiuti a Kiev",
+    "sez": "it",
+    "f": {
+     "il manifesto": "m",
+     "Fanpage": "mo",
+     "Domani": "m",
+     "Sky TG24": "mo"
+    }
+   },
+   "3d80c33ffa30": {
+    "t": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
+    "sez": "es",
+    "f": {
+     "Domani": "",
+     "Internazionale": "",
+     "HuffPost Italia": "",
+     "la Repubblica": ""
+    }
+   },
+   "178271a42adc": {
+    "t": "Antimafia, Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione. FdI: “Smentita ogni…",
+    "sez": "it",
+    "f": {
+     "Secolo d'Italia": "mo",
+     "Libero": "mo",
+     "Il Tempo": "m"
+    }
+   },
+   "84fa5d3148b9": {
+    "t": "Carles Puigdemont è tornato in Spagna",
+    "sez": "es",
+    "f": {
+     "Il Post": "",
+     "la Repubblica": ""
+    }
+   },
+   "00bf11c6c390": {
+    "t": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
+    "sez": "es",
+    "f": {
+     "ANSA": "",
+     "la Repubblica": ""
+    }
+   },
+   "a5159cc1e30a": {
+    "t": "La storia secondo Tajani: \"Il nazismo è stato un fenomeno di sinistra. AfD ha una vocazione di sinistra\"",
+    "sez": "it",
+    "f": {
+     "HuffPost Italia": "m",
+     "Fanpage": "m"
+    }
+   },
+   "353d7c155509": {
+    "t": "Iacchetti lancia Albanese e Gratteri per il Quirinale: “Sono gli unici due papabili”",
+    "sez": "it",
+    "f": {
+     "il Giornale": "",
+     "Libero": ""
+    }
+   },
+   "a8430d4ede36": {
+    "t": "La pazza storia di MrBeast al Colosseo",
+    "sez": "it",
+    "f": {
+     "HuffPost Italia": "",
+     "Open": ""
+    }
+   },
+   "6754f1992829": {
+    "t": "Superbollo per i Suv, arriva l’esenzione: la soglia sale a 200 kW. Risparmi fino a 300 euro",
+    "sez": "it",
+    "f": {
+     "il Giornale": "",
+     "La Stampa": "",
+     "Fanpage": ""
+    }
+   },
+   "fb6c100bff43": {
+    "t": "Dal Donbass a Kaliningrad, così Putin sta cambiando il racconto della guerra: “Pericolo nucleare per l’Europa”",
+    "sez": "es",
+    "f": {
+     "Fanpage": "",
+     "Il Post": "",
+     "la Repubblica": ""
+    }
+   },
+   "3c4c2932dcfb": {
+    "t": "Francia, addio al sesso come dovere coniugale: passa la proposta di legge",
+    "sez": "es",
+    "f": {
+     "il Giornale": "",
+     "Open": ""
+    }
+   },
+   "09c4b9bc0f6e": {
+    "t": "Ucraina, minibus distrutto da un attacco russo a Zaporizhzhia: 5 vittime - Video",
+    "sez": "es",
+    "f": {
+     "Il Post": "",
+     "Adnkronos": ""
+    }
+   },
+   "8e6ddca84f74": {
+    "t": "Marcello Spagnulo: \"Su Avio l'interesse non è solo finlandese. Il trasferimento di tecnologia è un limite da…",
+    "sez": "it",
+    "f": {
+     "HuffPost Italia": "",
+     "Il Post": ""
     }
    }
   }

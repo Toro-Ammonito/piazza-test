@@ -1,5 +1,5 @@
 {
- "aggiornato": 1797056374.0730746,
+ "aggiornato": 1797069048.8653905,
  "giorni": [
   {
    "data": "2026-12-12",
@@ -71,6 +71,64 @@
      "titolo_di": null,
      "tema": "parlamento",
      "art": "governo",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "Governo Italiano",
+      "licenza": "CC BY 3.0 it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+      "ritratto": true
+     }
+    },
+    {
+     "id": "11e65ac37fc2",
+     "sez": "it",
+     "n": 4,
+     "prima": 1796943849.0,
+     "ultima": 1797069048.8653905,
+     "fonti": [
+      {
+       "nome": "il manifesto",
+       "orientamento": "sx",
+       "base": "Stima interna",
+       "proprieta": "Cooperativa dei giornalisti",
+       "titolo": "Meloni boccia il bilancio europeo e gli aiuti a Kiev",
+       "link": "https://ilmanifesto.it/meloni-boccia-il-bilancio-europeo-e-gli-aiuti-a-kiev",
+       "quando": 1796943849.0
+      },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
+       "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+       "quando": 1796972477.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Il bilancio Ue inquieta Meloni. Per l’Italia 35 miliardi a rischio",
+       "link": "https://www.editorialedomani.it/economia/il-bilancio-ue-inquieta-meloni-per-litalia-35-miliardi-a-rischio-ll9r90v1",
+       "quando": 1797017091.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
+       "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
+       "quando": 1797069048.8653905
+      }
+     ],
+     "titolo": "Meloni alle Camere boccia la proposta di bilancio Ue prima del Consiglio europeo",
+     "riassunto": "Nelle comunicazioni in Parlamento prima del Consiglio europeo, Giorgia Meloni definisce irricevibile la proposta di bilancio pluriennale dell'Ue. Secondo alcune testate l'Italia rischierebbe fino a 20 miliardi in sette anni, mentre in Aula scoppia la bagarre con il Movimento 5 Stelle.",
+     "titolo_di": null,
+     "tema": "europa",
+     "art": "europa",
      "media": {
       "tipo": "foto",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -247,51 +305,100 @@
      "art": "fisco"
     },
     {
-     "id": "443f0d7c5488",
+     "id": "178271a42adc",
      "sez": "it",
      "n": 3,
-     "prima": 1796930505.0,
-     "ultima": 1797056374.0730746,
+     "prima": 1797005588.0,
+     "ultima": 1797068642.0,
      "fonti": [
       {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-       "quando": 1796930505.0
+       "nome": "Secolo d'Italia",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Fondazione Alleanza Nazionale",
+       "titolo": "Antimafia, Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione. FdI: “Smentita ogni insinuazione del M5S”",
+       "link": "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
+       "quando": 1797005588.0
       },
       {
-       "nome": "Fanpage",
-       "orientamento": "csx",
+       "nome": "Libero",
+       "orientamento": "dx",
        "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
-       "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
-       "quando": 1796972477.0
+       "proprieta": "Antonio Angelucci",
+       "titolo": "Chiara Colosimo diffamata: l’ex deputato Pd Bolognesi deve pagare 40mila euro",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw?oc=5",
+       "quando": 1797018018.0
       },
       {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle",
-       "link": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
-       "quando": 1797056374.0730746
+       "nome": "Il Tempo",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci",
+       "titolo": "Roma, Bolognesi offese Colosimo: ora la dovrà risarcire con 40mila euro",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlfb3JKX3ZiaVZFV1hZVmpKeUNEaXc1VHZtdnI4d2lSSTRDVkJHb1RxelB3bl9ZelB5VjcwZV9MbVItWEJKN1dySl9qckllZGlVczc1VGQ4ZEJmTXhaLVZTd2lBTHJFaGk4YUlOanJVVkNMeWNsVmdVcE5ZYVZuWFZYaWVnZHNxZE1wQUt4WjFNczF0ZVdPUjk5Qkl2ZUlNQzRuWjJrcC10eVE?oc=5",
+       "quando": 1797068642.0
       }
      ],
-     "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
-     "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
+     "titolo": "Il tribunale condanna l'ex deputato Bolognesi a risarcire Colosimo con 40mila euro",
+     "riassunto": "Il Tribunale civile di Roma ha condannato l'ex parlamentare Pd Paolo Bolognesi per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Secondo Fratelli d'Italia, la sentenza da 40mila euro smentisce le accuse mosse dal M5S contro Colosimo.",
      "titolo_di": null,
-     "tema": "parlamento",
-     "art": "parlamento",
+     "tema": "giustizia",
+     "art": "giustizia",
      "media": {
       "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "Governo Italiano",
-      "licenza": "CC BY 3.0 it",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "autore": "Chiara Colosimo",
+      "licenza": "CC BY 4.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
+      "ritratto": true
+     }
+    },
+    {
+     "id": "2026dcd5b943",
+     "sez": "it",
+     "n": 3,
+     "prima": 1797022238.0,
+     "ultima": 1797061500.0,
+     "fonti": [
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
+       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
+       "quando": 1797022238.0
+      },
+      {
+       "nome": "La Stampa",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo SAE (Alberto Leonardis)",
+       "titolo": "Tajani vede Marina Berlusconi. Cambia il simbolo, intesa coi Radicali",
+       "link": "https://www.lastampa.it/politica/2026/12/12/news/forza_italia_tajani_marina_berlusconi_simbolo_radicali-15825673/",
+       "quando": 1797044400.0
+      },
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Tajani vede Marina Berlusconi e annuncia l'accordo con il partito di Pannella",
+       "link": "https://www.huffingtonpost.it/politica/2026/12/12/news/tajani_vede_marina_berlusconi_e_annuncia_laccordo_con_i_radicali-23681526/",
+       "quando": 1797061500.0
+      }
+     ],
+     "titolo": "Tajani incontra Marina Berlusconi a Roma, alleanza tra Forza Italia e Radicali",
+     "riassunto": "Il leader di Forza Italia Antonio Tajani ha incontrato Marina Berlusconi a Roma, definendo il colloquio costruttivo secondo Adnkronos. ANSA e La Stampa riferiscono di un'intesa tra FI e Partito radicale, mentre oggi si tiene il Consiglio nazionale azzurro.",
+     "titolo_di": null,
+     "tema": "partiti",
+     "art": "partiti",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Minister_Antonio_Tajani_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "U.S. Department of State",
+      "licenza": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Minister_Antonio_Tajani_2025.jpg",
       "ritratto": true
      }
     },
@@ -337,42 +444,65 @@
      "art": "ucraina"
     },
     {
-     "id": "2026dcd5b943",
+     "id": "f0ceb1d3d930",
      "sez": "it",
-     "n": 3,
-     "prima": 1797015377.0,
-     "ultima": 1797044400.0,
+     "n": 2,
+     "prima": 1797044130.0,
+     "ultima": 1797069048.8653905,
      "fonti": [
       {
-       "nome": "Adnkronos",
+       "nome": "Il Tempo",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci",
+       "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+       "quando": 1797044131.0
+      },
+      {
+       "nome": "Sky TG24",
        "orientamento": "c",
        "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Forza Italia, incontro tra Marina Berlusconi e Antonio Tajani a Roma: \"Colloquio costruttivo\"",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYzZaX056V2pnRUprd1NRUEVkUnRQcmp0bDdBdlpUeWs0ZW5uaWJnYm5SOTJvUl9ERVdNY3o5aUhqcmFxS3NHNjBZRGxhLVFKRTk2M2ZIT2hhdGZVWU9jRTFEUDFRbU9lTWpPbERCMGFCb3pJZnY3c2dRbzBhSWV1SFFRdUNWb2NHRFhMaTEzT0tqYTdrMVBVUzZ3MWpZeUhOVXZrbXlkVFZDMzNXTl9COW9kbTVvbk0?oc=5",
-       "quando": 1797015377.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Tajani vede Marina Berlusconi, alleanza fra FI e Partito radicale",
-       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/incontro-tra-marina-berlusconi-e-tajani-ribadita-limportanza-dellunita-di-fi_b5505967-5f97-40ee-ac84-99be1d96a620.html",
-       "quando": 1797022238.0
-      },
-      {
-       "nome": "La Stampa",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Tajani vede Marina Berlusconi. Cambia il simbolo, intesa coi Radicali",
-       "link": "https://www.lastampa.it/politica/2026/12/12/news/forza_italia_tajani_marina_berlusconi_simbolo_radicali-15825673/",
-       "quando": 1797044400.0
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
+       "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
+       "quando": 1797069048.8653905
       }
      ],
-     "titolo": "Tajani incontra Marina Berlusconi a Roma, alleanza tra Forza Italia e Radicali",
-     "riassunto": "Il leader di Forza Italia Antonio Tajani ha incontrato Marina Berlusconi a Roma, definendo il colloquio costruttivo secondo Adnkronos. ANSA e La Stampa riferiscono di un'intesa tra FI e Partito radicale, mentre oggi si tiene il Consiglio nazionale azzurro.",
+     "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
+     "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "diplomazia"
+    },
+    {
+     "id": "a5159cc1e30a",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797058140.0,
+     "ultima": 1797063729.0,
+     "fonti": [
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "La storia secondo Tajani: \"Il nazismo è stato un fenomeno di sinistra. AfD ha una vocazione di sinistra\"",
+       "link": "https://www.huffingtonpost.it/politica/2026/12/12/news/la_storia_secondo_tajani_il_nazismo_e_stato_un_fenomeno_di_sinistra_afd_ha_una_vocazione_di_sinistra-23681273/",
+       "quando": 1797058140.0
+      },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "L’ultima uscita di Tajani: “Il nazismo è stato un fenomeno di sinistra”",
+       "link": "https://www.fanpage.it/politica/tajani-dice-che-il-nazismo-e-stato-di-sinistra-afd-prende-i-voti-dei-nostalgici-della-germania-est/",
+       "quando": 1797063729.0
+      }
+     ],
+     "titolo": "Tajani definisce il nazismo e AfD fenomeni di sinistra per aver negato Dio",
+     "riassunto": "Il ministro degli Esteri Antonio Tajani sostiene che il nazionalsocialismo nella storia sia stato un fenomeno di sinistra e attribuisce la stessa collocazione a Alternative fur Deutschland. Secondo il vicepremier, tale natura deriverebbe dalla negazione dell'esistenza di Dio.",
      "titolo_di": null,
      "tema": "partiti",
      "art": "partiti",
@@ -386,53 +516,68 @@
      }
     },
     {
-     "id": "d2930b1b592b",
+     "id": "353d7c155509",
      "sez": "it",
-     "n": 3,
-     "prima": 1796996252.0,
-     "ultima": 1797018018.0,
+     "n": 2,
+     "prima": 1797015725.0,
+     "ultima": 1797061293.0,
      "fonti": [
       {
        "nome": "il Giornale",
        "orientamento": "cdx",
        "base": "Ente esterno",
        "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-       "titolo": "“Colosimo come Messina Denaro”, risarcita la presidente dell’Antimafia",
-       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHFUdER3MVlWV2dIQWo3LTl4WGRJMUp1XzVWVGlSM3pIU25EUXhITTk4VVdTVEZJZUgtbzFiTGM5QnRERlB2WFNxaWd6UFBfaDBtcmhnV1E4VGNkZkZraDhKaF9OVFBIb0JDYnVONW9JaVBVVHV4eC1hS2RuSURCSkZBeWstUkdKbU9pX0FpVVhxbURzM05Fb2hNRU5rYkFfZF9MUzZuWmFCa2J0V2VDdVRpdHpJZzJxV1E?oc=5",
-       "quando": 1796996252.0
-      },
-      {
-       "nome": "Secolo d'Italia",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Fondazione Alleanza Nazionale",
-       "titolo": "Antimafia, Bolognesi condannato a risarcire Colosimo con 40mila euro per diffamazione. FdI: “Smentita ogni insinuazione del M5S”",
-       "link": "https://www.secoloditalia.it/2026/12/antimafia-bolognesi-condannato-a-risarcire-colosimo-con-40mila-euro-per-diffamazione-fdi-smentita-ogni-insinuazione-del-m5s/",
-       "quando": 1797005588.0
+       "titolo": "Iacchetti lancia Albanese e Gratteri per il Quirinale: “Sono gli unici due papabili”",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdGNXUGtQUTBid016YmUwdXNoVDRTVDFySGllR1pzSHNxZnVPc0N5ZEN3Q3JMWXdSLXNiVUhxRzNxUkxNVTU5RTdkb1cwZTF5RW1nTndyLWc5M2dSTW03RVhLb1duQjRPRGo3cHdHQ2drNV9DVEhDR25wdGVua3g4SmhDejNrX3ZhaS1OTUgwUy1lQVN2cnF1OExVS0tjMEF2dEZGc2lGT051NlIyM2xqNkpVeGhvbW5NOFR3U3JPMVc?oc=5",
+       "quando": 1797015725.0
       },
       {
        "nome": "Libero",
        "orientamento": "dx",
        "base": "Stima interna",
        "proprieta": "Antonio Angelucci",
-       "titolo": "Chiara Colosimo diffamata: l’ex deputato Pd Bolognesi deve pagare 40mila euro",
-       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTExHZ09fS1Y0X0xqcDlnTHpPbGhnczZfdVpmaUY5T1V3QWZ5THVMemVCWGk1NmdJZXNLR3FVclZRWTBDQnVhWVlDaEVieHBkTjNsc2hUUVM4WmVNMVhIR2kwcmFwcmFaM3JZMXBfLTJkS192Uk1KS2hqN3k2ZE5aYjYxZzA0TEVFbDBsUWU0SEppemRZQ3FEQ1N2RkRqbk81SWRjNTdqOWhXZU1hWnhfcnlPYXFfeXpoU2pyeHhVSGw?oc=5",
-       "quando": 1797018018.0
+       "titolo": "I due nomi sconcertanti di Iacchetti per il Quirinale",
+       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3BfSnFVQkZzSkZPbGhOV0xUM3Vfd2ZWaTdQQVFZRmtnWDk0X3VlUVpLb1NUMUhjTXc3Q3lKZXJEc2RLNmpTRHA0Si1mNVFma2JaZklUdXpPd08xTlgtdS1kcm5ZekVmUTJlcWxlQ205aGJpVlNnZ3hlVFZibDQ4SFZQN3BCRTNEekdhRGIxcmdXUFNtRDlqaFpfV2ZiNzhab1FEbg?oc=5",
+       "quando": 1797061293.0
       }
      ],
-     "titolo": "Il tribunale condanna l'ex deputato Bolognesi a risarcire Colosimo con 40mila euro",
-     "riassunto": "Il Tribunale civile di Roma ha condannato l'ex parlamentare Pd Paolo Bolognesi per diffamazione nei confronti della presidente dell'Antimafia Chiara Colosimo. Secondo Fratelli d'Italia, la sentenza da 40mila euro smentisce le accuse mosse dal M5S contro Colosimo.",
+     "titolo": "Iacchetti propone Francesca Albanese e Nicola Gratteri per il Quirinale",
+     "riassunto": "Enzo Iacchetti indica la relatrice Onu Francesca Albanese e il procuratore Nicola Gratteri come gli unici due nomi adatti alla presidenza della Repubblica. Le sue parole sui possibili candidati al Quirinale suscitano le critiche della stampa di centrodestra.",
      "titolo_di": null,
-     "tema": "giustizia",
-     "art": "giustizia",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chiara_Colosimo.jpg/960px-Chiara_Colosimo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "Chiara Colosimo",
-      "licenza": "CC BY 4.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Colosimo.jpg",
-      "ritratto": true
-     }
+     "tema": "altro",
+     "art": "parlamento"
+    },
+    {
+     "id": "a8430d4ede36",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797010920.0,
+     "ultima": 1797060685.0,
+     "fonti": [
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "La pazza storia di MrBeast al Colosseo",
+       "link": "https://www.huffingtonpost.it/politica/2026/12/11/news/mrbeast_al_colosseo_comune_alloscuro_fonti_del_parco_ce_stato_un_coordinamento-23672595/",
+       "quando": 1797010980.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Alessandro Giuli affitta il Colosseo a MrBeast per 2 milioni di euro. L’attacco del collega Mazzi: «Doveva pagarne 50»",
+       "link": "https://www.open.online/2026/12/12/colosseo-alessandro-giuli-mrbeast/",
+       "quando": 1797060685.0
+      }
+     ],
+     "titolo": "Giuli concede il Colosseo a MrBeast per due milioni e scoppia la polemica",
+     "riassunto": "Il ministero della Cultura autorizza le riprese notturne dello youtuber MrBeast al Colosseo, per due milioni di euro secondo Open. La decisione provoca le critiche di Roma Capitale e di Mazzi, che giudica la cifra troppo bassa, mentre fonti del Parco respingono le accuse.",
+     "titolo_di": null,
+     "tema": "altro",
+     "art": "governo"
     },
     {
      "id": "589fe5e2990b",
@@ -473,38 +618,6 @@
       "pagina": "https://commons.wikimedia.org/wiki/File:Montecitorio_-_panoramio.jpg",
       "ritratto": false
      }
-    },
-    {
-     "id": "f0ceb1d3d930",
-     "sez": "it",
-     "n": 2,
-     "prima": 1797044130.0,
-     "ultima": 1797056374.0730746,
-     "fonti": [
-      {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-       "quando": 1797044131.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
-       "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-       "quando": 1797056374.0730746
-      }
-     ],
-     "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
-     "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
-     "titolo_di": null,
-     "tema": "esteri",
-     "art": "diplomazia"
     },
     {
      "id": "c566ac5950f3",
@@ -579,12 +692,21 @@
      }
     },
     {
-     "id": "514aa946a1b6",
+     "id": "62e654493ba4",
      "sez": "es",
-     "n": 16,
-     "prima": 1796985300.0,
-     "ultima": 1797033600.0,
+     "n": 13,
+     "prima": 1796995482.0,
+     "ultima": 1797066582.0,
      "fonti": [
+      {
+       "nome": "Euronews",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Euronews SA (Alpac Capital)",
+       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
+       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
+       "quando": 1796995482.0
+      },
       {
        "nome": "il Giornale",
        "orientamento": "cdx",
@@ -604,15 +726,6 @@
        "quando": 1797005095.0
       },
       {
-       "nome": "Formiche",
-       "orientamento": "cdx",
-       "base": "Stima interna",
-       "proprieta": "",
-       "titolo": "Il colpo più alto dal 2014. Un’autobomba uccide un generale ucraino a Kyiv",
-       "link": "https://formiche.net/2026/12/il-colpo-piu-alto-dal-2014-unautobomba-uccide-un-generale-ucraino-a-kyiv/",
-       "quando": 1797006429.0
-      },
-      {
        "nome": "HuffPost Italia",
        "orientamento": "csx",
        "base": "Stima interna",
@@ -620,42 +733,6 @@
        "titolo": "Ucraina, almeno 25 morti per i raid russi su Zaporizhzhia e Kiev. Trump: \"Putin accetta tregua per le feste\"",
        "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/ucraina_almeno_25_morti_per_i_raid_russi_su_zaporizhzhia_e_kiev-23672916/",
        "quando": 1797006840.0
-      },
-      {
-       "nome": "Adnkronos",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Kiev, autobomba uccide l’ufficiale più alto in grado da 10 anni: è terrorismo?",
-       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0dhVFB0RGZpb042d1htSkpwTDFCOC1hMWwxSEJPYkFoNjU2TXpybV9fQXJGcDFOTnZaTDFja1U2SjhxQ2VlR0dkY1htdmZaRlFzNkNFQXFxN3lBQ201amp1ZXZSVjFXT1p4cXpqcU1Mc25jY1dtR0Y1cDFXdERHQV9URWJ6ZDZObThTRzk3MXJ1TGpmTnRoTF9CRnpzbzUtUjVJbDVSMkc1cGFORnpWTzFyRQ?oc=5",
-       "quando": 1797007399.0
-      },
-      {
-       "nome": "L'Identità",
-       "orientamento": "cdx",
-       "base": "Da verificare",
-       "proprieta": "",
-       "titolo": "Ucraina, Trump annuncia la tregua di Capodanno",
-       "link": "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
-       "quando": 1797012297.0
-      },
-      {
-       "nome": "Il Fatto Quotidiano",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Società Editoriale Il Fatto, quotata in Borsa (soci principali i fondatori)",
-       "titolo": "Ucraina, telefonata Trump-Putin: ok a quattro giorni di tregua per le festività e scambio di oltre 3mila prigionieri",
-       "link": "https://www.ilfattoquotidiano.it/2026/12/11/tregua-ucraina-russia-trump-putin-prigionieri-notizie/8600233/",
-       "quando": 1797013423.0
-      },
-      {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Ucraina, Trump chiama Putin: tregua per le feste e prigionieri liberati. Il punto",
-       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1FDTm1tZVJzaWZ4ODlMZWRqdk9TVGhkaE9GdU9GUmRPWnViZlNwTkVpal9nQXBvYVgyektqQUROcnhTR0RuMy1PLTFlbUVya1BtMFo4bzVqQjlfSFQ4Z05OeW95bmM5dTRYc1V6TnVVRE44V0dlTjNZRHpPdHo1aW9RWU1lRm0zS2ZlRGhsUW9KRGVIMnlMUHJnNHJnb3M2UUIzcmhkQlJoNHZfTTJQeEQtWVU?oc=5",
-       "quando": 1797014079.0
       },
       {
        "nome": "AGI",
@@ -674,15 +751,6 @@
        "titolo": "Ucraina-Russia, tregua per il Natale ortodosso? Trump: “Ho parlato con Putin”. Poi chiama Zelensky",
        "link": "https://www.secoloditalia.it/2026/12/ucraina-russia-tregua-per-il-natale-ortodosso-trump-ho-parlato-con-putin-poi-chiama-zelensky/",
        "quando": 1797017896.0
-      },
-      {
-       "nome": "Open",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Trump chiama Putin: tregua per Natale e Capodanno. Zelensky accetta: «È l’occasione per fermare la guerra» – La diretta",
-       "link": "https://www.open.online/2026/12/11/guerra-russia-ucraina-trump-putin-11-dic-diretta/",
-       "quando": 1797019684.0
       },
       {
        "nome": "Fanpage",
@@ -707,7 +775,7 @@
        "orientamento": "csx",
        "base": "Ente esterno",
        "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno",
+       "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno. Segui la diretta",
        "link": "https://www.lastampa.it/esteri/2026/12/12/diretta/guerra_ucraina_russia_trump_putin_zelensky_tregua-15825699/",
        "quando": 1797029100.0
       },
@@ -728,6 +796,24 @@
        "titolo": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
        "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
        "quando": 1797033600.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Ucraina, dalla strage a Zaporizhzhia alla telefonata tra Putin e Trump (senza Zelensky): le mosse in vista della tregua di Natale",
+       "link": "https://www.open.online/2026/12/12/ucraina-trump-putin-tregua-aggiornamenti/",
+       "quando": 1797066339.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Kiev, almeno 20 morti nel raid sul minibus a Zaporizhzhia",
+       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/kiev-almeno-20-morti-nel-raid-sul-minibus-a-zaporizhzhia_8278f1f3-bc89-4a00-b1b8-ec0c3ed8dc1d.html",
+       "quando": 1797066582.0
       }
      ],
      "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
@@ -745,65 +831,70 @@
      }
     },
     {
-     "id": "843d90b7b107",
+     "id": "0d33e0fa759d",
      "sez": "es",
-     "n": 11,
-     "prima": 1796938500.0,
-     "ultima": 1797055200.0,
+     "n": 4,
+     "prima": 1797041855.0,
+     "ultima": 1797056890.0,
      "fonti": [
       {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
-       "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
-       "quando": 1796938856.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-       "quando": 1796940539.0
-      },
-      {
-       "nome": "Open",
+       "nome": "ANSA",
        "orientamento": "c",
        "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Israele, il nuovo governo di Eisenkot e il saluto dell’Iran a Netanyahu: «Ciao, macellaio di Gaza»",
-       "link": "https://www.open.online/2026/12/11/israele-nuovo-governo-eisenkot-iran-netanyahu/",
-       "quando": 1796968992.0
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+       "quando": 1797041855.0
       },
       {
-       "nome": "Euronews",
+       "nome": "Rai News",
        "orientamento": "c",
        "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Israele, Gadi Eisenkot giura alla Knesset: champagne e festa dopo anni di proteste",
-       "link": "https://it.euronews.com/video/2026/12/11/israele-gadi-eisenkot-giura-alla-knesset-champagne-e-festa-dopo-anni-di-proteste",
-       "quando": 1796972810.0
+       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
+       "titolo": "Usa, Congresso approva legge finanziamento ed evita shutdown",
+       "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
+       "quando": 1797045660.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+       "quando": 1797051741.0
       },
       {
        "nome": "Tgcom24",
        "orientamento": "cdx",
        "base": "Ente esterno",
        "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Eisenkot al Muro del Pianto: \"Un dovere portare unità tra il popolo\"",
-       "link": "https://www.tgcom24.mediaset.it/mondo/foto/eisenkot-al-muro-del-pianto-un-dovere-portare-unita-tra-il-popolo-_120001456-202602k.shtml",
-       "quando": 1796974654.0
-      },
+       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.tgcom24.mediaset.it/mondo/congresso-usa-approva-finanziamenti-contro-shutdown-governo_120030325-202602k.shtml",
+       "quando": 1797056890.0
+      }
+     ],
+     "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
+     "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "usa"
+    },
+    {
+     "id": "3d80c33ffa30",
+     "sez": "es",
+     "n": 4,
+     "prima": 1796972595.0,
+     "ultima": 1797033600.0,
+     "fonti": [
       {
-       "nome": "Il Post",
+       "nome": "Domani",
        "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Il Post srl, società indipendente",
-       "titolo": "Cambierà qualcosa con il governo Eisenkot?",
-       "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
-       "quando": 1796982012.0
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
+       "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
+       "quando": 1796972595.0
       },
       {
        "nome": "Internazionale",
@@ -824,15 +915,6 @@
        "quando": 1797008580.0
       },
       {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
-       "quando": 1797023246.0
-      },
-      {
        "nome": "la Repubblica",
        "orientamento": "csx",
        "base": "Ente esterno",
@@ -840,15 +922,6 @@
        "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
        "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
        "quando": 1797033600.0
-      },
-      {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "«Ho pianto di gioia per il nuovo governo». Le famiglie degli ostaggi israeliani sperano in Eisenkot",
-       "link": "https://www.editorialedomani.it/politica/mondo/ho-pianto-di-gioia-per-il-nuovo-governo-le-famiglie-degli-ostaggi-israeliani-sperano-in-eisenkot-wu3i3te8",
-       "quando": 1797055200.0
       }
      ],
      "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
@@ -966,47 +1039,6 @@
      "art": "ucraina"
     },
     {
-     "id": "0d33e0fa759d",
-     "sez": "es",
-     "n": 3,
-     "prima": 1797041855.0,
-     "ultima": 1797051741.0,
-     "fonti": [
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-       "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
-       "quando": 1797041855.0
-      },
-      {
-       "nome": "Rai News",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
-       "titolo": "Usa, Congresso approva legge finanziamento ed evita shutdown",
-       "link": "https://www.rainews.it/articoli/2026/12/usa-congresso-approva-legge-finanziamento-ed-evita-shutdown-7ae3b861-b7b3-4972-9520-3a0a2d7bfead.html",
-       "quando": 1797045660.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Il Congresso Usa approva i finanziamenti contro lo shutdown del governo",
-       "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
-       "quando": 1797051741.0
-      }
-     ],
-     "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
-     "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
-     "titolo_di": null,
-     "tema": "esteri",
-     "art": "usa"
-    },
-    {
      "id": "24e67dcd7dd3",
      "sez": "es",
      "n": 3,
@@ -1046,6 +1078,70 @@
      "titolo_di": null,
      "tema": "esteri",
      "art": "usa"
+    },
+    {
+     "id": "84fa5d3148b9",
+     "sez": "es",
+     "n": 2,
+     "prima": 1797067144.0,
+     "ultima": 1797067891.0,
+     "fonti": [
+      {
+       "nome": "Il Post",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Il Post srl, società indipendente",
+       "titolo": "Carles Puigdemont è tornato in Spagna",
+       "link": "https://www.ilpost.it/2026/12/12/rientro-puigdemont-spagna-barcellona/",
+       "quando": 1797067144.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Dopo nove anni Carles Puigdemont torna in Spagna: finisce “l’esilio” dell’indipendentista catalano",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/carles_puigdemont_ritorno_spagna_barcellona_esilio_amnistia-425790147/?rss",
+       "quando": 1797067891.0
+      }
+     ],
+     "titolo": "Carles Puigdemont rientra in Spagna da Bruxelles dopo nove anni all'estero",
+     "riassunto": "L'ex presidente della Generalitat catalana è atterrato a Barcellona con un volo privato proveniente da Bruxelles. Puigdemont viveva all'estero dal referendum indipendentista del 2017 per evitare le cause legali in Spagna e ha dichiarato di tornare con le sue convinzioni intatte.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "esteri"
+    },
+    {
+     "id": "00bf11c6c390",
+     "sez": "es",
+     "n": 2,
+     "prima": 1797066443.0,
+     "ultima": 1797066574.0,
+     "fonti": [
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Media, 'donna incinta uccisa in raid Idf su sfollati Khan Younis, salvo il bimbo'",
+       "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/12/media-donna-incinta-uccisa-in-raid-idf-su-sfollati-khan-younis-salvo_63b57e7e-3b1a-4a01-b5c2-310005f95cf4.html",
+       "quando": 1797066443.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Raid israeliani a Gaza, colpite anche le tende degli sfollati: uccisa donna incinta, salvo il bimbo",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/attacchi_israeliani_a_gaza_colpite_anche_le_tende_degli_sfollati_ci_sono_vittime-425789862/?rss",
+       "quando": 1797066574.0
+      }
+     ],
+     "titolo": "Forze israeliane colpiscono Khan Younis: uccisa donna incinta, salvo il bimbo",
+     "riassunto": "Un attacco dell'Idf ha colpito le tende degli sfollati nella città di Gaza uccidendo una donna incinta e il marito. Secondo fonti mediche, i dottori del Nasser Medical Complex hanno eseguito un parto d'urgenza salvando il neonato, ora in terapia intensiva.",
+     "titolo_di": null,
+     "tema": "israele",
+     "art": "medio_oriente"
     },
     {
      "id": "68ca0a5d2258",
