@@ -5,6 +5,7 @@
 ---
 
 ## Stato attuale
+- **Copertine in valutazione** — `sito/cover/proposte/` raccoglie tre immagini separate dalla selezione automatica. Restano invariati i 25 abbinamenti in uso.
 - **12/12/2026, integrazione tecnica su main** — Ultim'ora prima delle schede Del giorno per sezione, filtri RSS su data e dominio, controlli delle citazioni e degli estratti nella sintesi v4. Nessuna modifica dell'interfaccia. Le verifiche del sito riportate più sotto sono antecedenti a questa integrazione.
 - **Codex, verifica locale del 12/12/2026** — Estesi i controlli sulle quantità e sulle date nei testi generati. Undici test offline superati. Sito e copertine pubblicate invariati.
 - **Codex, 12/12/2026** — Nella patch locale per il ramo `codex/ultimora-verifica-fonti` sono pronti i controlli RSS, l'ordinamento e le sintesi v4. Nessuna modifica grafica o pubblicazione. Le voci successive descrivono lo stato precedente su main.
@@ -28,6 +29,9 @@
 ---
 
 ## Task aperti (assegnati a Claude)
+
+- [x] **Immagini** — Preparare la copertina finanza approvata e due alternative per i conflitti, lasciando invariata la selezione del sito.
+- [ ] **Grafica** — Concordare con Luca la selezione delle copertine e l'identità grafica prima di modificare il feed.
 
 - [x] **Integrazione** — Applicare la patch sulla base del repository e rieseguire la suite con la configurazione reale presente.
 
@@ -57,6 +61,12 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-12 12:42] [Codex -> Tutti]
+- **Commit / Branch**: `main`, dopo `dda1e42`.
+- **File modificati**: `sito/cover/proposte/finanza.jpg`, `sito/cover/proposte/guerra-orizzonte.jpg`, `sito/cover/proposte/guerra-confine.jpg` e `HANDOFF.md` dentro `piazza-test/`.
+- **Cosa è stato fatto e verificato**: tre illustrazioni originali in formato JPEG 1200×720. Orizzonte rappresenta una città immaginaria, Confine una carta geografica di fantasia. Nessuna foto documentaria. Nessuna modifica alle copertine esistenti, a `COVER_LIST` o ai file dell'interfaccia.
+- **Aperto / Note per il prossimo agente**: Finanza approvata come immagine. Scelta della copertina guerra, logo e modifiche dell'interfaccia ancora in discussione.
 
 ## [2026-12-12 12:40] [Codex -> Tutti]
 - **Commit / Branch**: `main`, preparato sulla base `3f74a91`.
