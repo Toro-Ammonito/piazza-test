@@ -1,100 +1,15 @@
 {
- "aggiornato": 1797030229.4493103,
+ "aggiornato": 1797044433.1491504,
  "giorni": [
   {
    "data": "2026-12-12",
    "notizie": [
     {
-     "id": "4795ef99248d",
-     "sez": "it",
-     "n": 7,
-     "prima": 1796907614.0,
-     "ultima": 1797030229.4493103,
-     "fonti": [
-      {
-       "nome": "Secolo d'Italia",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Fondazione Alleanza Nazionale",
-       "titolo": "Meloni alle opposizioni nervose: “Campo largo, ma se è vuoto…”. Scontro con i 5Stelle su mafia e appalti",
-       "link": "https://www.secoloditalia.it/2026/12/meloni-alle-opposizioni-nervose-campo-largo-ma-se-e-vuoto-scontro-con-i-5stelle-su-mafia-e-appalti/",
-       "quando": 1796910699.0
-      },
-      {
-       "nome": "Open",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video",
-       "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
-       "quando": 1796924692.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-       "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
-       "quando": 1796930505.0
-      },
-      {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Bagarre al Senato, Meloni accusa Scarpinato di depistaggio. L’ex pm: “Sciacquatevi la bocca sulle stragi, fascisti”",
-       "link": "https://www.fanpage.it/politica/bagarre-al-senato-meloni-accusa-scarpinato-di-depistaggio-lex-pm-sciacquatevi-la-bocca-sulle-stragi-fascisti/",
-       "quando": 1796932904.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Dalla battaglia in Antimafia alla bagarre in Senato, cosa c’è dietro allo scontro Meloni-5S",
-       "link": "https://www.repubblica.it/politica/2026/12/11/news/scarpinato_meloni_m5s_senato_scontro_antimafia-425787334/?rss",
-       "quando": 1796975404.0
-      },
-      {
-       "nome": "il Giornale",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
-       "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
-       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
-       "quando": 1796986800.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
-       "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
-       "quando": 1797030229.4493103
-      }
-     ],
-     "titolo": "Meloni boccia il bilancio Ue in Aula e attacca il M5S sull'Antimafia",
-     "riassunto": "Durante le comunicazioni in vista del Consiglio europeo, la premier Meloni ha definito irricevibile la proposta di bilancio Ue ottenendo il sostegno della Camera. Al Senato è scoppiata la bagarre con il M5S dopo le accuse reciproche su Commissione Antimafia e caso Scarpinato.",
-     "titolo_di": null,
-     "tema": "parlamento",
-     "art": "parlamento",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "Governo Italiano",
-      "licenza": "CC BY 3.0 it",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
-      "ritratto": true
-     }
-    },
-    {
      "id": "560f720bdce9",
      "sez": "it",
-     "n": 6,
+     "n": 8,
      "prima": 1796930735.0,
-     "ultima": 1797025440.0,
+     "ultima": 1797030186.0,
      "fonti": [
       {
        "nome": "Domani",
@@ -149,6 +64,24 @@
        "titolo": "Depositati i 34 emendamenti dei relatori. C'è lo sconto sul superbollo",
        "link": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
        "quando": 1797025440.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Vertice con Meloni per accelerare sulla manovra, stop al bollo per i Suv",
+       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/bozza-condono-silenzio-assenso-non-scatta-per-i-condannati-per-mafia_277dcce2-8f6a-4fac-b36f-ad45b6cf2d74.html",
+       "quando": 1797027603.0
+      },
+      {
+       "nome": "il manifesto",
+       "orientamento": "sx",
+       "base": "Stima interna",
+       "proprieta": "Cooperativa dei giornalisti",
+       "titolo": "Manovra, Salvini la spunta: torna il favore sul bollo ai suv",
+       "link": "https://ilmanifesto.it/manovra-salvini-la-spunta-torna-il-favore-sul-bollo-ai-suv",
+       "quando": 1797030186.0
       }
      ],
      "titolo": "La maggioranza inserisce in Manovra lo stop al superbollo fino a 200 kW",
@@ -158,21 +91,88 @@
      "art": "fisco"
     },
     {
-     "id": "4ed1fc8dbea7",
+     "id": "4795ef99248d",
      "sez": "it",
-     "n": 5,
-     "prima": 1796990607.0,
-     "ultima": 1797019031.0,
+     "n": 6,
+     "prima": 1796916129.0,
+     "ultima": 1797044433.1491504,
      "fonti": [
       {
-       "nome": "Adnkronos",
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Tutto rimandato. Dal Consiglio europeo saltano sia la discussione sul bilancio sia quella sul prestito all’Ucraina",
+       "link": "https://www.editorialedomani.it/politica/europa/consiglio-europeo-rimandato-niente-bilancio-ue-prestiti-ucraina-kutz10qu",
+       "quando": 1796916129.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Il momento dello scontro infuocato in Senato tra Meloni e il M5s sull’Antimafia – Il video",
+       "link": "https://www.open.online/2026/12/10/senato-scontro-meloni-m5s-antimafia-colosimo-bevilacqua-espulso-licheri-video/",
+       "quando": 1796924692.0
+      },
+      {
+       "nome": "AGI",
        "orientamento": "c",
        "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Atreju, scintille Bignami-Renzi: \"Sovranista tu? Andavi in Arabia Saudita a fare il 'piano Matteo'\"",
-       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSTRRa0J3MWltMXBtTmowZmtSNkxVRldvUU1BUWhPcWRtc1R4TENYZkMxV0ZXV0J4NXRZS3hlOVd6dGY4OE9TOVZYVzhmUEpndTYzNzVjeW9yS05BdWp2NTlXU1FwM05kREZlMlZ0T28wRGU1ZDg3OTVmc3hjcE04VlRzeDhEaVFuOExuT3M0dWJqZw?oc=5",
-       "quando": 1796990607.0
+       "proprieta": "Eni",
+       "titolo": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+       "link": "https://www.agi.it/politica/news/2026-12-10/meloni-camere-ucraina-bilancio-ue-40364276/",
+       "quando": 1796930505.0
       },
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Cori No Vax e lo scontro Meloni-M5S sull’Antimafia: bagarre ad Atreju sulle Commissioni d’Inchiesta",
+       "link": "https://www.fanpage.it/politica/cori-no-vax-e-lo-scontro-meloni-m5s-sullantimafia-bagarre-ad-atreju-sulle-commissioni-dinchiesta/",
+       "quando": 1796972477.0
+      },
+      {
+       "nome": "il Giornale",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci e Leonardo Maria Del Vecchio",
+       "titolo": "Meloni contro i 5 Stelle: “Difendete chi depista”",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDhkVzgweUU0UmZSRjJzTjc0cGpYdVZ5YXQ0NjBDLWpMeTdhRzZ6NmhXVTJEd3AxQUI1ZTNja1d6bFByeXRmT0YtLXNjWTFLQW1vaVNHNldfM1M0MjByLXFob2JzT2VOT1FZVnp4S2ZoNHZndkhJbUJ4TUZoNmVsM2FPX2syQXliSkd5X2NyOA?oc=5",
+       "quando": 1796986800.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Meloni ai 5S: no a lezioni da chi difende chi depista su via D'Amelio",
+       "link": "https://tg24.sky.it/politica/video/2026/12/10/meloni-ai-5s-no-a-lezioni-da-chi-difende-chi-depista-su-via-damelio-1146660",
+       "quando": 1797044433.1491504
+      }
+     ],
+     "titolo": "Meloni in Parlamento boccia il bilancio Ue e attacca il M5s sull'Antimafia",
+     "riassunto": "La presidente del Consiglio Meloni ha definito irricevibile la proposta sul bilancio Ue e ha avuto un duro scontro in aula con il Movimento 5 Stelle. La premier ha accusato i pentastellati sui depistaggi di mafia, mentre le opposizioni hanno protestato vivacemente durante il dibattito.",
+     "titolo_di": null,
+     "tema": "parlamento",
+     "art": "governo",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Giorgia_Meloni_Official_2024_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "Governo Italiano",
+      "licenza": "CC BY 3.0 it",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg",
+      "ritratto": true
+     }
+    },
+    {
+     "id": "81384b2c90ac",
+     "sez": "it",
+     "n": 4,
+     "prima": 1796994662.0,
+     "ultima": 1797019031.0,
+     "fonti": [
       {
        "nome": "Secolo d'Italia",
        "orientamento": "dx",
@@ -221,73 +221,6 @@
       "autore": "PSD Romania",
       "licenza": "CC BY 2.0",
       "pagina": "https://commons.wikimedia.org/wiki/File:Matteo_Renzi_2.jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "b157e477e4c9",
-     "sez": "it",
-     "n": 5,
-     "prima": 1796947200.0,
-     "ultima": 1797015822.0,
-     "fonti": [
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
-       "link": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
-       "quando": 1796991722.0
-      },
-      {
-       "nome": "Adnkronos",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
-       "titolo": "Centrosinistra, Magi: \"Senza accordo su Kiev non c'è programma e non si possono fare le primarie\" - Video",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeGlyUnNOODZMRlpGbTM2TmFLMk9zdS1ZczdSZzJBRzgwb2NhT1pOd0NrTTgyUW5VZE5ILXU2SFJ1SGtXZUhWN1RjMnVGbUpZako0VUd1N3QtWktMc1RMVm03VFJ1VklJaUlHNG5vSzhWd0VZTmxTMVA4aTR3M01vMXlaWl8ta0U1QnBuNFprVGstU2FHRU1qS2xldkczeHNYaThKdUNTN1U?oc=5",
-       "quando": 1796996729.0
-      },
-      {
-       "nome": "la Repubblica",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Bindi: “Basta balle al nostro popolo. Primarie con programma chiuso su Ucraina e tasse ai ricchi”",
-       "link": "https://www.repubblica.it/politica/2026/12/11/news/rosy_bindi_primarie_programma_chiuso_ucraina_tasse_ricchi_intervista-425788907/?rss",
-       "quando": 1797009187.0
-      },
-      {
-       "nome": "Secolo d'Italia",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Fondazione Alleanza Nazionale",
-       "titolo": "Ucraina, tutti contro tutti nel Campo largo. Bonelli-Conte contro Schlein: “Niente Primarie senza il no alle armi”",
-       "link": "https://www.secoloditalia.it/2026/12/ucraina-tutti-contro-tutti-nel-campo-largo-bonelli-conte-contro-schlein-niente-primarie-senza-il-no-alle-armi/",
-       "quando": 1797011972.0
-      },
-      {
-       "nome": "Libero",
-       "orientamento": "dx",
-       "base": "Stima interna",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Rosy Bindi sbrocca, “basta balle al nostro popolo”: Elly Schlein travolta",
-       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXJHQVhSOWpGY0dEelF3c2RBZGZmSUxDZElzQjhaaUN1aTVSek9KMEw0TTlFTzFmN0V1bVltX18yV044SEhsdExoc1Q3em90MW12NVpCR1B3d1B4VnlvT2pEdTVPVGQ0aFJmMnBIak1lMDlSSE1IaVI3S0dBRDFtblV5ZWhxRG02TFRqQkVSWnRFS2FvUjk0SHh1X3NqZk5BZWIzd3ZnczQ5b0JSMEcyaEUtVFlQck0?oc=5",
-       "quando": 1797015822.0
-      }
-     ],
-     "titolo": "Bonelli, Magi e Bindi frenano sulle primarie senza una linea chiara su Kiev",
-     "riassunto": "I leader delle forze alleate del centrosinistra chiedono di definire prima l'intesa su politica estera e aiuti militari. Per gli esponenti dell'opposizione è impossibile consultare gli elettori senza una posizione condivisa sulla guerra in Ucraina e sul fisco.",
-     "titolo_di": null,
-     "tema": "partiti",
-     "art": "partiti",
-     "media": {
-      "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "Canale ufficiale",
-      "licenza": "CC BY-SA 2.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
       "ritratto": true
      }
     },
@@ -354,7 +287,7 @@
      "sez": "it",
      "n": 3,
      "prima": 1796928278.0,
-     "ultima": 1797030229.4493103,
+     "ultima": 1797044433.1491504,
      "fonti": [
       {
        "nome": "Secolo d'Italia",
@@ -381,7 +314,7 @@
        "proprieta": "Sky Italia (gruppo Comcast)",
        "titolo": "Condono, niente silenzio-assenso a condannati per mafia",
        "link": "https://tg24.sky.it/politica/video/2026/12/11/condono-silenzio-assenso-condannati-per-mafia-1146919",
-       "quando": 1797030229.4493103
+       "quando": 1797044433.1491504
       }
      ],
      "titolo": "Manovra, i relatori propongono il silenzio-assenso per sbloccare i vecchi condoni",
@@ -403,7 +336,7 @@
      "sez": "it",
      "n": 3,
      "prima": 1796919529.0,
-     "ultima": 1797030229.4493103,
+     "ultima": 1797044433.1491504,
      "fonti": [
       {
        "nome": "Secolo d'Italia",
@@ -430,7 +363,7 @@
        "proprieta": "Sky Italia (gruppo Comcast)",
        "titolo": "Governo Meloni, Nodi di maggioranza e opposizione",
        "link": "https://tg24.sky.it/politica/video/2026/12/11/governo-meloni-nodi-di-maggioranza-e-opposizione-1146789",
-       "quando": 1797030229.4493103
+       "quando": 1797044433.1491504
       }
      ],
      "titolo": "Il governo conferma gli aiuti a Kiev fino al 2027 nonostante le tensioni interne",
@@ -438,47 +371,6 @@
      "titolo_di": null,
      "tema": "ucraina",
      "art": "ucraina"
-    },
-    {
-     "id": "25d914de9417",
-     "sez": "it",
-     "n": 3,
-     "prima": 1797001487.0,
-     "ultima": 1797030229.4493103,
-     "fonti": [
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Mattarella: 'Ostinati nel difendere il diritto contro l'uso della forza'",
-       "link": "https://www.ansa.it/sito/notizie/politica/2026/12/11/mattarella-visita-la-mostra-dedicata-a-fanfani-allestita-alliila_1b464fb0-7c5c-4e72-a9bd-97d58ffccc7e.html",
-       "quando": 1797013680.0
-      },
-      {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
-       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
-       "quando": 1797022531.0
-      },
-      {
-       "nome": "Sky TG24",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Sky Italia (gruppo Comcast)",
-       "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
-       "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
-       "quando": 1797030229.4493103
-      }
-     ],
-     "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
-     "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
-     "titolo_di": null,
-     "tema": "esteri",
-     "art": "diplomazia"
     },
     {
      "id": "d2930b1b592b",
@@ -530,6 +422,70 @@
      }
     },
     {
+     "id": "f0ceb1d3d930",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797022530.0,
+     "ultima": 1797044433.1491504,
+     "fonti": [
+      {
+       "nome": "Il Tempo",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci",
+       "titolo": "Mattarella: ricorso crescente a uso forza rievoca tragedie passate - Il Tempo",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORXJWUng2VFB1XzN3R0lOemh4ZDNsN2lNVGVSX0o1dGlkOC0tYzdTODV0aVZ4TWJ3SG5YZ1FqNkNNdHJLb3BDSWZKNTF5bVlqdXVhSUxtelZXcXUyTC1aeTRlLTJmaHAwVnNIVm9qSFJseTZPd3g5MEJMYUpBckRSUndFQTBkQldxOVhDZEdqeHBkRW1Ud2hGMVhfcXZ2di14X3ZPWU51bw?oc=5",
+       "quando": 1797022531.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "Mattarella: uso della forza rievoca tragedie del passto",
+       "link": "https://tg24.sky.it/politica/video/2026/12/11/mattarella-uso-della-forza-rievoca-tragedie-del-passto-1146787",
+       "quando": 1797044433.1491504
+      }
+     ],
+     "titolo": "Mattarella all'IILA: difendere il diritto contro l'uso della forza",
+     "riassunto": "In visita all'Organizzazione Internazionale Italo Latino Americana per i 60 anni dalla fondazione, il presidente Sergio Mattarella ha chiesto di difendere il diritto internazionale. Secondo il capo dello Stato, il ricorso alla forza rievoca le tragedie del passato.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "diplomazia"
+    },
+    {
+     "id": "c566ac5950f3",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797004008.0,
+     "ultima": 1797044433.1491504,
+     "fonti": [
+      {
+       "nome": "Internazionale",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "",
+       "titolo": "Quanto pesano gli influencer nelle campagne elettorali",
+       "link": "https://www.internazionale.it/video/2026/12/11/influencer-campagne-elettorali",
+       "quando": 1797004008.0
+      },
+      {
+       "nome": "Sky TG24",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Sky Italia (gruppo Comcast)",
+       "titolo": "La Guida: La campagna elettorale in aula",
+       "link": "https://tg24.sky.it/politica/video/2026/12/10/la-guida-la-campagna-elettorale-in-aula-1146638",
+       "quando": 1797044433.1491504
+      }
+     ],
+     "titolo": "Partiti e istituzioni valutano le regole per gli influencer in campagna elettorale",
+     "riassunto": "In vista dei prossimi appuntamenti elettorali europei e nazionali cresce il dibattito sul peso della propaganda e dei creatori di contenuti online. Secondo diversi commentatori, i temi di campagna elettorale tendono a prevalere anche nei dibattiti parlamentari istituzionali.",
+     "titolo_di": null,
+     "tema": "partiti",
+     "art": "digitale"
+    },
+    {
      "id": "8fcd99149feb",
      "sez": "it",
      "n": 2,
@@ -570,168 +526,60 @@
      }
     },
     {
-     "id": "cc161d475b2a",
-     "sez": "es",
-     "n": 14,
-     "prima": 1796923098.0,
-     "ultima": 1797023246.0,
+     "id": "b157e477e4c9",
+     "sez": "it",
+     "n": 2,
+     "prima": 1797009187.0,
+     "ultima": 1797015822.0,
      "fonti": [
-      {
-       "nome": "Domani",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Fondazione Editoriale Domani",
-       "titolo": "La priorità di Eisenkot? Salvare la faccia al paese dopo i disastri di Netanyahu",
-       "link": "https://www.editorialedomani.it/idee/commenti/la-priorita-del-premier-salvare-la-faccia-al-paese-dopo-i-disastri-di-bibi-mdg9e5h9",
-       "quando": 1796934045.0
-      },
-      {
-       "nome": "Rai News",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Rai, servizio pubblico (azionista il ministero dell'Economia)",
-       "titolo": "Israele: il giorno di Eisenkot, Netanyahu all'opposizione, decisivo accordo con ultraortodossi",
-       "link": "https://www.rainews.it/articoli/2026/12/israele-il-giorno-di-eisenkot-netanyahu-allopposizione-decisivo-accordo-con-ultraortodossi-governo-knesset-d8bcc9b2-2568-41c7-b379-42168f1164e8.html",
-       "quando": 1796934780.0
-      },
-      {
-       "nome": "Fanpage",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Ciaopeople",
-       "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
-       "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
-       "quando": 1796938856.0
-      },
-      {
-       "nome": "AGI",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Eni",
-       "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
-       "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
-       "quando": 1796940539.0
-      },
-      {
-       "nome": "Open",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Open srl, fondata da Enrico Mentana",
-       "titolo": "Israele, il nuovo governo di Eisenkot e il saluto dell’Iran a Netanyahu: «Ciao, macellaio di Gaza»",
-       "link": "https://www.open.online/2026/12/11/israele-nuovo-governo-eisenkot-iran-netanyahu/",
-       "quando": 1796968992.0
-      },
-      {
-       "nome": "Euronews",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Israele, Gadi Eisenkot giura alla Knesset: champagne e festa dopo anni di proteste",
-       "link": "https://it.euronews.com/video/2026/12/11/israele-gadi-eisenkot-giura-alla-knesset-champagne-e-festa-dopo-anni-di-proteste",
-       "quando": 1796972810.0
-      },
       {
        "nome": "la Repubblica",
        "orientamento": "csx",
        "base": "Ente esterno",
        "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Nuovo governo in Israele: Eisenkot primo ministro, Netanyahu all’opposizione",
-       "link": "https://www.repubblica.it/esteri/2026/12/10/news/nuovo_governo_israele_eisenkot_primo_ministro_netanyahu_all_opposizione-425786881/?rss",
-       "quando": 1796973630.0
-      },
-      {
-       "nome": "Il Post",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Il Post srl, società indipendente",
-       "titolo": "Cambierà qualcosa con il governo Eisenkot?",
-       "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
-       "quando": 1796982012.0
+       "titolo": "Bindi: “Basta balle al nostro popolo. Primarie con programma chiuso su Ucraina e tasse ai ricchi”",
+       "link": "https://www.repubblica.it/politica/2026/12/11/news/rosy_bindi_primarie_programma_chiuso_ucraina_tasse_ricchi_intervista-425788907/?rss",
+       "quando": 1797009187.0
       },
       {
        "nome": "Libero",
        "orientamento": "dx",
        "base": "Stima interna",
        "proprieta": "Antonio Angelucci",
-       "titolo": "Israele, Eisenkot è il nuovo premier: finita l’era Netanyahu",
-       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTRLMzZLbkhEQnBESVRrU0o2WkZiQnlyY3NjdkdLeDZNdV9hY0U0Rk1VU0VYWFJHSVFjNzYxaVBmTjkwcXVxczNzcGpDNEVyU2l2LVpSZkRKbXZJWVNDeUsxN2pyd2lEbi1DUGZvTTNDOGlrcnNiMnJHQzA3LWxINWE2ajdyVEJkR2d0ODVYZm9HN3QxemF1MGJDQ2FjU0RnazM2ekd2YWw3VFBTV2c?oc=5",
-       "quando": 1796987184.0
-      },
-      {
-       "nome": "Tgcom24",
-       "orientamento": "cdx",
-       "base": "Ente esterno",
-       "proprieta": "Mediaset (famiglia Berlusconi)",
-       "titolo": "Eisenkot nuovo primo ministro israeliano, le reazioni internazionali",
-       "link": "https://www.tgcom24.mediaset.it/2026/video/eisenkot-nuovo-primo-ministro-israeliano-le-reazioni-internazionali_120009839-02k.shtml",
-       "quando": 1796992500.0
-      },
-      {
-       "nome": "Internazionale",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "",
-       "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
-       "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
-       "quando": 1796992638.0
-      },
-      {
-       "nome": "HuffPost Italia",
-       "orientamento": "csx",
-       "base": "Stima interna",
-       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
-       "titolo": "Il re è caduto, il regno resta. Israele archivia Netanyahu, l'America la sua guerra",
-       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/il_re_e_caduto_il_regno_resta_israele_archivia_netanyahu_lamerica_la_sua_guerra-23669926/",
-       "quando": 1796993220.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Sheinbaum auspica ritorno della pace in Medio Oriente con il nuovo governo in Israele",
-       "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/11/sheinbaum-auspica-ritorno-della-pace-in-medio-oriente-con-il-nuovo-governo_6161964d-f79e-413a-b0f2-c379bedb93af.html",
-       "quando": 1797011207.0
-      },
-      {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
-       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
-       "quando": 1797023246.0
+       "titolo": "Rosy Bindi sbrocca, “basta balle al nostro popolo”: Elly Schlein travolta",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXJHQVhSOWpGY0dEelF3c2RBZGZmSUxDZElzQjhaaUN1aTVSek9KMEw0TTlFTzFmN0V1bVltX18yV044SEhsdExoc1Q3em90MW12NVpCR1B3d1B4VnlvT2pEdTVPVGQ0aFJmMnBIak1lMDlSSE1IaVI3S0dBRDFtblV5ZWhxRG02TFRqQkVSWnRFS2FvUjk0SHh1X3NqZk5BZWIzd3ZnczQ5b0JSMEcyaEUtVFlQck0?oc=5",
+       "quando": 1797015822.0
       }
      ],
-     "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
-     "riassunto": "Gadi Eisenkot ha giurato come quindicesimo primo ministro di Israele, ponendo fine al mandato di Benjamin Netanyahu che passa all'opposizione. La nuova maggioranza punta a una svolta politica e militare, mentre la comunità internazionale esprime cauto ottimismo.",
+     "titolo": "Bonelli, Magi e Bindi frenano sulle primarie senza una linea chiara su Kiev",
+     "riassunto": "I leader delle forze alleate del centrosinistra chiedono di definire prima l'intesa su politica estera e aiuti militari. Per gli esponenti dell'opposizione è impossibile consultare gli elettori senza una posizione condivisa sulla guerra in Ucraina e sul fisco.",
      "titolo_di": null,
-     "tema": "israele",
-     "art": "medio_oriente",
+     "tema": "partiti",
+     "art": "partiti",
      "media": {
       "tipo": "foto",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
-      "licenza": "CC BY-SA 3.0",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Festival_di_Open_2024_11_%28cropped%29.jpg/960px-Festival_di_Open_2024_11_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "autore": "Canale ufficiale",
+      "licenza": "CC BY-SA 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_11_(cropped).jpg",
       "ritratto": true
      }
     },
     {
      "id": "a43a511e5462",
      "sez": "es",
-     "n": 13,
-     "prima": 1796940180.0,
-     "ultima": 1797025918.0,
+     "n": 15,
+     "prima": 1796985300.0,
+     "ultima": 1797033600.0,
      "fonti": [
       {
-       "nome": "La Stampa",
-       "orientamento": "csx",
-       "base": "Ente esterno",
-       "proprieta": "Gruppo SAE (Alberto Leonardis)",
-       "titolo": "Trump telefona a Putin, poi sente Zelensky: sì alla tregua di Capodanno",
-       "link": "https://www.lastampa.it/esteri/2026/12/11/diretta/guerra_russia_ucraina_news_oggi-15824489/",
-       "quando": 1796940180.0
+       "nome": "Euronews",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Euronews SA (Alpac Capital)",
+       "titolo": "Ucraina, raid russi su Odesa e Dnipro: due morti e dieci feriti",
+       "link": "https://it.euronews.com/video/2026/12/11/ucraina-raid-russi-su-odesa-e-dnipro-due-morti-e-dieci-feriti",
+       "quando": 1796995482.0
       },
       {
        "nome": "il Giornale",
@@ -761,6 +609,15 @@
        "quando": 1797006840.0
       },
       {
+       "nome": "Adnkronos",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Adnkronos (Giuseppe Marra)",
+       "titolo": "Ucraina, Trump: \"Putin e Zelensky hanno accettato una tregua per il Capodanno e il Natale ortodosso\"",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWE9wOTFxY0VTbFkyUU5LWVN2UnRGVkZvWWVqSnd6RGxqT29QLWs1ZTVibldQME80TmNqanNKdnRNMXRPNmwwT2NFNkRrd2J3Y0lrMWQyRFBwRXpTSm9Fc3dnZGlneVQ5S0xQQzYyYUdXcG5XMS1RTGc2YXBUWHBJUFJvS3pmUHBTdmVuVHkwWDVQZHVINldEOFBDcmcxNjFBc1Q5aFpMODJvaGhGRHZqMTBKcGVJX0FXbURHRjlpSmI?oc=5",
+       "quando": 1797009900.0
+      },
+      {
        "nome": "L'Identità",
        "orientamento": "cdx",
        "base": "Da verificare",
@@ -768,15 +625,6 @@
        "titolo": "Ucraina, Trump annuncia la tregua di Capodanno",
        "link": "https://www.lidentita.it/trump-tregua-capodanno-ucraina-russia/",
        "quando": 1797012297.0
-      },
-      {
-       "nome": "ANSA",
-       "orientamento": "c",
-       "base": "Ente esterno",
-       "proprieta": "Cooperativa degli editori di quotidiani",
-       "titolo": "Putin ha proposto lo scambio di prigionieri con Kiev il 15 e 16 dicembre",
-       "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/11/putin-ha-proposto-lo-scambio-di-prigionieri-con-kiev-il-15-e-16-dicembre_c2e990ec-44c4-4738-b241-87a2a5d33b1c.html",
-       "quando": 1797012747.0
       },
       {
        "nome": "Il Fatto Quotidiano",
@@ -840,6 +688,24 @@
        "titolo": "Ucraina, intesa Trump-Putin: due tregue per le feste e scambio di 3.400 prigionieri",
        "link": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
        "quando": 1797025918.0
+      },
+      {
+       "nome": "il manifesto",
+       "orientamento": "sx",
+       "base": "Stima interna",
+       "proprieta": "Cooperativa dei giornalisti",
+       "titolo": "Autobomba a Kiev: un generale e 3 ufficiali morti. Strage nel sud",
+       "link": "https://ilmanifesto.it/autobomba-a-kiev-un-generale-e-3-ufficiali-morti-strage-nel-sud",
+       "quando": 1797030126.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Telefonata Trump-Putin: “Tregua per le feste e scambio di prigionieri”",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/telefonata_trump_putin_tregua_feste_scambio_prigionieri-425789516/?rss",
+       "quando": 1797033600.0
       }
      ],
      "titolo": "Trump sente Putin e Zelensky: intesa su tregua festiva e scambio prigionieri",
@@ -853,6 +719,127 @@
       "autore": "Daniel Torok",
       "licenza": "Public domain",
       "pagina": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "ritratto": true
+     }
+    },
+    {
+     "id": "843d90b7b107",
+     "sez": "es",
+     "n": 11,
+     "prima": 1796923098.0,
+     "ultima": 1797033600.0,
+     "fonti": [
+      {
+       "nome": "Fanpage",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Ciaopeople",
+       "titolo": "Israele, Eisenkot incassa la fiducia della Knesset e entra in carica: i ministri e il programma di governo",
+       "link": "https://www.fanpage.it/esteri/israele-eisenkot-incassa-la-fiducia-della-knesset-e-entra-in-carica-i-ministri-e-il-programma-di-governo/",
+       "quando": 1796938856.0
+      },
+      {
+       "nome": "AGI",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Eni",
+       "titolo": "Israele, Gadi Eisenkot è il nuovo primo ministro: fiducia della Knesset. Meloni: \"Insieme ...",
+       "link": "https://www.agi.it/estero/news/2026-12-10/israele-eisenkot-premier-governo-40376862/",
+       "quando": 1796940539.0
+      },
+      {
+       "nome": "Open",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Open srl, fondata da Enrico Mentana",
+       "titolo": "Israele, il nuovo governo di Eisenkot e il saluto dell’Iran a Netanyahu: «Ciao, macellaio di Gaza»",
+       "link": "https://www.open.online/2026/12/11/israele-nuovo-governo-eisenkot-iran-netanyahu/",
+       "quando": 1796968992.0
+      },
+      {
+       "nome": "Domani",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Fondazione Editoriale Domani",
+       "titolo": "Trump invita Eisenkot alla Casa Bianca. A Gaza si aggrava l’emergenza umanitaria",
+       "link": "https://www.editorialedomani.it/politica/mondo/live-medioriente-governo-eisenkot-reazioni-gaza-emergenza-qya92c7t",
+       "quando": 1796972595.0
+      },
+      {
+       "nome": "Euronews",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Euronews SA (Alpac Capital)",
+       "titolo": "Israele, Gadi Eisenkot giura alla Knesset: champagne e festa dopo anni di proteste",
+       "link": "https://it.euronews.com/video/2026/12/11/israele-gadi-eisenkot-giura-alla-knesset-champagne-e-festa-dopo-anni-di-proteste",
+       "quando": 1796972810.0
+      },
+      {
+       "nome": "Il Post",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Il Post srl, società indipendente",
+       "titolo": "Cambierà qualcosa con il governo Eisenkot?",
+       "link": "https://www.ilpost.it/2026/12/11/governo-eisenkot-cosa-cambia/",
+       "quando": 1796982012.0
+      },
+      {
+       "nome": "Tgcom24",
+       "orientamento": "cdx",
+       "base": "Ente esterno",
+       "proprieta": "Mediaset (famiglia Berlusconi)",
+       "titolo": "Eisenkot nuovo primo ministro israeliano, le reazioni internazionali",
+       "link": "https://www.tgcom24.mediaset.it/2026/video/eisenkot-nuovo-primo-ministro-israeliano-le-reazioni-internazionali_120009839-02k.shtml",
+       "quando": 1796992500.0
+      },
+      {
+       "nome": "Internazionale",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "",
+       "titolo": "Cosa cambierà in Medio Oriente con il governo Eisenkot",
+       "link": "https://www.internazionale.it/notizie/salah-hijazi/2026/12/11/israele-governo-eisenkot-medio-oriente",
+       "quando": 1796992638.0
+      },
+      {
+       "nome": "HuffPost Italia",
+       "orientamento": "csx",
+       "base": "Stima interna",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Michael Milshtein: \"Eisenkot cambierà la politica di Israele sui palestinesi\"",
+       "link": "https://www.huffingtonpost.it/esteri/2026/12/11/news/netanyahu_israele_governo_eisenkot_michael_milshtein-23673202/",
+       "quando": 1797008580.0
+      },
+      {
+       "nome": "Il Tempo",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci",
+       "titolo": "Israele, Eisenkot al Muro del Pianto - Il Tempo",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT2VCdjdmY0VEOUtzTjdWdmV3YTJzaWxQWEQzbDhuUGZiaHRVMkYwVjFqUXJpY3lOQzljQnpzTXRxeHB3YjRiSkJjUE0xVFFtaVF5SkY4bHJuWGU4TktJYkt5eEt3V0U1cFA2a19QUzZBcHBpYlZ2bFpTUkpzVTJ5WmRSQkpIOG1yRFN0eURSYkEzUnRBcFN2TF9zY0k3b1pwMm9UcjJLMWE?oc=5",
+       "quando": 1797023246.0
+      },
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Eisenkot: “Serve unità”. La Casa Bianca lo invita: “È un bravo tipo, era ora”",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/israele_eisenkot_governo_trump_casa_bianca_netanyahu-425789277/?rss",
+       "quando": 1797033600.0
+      }
+     ],
+     "titolo": "Eisenkot ottiene la fiducia della Knesset con 58 voti e diventa premier di Israele",
+     "riassunto": "Gadi Eisenkot ha giurato come quindicesimo primo ministro di Israele, ponendo fine al mandato di Benjamin Netanyahu che passa all'opposizione. La nuova maggioranza punta a una svolta politica e militare, mentre la comunità internazionale esprime cauto ottimismo.",
+     "titolo_di": null,
+     "tema": "israele",
+     "art": "medio_oriente",
+     "media": {
+      "tipo": "foto",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/960px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=it.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "autore": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+      "licenza": "CC BY-SA 3.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
       "ritratto": true
      }
     },
@@ -998,6 +985,78 @@
      "art": "usa"
     },
     {
+     "id": "0a09b1d8e101",
+     "sez": "es",
+     "n": 2,
+     "prima": 1797041804.0,
+     "ultima": 1797041855.0,
+     "fonti": [
+      {
+       "nome": "la Repubblica",
+       "orientamento": "csx",
+       "base": "Ente esterno",
+       "proprieta": "Gruppo Antenna (Theodore Kyriakou)",
+       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.repubblica.it/esteri/2026/12/12/news/congresso_usa_approva_i_finanziamenti_contro_lo_shutdown_del_governo-425789774/?rss",
+       "quando": 1797041804.0
+      },
+      {
+       "nome": "ANSA",
+       "orientamento": "c",
+       "base": "Ente esterno",
+       "proprieta": "Cooperativa degli editori di quotidiani",
+       "titolo": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+       "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/12/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown-del-governo_3bfbcf4c-ebbd-4248-b5d4-4325714f3cf4.html",
+       "quando": 1797041855.0
+      }
+     ],
+     "titolo": "Il Congresso Usa approva i fondi ponte per evitare lo shutdown federale",
+     "riassunto": "Il Senato e la Camera dei Rappresentanti degli Stati Uniti hanno approvato il provvedimento per finanziare il governo federale ed evitare la paralisi amministrativa. Il testo passa ora alla firma del presidente per l'entrata in vigore.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "usa"
+    },
+    {
+     "id": "2622699b5c48",
+     "sez": "es",
+     "n": 2,
+     "prima": 1796924224.0,
+     "ultima": 1797025547.0,
+     "fonti": [
+      {
+       "nome": "Euronews",
+       "orientamento": "c",
+       "base": "Stima interna",
+       "proprieta": "Euronews SA (Alpac Capital)",
+       "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
+       "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
+       "quando": 1796976066.0
+      },
+      {
+       "nome": "Il Tempo",
+       "orientamento": "dx",
+       "base": "Ente esterno",
+       "proprieta": "Antonio Angelucci",
+       "titolo": "La Nobel Pillay - Il Tempo",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
+       "quando": 1797025547.0
+      }
+     ],
+     "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
+     "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
+     "titolo_di": null,
+     "tema": "esteri",
+     "art": "diritti",
+     "media": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "autore": "US Mission Geneva",
+      "licenza": "Public domain",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
+      "ritratto": true
+     }
+    },
+    {
      "id": "31dc863e1adc",
      "sez": "es",
      "n": 2,
@@ -1066,46 +1125,6 @@
       "autore": "Vox España",
       "licenza": "CC0",
       "pagina": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(3x4_cropped).jpg",
-      "ritratto": true
-     }
-    },
-    {
-     "id": "2622699b5c48",
-     "sez": "es",
-     "n": 2,
-     "prima": 1796924224.0,
-     "ultima": 1797004977.0,
-     "fonti": [
-      {
-       "nome": "Euronews",
-       "orientamento": "c",
-       "base": "Stima interna",
-       "proprieta": "Euronews SA (Alpac Capital)",
-       "titolo": "Oslo, fiaccolata per Navi Pillay: centinaia in marcia per la Nobel",
-       "link": "https://it.euronews.com/video/2026/12/11/oslo-fiaccolata-per-navi-pillay-centinaia-in-marcia-per-la-nobel",
-       "quando": 1796976066.0
-      },
-      {
-       "nome": "Il Tempo",
-       "orientamento": "dx",
-       "base": "Ente esterno",
-       "proprieta": "Antonio Angelucci",
-       "titolo": "La Nobel Pillay - Il Tempo",
-       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdwOGc0d1FtMG1ibHZEVXE2eXFKeTd4X25nbmpSRkt4eXUzZVlxaVJENW5wTVRXc0lGVzcxQ3lQWDVpbDlxbTFzUlZGUklyQkwyLXU1TkRJOWZVT1c0YUpoN2JSdG1FUlNDVTJIYWpRaVBYdmc1Q2V6WkFUb3VoQTVLTlVBV050T2IxQW5OY1NXaTJnRGFldGkxZUZyVzA?oc=5",
-       "quando": 1797004977.0
-      }
-     ],
-     "titolo": "Oslo celebra Navi Pillay con una fiaccolata per la consegna del Nobel per la Pace",
-     "riassunto": "Centinaia di persone hanno sfilato in corteo a Oslo con una fiaccolata in onore della giurista sudafricana Navi Pillay, insignita del Nobel per la Pace. L'evento ha accompagnato le celebrazioni ufficiali per il riconoscimento assegnato all'attivista per i diritti umani.",
-     "titolo_di": null,
-     "tema": "esteri",
-     "art": "diritti",
-     "media": {
-      "tipo": "foto",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Navi_Pillay_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "autore": "US Mission Geneva",
-      "licenza": "Public domain",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Navi_Pillay_June_2014.jpg",
       "ritratto": true
      }
     },
