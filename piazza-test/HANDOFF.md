@@ -5,7 +5,7 @@
 ---
 
 ## Stato attuale
-- **Copertine in valutazione** — `sito/cover/proposte/` raccoglie tre immagini separate dalla selezione automatica. Restano invariati i 25 abbinamenti in uso.
+- **12/12/2026, sintesi v5 e copertine approvate** — 28 copertine attive, incluse finanza, guerra_orizzonte e guerra_confine. Il selettore verifica il tema prima di usare le nuove illustrazioni e controlla che il soggetto della ricerca Wikimedia compaia nel titolo. Interfaccia invariata.
 - **12/12/2026, integrazione tecnica su main** — Ultim'ora prima delle schede Del giorno per sezione, filtri RSS su data e dominio, controlli delle citazioni e degli estratti nella sintesi v4. Nessuna modifica dell'interfaccia. Le verifiche del sito riportate più sotto sono antecedenti a questa integrazione.
 - **Codex, verifica locale del 12/12/2026** — Estesi i controlli sulle quantità e sulle date nei testi generati. Undici test offline superati. Sito e copertine pubblicate invariati.
 - **Codex, 12/12/2026** — Nella patch locale per il ramo `codex/ultimora-verifica-fonti` sono pronti i controlli RSS, l'ordinamento e le sintesi v4. Nessuna modifica grafica o pubblicazione. Le voci successive descrivono lo stato precedente su main.
@@ -31,7 +31,10 @@
 ## Task aperti (assegnati a Claude)
 
 - [x] **Immagini** — Preparare la copertina finanza approvata e due alternative per i conflitti, lasciando invariata la selezione del sito.
-- [ ] **Grafica** — Concordare con Luca la selezione delle copertine e l'identità grafica prima di modificare il feed.
+- [x] **Copertine** — Attivate le tre illustrazioni approvate, con nomi compatibili con il caricamento esistente.
+- [x] **Verifica sintesi v4** — Giro 48970189714, 22 sintesi AI su 23 schede, 10 tentativi, 344 s. Riscontrato un bilancio non allineato tra titolo ed estratto di una scheda.
+- [ ] **Verifica v5** — Monitorare sintesi di ripiego, bilanci, fonti indirette e contesto delle foto. Le citazioni RSS non verificano il testo integrale dei siti.
+- [ ] **Grafica** — Concordare l'identità grafica con Luca prima di modificare l'interfaccia.
 
 - [x] **Integrazione** — Applicare la patch sulla base del repository e rieseguire la suite con la configurazione reale presente.
 
@@ -61,6 +64,12 @@
 ---
 
 ## Log passaggi
+
+## [2026-12-12 13:03] [Codex -> Tutti]
+- **Commit / Branch**: `main`, base `c5e4549`.
+- **File modificati**: `piazza.py`, `test_piazza.py`, `HANDOFF.md`, tre JPEG spostati da `sito/cover/proposte/` a `sito/cover/`.
+- **Cosa è stato fatto e verificato**: il prompt v5 riceve anche gli orari UTC e indicazioni per foto e copertine. Controllo dei conteggi di persone, recupero degli scarti in gruppo dopo il primo passaggio, tetto di 12 tentativi anche in caso di errori. Superati 18 test offline con Python 3.12, incluso il confronto tra catalogo e file. Nel campione v4, il controllo dei bilanci rileva il contrasto tra 20 e 27 morti. Il controllo non equivale a verifica dei fatti.
+- **Aperto / Note per il prossimo agente**: il primo giro rigenera le sintesi viste con il prompt precedente. Controllare i log e i cambiamenti delle fonti. Le tre illustrazioni sono simboliche. Il nuovo stile è solo in anteprima.
 
 ## [2026-12-12 12:42] [Codex -> Tutti]
 - **Commit / Branch**: `main`, dopo `dda1e42`.

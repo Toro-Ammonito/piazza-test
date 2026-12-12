@@ -139,3 +139,63 @@ class Sintesi(unittest.TestCase):
         with patch.object(self.ai, "_chiama_json") as chiamata:
             self.assertEqual(self.ai.scrivi_batch([("g", self.voci)]), {})
             chiamata.assert_not_called()
+
+    def test_budget_inclusi_errori(self):
+        self.ai.tentativi_totali = 12
+        self.assertFalse(self.ai._ha_budget())
+        with patch.object(self.ai, "_post") as post:
+            self.ai.api_key = "test"
+            self.ai.genera_svg("x", "", "", "")
+            self.ai.scrivi_gruppi([("x", self.voci)], 5)
+            post.assert_not_called()
+
+    def test_prima_tutte_le_notizie_poi_recupero_unico(self):
+        gruppi = [(str(i), self.voci) for i in range(4)]
+        esiti = [{"0": {}}, {"2": {}}, {"1": {}, "3": {}}]
+        with patch.object(self.ai, "scrivi_batch", side_effect=esiti) as chiamate:
+            self.ai.scrivi_gruppi(gruppi, 2)
+        self.assertEqual([c.args[0] for c in chiamate.call_args_list],
+                         [gruppi[:2], gruppi[2:], [gruppi[1], gruppi[3]]])
+        self.assertTrue(chiamate.call_args_list[-1].kwargs["recupero"])
+
+    def test_bilanci_diversi_e_cifre_scambiate(self):
+        self.assertTrue(p._bilanci_incoerenti("Raid, almeno 20 morti", "Il bilancio sale a 27 morti."))
+        self.assertFalse(p._bilanci_incoerenti("Raid, 20 morti", "Si contano 27 feriti."))
+        self.assertIsNone(p._riscontri("Raid, 27 morti", [1], self.voci, ["Raid, 27 feriti e 2 morti"]))
+        self.assertTrue(p._riscontri("Raid, 27 morti", [1], self.voci, ["Raid, sono 27 i morti"]))
+
+    def test_orari_per_la_cronologia_non_come_prova(self):
+        voci = [dict(v, quando=1797075859) for v in self.voci]
+        self.assertIn("2026-12-12 11:44 UTC", p._righe_voci_prompt(voci))
+        self.assertIsNone(p._riscontri("Bilancio 2026", [1], voci, p._estratti_prompt(voci)))
+
+
+class Immagini(unittest.TestCase):
+    def test_catalogo(self):
+        cartella = Path(p.__file__).parent / "sito" / "cover"
+        self.assertEqual({f.stem for f in cartella.glob("*.jpg")}, set(p.COVER_LIST))
+        self.assertEqual(len(p.COVER_LIST), len(set(p.COVER_LIST)))
+        for nome in p.COVER_LIST:
+            self.assertRegex(nome, r"^[a-z_]+$")
+            self.assertIn(nome, p.ISTRUZIONI_SINTESI)
+
+    def test_contesto(self):
+        casi = [
+            ("La BCE taglia i tassi", "finanza"),
+            ("Piazza Affari chiude in rialzo", "finanza"),
+            ("Ucraina, tregua per le feste dopo un raid", "guerra_confine"),
+            ("Gaza, raid su tende di sfollati", "guerra_orizzonte"),
+            ("Ucraina, attacco russo nella notte", "guerra_orizzonte"),
+        ]
+        for titolo, scelta in casi:
+            self.assertEqual(p.scegli_cover(titolo, "", "esteri", "es", cover_ai="usa"), scelta)
+        for titolo in ("Guerra commerciale sui dazi", "Guardia di Finanza in Comune",
+                       "Attacco politico alla Russia", "Guerra dei prezzi", "Borsa di studio per gli studenti"):
+            self.assertNotIn(p.scegli_cover(titolo, "", "altro", "it", cover_ai="guerra_confine"),
+                             p._NUOVE_COVER)
+
+    def test_non_basta_una_citazione_secondaria(self):
+        self.assertFalse(p._query_pertinente("Giorgia Meloni", "Superbollo, proposta di esenzione"))
+        self.assertFalse(p._query_pertinente("Palazzo Chigi", "Voto al Quirinale"))
+        self.assertTrue(p._query_pertinente("Palazzo del Quirinale", "Voto al Quirinale"))
+        self.assertTrue(p._query_pertinente("Sergio Mattarella", "Mattarella parla alle Camere"))
